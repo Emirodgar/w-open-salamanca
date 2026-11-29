@@ -496,18 +496,6 @@
       "fecha_creacion": "2026-11-09"
     },
     {
-      "id": "posibilidades-ferrero-rocher-ciudad-rodrigo-2026",
-      "pregunta": "Ciudad Rodrigo ha avanzado a la segunda ronda del concurso navideño de Ferrero Rocher. ¿Cree que el municipio tiene posibilidades reales de ganar la iluminación navideña este año?",
-      "opciones": [
-        "Sí, la campaña de apoyo es fuerte",
-        "No, la competencia es muy alta",
-        "Es incierto, dependerá de la movilización final",
-        "No tengo suficiente información"
-      ],
-      "basado_en": "eventos.json",
-      "fecha_creacion": "2026-11-10"
-    },
-    {
       "id": "apertura-covatilla-2026",
       "pregunta": "La estación de esquí Sierra de Béjar - La Covatilla prevé su apertura el 4 de diciembre, inicialmente con servicios y pistas si hay nieve. ¿Cree que la estación estará plenamente operativa para esa fecha?",
       "opciones": [
@@ -700,18 +688,6 @@
       "fecha_creacion": "2026-11-20"
     },
     {
-      "id": "feria-san-andres-ciudad-rodrigo-2026",
-      "pregunta": "La Feria de San Andrés de Ciudad Rodrigo se celebrará del 26 al 30 de noviembre, incluyendo ponencias y exposición ganadera. ¿Cree que este evento es crucial para el sector ganadero y la economía local?",
-      "opciones": [
-        "Sí, es un pilar fundamental para el sector.",
-        "No, su impacto es limitado y temporal.",
-        "Es importante, pero se necesitan más acciones de apoyo.",
-        "No tengo suficiente información."
-      ],
-      "basado_en": "eventos.json",
-      "fecha_creacion": "2026-11-21"
-    },
-    {
       "id": "desprendimiento-catedral-salamanca-2026",
       "pregunta": "Ante el reciente desprendimiento en la Catedral de Salamanca, ¿cree que se debería aumentar la inversión en el mantenimiento y conservación del patrimonio histórico de la ciudad?",
       "opciones": [
@@ -890,6 +866,30 @@
       ],
       "basado_en": "eventos.json",
       "fecha_creacion": "2026-11-28"
+    },
+    {
+      "id": "gala-deporte-bejar-2026",
+      "pregunta": "Béjar ha introducido cambios en la gala del deporte, incluyendo un nuevo sistema de votación y categorías adaptadas. ¿Cree que estas modificaciones mejorarán el reconocimiento y la participación en el evento?",
+      "opciones": [
+        "Sí, modernizarán y agilizarán la gala",
+        "No, los cambios no son sustanciales",
+        "Es incierto, dependerá de su implementación",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "eventos.json",
+      "fecha_creacion": "2026-11-29"
+    },
+    {
+      "id": "cristo-amor-paz-restauracion-2027",
+      "pregunta": "La Hermandad del Cristo del Amor y de la Paz ha anunciado que su imagen titular no procesionará en Jueves Santo de 2027 por daños estructurales. ¿Cree que la restauración del patrimonio religioso debe ser una prioridad para la ciudad?",
+      "opciones": [
+        "Sí, es fundamental para preservar nuestra tradición",
+        "No, hay otras prioridades más urgentes",
+        "Es importante, pero se necesita financiación externa",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "eventos.json",
+      "fecha_creacion": "2026-11-29"
     }
   ]
 }

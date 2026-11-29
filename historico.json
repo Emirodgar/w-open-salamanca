@@ -935,6 +935,42 @@
         "Sí, su figura es un referente": 3
       },
       "total_votos": 6
+    },
+    {
+      "id": "posibilidades-ferrero-rocher-ciudad-rodrigo-2026",
+      "pregunta": "Ciudad Rodrigo ha avanzado a la segunda ronda del concurso navideño de Ferrero Rocher. ¿Cree que el municipio tiene posibilidades reales de ganar la iluminación navideña este año?",
+      "opciones": [
+        "Sí, la campaña de apoyo es fuerte",
+        "No, la competencia es muy alta",
+        "Es incierto, dependerá de la movilización final",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "eventos.json",
+      "fecha_creacion": "2026-11-10",
+      "fecha_archivado": "2026-11-29",
+      "resultados": {
+        "Sí, la campaña de apoyo es fuerte": 1,
+        "No, la competencia es muy alta": 2,
+        "Es incierto, dependerá de la movilización final": 1
+      },
+      "total_votos": 4
+    },
+    {
+      "id": "feria-san-andres-ciudad-rodrigo-2026",
+      "pregunta": "La Feria de San Andrés de Ciudad Rodrigo se celebrará del 26 al 30 de noviembre, incluyendo ponencias y exposición ganadera. ¿Cree que este evento es crucial para el sector ganadero y la economía local?",
+      "opciones": [
+        "Sí, es un pilar fundamental para el sector.",
+        "No, su impacto es limitado y temporal.",
+        "Es importante, pero se necesitan más acciones de apoyo.",
+        "No tengo suficiente información."
+      ],
+      "basado_en": "eventos.json",
+      "fecha_creacion": "2026-11-21",
+      "fecha_archivado": "2026-11-29",
+      "resultados": {
+        "Sí, es un pilar fundamental para el sector.": 1
+      },
+      "total_votos": 1
     }
   ]
 }

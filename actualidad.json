@@ -1,11 +1,11 @@
 {
   "url_base": "https://www.lagacetadesalamanca.es",
-  "generado_en": "2026-11-28T05:46:03+00:00",
+  "generado_en": "2026-11-29T05:45:15+00:00",
   "periodo_cubierto": {
-    "desde": "2026-11-25",
-    "hasta": "2026-11-28"
+    "desde": "2026-11-26",
+    "hasta": "2026-11-29"
   },
-  "total_urls_analizadas": 201,
+  "total_urls_analizadas": 177,
   "secciones_excluidas": [
     "gente-estilo",
     "nacional",
@@ -17,23 +17,23 @@
   "por_seccion": [
     [
       "salamanca",
-      72
+      61
     ],
     [
       "provincia",
-      64
+      49
     ],
     [
       "deportes",
-      30
+      35
     ],
     [
       "sucesos",
-      18
+      17
     ],
     [
       "campo",
-      7
+      6
     ],
     [
       "toros",
@@ -45,66 +45,58 @@
     ],
     [
       "castilla-y-leon",
-      3
+      2
     ]
   ],
   "por_subseccion": [
     [
       "deportes/futbol-local",
-      16
+      20
     ],
     [
       "deportes/baloncesto-local",
       9
     ],
     [
+      "deportes/carreras-populares",
+      1
+    ],
+    [
       "deportes/deporte-base",
-      2
+      1
     ]
   ],
   "por_tipo_contenido": [
     [
       "noticia",
-      182
+      149
     ],
     [
       "galería",
-      18
+      25
     ],
     [
       "directo / en vivo",
-      1
+      3
     ]
   ],
   "heatmap_calendario": [
     {
-      "fecha": "2026-11-25",
-      "total": 66,
-      "salamanca": 16,
-      "provincia": 27,
-      "deportes": 12,
-      "sucesos": 7,
-      "campo": 2,
-      "toros": 0,
-      "encuestas": 1,
-      "castilla-y-leon": 1
-    },
-    {
       "fecha": "2026-11-26",
-      "total": 59,
-      "salamanca": 22,
-      "provincia": 18,
-      "deportes": 8,
-      "sucesos": 6,
+      "total": 48,
+      "salamanca": 15,
+      "provincia": 17,
+      "deportes": 7,
+      "sucesos": 5,
       "campo": 2,
-      "toros": 2,
+      "toros": 1,
       "encuestas": 1,
       "castilla-y-leon": 0
     },
     {
       "fecha": "2026-11-27",
-      "total": 69,
-      "salamanca": 30,
+      "total": 67,
+      "salamanca": 28,
       "provincia": 18,
       "deportes": 10,
       "sucesos": 5,
@@ -115,86 +107,105 @@
     },
     {
       "fecha": "2026-11-28",
-      "total": 7,
+      "total": 56,
+      "salamanca": 14,
+      "provincia": 12,
+      "deportes": 18,
+      "sucesos": 7,
+      "campo": 2,
+      "toros": 1,
+      "encuestas": 1,
+      "castilla-y-leon": 1
+    },
+    {
+      "fecha": "2026-11-29",
+      "total": 6,
       "salamanca": 4,
-      "provincia": 1,
+      "provincia": 2,
       "deportes": 0,
       "sucesos": 0,
-      "campo": 1,
+      "campo": 0,
       "toros": 0,
       "encuestas": 0,
-      "castilla-y-leon": 1
+      "castilla-y-leon": 0
     }
   ],
   "conceptos_destacados": [
     {
-      "concepto": "Unionistas",
-      "piezas": 9,
-      "seccion_principal": "deportes",
-      "desde": "2026-11-25",
-      "hasta": "2026-11-27",
-      "ejemplos_redactados": [
-        "Antonio Paz ha hablado sobre los intensos últimos días del club. Gilsanz ha dirigido el primer entrenamiento del equipo."
-      ]
-    },
-    {
       "concepto": "Béjar",
-      "piezas": 9,
+      "piezas": 8,
       "seccion_principal": "provincia",
-      "desde": "2026-11-25",
-      "hasta": "2026-11-27",
+      "desde": "2026-11-26",
+      "hasta": "2026-11-28",
       "ejemplos_redactados": [
-        "La localidad ha acogido un recital solidario en apoyo a niños con síndrome nefrótico. También ha comenzado la instalación de las luces de Navidad."
+        "La localidad de Béjar ha sido noticia por un incendio en una vivienda que causó una crisis de ansiedad a su propietaria.",
+        "Además, se ha anunciado la entrega de premios deportivos en diciembre y un recital solidario en apoyo a niños con síndrome nefrótico."
       ]
     },
     {
       "concepto": "Ciudad Rodrigo",
-      "piezas": 8,
+      "piezas": 7,
       "seccion_principal": "provincia",
-      "desde": "2026-11-25",
-      "hasta": "2026-11-27",
+      "desde": "2026-11-26",
+      "hasta": "2026-11-28",
       "ejemplos_redactados": [
-        "El PSOE de Ciudad Rodrigo se prepara para el 29N y reta al PP. El obispo preside una eucaristía en el seminario de la localidad."
+        "Ciudad Rodrigo ha registrado la localización en buen estado de un hombre desaparecido, aunque también un atropello con herido.",
+        "La diócesis local ha celebrado su primer encuentro de formación."
       ]
     },
     {
       "concepto": "Santa Marta",
-      "piezas": 7,
+      "piezas": 5,
       "seccion_principal": "provincia",
-      "desde": "2026-11-25",
-      "hasta": "2026-11-27",
+      "desde": "2026-11-26",
+      "hasta": "2026-11-28",
       "ejemplos_redactados": [
-        "Santa Marta de Tormes avanza en la cesión de parcelas para construir. El municipio inicia las obras del futuro centro de empresa."
+        "Santa Marta de Tormes ha destacado en el ámbito deportivo al conquistar León y mantener el pulso por el liderato.",
+        "El municipio también avanza en la cesión de parcelas para construir un futuro centro de empresa."
       ]
     },
     {
-      "concepto": "Violencia Machista",
+      "concepto": "Unionistas",
       "piezas": 5,
-      "seccion_principal": "provincia",
-      "desde": "2026-11-25",
-      "hasta": "2026-11-25",
+      "seccion_principal": "deportes",
+      "desde": "2026-11-26",
+      "hasta": "2026-11-28",
       "ejemplos_redactados": [
-        "Peñaranda de Bracamonte reafirma su compromiso contra la violencia machista. El Hospital alza la voz con un minuto de ruido."
+        "El equipo Unionistas de Salamanca ha comenzado a ver la luz al final del túnel con la llegada de una nueva etapa.",
+        "Se ha seguido de cerca su partido contra el Deportivo Fabril."
       ]
     },
     {
       "concepto": "Alba de Tormes",
       "piezas": 4,
       "seccion_principal": "provincia",
-      "desde": "2026-11-25",
-      "hasta": "2026-11-27",
+      "desde": "2026-11-26",
+      "hasta": "2026-11-28",
       "ejemplos_redactados": [
-        "El mundo del toro agradece a Santa Teresa en Alba de Tormes. La localidad inaugura una nueva edición del taller de memoria."
+        "Alba de Tormes ha conmemorado el aniversario de la batalla recorriendo sus huellas napoleónicas.",
+        "También ha inaugurado una nueva edición de su taller de memoria."
+      ]
+    },
+    {
+      "concepto": "Real Madrid",
+      "piezas": 4,
+      "seccion_principal": "deportes",
+      "desde": "2026-11-26",
+      "hasta": "2026-11-28",
+      "ejemplos_redactados": [
+        "El Salamanca CF UDS ha disputado un encuentro contra el Real Madrid, logrando un empate en Valdebebas.",
+        "Se han analizado las claves de este resultado."
       ]
     },
     {
       "concepto": "Perfumerías Avenida",
       "piezas": 4,
       "seccion_principal": "deportes",
-      "desde": "2026-11-25",
-      "hasta": "2026-11-27",
+      "desde": "2026-11-27",
+      "hasta": "2026-11-28",
       "ejemplos_redactados": [
-        "El equipo ha movido ficha ante problemas de pintura. Perfumerías Avenida alcanzó el éxtasis con solo siete jugadoras."
+        "El equipo de baloncesto Perfumerías Avenida ha logrado una victoria importante, renaciendo en dos ocasiones durante el partido.",
+        "El club busca acercarse a la Copa."
       ]
     },
     {
@@ -204,10 +215,11 @@
       "desde": "2026-11-26",
       "hasta": "2026-11-28",
       "ejemplos_redactados": [
-        "La región se presenta como el corazón de la despensa de Tierra de Sabor. Se invita a descubrir el patrimonio natural de Castilla y León."
+        "La comunidad de Castilla y León ha sido mencionada por su patrimonio natural y por la situación de la gripe, que gana terreno.",
+        "Se ha destacado la región como 'Tierra de Sabor'."
       ]
     }
   ],
-  "resumen_borrador": "Se han publicado 201 noticias entre el 2026-11-25 y el 2026-11-28. La actividad se ha concentrado sobre todo en salamanca (72 piezas), provincia (64 piezas), deportes (30 piezas).\n\nLos conceptos con más piezas relacionadas son: Unionistas; Bejar; Ciudad · Rodrigo; Santa · Marta. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
-  "resumen": "Los últimos días de noviembre en Salamanca han estado marcados por la continuidad de la campaña electoral, con el PP y el PSOE apelando al voto ante la proximidad del 29N. En el ámbito social, la provincia ha intensificado las conmemoraciones del Día Internacional contra la Violencia Machista, con manifestaciones y actos reivindicativos en diversos municipios.\n\nEn el plano deportivo, Unionistas de Salamanca ha vivido jornadas intensas con la llegada de Óscar Gilsanz como nuevo entrenador. Por su parte, Perfumerías Avenida ha destacado con una victoria en Eurocup, a pesar de los desafíos logísticos. La economía local ha sentido el impacto del Black Friday, mientras que la ciudad ha celebrado la apertura de nuevas superficies comerciales y el tradicional encendido de las luces de Navidad en la Plaza Mayor.\n\nLa provincia ha sido escenario de diversas noticias, desde iniciativas solidarias en Béjar hasta avances en proyectos urbanísticos en Santa Marta de Tormes y Alba de Tormes. También se han registrado varios sucesos, incluyendo accidentes de tráfico y detenciones por diversos delitos."
+  "resumen_borrador": "Se han publicado 177 noticias entre el 2026-11-26 y el 2026-11-29. La actividad se ha concentrado sobre todo en salamanca (61 piezas), provincia (49 piezas), deportes (35 piezas).\n\nLos conceptos con más piezas relacionadas son: Bejar; Ciudad · Rodrigo; Santa · Marta; Unionistas. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
+  "resumen": "El final de noviembre en Salamanca y su provincia ha estado marcado por la celebración de las Elecciones Generales, un evento de gran relevancia política que ha centrado la atención de la ciudadanía. En el ámbito deportivo, la actualidad ha sido intensa con los resultados de Unionistas de Salamanca, que busca consolidar una nueva etapa, y Perfumerías Avenida, que ha cosechado una importante victoria. El Salamanca CF UDS, por su parte, logró un empate ante el Real Madrid.\n\nLa vida en la provincia ha continuado con noticias destacadas en Béjar, donde se ha registrado un incendio y se preparan los premios deportivos de diciembre, y en Ciudad Rodrigo, con la localización de un hombre desaparecido. Santa Marta de Tormes avanza en proyectos empresariales y Alba de Tormes ha recordado su historia napoleónica. La capital, además, ha vivido el tradicional encendido de las luces de Navidad, que ha llenado la Plaza Mayor de público.\n\nEn el plano económico y social, se ha impulsado el comercio local en Peñaranda con una gran cesta de Navidad y se ha debatido sobre la situación de la gripe en Castilla y León. Otros temas incluyen la preparación de la temporada de nieve en La Covatilla y la aprobación de presupuestos universitarios."
 }

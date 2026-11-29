@@ -1,7 +1,7 @@
 {
   "mes": "2026-11",
   "titulo_mes": "Noviembre 2026",
-  "resumen_mes": "Noviembre ha estado marcado por el fallecimiento de Charo Diego y la detección del primer caso de lengua azul. El final de mes ha estado dominado por las multitudinarias conmemoraciones del 25N contra la violencia machista. En el ámbito deportivo, Unionistas de Salamanca ha dado la bienvenida a Óscar Gilsanz como nuevo entrenador, mientras que Perfumerías Avenida ha logrado una destacada victoria en Europa. La Universidad también rindió homenaje a la Reina Sofía y se ha celebrado la apertura de una importante tienda en la capital, así como el tradicional encendido de las luces de Navidad.",
+  "resumen_mes": "Noviembre ha estado marcado por el fallecimiento de Charo Diego y la detección del primer caso de lengua azul. El final de mes ha estado dominado por la celebración de las Elecciones Generales, las conmemoraciones del 25N contra la violencia machista y el tradicional encendido de las luces de Navidad. En el ámbito deportivo, Unionistas de Salamanca ha dado la bienvenida a Óscar Gilsanz como nuevo entrenador. La Universidad también rindió homenaje a la Reina Sofía y se ha celebrado la apertura de una importante tienda en la capital.",
   "hitos": [
     {
       "fecha": "2026-11-01",
@@ -33,14 +33,6 @@
       "categoria": "Sociedad",
       "descripcion": "La capital y la provincia se han movilizado con diversas manifestaciones y actos reivindicativos en el Día Internacional de la Eliminación de la Violencia contra la Mujer.",
       "fuente": "https://www.lagacetadesalamanca.es/salamanca/millar-personas-recorren-salamanca-manifestacion-25n-20261125212329-ga.html",
-      "destacado": true
-    },
-    {
-      "fecha": "2026-11-25",
-      "titulo": "Perfumerías Avenida logra una importante victoria en Eurocup",
-      "categoria": "Deportes",
-      "descripcion": "El equipo salmantino ha conseguido una gran victoria en la Eurocup, destacando por su rendimiento con solo siete jugadoras disponibles.",
-      "fuente": "https://www.lagacetadesalamanca.es/deportes/baloncesto-local/meins-avenida/claves-gran-victoria-meins-avenida-eurocup-20261125234154-nt.html",
       "destacado": false
     },
     {
@@ -66,6 +58,14 @@
       "descripcion": "La Plaza Mayor de Salamanca se ha llenado de público para el tradicional encendido de las luces navideñas, marcando el inicio de las fiestas.",
       "fuente": "https://www.lagacetadesalamanca.es/salamanca/encendido-luces-navidenas-salamanca-imagenes-20261126212445-ga.html",
       "destacado": false
+    },
+    {
+      "fecha": "2026-11-29",
+      "titulo": "Celebración de las Elecciones Generales",
+      "categoria": "Política",
+      "descripcion": "Los electores de Salamanca acudieron a las urnas para participar en las Elecciones Generales, un acontecimiento de gran relevancia política.",
+      "fuente": "https://www.lagacetadesalamanca.es/salamanca/29n-generales-electores-votan-salamanca-20261128060000-nt.html",
+      "destacado": true
     }
   ]
 }
