@@ -971,6 +971,26 @@
         "Sí, es un pilar fundamental para el sector.": 1
       },
       "total_votos": 1
+    },
+    {
+      "id": "toro-san-andres-2026",
+      "pregunta": "Palaciosrubios acogerá el II Toro de San Andrés, un festejo taurino de cajón. ¿Considera que este tipo de eventos taurinos contribuyen a mantener las tradiciones locales y dinamizar los municipios?",
+      "opciones": [
+        "Sí, son parte de nuestra cultura y atraen gente",
+        "No, son un maltrato animal y no deberían celebrarse",
+        "Son un atractivo económico, pero con debate ético",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "eventos.json",
+      "fecha_creacion": "2026-10-17",
+      "fecha_archivado": "2026-11-30",
+      "resultados": {
+        "Sí, son parte de nuestra cultura y atraen gente": 2,
+        "Son un atractivo económico, pero con debate ético": 2,
+        "No, son un maltrato animal y no deberían celebrarse": 4,
+        "No tengo suficiente información": 1
+      },
+      "total_votos": 9
     }
   ]
 }
