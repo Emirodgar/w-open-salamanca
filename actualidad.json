@@ -1,11 +1,11 @@
 {
   "url_base": "https://www.lagacetadesalamanca.es",
-  "generado_en": "2026-11-30T05:45:51+00:00",
+  "generado_en": "2026-12-01T05:46:00+00:00",
   "periodo_cubierto": {
-    "desde": "2026-11-27",
-    "hasta": "2026-11-30"
+    "desde": "2026-11-28",
+    "hasta": "2026-12-01"
   },
-  "total_urls_analizadas": 167,
+  "total_urls_analizadas": 149,
   "secciones_excluidas": [
     "gente-estilo",
     "nacional",
@@ -16,60 +16,56 @@
   "nota_cobertura": "El análisis cubre únicamente las URLs presentes en el sitemap en el momento de la consulta (excluyendo, si se indicó, las secciones filtradas). Si el sitemap es incremental o 'rolling', el periodo real puede ser más corto que el solicitado — revisa 'periodo_cubierto' para confirmarlo.",
   "por_seccion": [
     [
-      "salamanca",
-      52
+      "provincia",
+      46
     ],
     [
-      "provincia",
-      47
+      "salamanca",
+      38
     ],
     [
       "deportes",
-      39
+      35
     ],
     [
       "sucesos",
-      16
+      21
     ],
     [
       "campo",
-      4
-    ],
-    [
-      "castilla-y-leon",
-      3
+      5
     ],
     [
       "encuestas",
       3
     ],
     [
-      "toros",
-      3
+      "castilla-y-leon",
+      1
     ]
   ],
   "por_subseccion": [
     [
       "deportes/futbol-local",
-      21
+      19
     ],
     [
       "deportes/baloncesto-local",
-      9
+      5
+    ],
+    [
+      "deportes/deporte-base",
+      4
     ],
     [
       "deportes/carreras-populares",
       2
-    ],
-    [
-      "deportes/deporte-base",
-      1
     ]
   ],
   "por_tipo_contenido": [
     [
       "noticia",
-      139
+      123
     ],
     [
       "galería",
@@ -77,138 +73,138 @@
     ],
     [
       "directo / en vivo",
-      4
+      2
     ]
   ],
   "heatmap_calendario": [
     {
-      "fecha": "2026-11-27",
-      "total": 53,
-      "salamanca": 14,
-      "provincia": 18,
-      "deportes": 10,
-      "sucesos": 5,
-      "campo": 2,
-      "castilla-y-leon": 1,
-      "encuestas": 1,
-      "toros": 2
-    },
-    {
       "fecha": "2026-11-28",
-      "total": 54,
-      "salamanca": 14,
-      "provincia": 12,
-      "deportes": 18,
-      "sucesos": 7,
-      "campo": 2,
-      "castilla-y-leon": 1,
+      "total": 36,
+      "provincia": 11,
+      "salamanca": 5,
+      "deportes": 13,
+      "sucesos": 6,
+      "campo": 1,
       "encuestas": 0,
-      "toros": 0
+      "castilla-y-leon": 0
     },
     {
       "fecha": "2026-11-29",
-      "total": 45,
-      "salamanca": 14,
-      "provincia": 14,
+      "total": 38,
+      "provincia": 12,
+      "salamanca": 10,
       "deportes": 11,
       "sucesos": 3,
       "campo": 0,
-      "castilla-y-leon": 0,
       "encuestas": 2,
-      "toros": 1
+      "castilla-y-leon": 0
     },
     {
       "fecha": "2026-11-30",
-      "total": 15,
-      "salamanca": 10,
-      "provincia": 3,
+      "total": 69,
+      "provincia": 23,
+      "salamanca": 18,
+      "deportes": 11,
+      "sucesos": 12,
+      "campo": 3,
+      "encuestas": 1,
+      "castilla-y-leon": 1
+    },
+    {
+      "fecha": "2026-12-01",
+      "total": 6,
+      "provincia": 0,
+      "salamanca": 5,
       "deportes": 0,
-      "sucesos": 1,
-      "campo": 0,
-      "castilla-y-leon": 1,
+      "sucesos": 0,
+      "campo": 1,
       "encuestas": 0,
-      "toros": 0
+      "castilla-y-leon": 0
     }
   ],
   "conceptos_destacados": [
     {
       "concepto": "Elecciones Generales 29N",
       "piezas": 12,
-      "seccion_principal": "salamanca",
-      "desde": "2026-11-27",
-      "hasta": "2026-11-30",
+      "seccion_principal": "política",
+      "desde": "2026-11-28",
+      "hasta": "2026-12-01",
       "ejemplos_redactados": [
-        "La jornada electoral del 29N en Salamanca ha generado diversas curiosidades, incluyendo un lactante en apuros en la urna.",
-        "Los candidatos de la comarca de Peñaranda depositaron su voto en las urnas."
+        "La jornada electoral del 29 de noviembre en Salamanca ha sido seguida de cerca, con la participación de candidatos de la comarca de Peñaranda. Los resultados han mostrado un aumento de la representación de Vox en la provincia.",
+        "El Partido Popular logró escaños, manteniendo su posición, mientras que Vox duplicó su representación en la región."
       ]
     },
     {
       "concepto": "Ciudad Rodrigo",
-      "piezas": 6,
+      "piezas": 7,
       "seccion_principal": "provincia",
-      "desde": "2026-11-27",
-      "hasta": "2026-11-29",
+      "desde": "2026-11-28",
+      "hasta": "2026-11-30",
       "ejemplos_redactados": [
-        "Las subastas han marcado la feria de San Andrés en Ciudad Rodrigo.",
-        "La Diócesis de Ciudad Rodrigo ha celebrado su primer encuentro de formación."
+        "Ciudad Rodrigo ha sido escenario de la feria de San Andrés con sus tradicionales subastas. La localidad también ha abordado la aprobación de su presupuesto municipal para 2027 y ha vivido la búsqueda de un hombre desaparecido, que finalmente fue localizado en buen estado."
       ]
     },
     {
       "concepto": "Béjar",
-      "piezas": 6,
+      "piezas": 5,
       "seccion_principal": "provincia",
-      "desde": "2026-11-27",
-      "hasta": "2026-11-28",
+      "desde": "2026-11-28",
+      "hasta": "2026-11-30",
       "ejemplos_redactados": [
-        "Un incendio en una vivienda de Béjar provocó una crisis de ansiedad a su propietaria.",
-        "Béjar entregará sus premios del deporte en diciembre con cambios en la organización."
+        "El Ayuntamiento de Béjar ha pospuesto la apertura de La Covatilla por falta de nieve. La Universidad de la Experiencia en la localidad ha batido récord de matriculados, mientras que el municipio ha destinado una importante suma para renovar su red de infraestructuras."
+      ]
+    },
+    {
+      "concepto": "Guijuelo",
+      "piezas": 4,
+      "seccion_principal": "provincia",
+      "desde": "2026-11-28",
+      "hasta": "2026-12-01",
+      "ejemplos_redactados": [
+        "Guijuelo ha ampliado su programación joven para diciembre y ha despedido un mes solidario contra el cáncer. En el ámbito deportivo, el equipo local ha logrado una importante victoria."
+      ]
+    },
+    {
+      "concepto": "Sucesos de Tráfico y Urbanismo",
+      "piezas": 9,
+      "seccion_principal": "sucesos",
+      "desde": "2026-11-28",
+      "hasta": "2026-12-01",
+      "ejemplos_redactados": [
+        "La ciudad ha registrado varios sucesos de tráfico en avenidas con heridos por colisiones. En el centro, un bolardo ha aparecido levantado en la plaza del Campillo y el reloj de la Plaza Mayor ha quedado parado."
       ]
     },
     {
       "concepto": "Unionistas de Salamanca",
-      "piezas": 6,
-      "seccion_principal": "deportes",
-      "desde": "2026-11-27",
-      "hasta": "2026-11-29",
-      "ejemplos_redactados": [
-        "Unionistas ha logrado conformar un punto frente al Santutxu.",
-        "El equipo ha cortado su racha de tres victorias consecutivas en las pistas."
-      ]
-    },
-    {
-      "concepto": "Navidad",
       "piezas": 5,
-      "seccion_principal": "provincia",
-      "desde": "2026-11-27",
-      "hasta": "2026-11-29",
-      "ejemplos_redactados": [
-        "Se ha presentado una propuesta gourmet para disfrutar la Navidad.",
-        "Peñaranda impulsa el comercio local para Navidad con una gran cesta."
-      ]
-    },
-    {
-      "concepto": "Perfumerías Avenida",
-      "piezas": 4,
       "seccion_principal": "deportes",
-      "desde": "2026-11-27",
-      "hasta": "2026-11-28",
+      "desde": "2026-11-28",
+      "hasta": "2026-11-30",
       "ejemplos_redactados": [
-        "Perfumerías Avenida ha renacido dos veces para lograr la victoria.",
-        "El equipo busca acercarse a la Copa."
+        "Unionistas de Salamanca ha igualado un récord histórico en el Reina Sofía. El equipo ha cortado una racha de victorias consecutivas en las pistas y se muestra convencido de disfrutar con la afición."
       ]
     },
     {
-      "concepto": "CD Guijuelo",
-      "piezas": 4,
-      "seccion_principal": "provincia",
-      "desde": "2026-11-27",
-      "hasta": "2026-11-29",
+      "concepto": "Deporte Base y Clasificaciones",
+      "piezas": 11,
+      "seccion_principal": "deportes",
+      "desde": "2026-11-28",
+      "hasta": "2026-11-30",
       "ejemplos_redactados": [
-        "El Guijuelo ha tumbado al Júpiter Leonés y mira hacia arriba.",
-        "El municipio ha despedido el mes solidario de lucha contra el cáncer."
+        "La jornada de fútbol base ha dejado imágenes destacadas y goles memorables. Se han actualizado las clasificaciones de la Liga Femenina, Primera y Segunda Federación, y el Salamanca Rugby Club ha logrado una importante victoria para mantenerse en lo alto."
+      ]
+    },
+    {
+      "concepto": "Ferias y Tradiciones Locales",
+      "piezas": 9,
+      "seccion_principal": "provincia",
+      "desde": "2026-11-28",
+      "hasta": "2026-12-01",
+      "ejemplos_redactados": [
+        "Diversos municipios de la provincia han honrado a San Andrés con sus ferias y tradiciones, como en Ciudad Rodrigo, Palaciosrubios y Campillo de Salvatierra. Localidades como Coca de Alba han reunido a sus vecinos en eventos tradicionales."
       ]
     }
   ],
-  "resumen_borrador": "Se han publicado 167 noticias entre el 2026-11-27 y el 2026-11-30. La actividad se ha concentrado sobre todo en salamanca (52 piezas), provincia (47 piezas), deportes (39 piezas).\n\nLos conceptos con más piezas relacionadas son: Ciudad · Rodrigo; Bejar; Unionistas; Jornada. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
-  "resumen": "El final de noviembre de 2026 en Salamanca ha estado marcado por la celebración de las Elecciones Generales, donde el Partido Popular ha logrado la victoria en la provincia, manteniendo sus tres senadores y un diputado, mientras que Vox ha duplicado su representación en Castilla y León. La jornada electoral transcurrió con normalidad, aunque no exenta de anécdotas.\n\nEn el ámbito deportivo, Unionistas de Salamanca ha logrado un punto frente al Santutxu y ha cortado una racha de victorias, mientras que Perfumerías Avenida ha conseguido una importante victoria. El CD Guijuelo también ha destacado al imponerse al Júpiter Leonés. La provincia ha sido escenario de diversas noticias, como las subastas en la feria de San Andrés en Ciudad Rodrigo, un incendio en una vivienda de Béjar y los preparativos para la Navidad, con el impulso del comercio local en Peñaranda.\n\nDurante estos días, también se han registrado varios sucesos, incluyendo una noche con positivos por alcoholemia y drogas en Salamanca, así como la búsqueda de un hombre desaparecido en Ciudad Rodrigo que, afortunadamente, fue localizado en buen estado."
+  "resumen_borrador": "Se han publicado 149 noticias entre el 2026-11-28 y el 2026-12-01. La actividad se ha concentrado sobre todo en provincia (46 piezas), salamanca (38 piezas), deportes (35 piezas).\n\nLos conceptos con más piezas relacionadas son: Ciudad · Rodrigo; Victoria; Plaza; Bejar. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
+  "resumen": "El final de noviembre en Salamanca ha estado marcado por la celebración de las Elecciones Generales del 29N, donde el Partido Popular se impuso en la provincia y Vox duplicó su representación en Castilla y León. La jornada electoral generó gran expectación, con la participación de numerosos candidatos y ciudadanos en las urnas.\n\nEn el ámbito provincial, localidades como Ciudad Rodrigo, Béjar y Guijuelo han sido protagonistas de la actualidad. Ciudad Rodrigo ha gestionado su presupuesto para 2027 y ha acogido la feria de San Andrés, mientras que Béjar ha pospuesto la apertura de La Covatilla por falta de nieve. Guijuelo, por su parte, ha ampliado su programación cultural y juvenil. La capital también ha registrado incidentes urbanos, como un bolardo levantado en la plaza del Campillo y la detención del reloj de la Plaza Mayor, además de varios sucesos de tráfico en sus avenidas.\n\nEn el plano deportivo, la actividad ha sido intensa. Unionistas de Salamanca ha alcanzado un récord histórico en el Reina Sofía y ha trabajado para mantener una buena dinámica. La jornada de fútbol base ha ofrecido espectaculares goles y paradas, y se han actualizado las clasificaciones de diversas ligas, con victorias importantes para equipos como el Salamanca Rugby Club."
 }

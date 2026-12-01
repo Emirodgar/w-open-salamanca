@@ -991,6 +991,60 @@
         "No tengo suficiente información": 1
       },
       "total_votos": 9
+    },
+    {
+      "id": "campanas-electorales-provincia-2026",
+      "pregunta": "Con el arranque de las campañas electorales en diversas localidades de la provincia, ¿considera que estas movilizaciones tempranas son efectivas para captar el interés de la ciudadanía de cara a las próximas elecciones?",
+      "opciones": [
+        "Sí, son cruciales para informar y movilizar al electorado.",
+        "No, la mayoría de la gente decide más cerca de las elecciones.",
+        "Generan algo de interés, pero no son decisivas.",
+        "No tengo suficiente información."
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-15",
+      "fecha_archivado": "2026-12-01",
+      "resultados": {
+        "Sí, son cruciales para informar y movilizar al electorado.": 1,
+        "No, la mayoría de la gente decide más cerca de las elecciones.": 1
+      },
+      "total_votos": 2
+    },
+    {
+      "id": "feria-negocio-rural-2026",
+      "pregunta": "Carbajosa acogerá la segunda jornada de la Feria del Negocio Rural de la Diputación de Salamanca. ¿Considera que este evento es efectivo para impulsar el emprendimiento y el desarrollo económico en el medio rural?",
+      "opciones": [
+        "Sí, es crucial para dinamizar la economía rural",
+        "No, su impacto es limitado y temporal",
+        "Es un buen complemento, pero se necesitan más políticas de apoyo",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "eventos.json",
+      "fecha_creacion": "2026-11-19",
+      "fecha_archivado": "2026-12-01",
+      "resultados": {
+        "Sí, es crucial para dinamizar la economía rural": 1,
+        "Es un buen complemento, pero se necesitan más políticas de apoyo": 1
+      },
+      "total_votos": 2
+    },
+    {
+      "id": "fiesta-grullas-penaranda-2026",
+      "pregunta": "El Campo de Peñaranda organizará por primera vez una fiesta de bienvenida a las grullas en el azud de Riolobos. ¿Cree que esta iniciativa es efectiva para fomentar el turismo de naturaleza en la provincia?",
+      "opciones": [
+        "Sí, atraerá a visitantes interesados en la ornitología",
+        "No, su impacto será limitado",
+        "Es un buen inicio, pero se necesitan más acciones",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "eventos.json",
+      "fecha_creacion": "2026-11-19",
+      "fecha_archivado": "2026-12-01",
+      "resultados": {
+        "Es un buen inicio, pero se necesitan más acciones": 1,
+        "Sí, atraerá a visitantes interesados en la ornitología": 1
+      },
+      "total_votos": 2
     }
   ]
 }
