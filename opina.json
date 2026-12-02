@@ -484,18 +484,6 @@
       "fecha_creacion": "2026-11-09"
     },
     {
-      "id": "apertura-covatilla-2026",
-      "pregunta": "La estación de esquí Sierra de Béjar - La Covatilla prevé su apertura el 4 de diciembre, inicialmente con servicios y pistas si hay nieve. ¿Cree que la estación estará plenamente operativa para esa fecha?",
-      "opciones": [
-        "Sí, las condiciones serán favorables",
-        "No, es probable que haya retrasos o limitaciones",
-        "Es incierto, dependerá del clima",
-        "No tengo suficiente información"
-      ],
-      "basado_en": "eventos.json",
-      "fecha_creacion": "2026-11-10"
-    },
-    {
       "id": "rebaja-ibi-ciudad-rodrigo-2026",
       "pregunta": "Ciudad Rodrigo ha aprobado una rebaja del tipo impositivo del IBI. ¿Considera que esta medida beneficiará significativamente a los vecinos y a la economía local?",
       "opciones": [
@@ -650,18 +638,6 @@
       ],
       "basado_en": "actualidad.json",
       "fecha_creacion": "2026-11-21"
-    },
-    {
-      "id": "arbol-navidad-salamanca-2026",
-      "pregunta": "El montaje del árbol gigante en la Plaza Mayor de Salamanca ha marcado el inicio de los preparativos navideños. ¿Considera que el árbol de Navidad es el elemento más importante para crear ambiente festivo en la capital?",
-      "opciones": [
-        "Sí, es el símbolo central de la Navidad",
-        "No, otros elementos como las luces o el mercado son más importantes",
-        "Es un elemento más, pero no el único decisivo",
-        "No tengo suficiente información"
-      ],
-      "basado_en": "actualidad.json",
-      "fecha_creacion": "2026-11-22"
     },
     {
       "id": "preparacion-lluvias-2026",
