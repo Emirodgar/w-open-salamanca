@@ -1,11 +1,11 @@
 {
   "url_base": "https://www.lagacetadesalamanca.es",
-  "generado_en": "2026-12-03T05:45:41+00:00",
+  "generado_en": "2026-12-04T05:45:42+00:00",
   "periodo_cubierto": {
-    "desde": "2026-11-30",
-    "hasta": "2026-12-03"
+    "desde": "2026-12-01",
+    "hasta": "2026-12-04"
   },
-  "total_urls_analizadas": 181,
+  "total_urls_analizadas": 158,
   "secciones_excluidas": [
     "gente-estilo",
     "nacional",
@@ -17,7 +17,7 @@
   "por_seccion": [
     [
       "salamanca",
-      62
+      54
     ],
     [
       "provincia",
@@ -25,59 +25,63 @@
     ],
     [
       "deportes",
-      26
+      21
     ],
     [
       "sucesos",
-      25
+      16
     ],
     [
       "campo",
-      9
+      6
     ],
     [
       "encuestas",
       3
     ],
     [
-      "promociones",
-      1
-    ],
-    [
       "toros",
-      1
+      2
     ],
     [
-      "internacional",
+      "educacion-a-fondo",
       1
     ],
     [
       "castilla-y-leon",
       1
+    ],
+    [
+      "promociones",
+      1
+    ],
+    [
+      "internacional",
+      1
     ]
   ],
   "por_subseccion": [
-    [
-      "deportes/futbol-local",
-      12
-    ],
     [
       "deportes/baloncesto-local",
       8
     ],
     [
+      "deportes/futbol-local",
+      8
+    ],
+    [
       "deportes/deporte-base",
-      5
+      3
     ]
   ],
   "por_tipo_contenido": [
     [
       "noticia",
-      171
+      147
     ],
     [
       "galería",
-      9
+      10
     ],
     [
       "directo / en vivo",
@@ -86,49 +90,52 @@
   ],
   "heatmap_calendario": [
     {
-      "fecha": "2026-11-30",
-      "total": 53,
-      "salamanca": 8,
-      "provincia": 19,
-      "deportes": 11,
-      "sucesos": 11,
-      "campo": 2,
-      "encuestas": 1,
-      "promociones": 0,
-      "toros": 0,
-      "internacional": 0,
-      "castilla-y-leon": 1
-    },
-    {
       "fecha": "2026-12-01",
-      "total": 57,
-      "salamanca": 23,
+      "total": 43,
+      "salamanca": 13,
       "provincia": 16,
       "deportes": 6,
-      "sucesos": 5,
-      "campo": 5,
+      "sucesos": 4,
+      "campo": 2,
       "encuestas": 1,
-      "promociones": 0,
       "toros": 0,
-      "internacional": 1,
-      "castilla-y-leon": 0
+      "educacion-a-fondo": 0,
+      "castilla-y-leon": 0,
+      "promociones": 0,
+      "internacional": 1
     },
     {
       "fecha": "2026-12-02",
-      "total": 68,
-      "salamanca": 28,
+      "total": 66,
+      "salamanca": 26,
       "provincia": 17,
       "deportes": 9,
       "sucesos": 9,
       "campo": 2,
       "encuestas": 1,
-      "promociones": 1,
       "toros": 1,
-      "internacional": 0,
-      "castilla-y-leon": 0
+      "educacion-a-fondo": 0,
+      "castilla-y-leon": 0,
+      "promociones": 1,
+      "internacional": 0
     },
     {
       "fecha": "2026-12-03",
+      "total": 46,
+      "salamanca": 12,
+      "provincia": 19,
+      "deportes": 6,
+      "sucesos": 3,
+      "campo": 2,
+      "encuestas": 1,
+      "toros": 1,
+      "educacion-a-fondo": 1,
+      "castilla-y-leon": 1,
+      "promociones": 0,
+      "internacional": 0
+    },
+    {
+      "fecha": "2026-12-04",
       "total": 3,
       "salamanca": 3,
       "provincia": 0,
@@ -136,69 +143,81 @@
       "sucesos": 0,
       "campo": 0,
       "encuestas": 0,
-      "promociones": 0,
       "toros": 0,
-      "internacional": 0,
-      "castilla-y-leon": 0
+      "educacion-a-fondo": 0,
+      "castilla-y-leon": 0,
+      "promociones": 0,
+      "internacional": 0
     }
   ],
   "conceptos_destacados": [
     {
-      "concepto": "Avenida Basket en Europa",
-      "piezas": 5,
-      "seccion_principal": "deportes",
-      "desde": "2026-12-01",
-      "hasta": "2026-12-02",
-      "ejemplos_redactados": [
-        "El Meins Avenida se despide de la competición europea en 2027 sumando una nueva victoria tras enfrentarse al Basket Namur.",
-        "Las claves del triunfo del conjunto salmantino en la Eurocup han sido analizadas en el tramo final de la fase."
-      ]
-    },
-    {
-      "concepto": "Preparativos Navideños en la Provincia",
-      "piezas": 6,
-      "seccion_principal": "salamanca",
-      "desde": "2026-11-30",
-      "hasta": "2026-12-02",
-      "ejemplos_redactados": [
-        "Diversas localidades como Guijuelo y La Velles se preparan para acoger la llegada de la Navidad con encendidos especiales y programación propia.",
-        "Santa Marta de Tormes ilumina las pasarelas de la Isla del Soto con motivos navideños."
-      ]
-    },
-    {
-      "concepto": "Actualidad Municipal en Béjar",
-      "piezas": 6,
+      "concepto": "Béjar y su actividad municipal",
+      "piezas": 7,
       "seccion_principal": "provincia",
-      "desde": "2026-11-30",
-      "hasta": "2026-12-02",
+      "desde": "2026-12-01",
+      "hasta": "2026-12-03",
       "ejemplos_redactados": [
-        "El Ayuntamiento de Béjar ha establecido un nuevo sistema de recogida de enseres mediante cita previa y ha destinado fondos propios para la mejora de redes.",
-        "La localidad acogerá un concierto de bandas sonoras y villancicos con Cervantes como protagonista."
+        "El Ayuntamiento de Béjar ha detectado un edificio en mal estado en la calle Libertad y ha retrasado el encendido de las luces navideñas para ampliar los adornos.",
+        "Los padres de la localidad han denunciado el mal estado de los parques infantiles del municipio."
       ]
     },
     {
-      "concepto": "Actividad de Unionistas de Salamanca",
-      "piezas": 5,
+      "concepto": "Despedida europea del Meins Avenida",
+      "piezas": 6,
       "seccion_principal": "deportes",
-      "desde": "2026-11-30",
-      "hasta": "2026-12-02",
+      "desde": "2026-12-02",
+      "hasta": "2026-12-03",
       "ejemplos_redactados": [
-        "Unionistas ya conoce el horario correspondiente a su último partido del año bajo la dirección de Óscar Gilsanz.",
-        "El responsable de big data del club deportivo ha emprendido una nueva etapa profesional en los Emiratos Árabes."
+        "El Meins Avenida cerró su participación europea con una nueva victoria ante el Basket Namur.",
+        "El equipo valora las claves de su triunfo en los playoffs de la Eurocup."
       ]
     },
     {
-      "concepto": "Sucesos y Accidentes en Carreteras",
-      "piezas": 3,
-      "seccion_principal": "sucesos",
-      "desde": "2026-11-30",
-      "hasta": "2026-12-01",
+      "concepto": "Campaña y alumbrado de Navidad",
+      "piezas": 5,
+      "seccion_principal": "provincia",
+      "desde": "2026-12-01",
+      "hasta": "2026-12-03",
       "ejemplos_redactados": [
-        "Se han registrado varias incidencias de tráfico en la provincia, incluyendo una colisión entre dos camiones en la autovía A-50 y salidas de vía de turismos.",
-        "Los servicios de emergencia han atendido a varias personas heridas tras diversos accidentes viales."
+        "Diversos municipios de la provincia como Ciudad Rodrigo, Guijuelo o Santa Marta de Tormes preparan sus iniciativas, sorteos y pasarelas de iluminación para la Navidad.",
+        "Las localidades impulsan la dinamización comercial y turística de cara a estas fechas."
+      ]
+    },
+    {
+      "concepto": "Ciudad Rodrigo",
+      "piezas": 4,
+      "seccion_principal": "provincia",
+      "desde": "2026-12-01",
+      "hasta": "2026-12-03",
+      "ejemplos_redactados": [
+        "Ciudad Rodrigo ha descartado el cambio de ubicación de los corrales de la avenida y mantiene el sorteo de un coche por tercer año consecutivo.",
+        "Los jóvenes del municipio fomentan la reutilización a través de un mercadillo de ropa."
+      ]
+    },
+    {
+      "concepto": "Vivienda y alquiler social",
+      "piezas": 4,
+      "seccion_principal": "provincia",
+      "desde": "2026-12-02",
+      "hasta": "2026-12-03",
+      "ejemplos_redactados": [
+        "El municipio de Machacón ha logrado la rehabilitación de una vivienda que se destinará a alquiler social.",
+        "Por su parte, La Alberca apuesta por la vivienda pública cediendo seis parcelas."
+      ]
+    },
+    {
+      "concepto": "Obras y mejoras en Cabrerizos",
+      "piezas": 4,
+      "seccion_principal": "provincia",
+      "desde": "2026-12-01",
+      "hasta": "2026-12-03",
+      "ejemplos_redactados": [
+        "Cabrerizos afronta la recta final de las obras de su nuevo multiusos y amplía la anchura de las aceras para cumplir con la accesibilidad.",
+        "El municipio también estrena decoración navideña y se une al proyecto Salenbici."
       ]
     }
   ],
-  "resumen_borrador": "Se han publicado 181 noticias entre el 2026-11-30 y el 2026-12-03. La actividad se ha concentrado sobre todo en salamanca (62 piezas), provincia (52 piezas), deportes (26 piezas).\n\nLos conceptos con más piezas relacionadas son: Navidad; Bejar; Meins · Avenida; Paso. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
-  "resumen": "El periodo comprendido entre finales de noviembre y los primeros días de diciembre de 2026 ha estado marcado por una intensa actividad en el ámbito local y provincial de Salamanca. Destacan los preparativos e iniciativas de iluminación y dinamización comercial de cara a la Navidad en municipios como Guijuelo, Peñaranda o Santa Marta de Tormes, así como el avance en la gestión municipal con anuncios de presupuestos y servicios en diferentes localidades.\n\nEn el plano deportivo, el protagonismo recae en el Meins Avenida de baloncesto y su despedida de la competición europea con victoria frente al Basket Namur, además de la planificación de Unionistas en el fútbol local. La actualidad también se ha visto afectada por diversos sucesos viarios en las carreteras salmantinas y por la continuidad de los debates políticos tras las recientes citas electorales."
+  "resumen_borrador": "Se han publicado 158 noticias entre el 2026-12-01 y el 2026-12-04. La actividad se ha concentrado sobre todo en salamanca (54 piezas), provincia (52 piezas), deportes (21 piezas).\n\nLos conceptos con más piezas relacionadas son: Bejar; Meins · Avenida; Navidad; Ciudad · Rodrigo. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
+  "resumen": "Durante los primeros días de diciembre de 2026, la actualidad de Salamanca ha estado marcada por el ámbito municipal y provincial, destacando los preparativos de las campañas navideñas en localidades como Ciudad Rodrigo, Guijuelo, Santa Marta y Béjar, donde se han introducido mejoras en la iluminación y en los servicios locales. Asimismo, la provincia ha registrado avances en materia de vivienda pública y alquiler social en municipios como Machacón y La Alberca.\n\nEn el plano deportivo, el protagonismo recae en el baloncesto con la despedida europea del Meins Avenida tras su enfrentamiento y victoria frente al Basket Namur en la Eurocup. Por otro lado, la crónica de sucesos e instituciones se ha visto jalonada por incidentes en carreteras provinciales, operaciones policiales y reconocimientos a las fuerzas de seguridad en la capital salmantina."
 }

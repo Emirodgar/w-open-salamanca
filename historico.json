@@ -1081,6 +1081,66 @@
         "Sí, es el símbolo central de la Navidad": 1
       },
       "total_votos": 2
+    },
+    {
+      "id": "candidatura-psoe-2027",
+      "pregunta": "María Sánchez ya es la candidata del PSOE a la Alcaldía de Salamanca para 2027, tras ganar las primarias a Marcelino Muñoz. ¿Crees que el PSOE tiene opciones reales de ganar la Alcaldía?",
+      "opciones": [
+        "Sí, hay margen para el cambio",
+        "No, el PP seguirá gobernando",
+        "Depende de quién presente el PP",
+        "Aún es muy pronto para saberlo"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-09-11",
+      "fecha_archivado": "2026-12-04",
+      "resultados": {
+        "No, el PP seguirá gobernando": 13,
+        "Depende de quién presente el PP": 3,
+        "Aún es muy pronto para saberlo": 1,
+        "Sí, hay margen para el cambio": 2
+      },
+      "total_votos": 19
+    },
+    {
+      "id": "mercado-san-bernardo-2026",
+      "pregunta": "Apenas siete negocios siguen abiertos en el histórico Mercado de San Bernardo y el Ayuntamiento estudia sacar a subasta los puestos vacíos. ¿Qué debería hacerse con el mercado?",
+      "opciones": [
+        "Invertir para revitalizarlo tal como está",
+        "Reconvertirlo a otro uso si no hay comerciantes",
+        "Sacar los puestos a subasta y que el mercado decida",
+        "Es indiferente, ya ha cumplido su función"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-09-14",
+      "fecha_archivado": "2026-12-04",
+      "resultados": {
+        "Reconvertirlo a otro uso si no hay comerciantes": 14,
+        "Invertir para revitalizarlo tal como está": 3,
+        "Sacar los puestos a subasta y que el mercado decida": 2,
+        "Es indiferente, ya ha cumplido su función": 2
+      },
+      "total_votos": 21
+    },
+    {
+      "id": "colegios-rurales-2026",
+      "pregunta": "Cinco colegios rurales de la provincia están en riesgo de cierre por tener solo tres o cuatro alumnos. ¿Crees que deberían mantenerse abiertos aunque tengan tan pocos estudiantes?",
+      "opciones": [
+        "Sí, es clave para fijar población en el pueblo",
+        "No, es más eficiente concentrar recursos",
+        "Depende del caso, no de una norma general",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-09-18",
+      "fecha_archivado": "2026-12-04",
+      "resultados": {
+        "Depende del caso, no de una norma general": 9,
+        "Sí, es clave para fijar población en el pueblo": 4,
+        "No, es más eficiente concentrar recursos": 3,
+        "No tengo suficiente información": 1
+      },
+      "total_votos": 17
     }
   ]
 }
