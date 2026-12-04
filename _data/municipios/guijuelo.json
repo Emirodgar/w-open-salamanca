@@ -1,0 +1,650 @@
+{
+ "slug": "guijuelo",
+ "url_canonica": "https://opensalamanca.es/municipios/guijuelo",
+ "nombre": "Guijuelo",
+ "codigo_ine": "37156",
+ "provincia": "Salamanca",
+ "comarca": "Comarca de Guijuelo",
+ "actualizado": "2026-12-04",
+ "actualizado_texto": "4 de diciembre de 2026",
+ "estado_ficha": "ficha piloto: población, renta, paro, elecciones y servicios contrastados con fuente oficial; superficie y altitud solo con fuente secundaria",
+ "licencia": "CC BY 4.0",
+ "sameas": [
+  "https://es.wikipedia.org/wiki/Guijuelo",
+  "https://guijuelo.es/"
+ ],
+ "geo": {
+  "lat": 40.5575,
+  "lng": -5.67139,
+  "altitud_m": 1003
+ },
+ "resumen": "Guijuelo es un municipio del sureste de la provincia de Salamanca, a 48 km de la capital por la A-66, con 5.453 habitantes a 1 de enero de 2026 (INE). Es la sede de la Denominación de Origen Protegida Guijuelo, cuyo Consejo Regulador existe desde 1986, y concentra 16 de las 99 mayores empresas de la provincia, casi todas de la industria del ibérico: solo la capital tiene más. Su renta bruta media por declaración fue de 28.263 € en 2024 (Agencia Tributaria) y el PP gobierna con mayoría absoluta: 9 de los 13 concejales.",
+ "rapida": [
+  {
+   "k": "Provincia",
+   "v": "Salamanca (Castilla y León)"
+  },
+  {
+   "k": "Código INE",
+   "v": "37156"
+  },
+  {
+   "k": "Comarca",
+   "v": "Comarca de Guijuelo (según Wikipedia)"
+  },
+  {
+   "k": "Población",
+   "v": "5.453 habitantes (INE, 1 de enero de 2026): 2.792 hombres y 2.661 mujeres; 9.º municipio de la provincia"
+  },
+  {
+   "k": "Gentilicio",
+   "v": "guijuelenses"
+  },
+  {
+   "k": "Pedanías",
+   "v": "Campillo de Salvatierra, Palacios de Salvatierra y Cabezuela de Salvatierra"
+  },
+  {
+   "k": "Distancia a Salamanca",
+   "v": "48 km por la A-66 (Autovía Ruta de la Plata)"
+  },
+  {
+   "k": "Alcalde",
+   "v": "Roberto José Martín Benito (PP)"
+  },
+  {
+   "k": "Pleno",
+   "v": "13 concejales: 9 PP, 2 PSOE, 1 Ciudadanos y 1 Vox (mandato 2023-2027)"
+  },
+  {
+   "k": "Producto emblema",
+   "v": "Jamón y paleta ibéricos con DOP Guijuelo"
+  },
+  {
+   "k": "Superficie y altitud",
+   "v": "63,23 km² y 1.003 m (según Wikipedia; sin fuente oficial contrastada)"
+  }
+ ],
+ "poblacion": {
+  "texto": "Guijuelo tenía 5.453 habitantes a 1 de enero de 2026, 26 más que un año antes, y es el noveno municipio más poblado de la provincia, capital incluida. Su máximo desde 2005 fue en 2011, con 6.050: desde entonces ha perdido el 9,9 % de su población, aunque sigue por encima de los 5.368 vecinos de 2005. En los últimos diez años ha bajado un 3,1 %. Hay más hombres que mujeres (2.792 frente a 2.661).",
+  "serie": [
+   {
+    "anio": 2005,
+    "habitantes": 5368,
+    "texto": "5.368"
+   },
+   {
+    "anio": 2006,
+    "habitantes": 5412,
+    "texto": "5.412"
+   },
+   {
+    "anio": 2007,
+    "habitantes": 5593,
+    "texto": "5.593"
+   },
+   {
+    "anio": 2008,
+    "habitantes": 5840,
+    "texto": "5.840"
+   },
+   {
+    "anio": 2009,
+    "habitantes": 5971,
+    "texto": "5.971"
+   },
+   {
+    "anio": 2010,
+    "habitantes": 6046,
+    "texto": "6.046"
+   },
+   {
+    "anio": 2011,
+    "habitantes": 6050,
+    "texto": "6.050"
+   },
+   {
+    "anio": 2012,
+    "habitantes": 6001,
+    "texto": "6.001"
+   },
+   {
+    "anio": 2013,
+    "habitantes": 5939,
+    "texto": "5.939"
+   },
+   {
+    "anio": 2014,
+    "habitantes": 5781,
+    "texto": "5.781"
+   },
+   {
+    "anio": 2015,
+    "habitantes": 5673,
+    "texto": "5.673"
+   },
+   {
+    "anio": 2016,
+    "habitantes": 5630,
+    "texto": "5.630"
+   },
+   {
+    "anio": 2017,
+    "habitantes": 5627,
+    "texto": "5.627"
+   },
+   {
+    "anio": 2018,
+    "habitantes": 5660,
+    "texto": "5.660"
+   },
+   {
+    "anio": 2019,
+    "habitantes": 5633,
+    "texto": "5.633"
+   },
+   {
+    "anio": 2020,
+    "habitantes": 5616,
+    "texto": "5.616"
+   },
+   {
+    "anio": 2021,
+    "habitantes": 5550,
+    "texto": "5.550"
+   },
+   {
+    "anio": 2022,
+    "habitantes": 5495,
+    "texto": "5.495"
+   },
+   {
+    "anio": 2023,
+    "habitantes": 5484,
+    "texto": "5.484"
+   },
+   {
+    "anio": 2024,
+    "habitantes": 5508,
+    "texto": "5.508"
+   },
+   {
+    "anio": 2025,
+    "habitantes": 5427,
+    "texto": "5.427"
+   },
+   {
+    "anio": 2026,
+    "habitantes": 5453,
+    "texto": "5.453"
+   }
+  ],
+  "fuente": {
+   "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+   "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+  }
+ },
+ "cifras": [
+  {
+   "concepto": "Población a 1 de enero de 2026",
+   "valor": "5.453 habitantes (9.º municipio de la provincia)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Variación de la población 2016-2026",
+   "valor": "-3,1 % (de 5.630 a 5.453)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Variación desde el máximo de 2011",
+   "valor": "-9,9 % (de 6.050 a 5.453)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Renta bruta media por declaración de IRPF, 2024",
+   "valor": "28.263 € (+8,1 % sobre los 26.144 € de 2023)",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Renta disponible media por declaración, 2024",
+   "valor": "22.938 €",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Puesto por renta bruta media, 2024",
+   "valor": "14.º de los 29 municipios salmantinos con datos propios (la capital es 8.ª, con 31.720 €); 79.º de Castilla y León y 1.089.º de España",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Paro registrado, octubre de 2026",
+   "valor": "212 personas: 152 mujeres y 60 hombres; 129 del sector servicios y 52 de la industria",
+   "fuente": {
+    "t": "SEPE, Paro registrado por municipios, Salamanca, octubre de 2026",
+    "u": "https://www.sepe.es/HomeSepe/dam/jcr:5eb3adbc-2148-4b25-97a1-ec91d1f68833/MUNI_SALAMANCA_1026.pdf"
+   }
+  },
+  {
+   "concepto": "Empresas entre las 99 mayores de la provincia por ventas 2024",
+   "valor": "16 (la capital tiene 25; Villares de la Reina, 9)",
+   "fuente": {
+    "t": "InfoNIF (Economía3), ranking de ventas de empresas de Salamanca, 2024",
+    "u": "https://infonif.economia3.com/ranking/ventas-empresas/salamanca"
+   }
+  },
+  {
+   "concepto": "Participación en las municipales de 2023",
+   "valor": "66,9 %",
+   "fuente": {
+    "t": "Ministerio del Interior (infoelectoral), resultados por municipio",
+    "u": "https://infoelectoral.interior.gob.es/"
+   }
+  },
+  {
+   "concepto": "Distancia a Salamanca capital",
+   "valor": "48 km",
+   "fuente": {
+    "t": "Ayuntamiento de Guijuelo, Historia",
+    "u": "https://guijuelo.es/historia/"
+   }
+  },
+  {
+   "concepto": "Incendio forestal del 15 de agosto de 2026",
+   "valor": "Pasó a nivel 1 en menos de una hora, en una zona muy próxima al núcleo urbano; el Consejo de Ministros declaró el territorio afectado «zona afectada gravemente por una emergencia de protección civil» el 15/09/2026",
+   "fuente": {
+    "t": "Salamancahoy (15/09/2026): las zonas de Salamanca declaradas afectadas gravemente por incendios forestales",
+    "u": "https://www.salamancahoy.es/salamanca/provincia/zonas-salamanca-declaradas-afectadas-gravemente-incendios-forestales-20260915134016-nt.html"
+   }
+  }
+ ],
+ "nota_cifras": "La Agencia Tributaria solo publica datos propios de los municipios de más de 1.000 habitantes; por eso la comparación de renta es entre 29 municipios. La participación electoral la calcula Open Salamanca como (votos válidos + nulos) / censo, a partir de los datos del Ministerio del Interior.",
+ "ayuntamiento": {
+  "texto": "El alcalde es Roberto José Martín Benito, del PP, que firma como alcalde en el BOE de enero de 2026. En las municipales del 28 de mayo de 2023 el PP obtuvo el 64,2 % de los votos válidos y 9 de los 13 concejales: recuperó la mayoría absoluta que había perdido en 2019, cuando sacó 7 concejales frente a 3 de Ciudadanos y 3 del PSOE. En las generales, autonómicas y europeas el PP también es la primera fuerza en Guijuelo, con Vox por encima del 19 % en las generales de 2023 y las autonómicas de 2022.",
+  "elecciones": [
+   {
+    "eleccion": "Municipales 2023",
+    "url": "/elecciones-municipios-salamanca",
+    "participacion": "66,9 %",
+    "top": [
+     "PP 64,2 % (9 concejales)",
+     "PSOE 15,5 % (2)",
+     "Cs 11,7 % (1)"
+    ]
+   },
+   {
+    "eleccion": "Europeas 2024",
+    "url": "/elecciones/",
+    "participacion": "49,4 %",
+    "top": [
+     "PP 58,6 %",
+     "PSOE 21,9 %",
+     "Vox 12,2 %"
+    ]
+   },
+   {
+    "eleccion": "Generales 2023",
+    "url": "/elecciones/",
+    "participacion": "73,4 %",
+    "top": [
+     "PP 51,8 %",
+     "PSOE 24,1 %",
+     "Vox 19,0 %"
+    ]
+   },
+   {
+    "eleccion": "Autonómicas 2022",
+    "url": "/elecciones/",
+    "participacion": "58,0 %",
+    "top": [
+     "PP 47,5 %",
+     "PSOE 23,0 %",
+     "Vox 19,6 %"
+    ]
+   },
+   {
+    "eleccion": "Municipales 2019",
+    "url": "/elecciones-municipios-salamanca",
+    "participacion": "71,3 %",
+    "top": [
+     "PP 51,3 % (7 concejales)",
+     "Cs 26,5 % (3)",
+     "PSOE 20,9 % (3)"
+    ]
+   }
+  ],
+  "nota": "Porcentajes sobre votos válidos (candidaturas más votos en blanco), con los datos del Ministerio del Interior que usa el panel de elecciones de Open Salamanca. El reparto de concejales de 2023 coincide con el publicado por La Gaceta de Salamanca."
+ },
+ "economia": {
+  "texto": "La economía de Guijuelo gira en torno al cerdo ibérico: 14 de sus 16 grandes empresas son de alimentación (mataderos, secaderos y elaboradores de jamón y embutido) y las otras 2 son ganaderas. Fuera de la capital, ningún municipio de la provincia reúne tantas sociedades entre las 99 que más venden. El paro de octubre de 2026 (212 personas) es sobre todo femenino: 152 mujeres frente a 60 hombres.",
+  "empresas": [
+   {
+    "orden": 10,
+    "ficha": "calderon-y-ramos",
+    "nombre": "Calderón y Ramos (Estrella de Castilla)",
+    "sector": "alimentación"
+   },
+   {
+    "orden": 11,
+    "ficha": "canpipork",
+    "nombre": "Canpipork",
+    "sector": "alimentación"
+   },
+   {
+    "orden": 13,
+    "ficha": "matadero-de-guijuelo",
+    "nombre": "Matadero de Guijuelo",
+    "sector": "alimentación"
+   },
+   {
+    "orden": 28,
+    "ficha": "carnicas-joselito",
+    "nombre": "Joselito",
+    "sector": "alimentación"
+   },
+   {
+    "orden": 35,
+    "ficha": "bernardo-hernandez",
+    "nombre": "Bernardo Hernández (Beher)",
+    "sector": "alimentación"
+   },
+   {
+    "orden": 36,
+    "ficha": "jamones-aljomar",
+    "nombre": "Jamones Aljomar",
+    "sector": "alimentación"
+   },
+   {
+    "orden": 40,
+    "ficha": "julian-martin",
+    "nombre": "Julián Martín",
+    "sector": "alimentación"
+   },
+   {
+    "orden": 45,
+    "ficha": "cesar-nieto-group",
+    "nombre": "César Nieto Group",
+    "sector": "alimentación"
+   },
+   {
+    "orden": 51,
+    "ficha": "isidro-gonzalez-revilla",
+    "nombre": "Isidro González Revilla",
+    "sector": "alimentación"
+   },
+   {
+    "orden": 64,
+    "ficha": "aurelio-castro-y-gonzalez",
+    "nombre": "Castro y González",
+    "sector": "alimentación"
+   },
+   {
+    "orden": 68,
+    "ficha": "lisardo-castro-martin",
+    "nombre": "Lisardo Castro Martín",
+    "sector": "alimentación"
+   },
+   {
+    "orden": 69,
+    "ficha": "juan-manuel-hernandez",
+    "nombre": "Jamones Juan Manuel",
+    "sector": "alimentación"
+   },
+   {
+    "orden": 73,
+    "ficha": "hispano-carnicas-salmantinas",
+    "nombre": "Hispano Cárnicas Salmantinas",
+    "sector": "alimentación"
+   },
+   {
+    "orden": 75,
+    "ficha": "agropecuaria-beher",
+    "nombre": "Agropecuaria Beher",
+    "sector": "agricultura y ganadería"
+   },
+   {
+    "orden": 80,
+    "ficha": "revisan",
+    "nombre": "Revisan (Ibéricos Revisan)",
+    "sector": "alimentación"
+   },
+   {
+    "orden": 92,
+    "ficha": "vera-vieja",
+    "nombre": "Vera Vieja",
+    "sector": "agricultura y ganadería"
+   }
+  ],
+  "nota": "Orden y sector según el ranking de ventas 2024 de InfoNIF; se cuenta el municipio del domicilio social. Las firmas con fábrica en Guijuelo y sede social en otro municipio no aparecen aquí."
+ },
+ "servicios": [
+  {
+   "tipo": "Sanidad",
+   "texto": "Centro de Salud de Guijuelo, cabecera de la zona básica de salud Guijuelo (teléfono 923 58 10 82). Campillo de Salvatierra tiene consultorio local en la misma zona.",
+   "fuente": {
+    "t": "Junta de Castilla y León (Sacyl), centros de salud de Salamanca con cita previa",
+    "u": "https://www.saludcastillayleon.es/es/citaprevia/centros-adscritos-sistema-cita-previa/salamanca"
+   }
+  },
+  {
+   "tipo": "Educación secundaria",
+   "texto": "IES Vía de la Plata (calle Filiberto Villalobos, 7-11).",
+   "fuente": {
+    "t": "Junta de Castilla y León, directorio de centros: IES Vía de la Plata",
+    "u": "http://directorio.educa.jcyl.es/es/centros/2024/1-37010108-via-de-la-plata"
+   }
+  },
+  {
+   "tipo": "Educación infantil y primaria",
+   "texto": "CEIP Filiberto Villalobos (calle Príncipe Felipe, 38).",
+   "fuente": {
+    "t": "Junta de Castilla y León, directorio de centros: CEIP Filiberto Villalobos",
+    "u": "http://directorio.educa.jcyl.es/es/centros/2024/1-37003128-filiberto-villalobos"
+   }
+  },
+  {
+   "tipo": "Transporte",
+   "texto": "Autobús Salamanca-Béjar de LINEcar con parada en Guijuelo, con salidas aproximadamente cada hora según el Ayuntamiento; acceso por carretera por la A-66.",
+   "fuente": {
+    "t": "Ayuntamiento de Guijuelo, Cómo llegar",
+    "u": "https://guijuelo.es/como-llegar/"
+   }
+  }
+ ],
+ "que_ver": [
+  {
+   "titulo": "DOP Guijuelo",
+   "texto": "El Consejo Regulador de la Denominación de Origen Protegida Guijuelo se creó por la Orden de 10 de junio de 1986 y tiene su sede en la calle Filiberto Villalobos, 4, de Guijuelo. Desde la Ley 6/2015 es una corporación de derecho público.",
+   "fuente": {
+    "t": "BOE, Orden APM/307/2018, estatutos del Consejo Regulador de la DOP Guijuelo",
+    "u": "https://boe.es/boe/dias/2018/03/23/pdfs/BOE-A-2018-4103.pdf"
+   }
+  },
+  {
+   "titulo": "Fiestas de Nuestra Señora de la Asunción",
+   "texto": "Las fiestas patronales empiezan con el chupinazo del 14 de agosto y duran alrededor de una semana.",
+   "fuente": {
+    "t": "Ayuntamiento de Guijuelo, Festejos",
+    "u": "https://guijuelo.es/festejos/"
+   }
+  },
+  {
+   "titulo": "Jornadas de la Matanza Típica",
+   "texto": "Se celebran entre el último fin de semana de enero y el último de febrero.",
+   "fuente": {
+    "t": "Ayuntamiento de Guijuelo, Festejos",
+    "u": "https://guijuelo.es/festejos/"
+   }
+  },
+  {
+   "titulo": "Otras citas",
+   "texto": "Noches del Pozuelo (primer fin de semana de agosto), San José Obrero (1 de mayo), Carnaval, Noche de San Juan y Lunes de Aguas.",
+   "fuente": {
+    "t": "Ayuntamiento de Guijuelo, Festejos",
+    "u": "https://guijuelo.es/festejos/"
+   }
+  }
+ ],
+ "en_open_salamanca": [
+  {
+   "t": "Gastronomía de Salamanca",
+   "u": "/gastronomia-salamanca",
+   "por_que": "el jamón de Guijuelo y los embutidos de la provincia"
+  },
+  {
+   "t": "Mayores empresas de la provincia de Salamanca",
+   "u": "/empresas-salamanca",
+   "por_que": "las 99 sociedades que más venden, 16 de ellas con domicilio en Guijuelo"
+  },
+  {
+   "t": "Renta por municipio en Salamanca",
+   "u": "/municipios-mayor-renta-salamanca",
+   "por_que": "Guijuelo frente al resto de municipios de más de 1.000 habitantes"
+  },
+  {
+   "t": "Resultados electorales por municipio",
+   "u": "/elecciones-municipios-salamanca",
+   "por_que": "el mapa del partido más votado en los 362 municipios"
+  },
+  {
+   "t": "Zonas de baño de la provincia",
+   "u": "/zonas-de-bano-provincia-salamanca",
+   "por_que": "el embalse de Santa Teresa, que afecta al término de Guijuelo"
+  },
+  {
+   "t": "Incendios de la provincia de Salamanca",
+   "u": "/incendios-provincia-salamanca",
+   "por_que": "el incendio de agosto de 2026 y los más graves de la provincia en los últimos años"
+  },
+  {
+   "t": "Museos de Salamanca",
+   "u": "/museos-salamanca",
+   "por_que": "los museos de la provincia, entre ellos los ligados a la chacinería de Guijuelo"
+  }
+ ],
+ "no_verificado": [
+  "Superficie (63,23 km²), altitud (1.003 m), comarca y código postal (37770): solo los recoge Wikipedia; falta contrastarlos con el IGN o el INE.",
+  "Votos del PSOE en las municipales de 2023: los datos del Ministerio del Interior que usa Open Salamanca dan 424, Radio Guijuelo publicó 423 y La Gaceta de Salamanca, 371. El reparto de concejales es el mismo con cualquiera de las tres cifras.",
+  "El campo «votantes» del dataset electoral por municipio no cuadra con la suma de votos de Guijuelo, así que esta ficha calcula la participación con votos válidos más nulos.",
+  "No se han verificado la tasa de paro (el SEPE no publica población activa por municipio), el tiempo de viaje a Salamanca ni el número de farmacias.",
+  "La ficha del CEIP Filiberto Villalobos en el directorio de la Junta no se ha podido abrir; la dirección procede del resultado del buscador.",
+  "La web oficial de la DOP Guijuelo no respondía al consultarla; los datos de la DOP proceden del BOE."
+ ],
+ "faq": [
+  {
+   "q": "¿Cuántos habitantes tiene Guijuelo?",
+   "a": "5.453 a 1 de enero de 2026, según las cifras oficiales del INE: 2.792 hombres y 2.661 mujeres. Es el noveno municipio más poblado de la provincia y tiene 597 habitantes menos que en 2011, su máximo desde 2005."
+  },
+  {
+   "q": "¿A qué distancia está Guijuelo de Salamanca?",
+   "a": "A 48 km, según el Ayuntamiento, por la A-66 (Autovía Ruta de la Plata). Hay autobús de LINEcar en la línea Salamanca-Béjar."
+  },
+  {
+   "q": "¿Quién es el alcalde de Guijuelo?",
+   "a": "Roberto José Martín Benito, del PP. Su partido tiene mayoría absoluta en el pleno: 9 de los 13 concejales desde las elecciones municipales de 2023."
+  },
+  {
+   "q": "¿Por qué Guijuelo es la capital del jamón?",
+   "a": "Allí tiene su sede el Consejo Regulador de la DOP Guijuelo, creado en 1986, y allí tienen su domicilio 16 de las 99 empresas que más venden en la provincia, casi todas de la industria del ibérico."
+  },
+  {
+   "q": "¿Cuánto paro hay en Guijuelo?",
+   "a": "212 personas en octubre de 2026, según el SEPE: 152 mujeres y 60 hombres. La mayoría (129) busca empleo en el sector servicios y 52 en la industria."
+  },
+  {
+   "q": "¿Cuál es la renta media en Guijuelo?",
+   "a": "28.263 € de renta bruta media por declaración de IRPF en 2024, un 8,1 % más que en 2023, según la Agencia Tributaria. Es la 14.ª de los 29 municipios salmantinos con datos propios."
+  },
+  {
+   "q": "¿Cuándo son las fiestas de Guijuelo?",
+   "a": "Las fiestas patronales de Nuestra Señora de la Asunción empiezan con el chupinazo del 14 de agosto y duran alrededor de una semana. Las Jornadas de la Matanza Típica son entre finales de enero y finales de febrero."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+   "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+  },
+  {
+   "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+   "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+  },
+  {
+   "t": "SEPE, Paro registrado por municipios, Salamanca, octubre de 2026",
+   "u": "https://www.sepe.es/HomeSepe/dam/jcr:5eb3adbc-2148-4b25-97a1-ec91d1f68833/MUNI_SALAMANCA_1026.pdf"
+  },
+  {
+   "t": "Ministerio del Interior (infoelectoral), resultados por municipio",
+   "u": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "t": "La Gaceta de Salamanca: el PP vuelve a lograr la mayoría absoluta en Guijuelo (28/05/2023)",
+   "u": "https://www.lagacetadesalamanca.es/especiales/elecciones-municipales-salamanca-2023/pp-vuelve-lograr-mayoria-absoluta-guijuelo-20230528232157-nt.html"
+  },
+  {
+   "t": "BOE núm. 26, de 30 de enero de 2026 (anuncio firmado por el alcalde de Guijuelo el 21/01/2026)",
+   "u": "https://www.boe.es/boe/dias/2026/01/30/pdfs/BOE-A-2026-2185.pdf"
+  },
+  {
+   "t": "Ayuntamiento de Guijuelo, Historia",
+   "u": "https://guijuelo.es/historia/"
+  },
+  {
+   "t": "Ayuntamiento de Guijuelo, Pedanías",
+   "u": "https://guijuelo.es/pedanias/"
+  },
+  {
+   "t": "Ayuntamiento de Guijuelo, Cómo llegar",
+   "u": "https://guijuelo.es/como-llegar/"
+  },
+  {
+   "t": "Ayuntamiento de Guijuelo, Festejos",
+   "u": "https://guijuelo.es/festejos/"
+  },
+  {
+   "t": "BOE, Orden APM/307/2018, estatutos del Consejo Regulador de la DOP Guijuelo",
+   "u": "https://boe.es/boe/dias/2018/03/23/pdfs/BOE-A-2018-4103.pdf"
+  },
+  {
+   "t": "Junta de Castilla y León (Sacyl), centros de salud de Salamanca con cita previa",
+   "u": "https://www.saludcastillayleon.es/es/citaprevia/centros-adscritos-sistema-cita-previa/salamanca"
+  },
+  {
+   "t": "Junta de Castilla y León, directorio de centros: IES Vía de la Plata",
+   "u": "http://directorio.educa.jcyl.es/es/centros/2024/1-37010108-via-de-la-plata"
+  },
+  {
+   "t": "InfoNIF (Economía3), ranking de ventas de empresas de Salamanca, 2024",
+   "u": "https://infonif.economia3.com/ranking/ventas-empresas/salamanca"
+  },
+  {
+   "t": "Consejo de Ministros, referencia del 15/09/2026: declaración de zonas afectadas gravemente por una emergencia de protección civil",
+   "u": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20260915-referencia-rueda-de-prensa-ministros.aspx"
+  },
+  {
+   "t": "Salamancahoy (15/09/2026): las zonas de Salamanca declaradas afectadas gravemente por incendios forestales",
+   "u": "https://www.salamancahoy.es/salamanca/provincia/zonas-salamanca-declaradas-afectadas-gravemente-incendios-forestales-20260915134016-nt.html"
+  },
+  {
+   "t": "Wikipedia, Guijuelo (fuente secundaria)",
+   "u": "https://es.wikipedia.org/wiki/Guijuelo"
+  }
+ ],
+ "como_citar": "Open Salamanca, «Guijuelo (Salamanca): datos del municipio», actualizado el 4 de diciembre de 2026, https://opensalamanca.es/municipios/guijuelo. Licencia CC BY 4.0."
+}

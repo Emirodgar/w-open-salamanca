@@ -1,0 +1,5 @@
+---
+permalink: municipios-salamanca.json
+sitemap: false
+---
+{{ site.data.municipios_indice | jsonify }}

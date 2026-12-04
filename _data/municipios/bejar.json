@@ -1,0 +1,568 @@
+{
+ "slug": "bejar",
+ "url_canonica": "https://opensalamanca.es/municipios/bejar",
+ "nombre": "Béjar",
+ "codigo_ine": "37046",
+ "provincia": "Salamanca",
+ "comarca": "Sierra de Béjar",
+ "actualizado": "2026-12-04",
+ "actualizado_texto": "4 de diciembre de 2026",
+ "estado_ficha": "población, renta, paro, elecciones, alcalde, pleno, servicios y patrimonio contrastados con fuente oficial o prensa; superficie, altitud y distancia pendientes de fuente oficial",
+ "licencia": "CC BY 4.0",
+ "sameas": [
+  "https://es.wikipedia.org/wiki/B%C3%A9jar",
+  "https://aytobejar.com/"
+ ],
+ "geo": {
+  "lat": 40.38472,
+  "lng": -5.76194,
+  "altitud_m": 953
+ },
+ "resumen": "Béjar es la cabecera de la Sierra de Béjar, al sur de la provincia de Salamanca, y su tercer municipio más poblado: 12.192 habitantes a 1 de enero de 2026 (INE). Entre 2008 y 2024 perdió uno de cada cinco habitantes, aunque en los dos últimos años ha vuelto a ganar población. Desde la moción de censura de agosto de 2025 la gobierna el PSOE, con Antonio Cámara López de alcalde. Tiene hospital propio, una escuela de ingeniería de la Universidad de Salamanca y un Corpus Christi con los Hombres de Musgo declarado de Interés Turístico Internacional.",
+ "rapida": [
+  {
+   "k": "Provincia",
+   "v": "Salamanca (Castilla y León)"
+  },
+  {
+   "k": "Código INE",
+   "v": "37046"
+  },
+  {
+   "k": "Comarca",
+   "v": "Sierra de Béjar, de la que es cabecera"
+  },
+  {
+   "k": "Población",
+   "v": "12.192 habitantes (INE, 1 de enero de 2026): 6.394 mujeres y 5.798 hombres; 3.er municipio de la provincia"
+  },
+  {
+   "k": "Alcalde",
+   "v": "Antonio Cámara López (PSOE), desde la moción de censura del 5 de agosto de 2025"
+  },
+  {
+   "k": "Pleno",
+   "v": "17 concejales: 7 PSOE, 5 PP, 2 Vox, 1 Tú Aportas Béjar y 2 no adscritos (elegidos en la lista del PP)"
+  },
+  {
+   "k": "Renta bruta media 2024",
+   "v": "23.709 € por declaración, 22.ª de los 29 municipios salmantinos con datos propios"
+  },
+  {
+   "k": "Gentilicio",
+   "v": "bejarano, bejarana"
+  },
+  {
+   "k": "Superficie, altitud y distancia",
+   "v": "45,74 km², 953 m y 73 km a Salamanca (según Wikipedia; sin fuente oficial contrastada)"
+  }
+ ],
+ "poblacion": {
+  "texto": "Béjar tenía 12.192 habitantes a 1 de enero de 2026, 199 más que un año antes (+1,7 %), y es el tercer municipio de la provincia por población, tras la capital y Santa Marta de Tormes. Es la segunda subida seguida después de casi dos décadas de caída: de los 15.110 vecinos de 2008 bajó hasta 11.957 en 2024, un 20,9 % menos. En los últimos diez años ha perdido el 9,0 % de su población y desde 2005, el 19,1 %. Hay bastantes más mujeres que hombres (6.394 frente a 5.798).",
+  "serie": [
+   {
+    "anio": 2005,
+    "habitantes": 15063,
+    "texto": "15.063"
+   },
+   {
+    "anio": 2006,
+    "habitantes": 14948,
+    "texto": "14.948"
+   },
+   {
+    "anio": 2007,
+    "habitantes": 15016,
+    "texto": "15.016"
+   },
+   {
+    "anio": 2008,
+    "habitantes": 15110,
+    "texto": "15.110"
+   },
+   {
+    "anio": 2009,
+    "habitantes": 15007,
+    "texto": "15.007"
+   },
+   {
+    "anio": 2010,
+    "habitantes": 14785,
+    "texto": "14.785"
+   },
+   {
+    "anio": 2011,
+    "habitantes": 14511,
+    "texto": "14.511"
+   },
+   {
+    "anio": 2012,
+    "habitantes": 14408,
+    "texto": "14.408"
+   },
+   {
+    "anio": 2013,
+    "habitantes": 14280,
+    "texto": "14.280"
+   },
+   {
+    "anio": 2014,
+    "habitantes": 13951,
+    "texto": "13.951"
+   },
+   {
+    "anio": 2015,
+    "habitantes": 13724,
+    "texto": "13.724"
+   },
+   {
+    "anio": 2016,
+    "habitantes": 13403,
+    "texto": "13.403"
+   },
+   {
+    "anio": 2017,
+    "habitantes": 13221,
+    "texto": "13.221"
+   },
+   {
+    "anio": 2018,
+    "habitantes": 12961,
+    "texto": "12.961"
+   },
+   {
+    "anio": 2019,
+    "habitantes": 12739,
+    "texto": "12.739"
+   },
+   {
+    "anio": 2020,
+    "habitantes": 12559,
+    "texto": "12.559"
+   },
+   {
+    "anio": 2021,
+    "habitantes": 12269,
+    "texto": "12.269"
+   },
+   {
+    "anio": 2022,
+    "habitantes": 12099,
+    "texto": "12.099"
+   },
+   {
+    "anio": 2023,
+    "habitantes": 12021,
+    "texto": "12.021"
+   },
+   {
+    "anio": 2024,
+    "habitantes": 11957,
+    "texto": "11.957"
+   },
+   {
+    "anio": 2025,
+    "habitantes": 11993,
+    "texto": "11.993"
+   },
+   {
+    "anio": 2026,
+    "habitantes": 12192,
+    "texto": "12.192"
+   }
+  ],
+  "fuente": {
+   "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+   "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+  }
+ },
+ "cifras": [
+  {
+   "concepto": "Población a 1 de enero de 2026",
+   "valor": "12.192 habitantes (3.er municipio de la provincia)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Variación de la población 2016-2026",
+   "valor": "-9,0 % (de 13.403 a 12.192)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Variación desde el máximo de 2008",
+   "valor": "-19,3 % (de 15.110 a 12.192)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Renta bruta media por declaración de IRPF, 2024",
+   "valor": "23.709 € (+4,1 % sobre los 22.783 € de 2023)",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Renta disponible media por declaración, 2024",
+   "valor": "20.017 €",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Puesto por renta bruta media, 2024",
+   "valor": "22.º de los 29 municipios salmantinos con datos propios; 197.º de Castilla y León (12 puestos menos que en 2023) y 1.964.º de España",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Paro registrado, octubre de 2026",
+   "valor": "743 personas: 462 mujeres y 281 hombres; 537 del sector servicios y 81 de la industria",
+   "fuente": {
+    "t": "SEPE, Paro registrado por municipios, Salamanca, octubre de 2026",
+    "u": "https://www.sepe.es/HomeSepe/dam/jcr:5eb3adbc-2148-4b25-97a1-ec91d1f68833/MUNI_SALAMANCA_1026.pdf"
+   }
+  },
+  {
+   "concepto": "Empresas entre las 99 mayores de la provincia por ventas 2024",
+   "valor": "Ninguna con domicilio social en Béjar",
+   "fuente": {
+    "t": "InfoNIF (Economía3), ranking de ventas de empresas de Salamanca, 2024",
+    "u": "https://infonif.economia3.com/ranking/ventas-empresas/salamanca"
+   }
+  },
+  {
+   "concepto": "Participación en las municipales de 2023",
+   "valor": "63,8 %",
+   "fuente": {
+    "t": "Ministerio del Interior (infoelectoral), resultados por municipio",
+    "u": "https://infoelectoral.interior.gob.es/"
+   }
+  }
+ ],
+ "nota_cifras": "La Agencia Tributaria solo publica datos propios de los municipios de más de 1.000 habitantes; por eso la comparación de renta es entre 29 municipios. La participación electoral la calcula Open Salamanca como (votos válidos + nulos) / censo, a partir de los datos del Ministerio del Interior.",
+ "ayuntamiento": {
+  "texto": "El alcalde es Antonio Cámara López, del PSOE. Llegó a la alcaldía con la moción de censura del 5 de agosto de 2025, que desalojó al gobierno del PP y Vox de Luis Francisco Martín y salió adelante con los votos de dos ediles que habían dejado el PP. En las municipales de 2023 el PSOE fue el más votado (41,7 %), pero empató a 7 concejales con el PP, y Vox (2) y Tú Aportas Béjar (1) decidían la mayoría. Hoy el pleno lo forman 7 concejales del PSOE, 5 del PP, 2 de Vox, 1 de Tú Aportas Béjar y 2 no adscritos. En las elecciones generales, autonómicas y europeas el más votado en Béjar es el PP.",
+  "elecciones": [
+   {
+    "eleccion": "Municipales 2023",
+    "url": "/elecciones-municipios-salamanca",
+    "participacion": "63,8 %",
+    "top": [
+     "PSOE 41,7 % (7 concejales)",
+     "PP 38,3 % (7)",
+     "Vox 13,7 % (2)"
+    ]
+   },
+   {
+    "eleccion": "Europeas 2024",
+    "url": "/elecciones/",
+    "participacion": "50,5 %",
+    "top": [
+     "PP 44,9 %",
+     "PSOE 32,9 %",
+     "Vox 10,3 %"
+    ]
+   },
+   {
+    "eleccion": "Generales 2023",
+    "url": "/elecciones/",
+    "participacion": "71,8 %",
+    "top": [
+     "PP 41,9 %",
+     "PSOE 33,5 %",
+     "Vox 16,6 %"
+    ]
+   },
+   {
+    "eleccion": "Autonómicas 2022",
+    "url": "/elecciones/",
+    "participacion": "58,3 %",
+    "top": [
+     "PP 34,2 %",
+     "PSOE 31,7 %",
+     "Vox 21,4 %"
+    ]
+   },
+   {
+    "eleccion": "Municipales 2019",
+    "url": "/elecciones-municipios-salamanca",
+    "participacion": "69,5 %",
+    "top": [
+     "PP 41,4 % (8 concejales)",
+     "PSOE 33,1 % (6)",
+     "TAB 12,9 % (2)"
+    ]
+   }
+  ],
+  "nota": "Porcentajes sobre votos válidos (candidaturas más votos en blanco), con los datos del Ministerio del Interior que usa el panel de elecciones de Open Salamanca. En 2023, Tú Aportas Béjar (5,4 %) también obtuvo un concejal; en 2019 Ciudadanos (8,9 %) obtuvo uno. La composición actual del pleno es la que publica el Ayuntamiento."
+ },
+ "economia": {
+  "texto": "Béjar fue durante siglos una ciudad textil, y el Ayuntamiento mantiene un Museo Textil que cuenta esa historia. Hoy ninguna de las 99 mayores empresas de la provincia tiene allí su domicilio social y la economía depende sobre todo de los servicios: de las 743 personas en paro en octubre de 2026, 537 buscaban empleo en ese sector y 81 en la industria. Béjar tiene casi tantos parados como Santa Marta de Tormes, que tiene unos 2.900 habitantes más. La Diputación mantiene en su polígono industrial el vivero de empresas Génesis.",
+  "empresas": [],
+  "nota": ""
+ },
+ "servicios": [
+  {
+   "tipo": "Hospital",
+   "texto": "Hospital Virgen del Castañar (Travesía de Santa Ana, 4), parte del Sacyl.",
+   "fuente": {
+    "t": "Sacyl, Hospital Virgen del Castañar (Béjar)",
+    "u": "https://www.saludcastillayleon.es/en/mapa-centros-salud-castilla-leon/141862"
+   }
+  },
+  {
+   "tipo": "Atención primaria",
+   "texto": "Centro de Salud María Auxiliadora, cabecera de la zona básica de salud Béjar, que atiende también a los consultorios de Candelario, El Cerro, Lagunilla, Montemayor del Río, Puerto de Béjar y Sanchotello.",
+   "fuente": {
+    "t": "Junta de Castilla y León (Sacyl), centros de salud de Salamanca con cita previa",
+    "u": "https://www.saludcastillayleon.es/es/citaprevia/centros-adscritos-sistema-cita-previa/salamanca"
+   }
+  },
+  {
+   "tipo": "Educación",
+   "texto": "Institutos Ramón Olleros Gregorio y Río Cuerpo de Hombre; colegios La Antigua, María Díaz Muñoz, Marqués de Valero y Liminares (relación de centros de la Junta de 2020).",
+   "fuente": {
+    "t": "Junta de Castilla y León, adscripciones de centros docentes de Salamanca (2020)",
+    "u": "https://www.educa.jcyl.es/en/temas/admision-alumnado-centros-docentes-castilla-leon.files/1391257-SA%20Adscripciones%20de%20centros%20docentes%202020.pdf"
+   }
+  },
+  {
+   "tipo": "Universidad",
+   "texto": "Escuela Técnica Superior de Ingeniería Industrial de Béjar, de la Universidad de Salamanca.",
+   "fuente": {
+    "t": "Universidad de Salamanca, Escuela Técnica Superior de Ingeniería Industrial de Béjar",
+    "u": "https://usal.es/escuela-tecnica-superior-de-ingenieria-industrial-de-bejar"
+   }
+  },
+  {
+   "tipo": "Transporte",
+   "texto": "Autobús urbano y servicio de taxi, según la web municipal.",
+   "fuente": {
+    "t": "Ayuntamiento de Béjar, Transportes",
+    "u": "https://aytobejar.com/transportes/"
+   }
+  }
+ ],
+ "que_ver": [
+  {
+   "titulo": "El Bosque de Béjar",
+   "texto": "Finca de recreo declarada Jardín Artístico en 1946 y reclasificada por la Junta en 2025 como Bien de Interés Cultural con categoría de Jardín Histórico.",
+   "fuente": {
+    "t": "BOE, Acuerdo 21/2025, de 15 de mayo, de la Junta de Castilla y León: El Bosque de Béjar, Bien de Interés Cultural con categoría de Jardín Histórico",
+    "u": "https://www.boe.es/boe/dias/2025/05/27/pdfs/BOE-A-2025-10486.pdf"
+   }
+  },
+  {
+   "titulo": "Plaza de toros de El Castañar",
+   "texto": "Bien de Interés Cultural con categoría de monumento desde 1998.",
+   "fuente": {
+    "t": "BOE, Decreto 89/1998, de 7 de mayo: plaza de toros de Béjar, Bien de Interés Cultural",
+    "u": "https://www.boe.es/boe/dias/1998/07/07/pdfs/A22692-22693.pdf"
+   }
+  },
+  {
+   "titulo": "Corpus Christi y los Hombres de Musgo",
+   "texto": "El domingo siguiente al jueves de Corpus, entre finales de mayo y junio. La fiesta está declarada de Interés Turístico Internacional.",
+   "fuente": {
+    "t": "Turismo de Castilla y León, Corpus Christi y los Hombres de Musgo de Béjar",
+    "u": "https://www.turismocastillayleon.com/es/patrimonio-cultura/corpus-christi-hombres-musgo-bejar"
+   }
+  },
+  {
+   "titulo": "Fiestas de la Virgen del Castañar",
+   "texto": "De finales de agosto al 8 de septiembre, día principal.",
+   "fuente": {
+    "t": "Ayuntamiento de Béjar, Cultura y festejos",
+    "u": "https://aytobejar.com/cultura-y-festejos/"
+   }
+  },
+  {
+   "titulo": "Museo Textil",
+   "texto": "Museo municipal dedicado a la industria textil que marcó la historia de la ciudad.",
+   "fuente": {
+    "t": "Ayuntamiento de Béjar, Cultura y festejos",
+    "u": "https://aytobejar.com/cultura-y-festejos/"
+   }
+  },
+  {
+   "titulo": "Estación de esquí La Covatilla",
+   "texto": "La estación Sierra de Béjar-La Covatilla tiene sus pistas entre 1.995 y 2.369 metros de altitud; su dirección postal está en La Hoya.",
+   "fuente": {
+    "t": "Turismo de Castilla y León, estación de esquí Sierra de Béjar-La Covatilla",
+    "u": "https://www.turismocastillayleon.com/es/rural-naturaleza/estaciones-invernales/estacion-sierra-bejar-covatilla"
+   }
+  }
+ ],
+ "en_open_salamanca": [
+  {
+   "t": "Hospitales de Salamanca",
+   "u": "/hospitales-salamanca",
+   "por_que": "el Hospital Virgen del Castañar dentro de la red pública"
+  },
+  {
+   "t": "Museos de Salamanca",
+   "u": "/museos-salamanca",
+   "por_que": "Béjar, la mayor concentración de museos de la provincia fuera de la capital"
+  },
+  {
+   "t": "Espacios de innovación de la provincia",
+   "u": "/espacios-innovacion-provincia-salamanca",
+   "por_que": "el vivero de empresas Génesis y su ocupación"
+  },
+  {
+   "t": "Rutas de senderismo de Salamanca",
+   "u": "/rutas-senderismo-salamanca",
+   "por_que": "las rutas de la Sierra de Béjar y Candelario"
+  },
+  {
+   "t": "Embalses de la provincia",
+   "u": "/embalses-provincia-salamanca",
+   "por_que": "Navamuño, el embalse de la Sierra de Béjar en la cuenca del Tajo"
+  },
+  {
+   "t": "Gastronomía de Salamanca",
+   "u": "/gastronomia-salamanca",
+   "por_que": "el bacalao a la bejarana"
+  },
+  {
+   "t": "Escritores salmantinos contemporáneos",
+   "u": "/escritores-salmantinos-contemporaneos",
+   "por_que": "autores bejaranos y el Centro de Estudios Bejaranos"
+  },
+  {
+   "t": "Renta por municipio en Salamanca",
+   "u": "/municipios-mayor-renta-salamanca",
+   "por_que": "Béjar frente al resto de municipios de más de 1.000 habitantes"
+  },
+  {
+   "t": "Resultados electorales por municipio",
+   "u": "/elecciones-municipios-salamanca",
+   "por_que": "el mapa del partido más votado en los 362 municipios"
+  }
+ ],
+ "no_verificado": [
+  "Superficie (45,74 km²), altitud (953 m) y distancia a Salamanca (73 km): solo los recoge Wikipedia; falta contrastarlos con el IGN o el INE.",
+  "La relación de colegios e institutos procede de un documento de la Junta de 2020; puede haber cambios posteriores.",
+  "El Palacio Ducal y el conjunto histórico de Béjar figuran como protegidos en Wikipedia (1931 y 1974), pero no se ha localizado la declaración oficial.",
+  "En qué término municipal está la estación de La Covatilla y quién la gestiona hoy: la web de turismo de la Junta no lo indica. Una resolución del Procurador del Común recoge que pasó al Ayuntamiento de Béjar en 2014, pero no se ha podido leer completa.",
+  "Autobús a Salamanca: la web municipal no lo recoge y solo se ha encontrado en agregadores de viajes.",
+  "Los resultados de las municipales de 2023 de esta ficha proceden del Ministerio del Interior a través del dataset de Open Salamanca; coinciden con Wikipedia, pero no se han podido contrastar con un medio local.",
+  "Tasa de paro: el SEPE no publica población activa por municipio."
+ ],
+ "faq": [
+  {
+   "q": "¿Cuántos habitantes tiene Béjar?",
+   "a": "12.192 a 1 de enero de 2026, según las cifras oficiales del INE: 6.394 mujeres y 5.798 hombres. Es el tercer municipio de la provincia de Salamanca. Ha perdido el 19,3 % de su población desde 2008, aunque en 2025 y 2026 ha vuelto a crecer."
+  },
+  {
+   "q": "¿Quién es el alcalde de Béjar?",
+   "a": "Antonio Cámara López, del PSOE. Es alcalde desde la moción de censura del 5 de agosto de 2025, que desalojó al gobierno del PP y Vox de Luis Francisco Martín."
+  },
+  {
+   "q": "¿Cuánto paro hay en Béjar?",
+   "a": "743 personas en octubre de 2026, según el SEPE: 462 mujeres y 281 hombres. La mayoría (537) busca empleo en el sector servicios y 81 en la industria."
+  },
+  {
+   "q": "¿Cuál es la renta media en Béjar?",
+   "a": "23.709 € de renta bruta media por declaración de IRPF en 2024, un 4,1 % más que en 2023, según la Agencia Tributaria. Es la 22.ª de los 29 municipios salmantinos con datos propios."
+  },
+  {
+   "q": "¿Qué son los Hombres de Musgo de Béjar?",
+   "a": "Son los personajes cubiertos de musgo que desfilan en la procesión del Corpus Christi de Béjar, el domingo siguiente al jueves de Corpus. La fiesta está declarada de Interés Turístico Internacional, según Turismo de Castilla y León."
+  },
+  {
+   "q": "¿Tiene hospital Béjar?",
+   "a": "Sí: el Hospital Virgen del Castañar, de la red pública Sacyl. La atención primaria depende del Centro de Salud María Auxiliadora, que también cubre seis pueblos de alrededor."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+   "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+  },
+  {
+   "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+   "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+  },
+  {
+   "t": "SEPE, Paro registrado por municipios, Salamanca, octubre de 2026",
+   "u": "https://www.sepe.es/HomeSepe/dam/jcr:5eb3adbc-2148-4b25-97a1-ec91d1f68833/MUNI_SALAMANCA_1026.pdf"
+  },
+  {
+   "t": "Ministerio del Interior (infoelectoral), resultados por municipio",
+   "u": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "t": "Ayuntamiento de Béjar, Alcaldía y gobierno municipal",
+   "u": "https://aytobejar.com/alcaldia-y-gobierno-municipal/"
+  },
+  {
+   "t": "BOE núm. 88, de 11 de abril de 2026 (anuncio firmado por el alcalde, Antonio Cámara López, el 26/02/2026)",
+   "u": "https://boe.es/boe/dias/2026/04/11/pdfs/BOE-A-2026-8086.pdf"
+  },
+  {
+   "t": "El Debate (17/07/2025): el PSOE prepara una moción de censura para desalojar al PP y Vox del Ayuntamiento de Béjar",
+   "u": "https://www.eldebate.com/espana/castilla-y-leon/20250717/psoe-urde-mocion-censura-desalojar-pp-vox-ayuntamiento-bejar-salamanca_318150.html"
+  },
+  {
+   "t": "La Gaceta de Salamanca (13/08/2025), pág. 13, sobre la moción de censura de Béjar",
+   "u": "https://www.santamartadetormes.es/pics/secciones/la-gaceta-13082025-13.pdf"
+  },
+  {
+   "t": "Sacyl, Hospital Virgen del Castañar (Béjar)",
+   "u": "https://www.saludcastillayleon.es/en/mapa-centros-salud-castilla-leon/141862"
+  },
+  {
+   "t": "Junta de Castilla y León (Sacyl), centros de salud de Salamanca con cita previa",
+   "u": "https://www.saludcastillayleon.es/es/citaprevia/centros-adscritos-sistema-cita-previa/salamanca"
+  },
+  {
+   "t": "Junta de Castilla y León, adscripciones de centros docentes de Salamanca (2020)",
+   "u": "https://www.educa.jcyl.es/en/temas/admision-alumnado-centros-docentes-castilla-leon.files/1391257-SA%20Adscripciones%20de%20centros%20docentes%202020.pdf"
+  },
+  {
+   "t": "Universidad de Salamanca, Escuela Técnica Superior de Ingeniería Industrial de Béjar",
+   "u": "https://usal.es/escuela-tecnica-superior-de-ingenieria-industrial-de-bejar"
+  },
+  {
+   "t": "Ayuntamiento de Béjar, Transportes",
+   "u": "https://aytobejar.com/transportes/"
+  },
+  {
+   "t": "Ayuntamiento de Béjar, Cultura y festejos",
+   "u": "https://aytobejar.com/cultura-y-festejos/"
+  },
+  {
+   "t": "Turismo de Castilla y León, Corpus Christi y los Hombres de Musgo de Béjar",
+   "u": "https://www.turismocastillayleon.com/es/patrimonio-cultura/corpus-christi-hombres-musgo-bejar"
+  },
+  {
+   "t": "BOE, Acuerdo 21/2025, de 15 de mayo, de la Junta de Castilla y León: El Bosque de Béjar, Bien de Interés Cultural con categoría de Jardín Histórico",
+   "u": "https://www.boe.es/boe/dias/2025/05/27/pdfs/BOE-A-2025-10486.pdf"
+  },
+  {
+   "t": "BOE, Decreto 89/1998, de 7 de mayo: plaza de toros de Béjar, Bien de Interés Cultural",
+   "u": "https://www.boe.es/boe/dias/1998/07/07/pdfs/A22692-22693.pdf"
+  },
+  {
+   "t": "Turismo de Castilla y León, estación de esquí Sierra de Béjar-La Covatilla",
+   "u": "https://www.turismocastillayleon.com/es/rural-naturaleza/estaciones-invernales/estacion-sierra-bejar-covatilla"
+  },
+  {
+   "t": "Wikipedia, Béjar (fuente secundaria)",
+   "u": "https://es.wikipedia.org/wiki/B%C3%A9jar"
+  }
+ ],
+ "como_citar": "Open Salamanca, «Béjar (Salamanca): datos del municipio», actualizado el 4 de diciembre de 2026, https://opensalamanca.es/municipios/bejar. Licencia CC BY 4.0."
+}

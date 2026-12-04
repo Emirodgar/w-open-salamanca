@@ -1,0 +1,480 @@
+{
+ "slug": "ciudad-rodrigo",
+ "url_canonica": "https://opensalamanca.es/municipios/ciudad-rodrigo",
+ "nombre": "Ciudad Rodrigo",
+ "codigo_ine": "37107",
+ "provincia": "Salamanca",
+ "comarca": "Campo de Ciudad Rodrigo",
+ "actualizado": "2026-12-04",
+ "actualizado_texto": "4 de diciembre de 2026",
+ "estado_ficha": "población, renta, paro, alcalde, sanidad y patrimonio contrastados con fuente oficial; superficie, altitud, distancias, colegios y transporte pendientes de fuente oficial",
+ "licencia": "CC BY 4.0",
+ "sameas": [
+  "https://es.wikipedia.org/wiki/Ciudad_Rodrigo"
+ ],
+ "geo": {
+  "lat": 40.59917,
+  "lng": -6.52889
+ },
+ "resumen": "Ciudad Rodrigo está en el oeste de la provincia de Salamanca, cerca de la frontera con Portugal, y es su cuarto municipio más poblado: 11.818 habitantes a 1 de enero de 2026 (INE), un 16,4 % menos que en 2005. Su recinto amurallado es Bien de Interés Cultural como Conjunto Histórico, forma parte de Los Pueblos más Bonitos de España y su Carnaval del Toro es Fiesta de Interés Turístico Nacional. El PP gobierna con mayoría absoluta, 12 de los 17 concejales, y el alcalde es Marcos Iglesias Caridad.",
+ "rapida": [
+  {
+   "k": "Provincia",
+   "v": "Salamanca (Castilla y León)"
+  },
+  {
+   "k": "Código INE",
+   "v": "37107"
+  },
+  {
+   "k": "Población",
+   "v": "11.818 habitantes (INE, 1 de enero de 2026): 6.121 mujeres y 5.697 hombres; 4.º municipio de la provincia"
+  },
+  {
+   "k": "Alcalde",
+   "v": "Marcos Iglesias Caridad (PP)"
+  },
+  {
+   "k": "Pleno",
+   "v": "17 concejales: 12 PP, 4 PSOE y 1 Vox (mandato 2023-2027)"
+  },
+  {
+   "k": "Patrimonio",
+   "v": "Conjunto Histórico, Bien de Interés Cultural (declarado en 1944 y adaptado en 2012)"
+  },
+  {
+   "k": "Renta bruta media 2024",
+   "v": "24.284 € por declaración, 20.ª de los 29 municipios salmantinos con datos propios"
+  },
+  {
+   "k": "Gentilicio",
+   "v": "mirobrigense"
+  },
+  {
+   "k": "Superficie, altitud y distancias",
+   "v": "240,11 km², unos 650 m, 89 km a Salamanca y 25 km a Portugal (según Wikipedia; sin fuente oficial contrastada)"
+  }
+ ],
+ "poblacion": {
+  "texto": "Ciudad Rodrigo tenía 11.818 habitantes a 1 de enero de 2026, 68 más que un año antes, y es el cuarto municipio de la provincia por población. El año de más habitantes de la serie consultada es 2005, con 14.129: desde entonces ha perdido el 16,4 %, y en los últimos diez años, el 8,4 %. Desde 2023 la población se mantiene casi estable, entre 11.750 y 11.850 vecinos. Hay más mujeres que hombres (6.121 frente a 5.697).",
+  "serie": [
+   {
+    "anio": 2005,
+    "habitantes": 14129,
+    "texto": "14.129"
+   },
+   {
+    "anio": 2006,
+    "habitantes": 14035,
+    "texto": "14.035"
+   },
+   {
+    "anio": 2007,
+    "habitantes": 13922,
+    "texto": "13.922"
+   },
+   {
+    "anio": 2008,
+    "habitantes": 13975,
+    "texto": "13.975"
+   },
+   {
+    "anio": 2009,
+    "habitantes": 14080,
+    "texto": "14.080"
+   },
+   {
+    "anio": 2010,
+    "habitantes": 13777,
+    "texto": "13.777"
+   },
+   {
+    "anio": 2011,
+    "habitantes": 13708,
+    "texto": "13.708"
+   },
+   {
+    "anio": 2012,
+    "habitantes": 13646,
+    "texto": "13.646"
+   },
+   {
+    "anio": 2013,
+    "habitantes": 13503,
+    "texto": "13.503"
+   },
+   {
+    "anio": 2014,
+    "habitantes": 13209,
+    "texto": "13.209"
+   },
+   {
+    "anio": 2015,
+    "habitantes": 13052,
+    "texto": "13.052"
+   },
+   {
+    "anio": 2016,
+    "habitantes": 12896,
+    "texto": "12.896"
+   },
+   {
+    "anio": 2017,
+    "habitantes": 12668,
+    "texto": "12.668"
+   },
+   {
+    "anio": 2018,
+    "habitantes": 12513,
+    "texto": "12.513"
+   },
+   {
+    "anio": 2019,
+    "habitantes": 12344,
+    "texto": "12.344"
+   },
+   {
+    "anio": 2020,
+    "habitantes": 12261,
+    "texto": "12.261"
+   },
+   {
+    "anio": 2021,
+    "habitantes": 12065,
+    "texto": "12.065"
+   },
+   {
+    "anio": 2022,
+    "habitantes": 11973,
+    "texto": "11.973"
+   },
+   {
+    "anio": 2023,
+    "habitantes": 11810,
+    "texto": "11.810"
+   },
+   {
+    "anio": 2024,
+    "habitantes": 11846,
+    "texto": "11.846"
+   },
+   {
+    "anio": 2025,
+    "habitantes": 11750,
+    "texto": "11.750"
+   },
+   {
+    "anio": 2026,
+    "habitantes": 11818,
+    "texto": "11.818"
+   }
+  ],
+  "fuente": {
+   "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+   "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+  }
+ },
+ "cifras": [
+  {
+   "concepto": "Población a 1 de enero de 2026",
+   "valor": "11.818 habitantes (4.º municipio de la provincia)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Variación de la población 2016-2026",
+   "valor": "-8,4 % (de 12.896 a 11.818)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Variación de la población 2005-2026",
+   "valor": "-16,4 % (de 14.129 a 11.818)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Renta bruta media por declaración de IRPF, 2024",
+   "valor": "24.284 € (+5,0 % sobre los 23.138 € de 2023)",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Renta disponible media por declaración, 2024",
+   "valor": "20.453 €",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Puesto por renta bruta media, 2024",
+   "valor": "20.º de los 29 municipios salmantinos con datos propios; 186.º de Castilla y León (7 puestos menos que en 2023) y 1.843.º de España",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Paro registrado, octubre de 2026",
+   "valor": "733 personas: 419 mujeres y 314 hombres; 545 del sector servicios y 102 sin empleo anterior",
+   "fuente": {
+    "t": "SEPE, Paro registrado por municipios, Salamanca, octubre de 2026",
+    "u": "https://www.sepe.es/HomeSepe/dam/jcr:5eb3adbc-2148-4b25-97a1-ec91d1f68833/MUNI_SALAMANCA_1026.pdf"
+   }
+  },
+  {
+   "concepto": "Empresas entre las 99 mayores de la provincia por ventas 2024",
+   "valor": "1: Aceitunas Miroliva",
+   "fuente": {
+    "t": "InfoNIF (Economía3), ranking de ventas de empresas de Salamanca, 2024",
+    "u": "https://infonif.economia3.com/ranking/ventas-empresas/salamanca"
+   }
+  },
+  {
+   "concepto": "Participación en las municipales de 2023",
+   "valor": "64,9 %",
+   "fuente": {
+    "t": "Ministerio del Interior (infoelectoral), resultados por municipio",
+    "u": "https://infoelectoral.interior.gob.es/"
+   }
+  }
+ ],
+ "nota_cifras": "La Agencia Tributaria solo publica datos propios de los municipios de más de 1.000 habitantes; por eso la comparación de renta es entre 29 municipios. La participación electoral la calcula Open Salamanca como (votos válidos + nulos) / censo, a partir de los datos del Ministerio del Interior.",
+ "ayuntamiento": {
+  "texto": "El alcalde es Marcos Iglesias Caridad, del PP, que firma como alcalde en el BOE de mayo de 2026. En las municipales de 2023 el PP obtuvo el 65,6 % de los votos válidos y 12 de los 17 concejales, tres más que en 2019, cuando sacó 9. La oposición la forman el PSOE (4) y Vox (1). El PP también es la primera fuerza en las generales, autonómicas y europeas, siempre por encima del 43 %.",
+  "elecciones": [
+   {
+    "eleccion": "Municipales 2023",
+    "url": "/elecciones-municipios-salamanca",
+    "participacion": "64,9 %",
+    "top": [
+     "PP 65,6 % (12 concejales)",
+     "PSOE 24,3 % (4)",
+     "Vox 6,4 % (1)"
+    ]
+   },
+   {
+    "eleccion": "Europeas 2024",
+    "url": "/elecciones/",
+    "participacion": "49,6 %",
+    "top": [
+     "PP 54,6 %",
+     "PSOE 26,4 %",
+     "Vox 11,0 %"
+    ]
+   },
+   {
+    "eleccion": "Generales 2023",
+    "url": "/elecciones/",
+    "participacion": "72,9 %",
+    "top": [
+     "PP 51,7 %",
+     "PSOE 28,5 %",
+     "Vox 13,4 %"
+    ]
+   },
+   {
+    "eleccion": "Autonómicas 2022",
+    "url": "/elecciones/",
+    "participacion": "59,5 %",
+    "top": [
+     "PP 43,7 %",
+     "PSOE 28,0 %",
+     "Vox 14,7 %"
+    ]
+   },
+   {
+    "eleccion": "Municipales 2019",
+    "url": "/elecciones-municipios-salamanca",
+    "participacion": "68,5 %",
+    "top": [
+     "PP 48,6 % (9 concejales)",
+     "PSOE 26,4 % (5)",
+     "Cs 12,0 % (2)"
+    ]
+   }
+  ],
+  "nota": "Porcentajes sobre votos válidos (candidaturas más votos en blanco), con los datos del Ministerio del Interior que usa el panel de elecciones de Open Salamanca. En 2019 la coalición de IU obtuvo además un concejal (10,5 %). El reparto de concejales coincide con el que recoge Wikipedia."
+ },
+ "economia": {
+  "texto": "La economía de Ciudad Rodrigo depende sobre todo de los servicios: de las 733 personas en paro en octubre de 2026, 545 buscaban empleo en el sector servicios. Solo una de las 99 mayores empresas de la provincia tiene allí su domicilio social, la aceitunera Miroliva. La Diputación mantiene en el polígono Las Viñas el vivero de empresas IRIS, con ocho empresas instaladas y un 66 % de ocupación en abril de 2026.",
+  "empresas": [
+   {
+    "orden": 50,
+    "ficha": "aceitunas-miroliva",
+    "nombre": "Aceitunas Miroliva",
+    "sector": "alimentación"
+   }
+  ],
+  "nota": "Orden y sector según el ranking de ventas 2024 de InfoNIF; se cuenta el municipio del domicilio social."
+ },
+ "servicios": [
+  {
+   "tipo": "Atención primaria",
+   "texto": "Centro de Salud de Ciudad Rodrigo (teléfono 923 48 14 14), cabecera de la zona básica de salud del mismo nombre, que incluye los consultorios de El Bodón, Castillejo de Martín Viejo, Sancti Spíritus y Serradilla del Arroyo.",
+   "fuente": {
+    "t": "Junta de Castilla y León (Sacyl), centros de salud de Salamanca con cita previa",
+    "u": "https://www.saludcastillayleon.es/es/citaprevia/centros-adscritos-sistema-cita-previa/salamanca"
+   }
+  },
+  {
+   "tipo": "Atención especializada",
+   "texto": "Centro de Especialidades de Ciudad Rodrigo (carretera de Salamanca, 147). No hay hospital del Sacyl en la ciudad.",
+   "fuente": {
+    "t": "Sacyl, Centro de Especialidades de Ciudad Rodrigo",
+    "u": "https://www.saludcastillayleon.es/CASalamanca/es/centro-especialidades-ciudad-rodrigo/direcciones-telefonos"
+   }
+  }
+ ],
+ "que_ver": [
+  {
+   "titulo": "Conjunto Histórico",
+   "texto": "El recinto amurallado fue declarado monumento histórico-artístico en 1944. En 2012 la Junta lo adaptó a Bien de Interés Cultural con categoría de Conjunto Histórico y amplió la protección al Teso Grande o Teso de San Francisco.",
+   "fuente": {
+    "t": "BOE, Acuerdo 70/2012, de 16 de agosto, de la Junta de Castilla y León: Ciudad Rodrigo, Bien de Interés Cultural con categoría de Conjunto Histórico",
+    "u": "https://www.boe.es/boe/dias/2012/09/15/pdfs/BOE-A-2012-11666.pdf"
+   }
+  },
+  {
+   "titulo": "Carnaval del Toro",
+   "texto": "Fiesta de Interés Turístico Nacional que se celebra en Carnaval, en febrero; las fechas de 2027 están pendientes de confirmar.",
+   "fuente": {
+    "t": "Turismo de Castilla y León, Carnaval del Toro",
+    "u": "https://www.turismocastillayleon.com/es/patrimonio-cultura/fiestas-tradicionales-carnaval-toro"
+   }
+  },
+  {
+   "titulo": "Los Pueblos más Bonitos de España",
+   "texto": "Ciudad Rodrigo forma parte de la asociación desde 2016 y es la única ciudad de la provincia en la lista.",
+   "fuente": {
+    "t": "Open Salamanca, los pueblos más bonitos de Salamanca",
+    "u": "/pueblos-mas-bonitos-salamanca"
+   }
+  }
+ ],
+ "en_open_salamanca": [
+  {
+   "t": "Los pueblos más bonitos de Salamanca",
+   "u": "/pueblos-mas-bonitos-salamanca",
+   "por_que": "Ciudad Rodrigo y los otros cinco municipios salmantinos de la asociación"
+  },
+  {
+   "t": "Espacios de innovación de la provincia",
+   "u": "/espacios-innovacion-provincia-salamanca",
+   "por_que": "el vivero de empresas IRIS y el futuro centro La Estrella"
+  },
+  {
+   "t": "Escritores salmantinos contemporáneos",
+   "u": "/escritores-salmantinos-contemporaneos",
+   "por_que": "autores mirobrigenses y el Centro de Estudios Mirobrigenses"
+  },
+  {
+   "t": "Renta por municipio en Salamanca",
+   "u": "/municipios-mayor-renta-salamanca",
+   "por_que": "Ciudad Rodrigo frente al resto de municipios de más de 1.000 habitantes"
+  },
+  {
+   "t": "Resultados electorales por municipio",
+   "u": "/elecciones-municipios-salamanca",
+   "por_que": "el mapa del partido más votado en los 362 municipios"
+  }
+ ],
+ "no_verificado": [
+  "Superficie (240,11 km²), altitud (651 o 653 m según el apartado de Wikipedia), distancia a Salamanca (89 km) y a la frontera portuguesa (25 km): solo los recoge Wikipedia.",
+  "Partido del alcalde y reparto de concejales de 2023: proceden del Ministerio del Interior (dataset de Open Salamanca) y de Wikipedia; el BOE confirma el nombre del alcalde, pero no su partido.",
+  "Colegios e institutos (IES Fray Diego Tadeo González, IES Tierra de Ciudad Rodrigo, CEIP Miróbriga, CEIP Arrabal del Puente, CEIP San Francisco): aparecen en guías antiguas de la Junta, pero no se han contrastado en su directorio actual.",
+  "Transporte: el autobús a Salamanca (Automóviles El Pilar) solo se ha encontrado en webs de venta de billetes, y no se ha confirmado si el tren ha vuelto a parar en la ciudad tras la supresión del servicio de viajeros en 2020.",
+  "Catedral, murallas y castillo de Enrique II (hoy Parador): no se han localizado sus declaraciones individuales como Bien de Interés Cultural.",
+  "Tasa de paro: el SEPE no publica población activa por municipio."
+ ],
+ "faq": [
+  {
+   "q": "¿Cuántos habitantes tiene Ciudad Rodrigo?",
+   "a": "11.818 a 1 de enero de 2026, según las cifras oficiales del INE: 6.121 mujeres y 5.697 hombres. Es el cuarto municipio de la provincia de Salamanca y ha perdido el 16,4 % de su población desde 2005."
+  },
+  {
+   "q": "¿Quién es el alcalde de Ciudad Rodrigo?",
+   "a": "Marcos Iglesias Caridad, del PP, que gobierna con mayoría absoluta: 12 de los 17 concejales tras las municipales de 2023, en las que su partido obtuvo el 65,6 % de los votos válidos."
+  },
+  {
+   "q": "¿Tiene hospital Ciudad Rodrigo?",
+   "a": "No hay hospital del Sacyl en la ciudad. Tiene un centro de salud, cabecera de su zona básica, y un Centro de Especialidades del Sacyl."
+  },
+  {
+   "q": "¿Qué es el Carnaval del Toro?",
+   "a": "El carnaval de Ciudad Rodrigo, declarado Fiesta de Interés Turístico Nacional. Se celebra en febrero, en las fechas de Carnaval."
+  },
+  {
+   "q": "¿Está Ciudad Rodrigo entre los pueblos más bonitos de España?",
+   "a": "Sí: forma parte de la asociación Los Pueblos más Bonitos de España desde 2016, junto a otros cinco municipios salmantinos. Su recinto amurallado es Bien de Interés Cultural como Conjunto Histórico."
+  },
+  {
+   "q": "¿Cuánto paro hay en Ciudad Rodrigo?",
+   "a": "733 personas en octubre de 2026, según el SEPE: 419 mujeres y 314 hombres. La mayoría (545) busca empleo en el sector servicios."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+   "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+  },
+  {
+   "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+   "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+  },
+  {
+   "t": "SEPE, Paro registrado por municipios, Salamanca, octubre de 2026",
+   "u": "https://www.sepe.es/HomeSepe/dam/jcr:5eb3adbc-2148-4b25-97a1-ec91d1f68833/MUNI_SALAMANCA_1026.pdf"
+  },
+  {
+   "t": "Ministerio del Interior (infoelectoral), resultados por municipio",
+   "u": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "t": "BOE núm. 123, de 22 de mayo de 2026 (resolución firmada por el alcalde, Marcos Iglesias Caridad, el 15/05/2026)",
+   "u": "https://www.boe.es/boe/dias/2026/05/22/pdfs/BOE-A-2026-11031.pdf"
+  },
+  {
+   "t": "El Español (08/07/2026): Defensa deja sin parada militar las Jornadas Napoleónicas y el alcalde envía una carta a la ministra",
+   "u": "https://www.elespanol.com/castilla-y-leon/region/salamanca/20260708/defensa-deja-sin-parada-militar-jornadas-napoleonicas-ciudad-rodrigo-alcalde-envia-carta-ministra/1003744314024_0.html"
+  },
+  {
+   "t": "Junta de Castilla y León (Sacyl), centros de salud de Salamanca con cita previa",
+   "u": "https://www.saludcastillayleon.es/es/citaprevia/centros-adscritos-sistema-cita-previa/salamanca"
+  },
+  {
+   "t": "Sacyl, Centro de Especialidades de Ciudad Rodrigo",
+   "u": "https://www.saludcastillayleon.es/CASalamanca/es/centro-especialidades-ciudad-rodrigo/direcciones-telefonos"
+  },
+  {
+   "t": "BOE, Acuerdo 70/2012, de 16 de agosto, de la Junta de Castilla y León: Ciudad Rodrigo, Bien de Interés Cultural con categoría de Conjunto Histórico",
+   "u": "https://www.boe.es/boe/dias/2012/09/15/pdfs/BOE-A-2012-11666.pdf"
+  },
+  {
+   "t": "Turismo de Castilla y León, Carnaval del Toro",
+   "u": "https://www.turismocastillayleon.com/es/patrimonio-cultura/fiestas-tradicionales-carnaval-toro"
+  },
+  {
+   "t": "Spain.info, Carnaval del Toro",
+   "u": "https://www.spain.info/es/agenda/fiestas-tradicionales-carnaval-toro/"
+  },
+  {
+   "t": "InfoNIF (Economía3), ranking de ventas de empresas de Salamanca, 2024",
+   "u": "https://infonif.economia3.com/ranking/ventas-empresas/salamanca"
+  },
+  {
+   "t": "Wikipedia, Ciudad Rodrigo (fuente secundaria)",
+   "u": "https://es.wikipedia.org/wiki/Ciudad_Rodrigo"
+  }
+ ],
+ "como_citar": "Open Salamanca, «Ciudad Rodrigo (Salamanca): datos del municipio», actualizado el 4 de diciembre de 2026, https://opensalamanca.es/municipios/ciudad-rodrigo. Licencia CC BY 4.0."
+}

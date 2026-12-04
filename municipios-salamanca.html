@@ -1,0 +1,148 @@
+---
+layout: default
+title: "Pueblos y municipios de la provincia de Salamanca: población, renta y datos"
+description: "Los municipios principales de la provincia de Salamanca, de Santa Marta de Tormes a Mogarraz: habitantes según el INE, evolución en diez años, renta media, partido más votado y empresas, con mapa, tabla ordenable y ficha de datos de cada uno"
+date: 04-12-2026
+modified: 04-12-2026
+folder: Demografia
+permalink: municipios-salamanca
+dataset_name: "Índice de municipios principales de la provincia de Salamanca"
+dataset_temporal: "2016/2026"
+dataset_source: "INE, Agencia Tributaria, Ministerio del Interior e InfoNIF"
+dataset_source_url: "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+dataset_files:
+  - municipios-salamanca.json
+---
+{%- assign ix = site.data.municipios_indice -%}
+{%- assign mun = ix.municipios -%}
+{%- assign con_ficha = mun | where: "ficha", true -%}
+{%- assign mas2000 = 0 -%}{%- for m in mun -%}{%- if m.poblacion >= 2000 -%}{%- assign mas2000 = mas2000 | plus: 1 -%}{%- endif -%}{%- endfor -%}
+{%- assign pct_inc = ix.poblacion_incluida | times: 100.0 | divided_by: ix.poblacion_provincia | round -%}
+{%- assign pct_cap = ix.poblacion_capital | times: 100.0 | divided_by: ix.poblacion_provincia | round -%}
+{%- assign crecen = mun | where_exp: "m", "m.variacion_10_anios > 0" -%}
+{%- assign primero = mun | first -%}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<style>
+  .hub-mun .ans{background:#eef6ff;border:1px solid #c9dcf3;padding:14px 16px;border-radius:6px;font-size:1.08em;margin:0 0 1.2em}
+  .hub-mun .fu{font-size:.85em;color:#5b6778;margin:.3em 0 0}
+  .hub-mun #mapaMunicipios{height:460px;border-radius:6px;border:1px solid #d9dee6;margin:1em 0 .4em}
+  .hub-mun .tabla{overflow-x:auto}
+  .hub-mun #tabla-municipios{width:100%;border-collapse:collapse}
+  .hub-mun #tabla-municipios th{vertical-align:bottom}
+  .hub-mun #tabla-municipios th button{all:unset;cursor:pointer;font-weight:700;display:block;width:100%;color:inherit}
+  .hub-mun #tabla-municipios th button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+  .hub-mun #tabla-municipios th[aria-sort="ascending"] button::after{content:" ▲";font-size:.75em}
+  .hub-mun #tabla-municipios th[aria-sort="descending"] button::after{content:" ▼";font-size:.75em}
+  .hub-mun #tabla-municipios td:nth-child(n+2){text-align:right;white-space:nowrap}
+  .hub-mun .ley span{display:inline-block;width:12px;height:12px;border-radius:50%;margin:0 4px 0 12px;vertical-align:middle}
+</style>
+
+<section class="featured dataset hub-mun" id="datos">
+  <div class="container">
+    <div class="section-header">
+      <h1 class="section-title">{{ page.title }}</h1>
+      <p class="section-description">{{ page.description }}</p>
+    </div>
+    <div id="section-content">
+      <p class="ans">La provincia de Salamanca tiene {{ ix.municipios_provincia }} municipios y {{ ix.poblacion_provincia_texto }} habitantes a 1 de enero de {{ ix.anio_poblacion }}, según el INE. La capital concentra el {{ pct_cap }} % de la población. Fuera de ella, solo {{ mas2000 }} municipios pasan de 2.000 habitantes; el mayor es {{ primero.nombre }}, con {{ primero.poblacion_texto }}. Los {{ mun.size }} municipios de esta página suman el {{ pct_inc }} % de la población provincial, y solo {{ crecen.size }} de ellos han ganado habitantes desde {{ ix.anio_variacion }}: {{ crecen | map: "nombre" | join: ", " }}.</p>
+      <p class="fu">{{ ix.criterio }} Datos actualizados el {{ ix.actualizado | date: "%d/%m/%Y" }}. Descarga: <a href="/municipios-salamanca.json">municipios-salamanca.json</a> (CC BY 4.0).</p>
+
+      <h2>Fichas de municipios</h2>
+      <p>Cada ficha reúne la población y su evolución, la renta, el paro, el ayuntamiento y sus elecciones, las empresas con sede allí, los servicios públicos y las fiestas, con la fuente de cada dato y un apartado de lo que falta por verificar.</p>
+      <ul>
+        {%- for m in con_ficha %}
+        <li><a href="/municipios/{{ m.slug }}"><b>{{ m.nombre }}</b></a>: {{ m.poblacion_texto }} habitantes ({{ ix.anio_poblacion }}){% if m.empresas_top99 > 0 %}, {{ m.empresas_top99 }} de las 99 mayores empresas de la provincia{% endif %}.</li>
+        {%- endfor %}
+      </ul>
+      <p class="fu">Estamos preparando las fichas del resto de municipios de la tabla. En la tabla y en el mapa, los que ya tienen ficha llevan enlace.</p>
+
+      <h2>Mapa de los municipios principales</h2>
+      <div id="mapaMunicipios" role="img" aria-label="Mapa de la provincia de Salamanca con los municipios de la tabla, con un círculo proporcional a su población"></div>
+      <p class="fu ley">Círculo proporcional a la población.<span style="background:#1f5fa8"></span>Con ficha<span style="background:#9aa5b4"></span>Ficha en preparación</p>
+
+      <h2>Tabla de municipios</h2>
+      <p>Pulsa en la cabecera de una columna para ordenar.</p>
+      <div class="tabla"><table id="tabla-municipios" border="1" cellpadding="5" cellspacing="0">
+        <thead><tr>
+          <th data-type="text" data-first="asc" aria-sort="none"><button type="button">Municipio</button></th>
+          <th data-type="num" aria-sort="descending"><button type="button">Habitantes {{ ix.anio_poblacion }}</button></th>
+          <th data-type="num" data-first="asc" aria-sort="none"><button type="button">Puesto en la provincia</button></th>
+          <th data-type="num" aria-sort="none"><button type="button">Variación {{ ix.anio_variacion }}-{{ ix.anio_poblacion }}</button></th>
+          <th data-type="num" aria-sort="none"><button type="button">Renta bruta media 2024</button></th>
+          <th data-type="text" data-first="asc" aria-sort="none"><button type="button">Más votado (municipales 2023)</button></th>
+          <th data-type="num" aria-sort="none"><button type="button">Empresas entre las 99 mayores</button></th>
+        </tr></thead>
+        <tbody>
+        {%- for m in mun %}
+          <tr>
+            <td data-v="{{ m.nombre }}">{% if m.ficha %}<a href="/municipios/{{ m.slug }}">{{ m.nombre }}</a>{% else %}{{ m.nombre }}{% endif %}{% if m.pueblo_mas_bonito %} <span title="Los Pueblos más Bonitos de España">★</span>{% endif %}</td>
+            <td data-v="{{ m.poblacion }}">{{ m.poblacion_texto }}</td>
+            <td data-v="{{ m.puesto_poblacion }}">{{ m.puesto_poblacion }}.º</td>
+            <td data-v="{{ m.variacion_10_anios | default: 0 }}">{{ m.variacion_10_anios_texto | default: "—" }}</td>
+            <td data-v="{{ m.renta_bruta_2024 | default: 0 }}">{{ m.renta_bruta_2024_texto | default: "—" }}</td>
+            <td data-v="{{ m.ganador_municipales_2023 }}">{{ m.ganador_municipales_2023 }} ({{ m.ganador_municipales_2023_pct | replace: ".", "," }} %)</td>
+            <td data-v="{{ m.empresas_top99 }}">{{ m.empresas_top99 }}</td>
+          </tr>
+        {%- endfor %}
+        </tbody>
+      </table></div>
+      <p class="fu">★ Municipio de <a href="/pueblos-mas-bonitos-salamanca">Los Pueblos más Bonitos de España</a>. Puesto en la provincia por población, con la capital incluida (es la 1.ª, con {{ ix.poblacion_capital_texto }} habitantes). La renta es la media por declaración de IRPF y la Agencia Tributaria solo la publica para municipios de más de 1.000 habitantes (—: sin dato propio). El porcentaje del partido más votado es sobre votos válidos. Las empresas se cuentan por municipio del domicilio social.</p>
+
+      <h2>Más datos de la provincia</h2>
+      <p>Para comparar todos los municipios, consulta la <a href="/municipios-mayor-renta-salamanca">renta por municipio</a>, los <a href="/elecciones-municipios-salamanca">resultados electorales de los 362 municipios</a>, las <a href="/empresas-salamanca">mayores empresas de la provincia</a> y los <a href="/pueblos-mas-bonitos-salamanca">pueblos más bonitos de Salamanca</a>. Para la naturaleza, están las <a href="/zonas-de-bano-provincia-salamanca">zonas de baño</a>, los <a href="/embalses-provincia-salamanca">embalses</a> y las <a href="/rutas-senderismo-salamanca">rutas de senderismo</a>.</p>
+
+      <h2>Fuentes</h2>
+      <ul>{%- for s in ix.fuentes %}<li><a href="{{ s.u }}" rel="nofollow noopener">{{ s.t }}</a></li>{%- endfor %}</ul>
+    </div>
+    {% include categories.html %}
+  </div>
+</section>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>L.Map.addInitHook(function(){var m=this;if(!m.scrollWheelZoom)return;m.scrollWheelZoom.disable();m.on("click",function(){m.scrollWheelZoom.enable()});m.on("mouseout",function(){m.scrollWheelZoom.disable()})});</script>
+<script>
+(function () {
+  const datos = {{ mun | jsonify }};
+  const mapa = L.map('mapaMunicipios').setView([40.85, -6.0], 8);
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}{r}.png?key=cb1_2izw_1_55d93b51ded1dcecfa044181', {
+    attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 19
+  }).addTo(mapa);
+  const fmt = n => n.toLocaleString('es-ES');
+  datos.forEach(m => {
+    const radio = Math.max(5, Math.sqrt(m.poblacion) / 5);
+    const nombre = m.ficha ? `<a href="/municipios/${m.slug}"><b>${m.nombre}</b></a>` : `<b>${m.nombre}</b>`;
+    const lineas = [
+      nombre,
+      `${fmt(m.poblacion)} habitantes (${m.puesto_poblacion}.º de la provincia)`,
+      m.variacion_10_anios_texto ? `Variación en 10 años: ${m.variacion_10_anios_texto}` : '',
+      m.renta_bruta_2024_texto ? `Renta bruta media 2024: ${m.renta_bruta_2024_texto}` : '',
+      m.ganador_municipales_2023 ? `Más votado en 2023: ${m.ganador_municipales_2023}` : '',
+      m.ficha ? `<a href="/municipios/${m.slug}">Ver ficha del municipio</a>` : '<i>Ficha en preparación</i>'
+    ].filter(Boolean);
+    L.circleMarker([m.lat, m.lng], {
+      radius: radio, color: '#fff', weight: 1, fillOpacity: 0.85,
+      fillColor: m.ficha ? '#1f5fa8' : '#9aa5b4'
+    }).bindPopup(lineas.join('<br>')).bindTooltip(m.nombre).addTo(mapa);
+  });
+
+  // Tabla ordenable (mismo comportamiento que la de renta por municipio)
+  const table = document.getElementById('tabla-municipios');
+  const tbody = table.tBodies[0];
+  const ths = Array.from(table.tHead.rows[0].cells);
+  ths.forEach((th, col) => {
+    th.querySelector('button').addEventListener('click', () => {
+      const cur = th.getAttribute('aria-sort');
+      const asc = cur === 'none' ? th.dataset.first === 'asc' : cur !== 'ascending';
+      const num = th.dataset.type === 'num';
+      const rows = Array.from(tbody.rows);
+      rows.sort((a, b) => {
+        const va = a.cells[col].dataset.v, vb = b.cells[col].dataset.v;
+        const r = num ? parseFloat(va) - parseFloat(vb) : va.localeCompare(vb, 'es');
+        return asc ? r : -r;
+      });
+      rows.forEach(r => tbody.appendChild(r));
+      ths.forEach(t => t.setAttribute('aria-sort', 'none'));
+      th.setAttribute('aria-sort', asc ? 'ascending' : 'descending');
+    });
+  });
+})();
+</script>

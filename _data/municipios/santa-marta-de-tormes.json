@@ -1,0 +1,538 @@
+{
+ "slug": "santa-marta-de-tormes",
+ "url_canonica": "https://opensalamanca.es/municipios/santa-marta-de-tormes",
+ "nombre": "Santa Marta de Tormes",
+ "codigo_ine": "37294",
+ "provincia": "Salamanca",
+ "comarca": "Alfoz de Salamanca",
+ "actualizado": "2026-12-04",
+ "actualizado_texto": "4 de diciembre de 2026",
+ "estado_ficha": "población, renta, paro, elecciones, alcalde y pleno contrastados con fuente oficial o prensa; superficie, altitud y colegios pendientes de fuente oficial",
+ "licencia": "CC BY 4.0",
+ "sameas": [
+  "https://es.wikipedia.org/wiki/Santa_Marta_de_Tormes",
+  "https://www.santamartadetormes.es/"
+ ],
+ "geo": {
+  "lat": 40.94944,
+  "lng": -5.6325
+ },
+ "resumen": "Santa Marta de Tormes es el municipio más poblado de la provincia de Salamanca después de la capital, con 15.113 habitantes a 1 de enero de 2026 (INE), la cifra más alta de su historia reciente. Situado junto a la capital, al este y a orillas del Tormes, tiene una renta bruta media por declaración de 32.341 € (Agencia Tributaria, 2024), por encima de la de la capital. El PP gobierna con 12 de los 17 concejales y su alcalde, David Mingo Pérez, preside además la Diputación de Salamanca desde octubre de 2026.",
+ "rapida": [
+  {
+   "k": "Provincia",
+   "v": "Salamanca (Castilla y León)"
+  },
+  {
+   "k": "Código INE",
+   "v": "37294"
+  },
+  {
+   "k": "Población",
+   "v": "15.113 habitantes (INE, 1 de enero de 2026): 7.719 mujeres y 7.394 hombres; 2.º municipio de la provincia"
+  },
+  {
+   "k": "Situación",
+   "v": "Alfoz de Salamanca, al este de la capital, a orillas del Tormes"
+  },
+  {
+   "k": "Alcalde",
+   "v": "David Mingo Pérez (PP), también presidente de la Diputación de Salamanca desde el 9 de octubre de 2026"
+  },
+  {
+   "k": "Pleno",
+   "v": "17 concejales: 12 PP, 3 PSOE, 1 Vox y 1 Santa Marta Decide (mandato 2023-2027)"
+  },
+  {
+   "k": "Renta bruta media 2024",
+   "v": "32.341 € por declaración, 7.ª de los 29 municipios salmantinos con datos propios"
+  },
+  {
+   "k": "Gentilicio",
+   "v": "santamartino, santamartina (según Wikipedia)"
+  },
+  {
+   "k": "Superficie y altitud",
+   "v": "10,01 km² y unos 780 m (según Wikipedia; sin fuente oficial contrastada)"
+  }
+ ],
+ "poblacion": {
+  "texto": "Santa Marta de Tormes tenía 15.113 habitantes a 1 de enero de 2026, 137 más que un año antes, y es el segundo municipio de la provincia por población, solo por detrás de la capital. Es su cifra más alta desde 2005: supera el anterior máximo de 2013 (15.032) después de casi una década de ligero descenso. Desde 2005 ha ganado un 14,7 % de habitantes y en los últimos diez años, un 1,2 %. Hay más mujeres que hombres (7.719 frente a 7.394).",
+  "serie": [
+   {
+    "anio": 2005,
+    "habitantes": 13175,
+    "texto": "13.175"
+   },
+   {
+    "anio": 2006,
+    "habitantes": 13602,
+    "texto": "13.602"
+   },
+   {
+    "anio": 2007,
+    "habitantes": 14010,
+    "texto": "14.010"
+   },
+   {
+    "anio": 2008,
+    "habitantes": 14315,
+    "texto": "14.315"
+   },
+   {
+    "anio": 2009,
+    "habitantes": 14630,
+    "texto": "14.630"
+   },
+   {
+    "anio": 2010,
+    "habitantes": 14756,
+    "texto": "14.756"
+   },
+   {
+    "anio": 2011,
+    "habitantes": 14853,
+    "texto": "14.853"
+   },
+   {
+    "anio": 2012,
+    "habitantes": 14920,
+    "texto": "14.920"
+   },
+   {
+    "anio": 2013,
+    "habitantes": 15032,
+    "texto": "15.032"
+   },
+   {
+    "anio": 2014,
+    "habitantes": 15011,
+    "texto": "15.011"
+   },
+   {
+    "anio": 2015,
+    "habitantes": 14970,
+    "texto": "14.970"
+   },
+   {
+    "anio": 2016,
+    "habitantes": 14939,
+    "texto": "14.939"
+   },
+   {
+    "anio": 2017,
+    "habitantes": 14806,
+    "texto": "14.806"
+   },
+   {
+    "anio": 2018,
+    "habitantes": 14732,
+    "texto": "14.732"
+   },
+   {
+    "anio": 2019,
+    "habitantes": 14805,
+    "texto": "14.805"
+   },
+   {
+    "anio": 2020,
+    "habitantes": 14730,
+    "texto": "14.730"
+   },
+   {
+    "anio": 2021,
+    "habitantes": 14646,
+    "texto": "14.646"
+   },
+   {
+    "anio": 2022,
+    "habitantes": 14661,
+    "texto": "14.661"
+   },
+   {
+    "anio": 2023,
+    "habitantes": 14683,
+    "texto": "14.683"
+   },
+   {
+    "anio": 2024,
+    "habitantes": 14726,
+    "texto": "14.726"
+   },
+   {
+    "anio": 2025,
+    "habitantes": 14976,
+    "texto": "14.976"
+   },
+   {
+    "anio": 2026,
+    "habitantes": 15113,
+    "texto": "15.113"
+   }
+  ],
+  "fuente": {
+   "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+   "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+  }
+ },
+ "cifras": [
+  {
+   "concepto": "Población a 1 de enero de 2026",
+   "valor": "15.113 habitantes (2.º municipio de la provincia)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Variación de la población 2016-2026",
+   "valor": "+1,2 % (de 14.939 a 15.113)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Variación de la población 2005-2026",
+   "valor": "+14,7 % (de 13.175 a 15.113)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Renta bruta media por declaración de IRPF, 2024",
+   "valor": "32.341 € (+1,7 % sobre los 31.816 € de 2023)",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Renta disponible media por declaración, 2024",
+   "valor": "25.957 €",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Puesto por renta bruta media, 2024",
+   "valor": "7.º de los 29 municipios salmantinos con datos propios, por delante de la capital (31.720 €); 31.º de Castilla y León (11 puestos menos que en 2023) y 555.º de España",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Renta neta media por persona, 2024",
+   "valor": "16.147 €, 3 € menos que la media de Salamanca capital",
+   "fuente": {
+    "t": "INE, Atlas de Distribución de Renta de los Hogares 2024 (recogido en Open Salamanca, renta por barrios y municipios del alfoz)",
+    "u": "/renta-barrios"
+   }
+  },
+  {
+   "concepto": "Paro registrado, octubre de 2026",
+   "valor": "762 personas: 502 mujeres y 260 hombres; 615 del sector servicios",
+   "fuente": {
+    "t": "SEPE, Paro registrado por municipios, Salamanca, octubre de 2026",
+    "u": "https://www.sepe.es/HomeSepe/dam/jcr:5eb3adbc-2148-4b25-97a1-ec91d1f68833/MUNI_SALAMANCA_1026.pdf"
+   }
+  },
+  {
+   "concepto": "Empresas entre las 99 mayores de la provincia por ventas 2024",
+   "valor": "2: Industrias Cárnicas Iglesias y ES-5 Pérez Santiago",
+   "fuente": {
+    "t": "InfoNIF (Economía3), ranking de ventas de empresas de Salamanca, 2024",
+    "u": "https://infonif.economia3.com/ranking/ventas-empresas/salamanca"
+   }
+  },
+  {
+   "concepto": "Participación en las municipales de 2023",
+   "valor": "60,8 %",
+   "fuente": {
+    "t": "Ministerio del Interior (infoelectoral), resultados por municipio",
+    "u": "https://infoelectoral.interior.gob.es/"
+   }
+  },
+  {
+   "concepto": "Incendio forestal del 16 de agosto de 2026",
+   "valor": "4,65 hectáreas; llegó al casco urbano y afectó a dos viviendas. El Consejo de Ministros declaró el territorio afectado «zona afectada gravemente por una emergencia de protección civil» el 15/09/2026",
+   "fuente": {
+    "t": "Salamancahoy (15/09/2026): las zonas de Salamanca declaradas afectadas gravemente por incendios forestales",
+    "u": "https://www.salamancahoy.es/salamanca/provincia/zonas-salamanca-declaradas-afectadas-gravemente-incendios-forestales-20260915134016-nt.html"
+   }
+  }
+ ],
+ "nota_cifras": "La renta bruta media por declaración (Agencia Tributaria) y la renta neta media por persona (INE) miden cosas distintas y no se pueden comparar entre sí. La participación electoral la calcula Open Salamanca como (votos válidos + nulos) / censo, a partir de los datos del Ministerio del Interior.",
+ "ayuntamiento": {
+  "texto": "El alcalde es David Mingo Pérez, del PP, que gobierna el municipio desde 2015. El 9 de octubre de 2026 fue investido presidente de la Diputación de Salamanca y sigue siendo alcalde, aunque ha renunciado a cobrar la dedicación exclusiva en el Ayuntamiento. En las municipales de 2023 el PP obtuvo el 57,7 % de los votos válidos y 12 de los 17 concejales, dos más que en 2019. La oposición la forman el PSOE (3), Vox (1) y Santa Marta Decide (1). En las generales, autonómicas y europeas el PP también es la primera fuerza, pero con menos ventaja: en las autonómicas de 2022 sacó menos de 5 puntos al PSOE.",
+  "elecciones": [
+   {
+    "eleccion": "Municipales 2023",
+    "url": "/elecciones-municipios-salamanca",
+    "participacion": "60,8 %",
+    "top": [
+     "PP 57,7 % (12 concejales)",
+     "PSOE 18,0 % (3)",
+     "Vox 7,9 % (1)"
+    ]
+   },
+   {
+    "eleccion": "Europeas 2024",
+    "url": "/elecciones/",
+    "participacion": "52,8 %",
+    "top": [
+     "PP 46,8 %",
+     "PSOE 27,7 %",
+     "Vox 10,9 %"
+    ]
+   },
+   {
+    "eleccion": "Generales 2023",
+    "url": "/elecciones/",
+    "participacion": "73,7 %",
+    "top": [
+     "PP 44,9 %",
+     "PSOE 30,8 %",
+     "Vox 14,9 %"
+    ]
+   },
+   {
+    "eleccion": "Autonómicas 2022",
+    "url": "/elecciones/",
+    "participacion": "61,0 %",
+    "top": [
+     "PP 35,2 %",
+     "PSOE 30,3 %",
+     "Vox 19,0 %"
+    ]
+   },
+   {
+    "eleccion": "Municipales 2019",
+    "url": "/elecciones-municipios-salamanca",
+    "participacion": "65,7 %",
+    "top": [
+     "PP 51,7 % (10 concejales)",
+     "PSOE 21,3 % (4)",
+     "Cs 7,2 % (1)"
+    ]
+   }
+  ],
+  "nota": "Porcentajes sobre votos válidos (candidaturas más votos en blanco), con los datos del Ministerio del Interior que usa el panel de elecciones de Open Salamanca. En 2023 Santa Marta Decide (6,8 %) también obtuvo un concejal; en 2019 lo obtuvieron Santa Marta Decide (5,6 %) e IU (5,2 %). El reparto de 2023 coincide con la composición de la corporación que publica el Ayuntamiento."
+ },
+ "economia": {
+  "texto": "Santa Marta es sobre todo un municipio residencial y de servicios: de las 762 personas en paro en octubre de 2026, 615 buscaban empleo en el sector servicios. Solo 2 de las 99 mayores empresas de la provincia tienen aquí su domicilio social. Sus vecinos declaran más renta que los de la capital (32.341 € de renta bruta media por declaración frente a 31.720 €), aunque la renta neta por persona del INE es prácticamente igual en los dos municipios.",
+  "empresas": [
+   {
+    "orden": 54,
+    "ficha": "industrias-carnicas-iglesias",
+    "nombre": "Industrias Cárnicas Iglesias",
+    "sector": "alimentación"
+   },
+   {
+    "orden": 71,
+    "ficha": "es-5-perez-santiago",
+    "nombre": "ES-5 Pérez Santiago",
+    "sector": "petróleo y gas"
+   }
+  ],
+  "nota": "Orden y sector según el ranking de ventas 2024 de InfoNIF; se cuenta el municipio del domicilio social."
+ },
+ "servicios": [
+  {
+   "tipo": "Sanidad",
+   "texto": "Centro de Salud de Santa Marta de Tormes, cabecera de la zona básica de salud del mismo nombre (cita previa: 923 13 01 80). La zona atiende también a los consultorios de Calvarrasa de Abajo, Calvarrasa de Arriba, Machacón, Encinas de Abajo, Huerta, Carpio Bernardo, Nuevo Naharros, Pelabravo y Villagonzalo de Tormes.",
+   "fuente": {
+    "t": "Junta de Castilla y León (Sacyl), centros de salud de Salamanca con cita previa",
+    "u": "https://www.saludcastillayleon.es/es/citaprevia/centros-adscritos-sistema-cita-previa/salamanca"
+   }
+  },
+  {
+   "tipo": "Transporte",
+   "texto": "Línea de autobús metropolitano Santa Marta de Tormes-Salamanca, con horarios en la web municipal.",
+   "fuente": {
+    "t": "Ayuntamiento de Santa Marta de Tormes, Autobuses",
+    "u": "https://www.santamartadetormes.es/autobuses"
+   }
+  }
+ ],
+ "que_ver": [
+  {
+   "titulo": "Fiestas de Santa Marta",
+   "texto": "El 29 de julio, con pregón, peñas y toro del aguardiente en los días anteriores.",
+   "fuente": {
+    "t": "Turismo Santa Marta de Tormes, Ferias y fiestas",
+    "u": "https://www.turismosantamartadetormes.com/ferias-fiestas"
+   }
+  },
+  {
+   "titulo": "San Blas y Santa Águeda",
+   "texto": "El 3 y el 5 de febrero.",
+   "fuente": {
+    "t": "Turismo Santa Marta de Tormes, Ferias y fiestas",
+    "u": "https://www.turismosantamartadetormes.com/ferias-fiestas"
+   }
+  },
+  {
+   "titulo": "Museos y salas",
+   "texto": "La web de turismo municipal reúne 14 museos y salas, entre ellos el Museo de la Moto Histórica, el Museo de Arte Contemporáneo José Fuentes y el Museo del Grabado.",
+   "fuente": {
+    "t": "Turismo Santa Marta de Tormes",
+    "u": "https://www.turismosantamartadetormes.com/"
+   }
+  }
+ ],
+ "en_open_salamanca": [
+  {
+   "t": "David Mingo Pérez",
+   "u": "/personas/david-mingo",
+   "por_que": "ficha del alcalde como presidente de la Diputación de Salamanca"
+  },
+  {
+   "t": "Renta por barrios y municipios del alfoz",
+   "u": "/renta-barrios",
+   "por_que": "la renta por persona de Santa Marta frente a los barrios de la capital"
+  },
+  {
+   "t": "Renta por municipio en Salamanca",
+   "u": "/municipios-mayor-renta-salamanca",
+   "por_que": "Santa Marta frente al resto de municipios de más de 1.000 habitantes"
+  },
+  {
+   "t": "Resultados electorales por municipio",
+   "u": "/elecciones-municipios-salamanca",
+   "por_que": "el mapa del partido más votado en los 362 municipios"
+  },
+  {
+   "t": "Centros comerciales de Salamanca",
+   "u": "/centros-comerciales-salamanca",
+   "por_que": "dónde están los grandes centros comerciales del área de Salamanca"
+  },
+  {
+   "t": "Historia de los cines de Salamanca",
+   "u": "/historia-cines-salamanca",
+   "por_que": "los cines del centro comercial El Tormes"
+  },
+  {
+   "t": "Espacios de innovación de la provincia",
+   "u": "/espacios-innovacion-provincia-salamanca",
+   "por_que": "parques científicos, coworkings y viveros de empresas"
+  },
+  {
+   "t": "Museos de Salamanca",
+   "u": "/museos-salamanca",
+   "por_que": "los museos de la capital y de la provincia"
+  },
+  {
+   "t": "Incendios de la provincia de Salamanca",
+   "u": "/incendios-provincia-salamanca",
+   "por_que": "el incendio de agosto de 2026 frente a los más graves de la provincia"
+  }
+ ],
+ "no_verificado": [
+  "Superficie (10,01 km²), altitud (779 m según el recuadro de Wikipedia y 784 m según su texto), gentilicio, distancia al centro de Salamanca (unos 3 km) y lista de urbanizaciones: solo los recoge Wikipedia.",
+  "Colegios e institutos (CEIP Miguel Hernández, CEIP San Blas, CEIP Carmen Martín Gaite, IES Calisto y Melibea, IES Gonzalo Torrente Ballester): aparecen en documentos de la Junta, pero no se han podido abrir para contrastarlos.",
+  "Empresa que opera el autobús metropolitano: no figura en la web municipal consultada.",
+  "No se ha encontrado fuente oficial que confirme que el centro comercial El Tormes esté dentro del término municipal, aunque los directorios le dan dirección en Santa Marta.",
+  "Tasa de paro: el SEPE no publica población activa por municipio."
+ ],
+ "faq": [
+  {
+   "q": "¿Cuántos habitantes tiene Santa Marta de Tormes?",
+   "a": "15.113 a 1 de enero de 2026, según las cifras oficiales del INE: 7.719 mujeres y 7.394 hombres. Es el segundo municipio más poblado de la provincia de Salamanca y nunca había tenido tantos habitantes desde 2005."
+  },
+  {
+   "q": "¿Quién es el alcalde de Santa Marta de Tormes?",
+   "a": "David Mingo Pérez, del PP, alcalde desde 2015. Desde el 9 de octubre de 2026 es también presidente de la Diputación de Salamanca y sigue al frente del Ayuntamiento, aunque sin dedicación exclusiva."
+  },
+  {
+   "q": "¿Qué partido gobierna en Santa Marta de Tormes?",
+   "a": "El PP, con mayoría absoluta: 12 de los 17 concejales tras las municipales de 2023, en las que obtuvo el 57,7 % de los votos válidos. La oposición la forman el PSOE (3), Vox (1) y Santa Marta Decide (1)."
+  },
+  {
+   "q": "¿Se gana más en Santa Marta que en Salamanca?",
+   "a": "Según la Agencia Tributaria, la renta bruta media por declaración de 2024 fue de 32.341 € en Santa Marta y de 31.720 € en la capital. La renta neta media por persona del INE es casi idéntica: 16.147 € en Santa Marta, 3 € menos que en Salamanca."
+  },
+  {
+   "q": "¿Cuánto paro hay en Santa Marta de Tormes?",
+   "a": "762 personas en octubre de 2026, según el SEPE: 502 mujeres y 260 hombres. La gran mayoría (615) busca empleo en el sector servicios."
+  },
+  {
+   "q": "¿Cuándo son las fiestas de Santa Marta de Tormes?",
+   "a": "Las fiestas de Santa Marta se celebran en torno al 29 de julio, con pregón, peñas y toro del aguardiente. En febrero se celebran San Blas (día 3) y Santa Águeda (día 5)."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+   "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+  },
+  {
+   "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+   "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+  },
+  {
+   "t": "INE, Atlas de Distribución de Renta de los Hogares 2024 (recogido en Open Salamanca, renta por barrios y municipios del alfoz)",
+   "u": "/renta-barrios"
+  },
+  {
+   "t": "SEPE, Paro registrado por municipios, Salamanca, octubre de 2026",
+   "u": "https://www.sepe.es/HomeSepe/dam/jcr:5eb3adbc-2148-4b25-97a1-ec91d1f68833/MUNI_SALAMANCA_1026.pdf"
+  },
+  {
+   "t": "Ministerio del Interior (infoelectoral), resultados por municipio",
+   "u": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "t": "Ayuntamiento de Santa Marta de Tormes, Corporación municipal",
+   "u": "https://www.santamartadetormes.es/corporacion-municipal"
+  },
+  {
+   "t": "BOE núm. 171, de 18 de julio de 2026 (anuncio firmado por el alcalde, David Mingo Pérez, el 13/07/2026)",
+   "u": "https://boe.es/boe/dias/2026/07/18/pdfs/BOE-A-2026-15717.pdf"
+  },
+  {
+   "t": "La Gaceta de Salamanca (27/11/2026): el alcalde, David Mingo, renuncia a la dedicación exclusiva tras ser nombrado presidente de la Diputación",
+   "u": "https://lagacetadesalamanca.es/provincia/santa-marta-tormes-avanza-cesion-parcelas-construir-20261127190755-nt.html"
+  },
+  {
+   "t": "Noticias Ciudad Rodrigo (09/10/2026): David Mingo, nuevo presidente de la Diputación de Salamanca",
+   "u": "https://noticiasciudadrodrigo.com/2026/10/09/david-mingo-nuevo-presidente-de-la-diputacion-de-salamanca-tras-15-anos-de-mandato-de-javier-iglesias/"
+  },
+  {
+   "t": "Junta de Castilla y León (Sacyl), centros de salud de Salamanca con cita previa",
+   "u": "https://www.saludcastillayleon.es/es/citaprevia/centros-adscritos-sistema-cita-previa/salamanca"
+  },
+  {
+   "t": "Ayuntamiento de Santa Marta de Tormes, Autobuses",
+   "u": "https://www.santamartadetormes.es/autobuses"
+  },
+  {
+   "t": "Turismo Santa Marta de Tormes, Ferias y fiestas",
+   "u": "https://www.turismosantamartadetormes.com/ferias-fiestas"
+  },
+  {
+   "t": "Turismo Santa Marta de Tormes",
+   "u": "https://www.turismosantamartadetormes.com/"
+  },
+  {
+   "t": "InfoNIF (Economía3), ranking de ventas de empresas de Salamanca, 2024",
+   "u": "https://infonif.economia3.com/ranking/ventas-empresas/salamanca"
+  },
+  {
+   "t": "Consejo de Ministros, referencia del 15/09/2026: declaración de zonas afectadas gravemente por una emergencia de protección civil",
+   "u": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20260915-referencia-rueda-de-prensa-ministros.aspx"
+  },
+  {
+   "t": "Salamancahoy (15/09/2026): las zonas de Salamanca declaradas afectadas gravemente por incendios forestales",
+   "u": "https://www.salamancahoy.es/salamanca/provincia/zonas-salamanca-declaradas-afectadas-gravemente-incendios-forestales-20260915134016-nt.html"
+  },
+  {
+   "t": "Wikipedia, Santa Marta de Tormes (fuente secundaria)",
+   "u": "https://es.wikipedia.org/wiki/Santa_Marta_de_Tormes"
+  }
+ ],
+ "como_citar": "Open Salamanca, «Santa Marta de Tormes (Salamanca): datos del municipio», actualizado el 4 de diciembre de 2026, https://opensalamanca.es/municipios/santa-marta-de-tormes. Licencia CC BY 4.0."
+}

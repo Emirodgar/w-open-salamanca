@@ -31,7 +31,7 @@ dataset_source_url: "https://infonif.economia3.com/ranking/ventas-empresas/salam
           {%- if e.excluida %}{% continue %}{% endif -%}
           {%- assign fslug = "" -%}
           {%- if e.ficha %}{% assign fslug = e.ficha %}{% endif %}
-          <tr><td>{{ e.orden }}</td><td>{{ e.razon_social }}</td><td>{{ e.municipio_infonif }}</td><td>{{ e.sector_infonif }}</td><td>{% if fslug != "" %}<a href="/empresas/{{ fslug }}">Ver ficha</a>{% else %}en preparación{% endif %}</td></tr>
+          <tr><td>{{ e.orden }}</td><td>{{ e.razon_social }}</td>{% assign mslug = e.municipio_infonif | slugify: "latin" %}<td>{% if site.data.municipios[mslug] %}<a href="/municipios/{{ mslug }}">{{ e.municipio_infonif }}</a>{% else %}{{ e.municipio_infonif }}{% endif %}</td><td>{{ e.sector_infonif }}</td><td>{% if fslug != "" %}<a href="/empresas/{{ fslug }}">Ver ficha</a>{% else %}en preparación{% endif %}</td></tr>
         {%- endfor %}
         </tbody>
       </table>

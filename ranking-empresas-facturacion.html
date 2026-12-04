@@ -43,7 +43,7 @@ dataset_source_url: "https://infonif.economia3.com/ranking/ventas-empresas/salam
           <tr>
             <td>{{ e.orden }}</td>
             <td><a href="/empresas/{{ e.ficha }}">{{ e.razon_social }}</a></td>
-            <td>{{ e.municipio_infonif }}</td>
+            {% assign mslug = e.municipio_infonif | slugify: "latin" %}<td>{% if site.data.municipios[mslug] %}<a href="/municipios/{{ mslug }}">{{ e.municipio_infonif }}</a>{% else %}{{ e.municipio_infonif }}{% endif %}</td>
             <td>{{ e.sector_infonif }}</td>
             <td>{% if e.ventas_texto %}{{ e.ventas_texto }} <span style="font-size:.85em;color:#5b6778">({{ e.ventas_fuente }})</span>{% else %}sin cifra con fuente abierta{% endif %}</td>
           </tr>

@@ -1,0 +1,168 @@
+---
+layout: default
+---
+{%- comment -%}
+  Ficha de municipio de la provincia. Fuente única: _data/municipios/<slug>.json (page.slug).
+  El mismo JSON se publica como descarga en /municipios/<slug>.json.
+  Solo datos con fuente; lo no contrastado va en "no_verificado".
+  Secciones opcionales: si el bloque no existe en el JSON, no se pinta.
+{%- endcomment -%}
+{%- assign m = site.data.municipios[page.slug] -%}
+{%- assign canon = m.url_canonica -%}
+<style>
+  .ficha-mun .ans{background:#eef6ff;border:1px solid #c9dcf3;padding:14px 16px;border-radius:6px;font-size:1.08em;margin:0 0 1.2em}
+  .ficha-mun .warn{background:#fff8e6;border:1px solid #ecd9a6;padding:10px 14px;border-radius:6px;font-size:.95em}
+  .ficha-mun dl.rapida{display:grid;grid-template-columns:minmax(150px,240px) 1fr;gap:6px 16px;margin:1em 0}
+  .ficha-mun dl.rapida dt{font-weight:700}.ficha-mun dl.rapida dd{margin:0}
+  .ficha-mun .fu{font-size:.85em;color:#5b6778;margin:.2em 0 0}
+  .ficha-mun .tabla{overflow-x:auto}
+  .ficha-mun details{border:1px solid #d9dee6;border-radius:6px;padding:8px 12px;margin:8px 0}
+  .ficha-mun summary{font-weight:700;cursor:pointer}
+  .ficha-mun ul.rel li{margin-bottom:4px}
+  @media (max-width:600px){.ficha-mun dl.rapida{grid-template-columns:1fr}}
+</style>
+
+<section class="featured dataset ficha-mun" id="datos">
+  <div class="container">
+    <div class="section-header">
+      <h1 class="section-title">{{ page.title }}</h1>
+      <p class="section-description">{{ page.description }}</p>
+    </div>
+    <div id="section-content">
+      <p class="ans">{{ m.resumen }}</p>
+      <p class="fu">Ficha actualizada el {{ m.actualizado_texto }} ({{ m.estado_ficha }}). Cada dato lleva su fuente. Forma parte del <a href="/municipios-salamanca">índice de pueblos y municipios de la provincia</a>. Datos descargables: <a href="/municipios/{{ page.slug }}.json">{{ page.slug }}.json</a> ({{ m.licencia }}).</p>
+
+      <h2>Ficha rápida</h2>
+      <dl class="rapida">
+        {%- for r in m.rapida %}<dt>{{ r.k }}</dt><dd>{{ r.v }}</dd>{%- endfor %}
+      </dl>
+
+      {%- if m.poblacion %}
+      <h2>Población</h2>
+      <p>{{ m.poblacion.texto }}</p>
+      {%- if m.poblacion.serie.size > 0 %}
+      <div class="tabla"><table border="1" cellpadding="5" cellspacing="0">
+        <thead><tr><th>Año (1 de enero)</th><th>Habitantes</th></tr></thead>
+        <tbody>{%- for s in m.poblacion.serie %}<tr><td>{{ s.anio }}</td><td>{{ s.texto }}</td></tr>{%- endfor %}</tbody>
+      </table></div>
+      {%- endif %}
+      <p class="fu">Fuente: <a href="{{ m.poblacion.fuente.u }}" rel="nofollow noopener">{{ m.poblacion.fuente.t }}</a></p>
+      {%- endif %}
+
+      <h2>Cifras con su fuente</h2>
+      <div class="tabla"><table border="1" cellpadding="5" cellspacing="0">
+        <thead><tr><th>Concepto</th><th>Dato</th><th>Fuente</th></tr></thead>
+        <tbody>
+        {%- for c in m.cifras %}
+          <tr><td>{{ c.concepto }}</td><td>{{ c.valor }}</td><td>{% if c.fuente.u %}<a href="{{ c.fuente.u }}" rel="nofollow noopener">{{ c.fuente.t }}</a>{% else %}{{ c.fuente.t }}{% endif %}</td></tr>
+        {%- endfor %}
+        </tbody>
+      </table></div>
+      {%- if m.nota_cifras %}<p class="fu">{{ m.nota_cifras }}</p>{%- endif %}
+
+      {%- if m.ayuntamiento %}
+      <h2>Ayuntamiento y elecciones</h2>
+      <p>{{ m.ayuntamiento.texto }}</p>
+      {%- if m.ayuntamiento.elecciones.size > 0 %}
+      <div class="tabla"><table border="1" cellpadding="5" cellspacing="0">
+        <thead><tr><th>Elección</th><th>Participación</th><th>1.ª fuerza</th><th>2.ª fuerza</th><th>3.ª fuerza</th></tr></thead>
+        <tbody>
+        {%- for e in m.ayuntamiento.elecciones %}
+          <tr><td><a href="{{ e.url }}">{{ e.eleccion }}</a></td><td>{{ e.participacion }}</td>{% for p in e.top %}<td>{{ p }}</td>{% endfor %}</tr>
+        {%- endfor %}
+        </tbody>
+      </table></div>
+      <p class="fu">{{ m.ayuntamiento.nota }}</p>
+      {%- endif %}
+      {%- endif %}
+
+      {%- if m.economia %}
+      <h2>Economía y empresas</h2>
+      <p>{{ m.economia.texto }}</p>
+      {%- if m.economia.empresas.size > 0 %}
+      <p>Sociedades de la lista de las <a href="/empresas-salamanca">99 mayores empresas de la provincia</a> con domicilio en {{ m.nombre }} (puesto provincial por ventas 2024):</p>
+      <ul class="rel">
+        {%- for e in m.economia.empresas %}
+        <li>{{ e.orden }}. <a href="/empresas/{{ e.ficha }}">{{ e.nombre }}</a>{% if e.sector %} ({{ e.sector }}){% endif %}</li>
+        {%- endfor %}
+      </ul>
+      <p class="fu">{{ m.economia.nota }}</p>
+      {%- endif %}
+      {%- endif %}
+
+      {%- if m.servicios.size > 0 %}
+      <h2>Servicios públicos</h2>
+      <ul>
+        {%- for s in m.servicios %}
+        <li><b>{{ s.tipo }}:</b> {{ s.texto }} {% if s.fuente %}<span class="fu">Fuente: <a href="{{ s.fuente.u }}" rel="nofollow noopener">{{ s.fuente.t }}</a></span>{% endif %}</li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+
+      {%- if m.que_ver.size > 0 %}
+      <h2>Qué ver y tradiciones</h2>
+      <ul>
+        {%- for q in m.que_ver %}
+        <li><b>{{ q.titulo }}.</b> {{ q.texto }} {% if q.fuente %}<span class="fu">Fuente: <a href="{{ q.fuente.u }}" rel="nofollow noopener">{{ q.fuente.t }}</a></span>{% endif %}</li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+
+      {%- if m.en_open_salamanca.size > 0 %}
+      <h2>{{ m.nombre }} en otros datos de Open Salamanca</h2>
+      <ul class="rel">
+        {%- for r in m.en_open_salamanca %}
+        <li><a href="{{ r.u }}">{{ r.t }}</a>: {{ r.por_que }}</li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+
+      <h2>Qué no está verificado</h2>
+      <div class="warn">
+        <ul>{%- for n in m.no_verificado %}<li>{{ n }}</li>{%- endfor %}</ul>
+        <p>¿Tienes una fuente oficial que corrija o amplíe algún dato? Escríbenos desde la <a href="/contacto">página de contacto</a>.</p>
+      </div>
+
+      <h2>Preguntas frecuentes</h2>
+      {%- for f in m.faq %}
+      <details open><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+      {%- endfor %}
+
+      <h2>Fuentes</h2>
+      <ul>{%- for s in m.fuentes %}<li><a href="{{ s.u }}" rel="nofollow noopener">{{ s.t }}</a></li>{%- endfor %}</ul>
+
+      <h2>Cómo citar esta ficha</h2>
+      <p>{{ m.como_citar }}</p>
+    </div>
+    {% include categories.html %}
+  </div>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["City", "AdministrativeArea"],
+      "@id": {{ canon | append: "#place" | jsonify }},
+      "name": {{ m.nombre | jsonify }},
+      "description": {{ m.resumen | jsonify }},
+      "url": {{ canon | jsonify }},
+      "identifier": { "@type": "PropertyValue", "propertyID": "Código INE de municipio", "value": {{ m.codigo_ine | jsonify }} },
+      "geo": { "@type": "GeoCoordinates", "latitude": {{ m.geo.lat }}, "longitude": {{ m.geo.lng }}{% if m.geo.altitud_m %}, "elevation": {{ m.geo.altitud_m }}{% endif %} },
+      "address": { "@type": "PostalAddress", "addressLocality": {{ m.nombre | jsonify }}, "addressRegion": "Salamanca, Castilla y León", "addressCountry": "ES" },
+      "containedInPlace": { "@type": "AdministrativeArea", "name": "Provincia de Salamanca" },
+      "sameAs": [{% for s in m.sameas %}{{ s | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}],
+      "mainEntityOfPage": { "@id": {{ canon | append: "#webpage" | jsonify }} }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {%- for f in m.faq %}
+        { "@type": "Question", "name": {{ f.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | jsonify }} } }{% unless forloop.last %},{% endunless %}
+        {%- endfor %}
+      ]
+    }
+  ]
+}
+</script>

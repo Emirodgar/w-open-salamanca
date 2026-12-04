@@ -1,0 +1,5 @@
+---
+permalink: municipios/santa-marta-de-tormes.json
+sitemap: false
+---
+{{ site.data.municipios["santa-marta-de-tormes"] | jsonify }}

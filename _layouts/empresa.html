@@ -33,6 +33,11 @@ layout: default
       <dl class="rapida">
         {%- for r in e.rapida %}<dt>{{ r.k }}</dt><dd>{{ r.v }}</dd>{%- endfor %}
       </dl>
+      {%- assign idx_e = site.data.empresas_indice.empresas | where: "ficha", page.slug | first -%}
+      {%- if idx_e -%}{%- assign mslug = idx_e.municipio_infonif | slugify: "latin" -%}
+      {%- if site.data.municipios[mslug] %}
+      <p class="fu">Municipio del domicilio social: <a href="/municipios/{{ mslug }}">{{ idx_e.municipio_infonif }}, datos del municipio</a>.</p>
+      {%- endif -%}{%- endif %}
 
       <h2>Cifras con su fuente</h2>
       <div class="tabla"><table border="1" cellpadding="5" cellspacing="0">
