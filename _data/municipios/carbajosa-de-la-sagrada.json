@@ -1,0 +1,542 @@
+{
+ "slug": "carbajosa-de-la-sagrada",
+ "url_canonica": "https://opensalamanca.es/municipios/carbajosa-de-la-sagrada",
+ "nombre": "Carbajosa de la Sagrada",
+ "codigo_ine": "37085",
+ "provincia": "Salamanca",
+ "comarca": "Alfoz de Salamanca",
+ "actualizado": "2026-12-04",
+ "actualizado_texto": "4 de diciembre de 2026",
+ "estado_ficha": "población, renta, paro, alcalde, pleno, empresas y servicios contrastados con fuente oficial o prensa; superficie, altitud y núcleos pendientes de fuente oficial",
+ "licencia": "CC BY 4.0",
+ "sameas": [
+  "https://es.wikipedia.org/wiki/Carbajosa_de_la_Sagrada",
+  "https://www.carbajosadelasagrada.es/"
+ ],
+ "geo": {
+  "lat": 40.93306,
+  "lng": -5.65139
+ },
+ "resumen": "Carbajosa de la Sagrada es uno de los municipios del alfoz de Salamanca que más han crecido: ha pasado de 3.547 habitantes en 2005 a 7.851 a 1 de enero de 2026 (INE), más del doble, y ya es el quinto de la provincia. Tiene la cuarta renta media más alta de la provincia (35.312 € por declaración en 2024, la 11.ª de Castilla y León) y siete de las 99 mayores empresas salmantinas, entre ellas MSD Animal Health, con sede en el polígono El Montalvo III. El PP gobierna con 8 de los 13 concejales y el alcalde es Pedro Samuel Martín García.",
+ "rapida": [
+  {
+   "k": "Provincia",
+   "v": "Salamanca (Castilla y León)"
+  },
+  {
+   "k": "Código INE",
+   "v": "37085"
+  },
+  {
+   "k": "Población",
+   "v": "7.851 habitantes (INE, 1 de enero de 2026): 3.980 mujeres y 3.871 hombres; 5.º municipio de la provincia"
+  },
+  {
+   "k": "Situación",
+   "v": "Alfoz de Salamanca, al sur de la capital, con acceso por la N-630 y la N-501"
+  },
+  {
+   "k": "Alcalde",
+   "v": "Pedro Samuel Martín García (PP)"
+  },
+  {
+   "k": "Pleno",
+   "v": "13 concejales: 8 PP, 3 PSOE, 1 Ciudadanos y 1 Vox (mandato 2023-2027)"
+  },
+  {
+   "k": "Renta bruta media 2024",
+   "v": "35.312 € por declaración, 4.ª de los 29 municipios salmantinos con datos propios"
+  },
+  {
+   "k": "Superficie y altitud",
+   "v": "13,71 km² y 790 m (según Wikipedia; sin fuente oficial contrastada)"
+  }
+ ],
+ "poblacion": {
+  "texto": "Carbajosa de la Sagrada tenía 7.851 habitantes a 1 de enero de 2026, 60 más que un año antes, y es el quinto municipio de la provincia por población. Desde 2005 ha ganado un 121,3 % de población y solo perdió vecinos en un año de la serie (2015). En los últimos diez años ha crecido un 15,6 %. Hay algo más de mujeres que de hombres (3.980 frente a 3.871).",
+  "serie": [
+   {
+    "anio": 2005,
+    "habitantes": 3547,
+    "texto": "3.547"
+   },
+   {
+    "anio": 2006,
+    "habitantes": 4078,
+    "texto": "4.078"
+   },
+   {
+    "anio": 2007,
+    "habitantes": 4673,
+    "texto": "4.673"
+   },
+   {
+    "anio": 2008,
+    "habitantes": 5171,
+    "texto": "5.171"
+   },
+   {
+    "anio": 2009,
+    "habitantes": 5623,
+    "texto": "5.623"
+   },
+   {
+    "anio": 2010,
+    "habitantes": 5987,
+    "texto": "5.987"
+   },
+   {
+    "anio": 2011,
+    "habitantes": 6213,
+    "texto": "6.213"
+   },
+   {
+    "anio": 2012,
+    "habitantes": 6528,
+    "texto": "6.528"
+   },
+   {
+    "anio": 2013,
+    "habitantes": 6639,
+    "texto": "6.639"
+   },
+   {
+    "anio": 2014,
+    "habitantes": 6763,
+    "texto": "6.763"
+   },
+   {
+    "anio": 2015,
+    "habitantes": 6740,
+    "texto": "6.740"
+   },
+   {
+    "anio": 2016,
+    "habitantes": 6790,
+    "texto": "6.790"
+   },
+   {
+    "anio": 2017,
+    "habitantes": 6848,
+    "texto": "6.848"
+   },
+   {
+    "anio": 2018,
+    "habitantes": 6947,
+    "texto": "6.947"
+   },
+   {
+    "anio": 2019,
+    "habitantes": 7116,
+    "texto": "7.116"
+   },
+   {
+    "anio": 2020,
+    "habitantes": 7251,
+    "texto": "7.251"
+   },
+   {
+    "anio": 2021,
+    "habitantes": 7368,
+    "texto": "7.368"
+   },
+   {
+    "anio": 2022,
+    "habitantes": 7424,
+    "texto": "7.424"
+   },
+   {
+    "anio": 2023,
+    "habitantes": 7555,
+    "texto": "7.555"
+   },
+   {
+    "anio": 2024,
+    "habitantes": 7636,
+    "texto": "7.636"
+   },
+   {
+    "anio": 2025,
+    "habitantes": 7791,
+    "texto": "7.791"
+   },
+   {
+    "anio": 2026,
+    "habitantes": 7851,
+    "texto": "7.851"
+   }
+  ],
+  "fuente": {
+   "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+   "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+  }
+ },
+ "cifras": [
+  {
+   "concepto": "Población a 1 de enero de 2026",
+   "valor": "7.851 habitantes (5.º municipio de la provincia)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Variación de la población 2016-2026",
+   "valor": "+15,6 % (de 6.790 a 7.851)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Variación de la población 2005-2026",
+   "valor": "+121,3 % (de 3.547 a 7.851)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Renta bruta media por declaración de IRPF, 2024",
+   "valor": "35.312 € (+6,4 % sobre los 33.200 € de 2023)",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Renta disponible media por declaración, 2024",
+   "valor": "27.964 €",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Puesto por renta bruta media, 2024",
+   "valor": "4.º de los 29 municipios salmantinos con datos propios; 11.º de Castilla y León (el mismo puesto que en 2023) y 300.º de España",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Renta neta media por persona, 2024",
+   "valor": "15.932 €, 218 € menos que la media de Salamanca capital",
+   "fuente": {
+    "t": "INE, Atlas de Distribución de Renta de los Hogares 2024 (recogido en Open Salamanca, renta por barrios y municipios del alfoz)",
+    "u": "/renta-barrios"
+   }
+  },
+  {
+   "concepto": "Paro registrado, octubre de 2026",
+   "valor": "400 personas: 255 mujeres y 145 hombres; 308 del sector servicios",
+   "fuente": {
+    "t": "SEPE, Paro registrado por municipios, Salamanca, octubre de 2026",
+    "u": "https://www.sepe.es/HomeSepe/dam/jcr:5eb3adbc-2148-4b25-97a1-ec91d1f68833/MUNI_SALAMANCA_1026.pdf"
+   }
+  },
+  {
+   "concepto": "Empresas entre las 99 mayores de la provincia por ventas 2024",
+   "valor": "7, la cuarta cifra de la provincia tras Salamanca (25), Guijuelo (16) y Villares de la Reina (9)",
+   "fuente": {
+    "t": "InfoNIF (Economía3), ranking de ventas de empresas de Salamanca, 2024",
+    "u": "https://infonif.economia3.com/ranking/ventas-empresas/salamanca"
+   }
+  },
+  {
+   "concepto": "Participación en las municipales de 2023",
+   "valor": "63,3 %",
+   "fuente": {
+    "t": "Ministerio del Interior (infoelectoral), resultados por municipio",
+    "u": "https://infoelectoral.interior.gob.es/"
+   }
+  }
+ ],
+ "nota_cifras": "La renta bruta media por declaración (Agencia Tributaria) y la renta neta media por persona (INE) miden cosas distintas: la primera se calcula por declaración y la segunda reparte la renta entre todos los miembros del hogar, por lo que depende del tamaño de los hogares. La participación electoral la calcula Open Salamanca como (votos válidos + nulos) / censo, con datos del Ministerio del Interior.",
+ "ayuntamiento": {
+  "texto": "El alcalde es Pedro Samuel Martín García, del PP, que firma como alcalde en el BOCYL de noviembre de 2026. En las municipales de 2023 el PP obtuvo el 61,2 % de los votos válidos y 8 de los 13 concejales, uno más que en 2019, cuando Ciudadanos era la segunda fuerza. La oposición la forman el PSOE (3), Ciudadanos (1) y Vox (1). En las demás elecciones el PP también gana, aunque en las autonómicas de 2022 se quedó en el 31,4 %, con PSOE y Vox por encima del 25 %.",
+  "elecciones": [
+   {
+    "eleccion": "Municipales 2023",
+    "url": "/elecciones-municipios-salamanca",
+    "participacion": "63,3 %",
+    "top": [
+     "PP 61,2 % (8 concejales)",
+     "PSOE 21,4 % (3)",
+     "Cs 8,5 % (1)"
+    ]
+   },
+   {
+    "eleccion": "Europeas 2024",
+    "url": "/elecciones/",
+    "participacion": "50,9 %",
+    "top": [
+     "PP 47,5 %",
+     "PSOE 23,0 %",
+     "Vox 12,2 %"
+    ]
+   },
+   {
+    "eleccion": "Generales 2023",
+    "url": "/elecciones/",
+    "participacion": "74,9 %",
+    "top": [
+     "PP 46,8 %",
+     "PSOE 25,2 %",
+     "Vox 19,3 %"
+    ]
+   },
+   {
+    "eleccion": "Autonómicas 2022",
+    "url": "/elecciones/",
+    "participacion": "62,6 %",
+    "top": [
+     "PP 31,4 %",
+     "PSOE 26,5 %",
+     "Vox 25,0 %"
+    ]
+   },
+   {
+    "eleccion": "Municipales 2019",
+    "url": "/elecciones-municipios-salamanca",
+    "participacion": "66,7 %",
+    "top": [
+     "PP 44,6 % (7 concejales)",
+     "Cs 21,6 % (3)",
+     "PSOE 18,4 % (3)"
+    ]
+   }
+  ],
+  "nota": "Porcentajes sobre votos válidos (candidaturas más votos en blanco), con los datos del Ministerio del Interior que usa el panel de elecciones de Open Salamanca. En 2023 Vox (7,8 %) también obtuvo un concejal. El reparto de 2023 coincide con la corporación que publica el Ayuntamiento."
+ },
+ "economia": {
+  "texto": "Carbajosa reúne industria y grandes superficies comerciales junto a la capital. En su término está el sector III del polígono El Montalvo, donde tiene su sede MSD Animal Health, la tercera empresa de la provincia por ventas, y en noviembre de 2026 recibió la aprobación definitiva el proyecto del nuevo sector industrial Taza de Plata. También está en su término el parque comercial Atalaya del Tormes, abierto en 2022 en una parcela compartida con Santa Marta de Tormes. El paro (400 personas en octubre de 2026) se concentra en los servicios: 308 de ellas.",
+  "empresas": [
+   {
+    "orden": 3,
+    "ficha": "msd-animal-health-salamanca",
+    "nombre": "MSD Animal Health (Merck Sharp & Dohme Animal Health)",
+    "sector": "productos farmacéuticos"
+   },
+   {
+    "orden": 5,
+    "ficha": "hermanos-recio",
+    "nombre": "Hermanos Recio",
+    "sector": "comercio minorista"
+   },
+   {
+    "orden": 20,
+    "ficha": "carbadis",
+    "nombre": "Carbadis",
+    "sector": "comercio de alimentación"
+   },
+   {
+    "orden": 22,
+    "ficha": "tecnicas-e-instalaciones-electricas-salamanca",
+    "nombre": "Técnicas e Instalaciones Eléctricas Salamanca",
+    "sector": "productos eléctricos y electrónicos"
+   },
+   {
+    "orden": 34,
+    "ficha": "ibericos-de-arauzo-2004",
+    "nombre": "Ibéricos de Arauzo 2004",
+    "sector": "agricultura y ganadería"
+   },
+   {
+    "orden": 52,
+    "ficha": "cipriano-hernandez",
+    "nombre": "Cipriano Hernández",
+    "sector": "alimentación"
+   },
+   {
+    "orden": 70,
+    "ficha": "montcasyer",
+    "nombre": "Montcasyer",
+    "sector": "equipos industriales"
+   }
+  ],
+  "nota": "Orden y sector según el ranking de ventas 2024 de InfoNIF; se cuenta el municipio del domicilio social."
+ },
+ "servicios": [
+  {
+   "tipo": "Sanidad",
+   "texto": "Consultorio local de Carbajosa de la Sagrada, dentro de la zona básica de salud Periurbana Sur.",
+   "fuente": {
+    "t": "Junta de Castilla y León (Sacyl), centros de salud de Salamanca con cita previa",
+    "u": "https://www.saludcastillayleon.es/es/citaprevia/centros-adscritos-sistema-cita-previa/salamanca"
+   }
+  },
+  {
+   "tipo": "Educación",
+   "texto": "Tres colegios públicos: Pablo Picasso, La Ladera y Reina Isabel de Castilla. No hay instituto: 1.º y 2.º de ESO se imparten en el CEIP Pablo Picasso, cuya ampliación (un edificio de 1.733 m² con 120 plazas de ESO, 4,4 millones de euros y 18 meses de obra) se adjudicó en diciembre de 2025.",
+   "fuente": {
+    "t": "La Gaceta de Salamanca (06/12/2025), pág. 22: adjudicada la ampliación del CEIP Pablo Picasso para ESO",
+    "u": "https://www.santamartadetormes.es/pics/secciones/la-gaceta-06122025-22.pdf"
+   }
+  },
+  {
+   "tipo": "Transporte",
+   "texto": "Autobús metropolitano con las líneas 21 y 39 y la C21 Carbajosa-Centros Comerciales.",
+   "fuente": {
+    "t": "Ayuntamiento de Carbajosa de la Sagrada, Transporte público",
+    "u": "https://www.carbajosadelasagrada.es/opencms/opencms/servicios-municipales/transporte-publico/"
+   }
+  }
+ ],
+ "que_ver": [
+  {
+   "titulo": "Fiestas del Señor",
+   "texto": "A comienzos de junio; en 2026 el primer día festivo fue el 5 de junio.",
+   "fuente": {
+    "t": "La Gaceta de Salamanca (06/06/2026), pág. 19: fiestas del Señor en Carbajosa",
+    "u": "https://www.santamartadetormes.es/pics/secciones/la-gaceta-06062026-19.pdf"
+   }
+  },
+  {
+   "titulo": "Festivos locales de 2026",
+   "texto": "12 de junio y 8 de septiembre, aprobados por el pleno municipal.",
+   "fuente": {
+    "t": "Salamanca24horas (24/07/2025): el pleno de Carbajosa aprueba los festivos locales de 2026",
+    "u": "https://www.salamanca24horas.com/provincia/comarca-de-salamanca/pleno-carbajosa-aprueba-festivos-locales"
+   }
+  }
+ ],
+ "en_open_salamanca": [
+  {
+   "t": "Centros comerciales de Salamanca",
+   "u": "/centros-comerciales-salamanca",
+   "por_que": "Atalaya del Tormes y la zona comercial entre Carbajosa y Santa Marta"
+  },
+  {
+   "t": "Polígonos industriales de Salamanca",
+   "u": "/poligonos-industriales-salamanca",
+   "por_que": "El Montalvo, a caballo entre Salamanca y Carbajosa"
+  },
+  {
+   "t": "Mayores empresas de la provincia",
+   "u": "/empresas-salamanca",
+   "por_que": "las 99 sociedades que más venden, siete de ellas con domicilio en Carbajosa"
+  },
+  {
+   "t": "Renta por barrios y municipios del alfoz",
+   "u": "/renta-barrios",
+   "por_que": "la renta por persona de Carbajosa frente a los barrios de la capital"
+  },
+  {
+   "t": "Renta por municipio en Salamanca",
+   "u": "/municipios-mayor-renta-salamanca",
+   "por_que": "Carbajosa frente al resto de municipios de más de 1.000 habitantes"
+  },
+  {
+   "t": "Resultados electorales por municipio",
+   "u": "/elecciones-municipios-salamanca",
+   "por_que": "el mapa del partido más votado en los 362 municipios"
+  }
+ ],
+ "no_verificado": [
+  "Superficie (13,71 km²), altitud (790 m), distancia a Salamanca (menos de 10 km) y núcleos (Carbajosa, Carpihuelo, El Montalvo, Pelagarcía y Navahonda): solo los recoge Wikipedia.",
+  "Gentilicio: no se ha encontrado en la web municipal ni en otras fuentes consultadas.",
+  "Qué sectores del polígono El Montalvo están en Carbajosa y cuáles en Salamanca capital: el BOE sitúa a MSD en El Montalvo III, término de Carbajosa, pero no se ha encontrado un plano oficial del reparto.",
+  "Nombre oficial del tercer colegio (Reina Isabel de Castilla o Isabel Reina de Castilla): la prensa usa el primero; un cambio de nombre de 2015 en el BOCYL no se ha podido leer.",
+  "Fiesta patronal de San Roque (16 de agosto): solo la recoge Wikipedia.",
+  "Tasa de paro: el SEPE no publica población activa por municipio."
+ ],
+ "faq": [
+  {
+   "q": "¿Cuántos habitantes tiene Carbajosa de la Sagrada?",
+   "a": "7.851 a 1 de enero de 2026, según las cifras oficiales del INE: 3.980 mujeres y 3.871 hombres. Es el quinto municipio de la provincia de Salamanca y ha más que duplicado su población desde 2005, cuando tenía 3.547."
+  },
+  {
+   "q": "¿Quién es el alcalde de Carbajosa de la Sagrada?",
+   "a": "Pedro Samuel Martín García, del PP, que gobierna con mayoría absoluta: 8 de los 13 concejales tras las municipales de 2023, en las que su partido obtuvo el 61,2 % de los votos válidos."
+  },
+  {
+   "q": "¿Qué empresas hay en Carbajosa de la Sagrada?",
+   "a": "Siete de las 99 mayores empresas de la provincia tienen allí su domicilio social, entre ellas MSD Animal Health (tercera por ventas, con sede en El Montalvo III), Hermanos Recio, Carbadis y Cipriano Hernández."
+  },
+  {
+   "q": "¿Tiene instituto Carbajosa de la Sagrada?",
+   "a": "No. El municipio tiene tres colegios públicos y 1.º y 2.º de ESO se imparten en el CEIP Pablo Picasso, cuya ampliación con 120 plazas más de ESO se adjudicó en diciembre de 2025."
+  },
+  {
+   "q": "¿Cuál es la renta media en Carbajosa de la Sagrada?",
+   "a": "35.312 € de renta bruta media por declaración de IRPF en 2024, la cuarta más alta de la provincia y la 11.ª de Castilla y León, según la Agencia Tributaria."
+  },
+  {
+   "q": "¿Cuánto paro hay en Carbajosa de la Sagrada?",
+   "a": "400 personas en octubre de 2026, según el SEPE: 255 mujeres y 145 hombres. La mayoría (308) busca empleo en el sector servicios."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+   "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+  },
+  {
+   "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+   "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+  },
+  {
+   "t": "INE, Atlas de Distribución de Renta de los Hogares 2024 (recogido en Open Salamanca, renta por barrios y municipios del alfoz)",
+   "u": "/renta-barrios"
+  },
+  {
+   "t": "SEPE, Paro registrado por municipios, Salamanca, octubre de 2026",
+   "u": "https://www.sepe.es/HomeSepe/dam/jcr:5eb3adbc-2148-4b25-97a1-ec91d1f68833/MUNI_SALAMANCA_1026.pdf"
+  },
+  {
+   "t": "Ministerio del Interior (infoelectoral), resultados por municipio",
+   "u": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "t": "Ayuntamiento de Carbajosa de la Sagrada, Corporación municipal",
+   "u": "https://www.carbajosadelasagrada.es/opencms/opencms/ayuntamiento/corporacion/corporacion-municipal/"
+  },
+  {
+   "t": "BOCYL de 17 de noviembre de 2026: proyecto del sector industrial Taza de Plata, firmado por el alcalde el 12/11/2026",
+   "u": "https://bocyl.jcyl.es/html/2026/11/17/html/BOCYL-D-17112026-222-38.do"
+  },
+  {
+   "t": "Ayuntamiento de Carbajosa de la Sagrada, Localización",
+   "u": "https://www.carbajosadelasagrada.es/opencms/opencms/municipio/localizacion/"
+  },
+  {
+   "t": "Ayuntamiento de Carbajosa de la Sagrada, Transporte público",
+   "u": "https://www.carbajosadelasagrada.es/opencms/opencms/servicios-municipales/transporte-publico/"
+  },
+  {
+   "t": "Junta de Castilla y León (Sacyl), centros de salud de Salamanca con cita previa",
+   "u": "https://www.saludcastillayleon.es/es/citaprevia/centros-adscritos-sistema-cita-previa/salamanca"
+  },
+  {
+   "t": "Salamanca Diario (20/11/2026): 499 escolares de Carbajosa reciben ayudas municipales para material escolar",
+   "u": "https://salamancadiario.com/20261120/499-escolares-de-carbajosa-se-benefician-de-las-ayudas-municipales-concedidas-este-curso-para-la-compra-de-material-escolar/"
+  },
+  {
+   "t": "La Gaceta de Salamanca (06/12/2025), pág. 22: adjudicada la ampliación del CEIP Pablo Picasso para ESO",
+   "u": "https://www.santamartadetormes.es/pics/secciones/la-gaceta-06122025-22.pdf"
+  },
+  {
+   "t": "BOE-B-2026-19356 (09/06/2026): Merck Sharp & Dohme Animal Health, Polígono El Montalvo III, Carbajosa de la Sagrada",
+   "u": "https://www.boe.es/boe/dias/2026/06/09/pdfs/BOE-B-2026-19356.pdf"
+  },
+  {
+   "t": "Salamanca24horas (24/07/2025): el pleno de Carbajosa aprueba los festivos locales de 2026",
+   "u": "https://www.salamanca24horas.com/provincia/comarca-de-salamanca/pleno-carbajosa-aprueba-festivos-locales"
+  },
+  {
+   "t": "La Gaceta de Salamanca (06/06/2026), pág. 19: fiestas del Señor en Carbajosa",
+   "u": "https://www.santamartadetormes.es/pics/secciones/la-gaceta-06062026-19.pdf"
+  },
+  {
+   "t": "InfoNIF (Economía3), ranking de ventas de empresas de Salamanca, 2024",
+   "u": "https://infonif.economia3.com/ranking/ventas-empresas/salamanca"
+  },
+  {
+   "t": "Wikipedia, Carbajosa de la Sagrada (fuente secundaria)",
+   "u": "https://es.wikipedia.org/wiki/Carbajosa_de_la_Sagrada"
+  }
+ ],
+ "como_citar": "Open Salamanca, «Carbajosa de la Sagrada (Salamanca): datos del municipio», actualizado el 4 de diciembre de 2026, https://opensalamanca.es/municipios/carbajosa-de-la-sagrada. Licencia CC BY 4.0."
+}

@@ -1,0 +1,5 @@
+---
+permalink: municipios/carbajosa-de-la-sagrada.json
+sitemap: false
+---
+{{ site.data.municipios["carbajosa-de-la-sagrada"] | jsonify }}
