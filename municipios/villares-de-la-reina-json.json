@@ -1,0 +1,5 @@
+---
+permalink: municipios/villares-de-la-reina.json
+sitemap: false
+---
+{{ site.data.municipios["villares-de-la-reina"] | jsonify }}
