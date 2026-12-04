@@ -1,0 +1,541 @@
+{
+ "slug": "villamayor",
+ "url_canonica": "https://opensalamanca.es/municipios/villamayor",
+ "nombre": "Villamayor",
+ "codigo_ine": "37354",
+ "provincia": "Salamanca",
+ "comarca": "Alfoz de Salamanca (La Armuña)",
+ "actualizado": "2026-12-04",
+ "actualizado_texto": "4 de diciembre de 2026",
+ "estado_ficha": "población, renta, paro, alcalde, pleno, servicios y Parque Científico contrastados con fuente oficial o prensa; superficie, gentilicio y números de línea de autobús pendientes de fuente oficial",
+ "licencia": "CC BY 4.0",
+ "sameas": [
+  "https://es.wikipedia.org/wiki/Villamayor_(Salamanca)",
+  "https://www.villamayor.es/"
+ ],
+ "geo": {
+  "lat": 41.00083,
+  "lng": -5.68972,
+  "elevation": 782
+ },
+ "resumen": "Villamayor, también conocido como Villamayor de Armuña, es un municipio del alfoz norte de Salamanca con 7.817 habitantes a 1 de enero de 2026 (INE), el sexto de la provincia y un 62,6 % más que en 2005. Tiene la quinta renta media más alta de la provincia (34.391 € por declaración en 2024), alberga el Parque Científico de la Universidad de Salamanca y da nombre a la piedra de Villamayor, la arenisca dorada de los monumentos de Salamanca, reconocida como piedra patrimonial por la IUGS en 2017. El PP gobierna con 7 de los 13 concejales y el alcalde es Ángel Luis Peralvo Sanchón.",
+ "rapida": [
+  {
+   "k": "Provincia",
+   "v": "Salamanca (Castilla y León)"
+  },
+  {
+   "k": "Código INE",
+   "v": "37354"
+  },
+  {
+   "k": "Población",
+   "v": "7.817 habitantes (INE, 1 de enero de 2026): 3.919 mujeres y 3.898 hombres; 6.º municipio de la provincia"
+  },
+  {
+   "k": "Situación",
+   "v": "Alfoz norte de Salamanca, en el borde de La Armuña"
+  },
+  {
+   "k": "Núcleos",
+   "v": "11 entidades de población; las mayores, Villamayor, Vega de Salamanca, Las Canteras y Los Almendros (padrón 2025, vía City Population)"
+  },
+  {
+   "k": "Alcalde",
+   "v": "Ángel Luis Peralvo Sanchón (PP)"
+  },
+  {
+   "k": "Pleno",
+   "v": "13 concejales: 7 PP, 4 PSOE, 1 Vox y 1 Ciudadanos (mandato 2023-2027)"
+  },
+  {
+   "k": "Renta bruta media 2024",
+   "v": "34.391 € por declaración, 5.ª de los 29 municipios salmantinos con datos propios"
+  },
+  {
+   "k": "Altitud",
+   "v": "782 m (AEMET)"
+  }
+ ],
+ "poblacion": {
+  "texto": "Villamayor tenía 7.817 habitantes a 1 de enero de 2026, 89 más que un año antes (+1,2 %), y es el sexto municipio de la provincia por población. Desde 2005, cuando tenía 4.807, ha ganado un 62,6 % de población y solo perdió vecinos en un año de la serie (2019, cinco menos). En los últimos diez años ha crecido un 10,9 %. Mujeres y hombres están casi a la par (3.919 frente a 3.898).",
+  "serie": [
+   {
+    "anio": 2005,
+    "habitantes": 4807,
+    "texto": "4.807"
+   },
+   {
+    "anio": 2006,
+    "habitantes": 5359,
+    "texto": "5.359"
+   },
+   {
+    "anio": 2007,
+    "habitantes": 5808,
+    "texto": "5.808"
+   },
+   {
+    "anio": 2008,
+    "habitantes": 6045,
+    "texto": "6.045"
+   },
+   {
+    "anio": 2009,
+    "habitantes": 6251,
+    "texto": "6.251"
+   },
+   {
+    "anio": 2010,
+    "habitantes": 6457,
+    "texto": "6.457"
+   },
+   {
+    "anio": 2011,
+    "habitantes": 6589,
+    "texto": "6.589"
+   },
+   {
+    "anio": 2012,
+    "habitantes": 6683,
+    "texto": "6.683"
+   },
+   {
+    "anio": 2013,
+    "habitantes": 6826,
+    "texto": "6.826"
+   },
+   {
+    "anio": 2014,
+    "habitantes": 6941,
+    "texto": "6.941"
+   },
+   {
+    "anio": 2015,
+    "habitantes": 6962,
+    "texto": "6.962"
+   },
+   {
+    "anio": 2016,
+    "habitantes": 7047,
+    "texto": "7.047"
+   },
+   {
+    "anio": 2017,
+    "habitantes": 7107,
+    "texto": "7.107"
+   },
+   {
+    "anio": 2018,
+    "habitantes": 7207,
+    "texto": "7.207"
+   },
+   {
+    "anio": 2019,
+    "habitantes": 7202,
+    "texto": "7.202"
+   },
+   {
+    "anio": 2020,
+    "habitantes": 7212,
+    "texto": "7.212"
+   },
+   {
+    "anio": 2021,
+    "habitantes": 7371,
+    "texto": "7.371"
+   },
+   {
+    "anio": 2022,
+    "habitantes": 7402,
+    "texto": "7.402"
+   },
+   {
+    "anio": 2023,
+    "habitantes": 7539,
+    "texto": "7.539"
+   },
+   {
+    "anio": 2024,
+    "habitantes": 7669,
+    "texto": "7.669"
+   },
+   {
+    "anio": 2025,
+    "habitantes": 7728,
+    "texto": "7.728"
+   },
+   {
+    "anio": 2026,
+    "habitantes": 7817,
+    "texto": "7.817"
+   }
+  ],
+  "fuente": {
+   "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+   "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+  }
+ },
+ "cifras": [
+  {
+   "concepto": "Población a 1 de enero de 2026",
+   "valor": "7.817 habitantes (6.º municipio de la provincia)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Variación de la población 2016-2026",
+   "valor": "+10,9 % (de 7.047 a 7.817)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Variación de la población 2005-2026",
+   "valor": "+62,6 % (de 4.807 a 7.817)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Renta bruta media por declaración de IRPF, 2024",
+   "valor": "34.391 € (+4,9 % sobre los 32.797 € de 2023)",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Renta disponible media por declaración, 2024",
+   "valor": "27.286 €",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Puesto por renta bruta media, 2024",
+   "valor": "5.º de los 29 municipios salmantinos con datos propios; 15.º de Castilla y León (dos puestos menos que en 2023) y 354.º de España",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Renta neta media por persona, 2024",
+   "valor": "16.661 €, 511 € más que la media de Salamanca capital",
+   "fuente": {
+    "t": "INE, Atlas de Distribución de Renta de los Hogares 2024 (recogido en Open Salamanca, renta por barrios y municipios del alfoz)",
+    "u": "/renta-barrios"
+   }
+  },
+  {
+   "concepto": "Paro registrado, octubre de 2026",
+   "valor": "373 personas: 234 mujeres y 139 hombres; 300 del sector servicios",
+   "fuente": {
+    "t": "SEPE, Paro registrado por municipios, Salamanca, octubre de 2026",
+    "u": "https://www.sepe.es/HomeSepe/dam/jcr:5eb3adbc-2148-4b25-97a1-ec91d1f68833/MUNI_SALAMANCA_1026.pdf"
+   }
+  },
+  {
+   "concepto": "Empresas instaladas en el Parque Científico de la USAL",
+   "valor": "72, con una ocupación media del 85 % (junio de 2025)",
+   "fuente": {
+    "t": "Universidad de Salamanca, informe del rector al pleno del Consejo Social (13/06/2025)",
+    "u": "https://www.usal.es/files/informe_sr._rector-pleno_cs_13-06-2025.pdf"
+   }
+  },
+  {
+   "concepto": "Participación en las municipales de 2023",
+   "valor": "59,5 %",
+   "fuente": {
+    "t": "Ministerio del Interior (infoelectoral), resultados por municipio",
+    "u": "https://infoelectoral.interior.gob.es/"
+   }
+  }
+ ],
+ "nota_cifras": "La renta bruta media por declaración (Agencia Tributaria) y la renta neta media por persona (INE) miden cosas distintas: la primera se calcula por declaración y la segunda reparte la renta entre todos los miembros del hogar, por lo que depende del tamaño de los hogares. La participación electoral la calcula Open Salamanca como (votos válidos + nulos) / censo, con datos del Ministerio del Interior.",
+ "ayuntamiento": {
+  "texto": "El alcalde es Ángel Luis Peralvo Sanchón, del PP, que firma como alcalde en el BOE de agosto de 2026. Gobierna desde 2019 y en 2023 logró la primera mayoría absoluta del PP en el municipio: el 50,9 % de los votos válidos y 7 de los 13 concejales, uno más que en 2019. La oposición la forman el PSOE (4), Vox (1) y Ciudadanos (1). El PP gana también las demás elecciones recientes, aunque en las autonómicas de 2022 se quedó en el 32,4 %, apenas tres puntos por delante del PSOE.",
+  "elecciones": [
+   {
+    "eleccion": "Municipales 2023",
+    "url": "/elecciones-municipios-salamanca",
+    "participacion": "59,5 %",
+    "top": [
+     "PP 50,9 % (7 concejales)",
+     "PSOE 29,6 % (4)",
+     "Vox 10,0 % (1)"
+    ]
+   },
+   {
+    "eleccion": "Europeas 2024",
+    "url": "/elecciones/",
+    "participacion": "49,9 %",
+    "top": [
+     "PP 43,7 %",
+     "PSOE 26,0 %",
+     "Vox 11,5 %"
+    ]
+   },
+   {
+    "eleccion": "Generales 2023",
+    "url": "/elecciones/",
+    "participacion": "73,6 %",
+    "top": [
+     "PP 42,7 %",
+     "PSOE 29,2 %",
+     "Vox 18,5 %"
+    ]
+   },
+   {
+    "eleccion": "Autonómicas 2022",
+    "url": "/elecciones/",
+    "participacion": "60,9 %",
+    "top": [
+     "PP 32,4 %",
+     "PSOE 29,4 %",
+     "Vox 21,4 %"
+    ]
+   },
+   {
+    "eleccion": "Municipales 2019",
+    "url": "/elecciones-municipios-salamanca",
+    "participacion": "65,9 %",
+    "top": [
+     "PP 44,8 % (6 concejales)",
+     "PSOE 36,6 % (5)",
+     "Cs 15,3 % (2)"
+    ]
+   }
+  ],
+  "nota": "Porcentajes sobre votos válidos (candidaturas más votos en blanco), con los datos del Ministerio del Interior que usa el panel de elecciones de Open Salamanca. En 2023 Ciudadanos (7,3 %) también obtuvo un concejal. El reparto de 2023 coincide con la corporación que publica el Ayuntamiento."
+ },
+ "economia": {
+  "texto": "Ninguna de las 99 mayores empresas de la provincia por ventas tiene su domicilio social en Villamayor. En su término está el Parque Científico de la Universidad de Salamanca: según la USAL, en junio de 2025 había 72 empresas instaladas, la mitad del sector TIC, con más de 750 trabajadores. También se extrae allí la piedra de Villamayor, a cargo de unas pocas empresas familiares con métodos tradicionales, según la IUGS. El paro (373 personas en octubre de 2026) se concentra en los servicios: 300 de ellas.",
+  "empresas": [],
+  "nota": "Los datos del Parque Científico (empresas, ocupación, peso de las TIC y empleo) proceden del informe del rector al Consejo Social de la USAL de junio de 2025."
+ },
+ "servicios": [
+  {
+   "tipo": "Sanidad",
+   "texto": "Consultorio local de Villamayor, dentro de la zona básica de salud Periurbana Norte, cuyo centro de salud está en Villares de la Reina.",
+   "fuente": {
+    "t": "Junta de Castilla y León (Sacyl), zona básica de salud Periurbana Norte",
+    "u": "https://www.saludcastillayleon.es/es/mapa-centros-salud-castilla-leon/120427"
+   }
+  },
+  {
+   "tipo": "Educación",
+   "texto": "Dos colegios públicos de infantil y primaria, Piedra de Arte y Ciudad de los Niños, y el IESO Tomás Bretón, un instituto público que solo imparte ESO: el bachillerato se cursa fuera del municipio.",
+   "fuente": {
+    "t": "Junta de Castilla y León (educa.jcyl.es), relación de centros de Salamanca con secciones bilingües y de prácticas 2025-2026",
+    "u": "https://www.educa.jcyl.es/dpsalamanca/en/informacion-especifica-dp-salamanca/area-programas-educativos/programas-3e806/practicum.files/1813052-ANEXO%20I.-%20Centros%20que%20han%20solicitado%20alumnos%20de%20pr%C3%A1cticas%20en%20el%20curso%202025-2026.pdf"
+   }
+  },
+  {
+   "tipo": "Transporte",
+   "texto": "Autobús metropolitano a Salamanca operado por Avanza; desde el 1 de septiembre de 2025 lo paga íntegramente la Junta de Castilla y León, lo que liberó unos 285.000 € del presupuesto municipal.",
+   "fuente": {
+    "t": "Salamanca24horas (03/09/2025): Villamayor bajará el IBI en 2026 al liberarse la aportación al transporte",
+    "u": "https://www.salamanca24horas.com/provincia/comarca-de-salamanca/villamayor-bajara-ibi-2026-liberarse"
+   }
+  }
+ ],
+ "que_ver": [
+  {
+   "titulo": "Piedra de Villamayor",
+   "texto": "Arenisca dorada del Eoceno con la que se construyeron la Catedral Vieja y la Nueva, la fachada de la Universidad y la Plaza Mayor de Salamanca. La Unión Internacional de Ciencias Geológicas (IUGS) la designó piedra patrimonial (Heritage Stone) en 2017.",
+   "fuente": {
+    "t": "IUGS, Heritage Stones: Villamayor Stone (Golden Stone)",
+    "u": "https://iugs-geoheritage.org/geoheritage_stones/villamayor-stone-golden-stone/"
+   }
+  },
+  {
+   "titulo": "Fiestas de la Virgen de los Remedios",
+   "texto": "Fiestas patronales de mayo; en 2026 duraron del 7 al 19 de mayo, con el día grande el domingo 17.",
+   "fuente": {
+    "t": "Salamanca Diario (30/04/2026): trece días de fiestas en Villamayor",
+    "u": "https://salamancadiario.com/20260430/los-vecinos-de-villamayor-viviran-13-intensos-dias-de-fiestas-con-mas-de-60-citas-para-todos-los-publicos/"
+   }
+  },
+  {
+   "titulo": "Las Candelas",
+   "texto": "Fiesta de comienzos de febrero; en 2026, del 30 de enero al 2 de febrero.",
+   "fuente": {
+    "t": "Salamanca24horas: Villamayor celebrará las Candelas 2026",
+    "u": "https://www.salamanca24horas.com/comarca-de-salamanca/villamayor-celebrara-candelas-2026-30_1_2915671.html"
+   }
+  },
+  {
+   "titulo": "Festivos locales de 2026",
+   "texto": "2 de febrero y 18 de mayo.",
+   "fuente": {
+    "t": "Salamanca24horas (19/09/2025): festivos locales de 2026 en los municipios de la provincia",
+    "u": "https://www.salamanca24horas.com/provincia/seras-fiestas-tendra-municipio-provincia_1_2872595.html"
+   }
+  }
+ ],
+ "en_open_salamanca": [
+  {
+   "t": "Espacios de innovación de la provincia",
+   "u": "/espacios-innovacion-provincia-salamanca",
+   "por_que": "el Parque Científico de la USAL y otros viveros y coworkings"
+  },
+  {
+   "t": "Comercio y actividad empresarial",
+   "u": "/comercio-actividad-empresarial",
+   "por_que": "el Parque Científico como polo tecnológico del alfoz"
+  },
+  {
+   "t": "Precio de la vivienda en Salamanca",
+   "u": "/precio-vivienda",
+   "por_que": "el precio por metro cuadrado en Villamayor frente a los barrios de la capital"
+  },
+  {
+   "t": "Renta por barrios y municipios del alfoz",
+   "u": "/renta-barrios",
+   "por_que": "la renta por persona de Villamayor frente a los barrios de la capital"
+  },
+  {
+   "t": "Renta por municipio en Salamanca",
+   "u": "/municipios-mayor-renta-salamanca",
+   "por_que": "Villamayor frente al resto de municipios de más de 1.000 habitantes"
+  },
+  {
+   "t": "Resultados electorales por municipio",
+   "u": "/elecciones-municipios-salamanca",
+   "por_que": "el mapa del partido más votado en los 362 municipios"
+  }
+ ],
+ "no_verificado": [
+  "Superficie del término: Wikipedia da 20,19 km² en español y 16 km² en inglés; no se ha encontrado el dato del IGN o del Catastro.",
+  "Núcleos y su población: proceden de City Population, que reproduce el padrón del INE de 2025; no se ha consultado el Nomenclátor del INE directamente.",
+  "Números de las líneas de autobús: la web municipal los publica en imágenes y otras fuentes no coinciden entre sí.",
+  "Año de apertura del Parque Científico: solo hay una referencia indirecta a la primera piedra hacia 2006.",
+  "Nombre oficial exacto del CEIP Ciudad de los Niños, que aparece escrito de varias formas.",
+  "Gentilicio (villamayorense): solo lo recoge Wikipedia.",
+  "Tasa de paro: el SEPE no publica población activa por municipio."
+ ],
+ "faq": [
+  {
+   "q": "¿Cuántos habitantes tiene Villamayor?",
+   "a": "7.817 a 1 de enero de 2026, según las cifras oficiales del INE: 3.919 mujeres y 3.898 hombres. Es el sexto municipio de la provincia de Salamanca y tiene un 62,6 % más de población que en 2005, cuando contaba 4.807."
+  },
+  {
+   "q": "¿Quién es el alcalde de Villamayor?",
+   "a": "Ángel Luis Peralvo Sanchón, del PP, que gobierna desde 2019 y en 2023 obtuvo mayoría absoluta: 7 de los 13 concejales, con el 50,9 % de los votos válidos."
+  },
+  {
+   "q": "¿Es lo mismo Villamayor que Villamayor de Armuña?",
+   "a": "Sí. El nombre oficial del municipio en el INE es Villamayor (código 37354), pero se le conoce a menudo como Villamayor de Armuña por su situación al borde de la comarca de La Armuña, al norte de Salamanca."
+  },
+  {
+   "q": "¿Qué es la piedra de Villamayor?",
+   "a": "Una arenisca de tono dorado que se extrae en el municipio y con la que se levantaron la Catedral Vieja y la Nueva, la fachada de la Universidad y la Plaza Mayor de Salamanca. La IUGS la designó piedra patrimonial en 2017."
+  },
+  {
+   "q": "¿Está en Villamayor el Parque Científico de la Universidad de Salamanca?",
+   "a": "Sí. Está en el término municipal de Villamayor y, según la USAL, en junio de 2025 acogía 72 empresas, la mitad del sector TIC, con más de 750 trabajadores."
+  },
+  {
+   "q": "¿Cuál es la renta media en Villamayor?",
+   "a": "34.391 € de renta bruta media por declaración de IRPF en 2024, la quinta más alta de la provincia y la 15.ª de Castilla y León, según la Agencia Tributaria."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+   "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+  },
+  {
+   "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+   "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+  },
+  {
+   "t": "INE, Atlas de Distribución de Renta de los Hogares 2024 (recogido en Open Salamanca, renta por barrios y municipios del alfoz)",
+   "u": "/renta-barrios"
+  },
+  {
+   "t": "SEPE, Paro registrado por municipios, Salamanca, octubre de 2026",
+   "u": "https://www.sepe.es/HomeSepe/dam/jcr:5eb3adbc-2148-4b25-97a1-ec91d1f68833/MUNI_SALAMANCA_1026.pdf"
+  },
+  {
+   "t": "Ministerio del Interior (infoelectoral), resultados por municipio",
+   "u": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "t": "Ayuntamiento de Villamayor, Organización del Ayuntamiento",
+   "u": "https://www.villamayor.es/conoce-tu-ayuntamiento/organizacion-del-ayuntamiento.html"
+  },
+  {
+   "t": "BOE-A-2026-17660 (13/08/2026): anuncio del Ayuntamiento de Villamayor firmado por el alcalde",
+   "u": "https://www.boe.es/boe/dias/2026/08/13/pdfs/BOE-A-2026-17660.pdf"
+  },
+  {
+   "t": "Salamanca Diario (17/06/2023): Ángel Peralvo, primer alcalde del PP con mayoría absoluta en Villamayor",
+   "u": "https://salamancadiario.com/20230617/angel-peralvo-ya-es-el-primer-alcalde-del-pp-con-mayoria-absoluta-en-villamayor/"
+  },
+  {
+   "t": "Junta de Castilla y León (Sacyl), zona básica de salud Periurbana Norte",
+   "u": "https://www.saludcastillayleon.es/es/mapa-centros-salud-castilla-leon/120427"
+  },
+  {
+   "t": "Junta de Castilla y León (educa.jcyl.es), relación de centros de Salamanca con secciones bilingües y de prácticas 2025-2026",
+   "u": "https://www.educa.jcyl.es/dpsalamanca/en/informacion-especifica-dp-salamanca/area-programas-educativos/programas-3e806/practicum.files/1813052-ANEXO%20I.-%20Centros%20que%20han%20solicitado%20alumnos%20de%20pr%C3%A1cticas%20en%20el%20curso%202025-2026.pdf"
+  },
+  {
+   "t": "Ayuntamiento de Villamayor, Transporte",
+   "u": "https://www.villamayor.es/villamayor/transporte.html"
+  },
+  {
+   "t": "Salamanca24horas (03/09/2025): Villamayor bajará el IBI en 2026 al liberarse la aportación al transporte",
+   "u": "https://www.salamanca24horas.com/provincia/comarca-de-salamanca/villamayor-bajara-ibi-2026-liberarse"
+  },
+  {
+   "t": "Universidad de Salamanca, informe del rector al pleno del Consejo Social (13/06/2025)",
+   "u": "https://www.usal.es/files/informe_sr._rector-pleno_cs_13-06-2025.pdf"
+  },
+  {
+   "t": "APTE, Parque Científico de la Universidad de Salamanca",
+   "u": "https://www.apte.org/en/parque-cientifico-de-la-universidad-de-salamanca"
+  },
+  {
+   "t": "IUGS, Heritage Stones: Villamayor Stone (Golden Stone)",
+   "u": "https://iugs-geoheritage.org/geoheritage_stones/villamayor-stone-golden-stone/"
+  },
+  {
+   "t": "AEMET, predicción para Villamayor (altitud del municipio)",
+   "u": "https://www.aemet.es/es/eltiempo/prediccion/municipios/villamayor-id37354"
+  },
+  {
+   "t": "City Population, localidades de Villamayor según el padrón del INE a 1 de enero de 2025 (fuente secundaria)",
+   "u": "https://www.citypopulation.de/en/spain/localities/salamanca/37354__villamayor"
+  },
+  {
+   "t": "Salamanca Diario (30/04/2026): trece días de fiestas en Villamayor",
+   "u": "https://salamancadiario.com/20260430/los-vecinos-de-villamayor-viviran-13-intensos-dias-de-fiestas-con-mas-de-60-citas-para-todos-los-publicos/"
+  },
+  {
+   "t": "Salamanca24horas: Villamayor celebrará las Candelas 2026",
+   "u": "https://www.salamanca24horas.com/comarca-de-salamanca/villamayor-celebrara-candelas-2026-30_1_2915671.html"
+  },
+  {
+   "t": "Salamanca24horas (19/09/2025): festivos locales de 2026 en los municipios de la provincia",
+   "u": "https://www.salamanca24horas.com/provincia/seras-fiestas-tendra-municipio-provincia_1_2872595.html"
+  },
+  {
+   "t": "InfoNIF (Economía3), ranking de ventas de empresas de Salamanca, 2024",
+   "u": "https://infonif.economia3.com/ranking/ventas-empresas/salamanca"
+  },
+  {
+   "t": "Wikipedia, Villamayor (Salamanca) (fuente secundaria)",
+   "u": "https://es.wikipedia.org/wiki/Villamayor_(Salamanca)"
+  }
+ ],
+ "como_citar": "Open Salamanca, «Villamayor (Salamanca): datos del municipio», actualizado el 4 de diciembre de 2026, https://opensalamanca.es/municipios/villamayor. Licencia CC BY 4.0."
+}
