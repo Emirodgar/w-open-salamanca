@@ -40,6 +40,52 @@ layout: default
       {%- if m.poblacion %}
       <h2>Población</h2>
       <p>{{ m.poblacion.texto }}</p>
+      {%- if m.poblacion.serie.size > 1 %}
+      {%- assign sp = site.data.municipios_indice.serie_provincia %}
+      {%- assign base_m = m.poblacion.serie.first %}
+      {%- assign ultimo_m = m.poblacion.serie.last %}
+      <h3>Evolución de la población frente a la provincia ({{ base_m.anio }} = 100)</h3>
+      <div style="position:relative;height:320px;max-width:800px"><canvas id="graficoPoblacion" role="img" aria-label="Evolución de la población de {{ m.nombre }} y de la provincia de Salamanca entre {{ base_m.anio }} y {{ ultimo_m.anio }}, en índice con {{ base_m.anio }} igual a 100"></canvas></div>
+      <p class="fu">Cada línea parte de 100 en {{ base_m.anio }}: por encima de 100, más habitantes que entonces; por debajo, menos. Así se comparan un municipio y una provincia de tamaños muy distintos. Al pasar por cada punto se ven los habitantes reales. La provincia es la suma de sus {{ site.data.municipios_indice.municipios_provincia }} municipios, capital incluida.</p>
+      <script>
+      (function () {
+        var anios = [{% for s in m.poblacion.serie %}{{ s.anio }}{% unless forloop.last %},{% endunless %}{% endfor %}];
+        var hab = [{% for s in m.poblacion.serie %}{{ s.habitantes }}{% unless forloop.last %},{% endunless %}{% endfor %}];
+        var prov = {};{% for s in sp %} prov[{{ s.anio }}] = {{ s.habitantes }};{% endfor %}
+        var habP = anios.map(function (a) { return prov[a] || null; });
+        var bm = hab[0], bp = habP[0];
+        var idx = function (v, b) { return v && b ? Math.round(v / b * 1000) / 10 : null; };
+        var fmt = function (n) { return n.toLocaleString('es-ES'); };
+        function dibujar() {
+          if (typeof Chart === 'undefined') return;
+          new Chart(document.getElementById('graficoPoblacion'), {
+            type: 'line',
+            data: {
+              labels: anios,
+              datasets: [
+                { label: {{ m.nombre | jsonify }}, data: hab.map(function (v) { return idx(v, bm); }), raw: hab,
+                  borderColor: '#1E56A0', backgroundColor: '#1E56A0', borderWidth: 3, pointRadius: 2, tension: 0.2 },
+                { label: 'Provincia de Salamanca', data: habP.map(function (v) { return idx(v, bp); }), raw: habP,
+                  borderColor: '#9AA5B4', backgroundColor: '#9AA5B4', borderWidth: 2, borderDash: [6, 4], pointRadius: 0, tension: 0.2 }
+              ]
+            },
+            options: {
+              responsive: true, maintainAspectRatio: false,
+              interaction: { mode: 'index', intersect: false },
+              plugins: {
+                tooltip: { callbacks: { label: function (c) {
+                  var r = c.dataset.raw[c.dataIndex];
+                  return c.dataset.label + ': ' + (r ? fmt(r) + ' hab.' : '—') + ' (índice ' + String(c.parsed.y).replace('.', ',') + ')';
+                } } }
+              },
+              scales: { y: { title: { display: true, text: 'Índice ({{ base_m.anio }} = 100)' } } }
+            }
+          });
+        }
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', dibujar); else dibujar();
+      })();
+      </script>
+      {%- endif %}
       {%- if m.poblacion.serie.size > 0 %}
       <div class="tabla"><table border="1" cellpadding="5" cellspacing="0">
         <thead><tr><th>Año (1 de enero)</th><th>Habitantes</th></tr></thead>

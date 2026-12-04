@@ -26,7 +26,7 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-INE_URL = "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/2891?nult=11&tip=AM"
+INE_URL = "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/2891?nult=22&tip=AM"
 CAPITAL = "37274"
 UMBRAL = 2000
 # Los seis municipios de la asociación Los Pueblos más Bonitos de España (ver /pueblos-mas-bonitos-salamanca).
@@ -126,6 +126,10 @@ def main():
         "poblacion_provincia_texto": miles(total_prov),
         "poblacion_capital_texto": miles(pob[CAPITAL][anio]),
         "poblacion_incluida": sum(f["poblacion"] for f in filas),
+        # Serie de la provincia (suma de sus municipios) para el gráfico de las fichas.
+        "serie_provincia": [{"anio": y, "habitantes": sum(pob[c].get(y, 0) for c in pob)}
+                            for y in sorted({y for c in pob for y in pob[c]})
+                            if all(y in pob[c] for c in pob)],
         "fuentes": [
             {"t": f"INE, Cifras oficiales de población de los municipios españoles a 1 de enero de {anio} (tabla 2891)", "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"},
             {"t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024", "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"},
