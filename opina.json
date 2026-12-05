@@ -172,18 +172,6 @@
       "fecha_creacion": "2026-10-20"
     },
     {
-      "id": "mercado-navideno-anaya-2026",
-      "pregunta": "La Plaza de Anaya acogerá el Mercado Navideño desde el 26 de noviembre hasta el 5 de enero. ¿Considera que este mercado contribuye a crear un ambiente festivo y a dinamizar el comercio local durante la Navidad?",
-      "opciones": [
-        "Sí, es un gran atractivo para vecinos y visitantes.",
-        "No, su impacto es limitado o no es relevante.",
-        "Es un buen complemento, pero no esencial para el comercio.",
-        "No tengo suficiente información."
-      ],
-      "basado_en": "eventos.json",
-      "fecha_creacion": "2026-10-20"
-    },
-    {
       "id": "prioridades-bejar-2026",
       "pregunta": "Ante las recientes convocatorias de empleo para La Covatilla y las averías en la red de agua, ¿cuál cree que debería ser la prioridad del Ayuntamiento de Béjar?",
       "opciones": [
@@ -482,18 +470,6 @@
       ],
       "basado_en": "eventos.json",
       "fecha_creacion": "2026-11-14"
-    },
-    {
-      "id": "villa-navidena-santa-marta-2026",
-      "pregunta": "Santa Marta de Tormes se transformará por sexto año consecutivo en una Villa Navideña, incluyendo la 'Isla de la Navidad'. ¿Cree que esta iniciativa es un atractivo clave para el turismo y el ambiente festivo en la provincia?",
-      "opciones": [
-        "Sí, atrae a muchos visitantes y crea un gran ambiente.",
-        "No, su impacto es local y limitado.",
-        "Es un buen complemento, pero no un motor turístico principal.",
-        "No tengo suficiente información."
-      ],
-      "basado_en": "eventos.json",
-      "fecha_creacion": "2026-11-15"
     },
     {
       "id": "novatadas-salamanca-2026",

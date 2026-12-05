@@ -1141,6 +1141,44 @@
         "No tengo suficiente información": 1
       },
       "total_votos": 17
+    },
+    {
+      "id": "mercado-navideno-anaya-2026",
+      "pregunta": "La Plaza de Anaya acogerá el Mercado Navideño desde el 26 de noviembre hasta el 5 de enero. ¿Considera que este mercado contribuye a crear un ambiente festivo y a dinamizar el comercio local durante la Navidad?",
+      "opciones": [
+        "Sí, es un gran atractivo para vecinos y visitantes.",
+        "No, su impacto es limitado o no es relevante.",
+        "Es un buen complemento, pero no esencial para el comercio.",
+        "No tengo suficiente información."
+      ],
+      "basado_en": "eventos.json",
+      "fecha_creacion": "2026-10-20",
+      "fecha_archivado": "2026-12-05",
+      "resultados": {
+        "Sí, es un gran atractivo para vecinos y visitantes.": 2,
+        "Es un buen complemento, pero no esencial para el comercio.": 1,
+        "No, su impacto es limitado o no es relevante.": 2,
+        "No tengo suficiente información.": 2
+      },
+      "total_votos": 7
+    },
+    {
+      "id": "villa-navidena-santa-marta-2026",
+      "pregunta": "Santa Marta de Tormes se transformará por sexto año consecutivo en una Villa Navideña, incluyendo la 'Isla de la Navidad'. ¿Cree que esta iniciativa es un atractivo clave para el turismo y el ambiente festivo en la provincia?",
+      "opciones": [
+        "Sí, atrae a muchos visitantes y crea un gran ambiente.",
+        "No, su impacto es local y limitado.",
+        "Es un buen complemento, pero no un motor turístico principal.",
+        "No tengo suficiente información."
+      ],
+      "basado_en": "eventos.json",
+      "fecha_creacion": "2026-11-15",
+      "fecha_archivado": "2026-12-05",
+      "resultados": {
+        "Sí, atrae a muchos visitantes y crea un gran ambiente.": 1,
+        "No, su impacto es local y limitado.": 1
+      },
+      "total_votos": 2
     }
   ]
 }

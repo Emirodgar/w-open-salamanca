@@ -1,7 +1,7 @@
 {
   "mes": "2026-12",
   "titulo_mes": "Diciembre 2026",
-  "resumen_mes": "El mes de diciembre arranca con el impulso de la campaña comercial de Navidad, anuncios de presupuestos municipales en la provincia, la despedida europea del baloncesto local y diversos incidentes de tráfico y sucesos en las vías salmantinas.",
+  "resumen_mes": "El mes de diciembre avanza con el despliegue de las luces navideñas en la provincia, la tramitación de presupuestos municipales y diversas incidencias de tráfico en las vías salmantinas.",
   "hitos": [
     {
       "fecha": "2026-12-01",
@@ -13,7 +13,7 @@
     },
     {
       "fecha": "2026-12-01",
-      "titulo": "Peñaranda impulsa una campaña navideña para fomentar compras",
+      "titulo": "Peñaranda impulsa una campaña navideña",
       "categoria": "Economía",
       "descripcion": "El municipio de Peñaranda ha puesto en marcha una campaña comercial con premios para dinamizar las compras locales durante la Navidad.",
       "fuente": "https://www.lagacetadesalamanca.es/provincia/penaranda-impulsa-campana-navidena-premios-fomentar-compras-20261201221817-nt.html",
@@ -21,31 +21,15 @@
     },
     {
       "fecha": "2026-12-01",
-      "titulo": "La salmantina Paula Gutiérrez gana el premio chef joven",
-      "categoria": "Cultura",
-      "descripcion": "La cocinera salmantina Paula Gutiérrez ha sido galardonada con un importante reconocimiento en el ámbito de la gastronomía joven.",
-      "fuente": "https://www.lagacetadesalamanca.es/salamanca/salmantina-paula-gutierrez-alza-premio-chef-joven-20261201204612-nt.html",
-      "destacado": false
-    },
-    {
-      "fecha": "2026-12-01",
-      "titulo": "Ciudad Rodrigo aprueba su presupuesto municipal para 2027",
+      "titulo": "Ciudad Rodrigo aprueba su presupuesto para 2027",
       "categoria": "Política",
       "descripcion": "El Ayuntamiento de Ciudad Rodrigo ha anunciado que el próximo año arrancará con un presupuesto municipal de varios millones de euros.",
       "fuente": "https://www.lagacetadesalamanca.es/provincia/ciudad-rodrigo-arrancara-2027-presupuesto-municipal-millones-20261130213747-nt.html",
       "destacado": false
     },
     {
-      "fecha": "2026-12-01",
-      "titulo": "Béjar establece un nuevo sistema de recogida de enseres",
-      "categoria": "Sociedad",
-      "descripcion": "El consistorio bejarano ha puesto en marcha un sistema de recogida de enseres mediante cita previa para mejorar el servicio ciudadano.",
-      "fuente": "https://www.lagacetadesalamanca.es/provincia/bejar-establece-sistema-recogida-enseres-cita-previa-20261201131043-nt.html",
-      "destacado": false
-    },
-    {
       "fecha": "2026-12-02",
-      "titulo": "El Meins Avenida se despide de Europa con una victoria",
+      "titulo": "El Meins Avenida se despide de Europa",
       "categoria": "Deportes",
       "descripcion": "El conjunto salmantino cerró su participación europea de la temporada con un triunfo frente al Basket Namur.",
       "fuente": "https://www.lagacetadesalamanca.es/deportes/baloncesto-local/meins-avenida/meins-avenida-despide-europa-2027-nueva-victoria-20261202221608-nt.html",
@@ -55,8 +39,24 @@
       "fecha": "2026-12-03",
       "titulo": "Desarticulan una red de explotación sexual",
       "categoria": "Sucesos",
-      "descripcion": "Las fuerzas de seguridad han desarticulado una red de explotación sexual que hacinaba a ocho mujeres.",
+      "descripcion": "Las fuerzas de seguridad han desarticulado una red de explotación sexual que hacinaba a ocho mujeres en la provincia.",
       "fuente": "https://www.lagacetadesalamanca.es/sucesos/desarticulan-red-explotacion-sexual-hacinaba-ocho-mujeres-20261203180447-nt.html",
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-04",
+      "titulo": "Incendio de un camión en la A-50 por Cordovilla",
+      "categoria": "Sucesos",
+      "descripcion": "Un camión cargado de plásticos sufrió un incendio que obligó a cortar el tráfico en la autovía A-50.",
+      "fuente": "https://www.lagacetadesalamanca.es/sucesos/incendio-camion-cargado-plasticos-obliga-cortar-a50-20261204085427-nt.html",
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-04",
+      "titulo": "Aldeatejada estrena su nuevo centro cultural",
+      "categoria": "Cultura",
+      "descripcion": "El municipio ha inaugurado oficialmente su nuevo centro cultural bautizado con el nombre de Rafael Rivas.",
+      "fuente": "https://www.lagacetadesalamanca.es/provincia/aldeatejada-estrena-centro-cultural-rafael-rivas-antiguo-20261204184013-nt.html",
       "destacado": false
     }
   ]
