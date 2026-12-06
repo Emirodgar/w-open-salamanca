@@ -1179,6 +1179,57 @@
         "No, su impacto es local y limitado.": 1
       },
       "total_votos": 2
+    },
+    {
+      "id": "gala-voluntariado-2026",
+      "pregunta": "Con motivo de la gala del voluntariado 'El voluntariado sostiene el mundo' que se celebra hoy en Salamanca, ¿considera que el reconocimiento público a la labor solidaria es fundamental para fomentar el voluntariado en la provincia?",
+      "opciones": [
+        "Sí, es crucial para visibilizar y motivar",
+        "No, el voluntariado debe ser desinteresado",
+        "Es un buen complemento, pero no lo esencial",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "eventos.json",
+      "fecha_creacion": "2026-12-01",
+      "fecha_archivado": "2026-12-06",
+      "resultados": {
+        "Sí, es crucial para visibilizar y motivar": 1
+      },
+      "total_votos": 1
+    },
+    {
+      "id": "luces-navidad-alberca-2026",
+      "pregunta": "La Alberca celebra hoy el tradicional encendido de su alumbrado navideño con una gala especial. ¿Considera que este tipo de eventos contribuye a la promoción turística y al ambiente festivo en los municipios de la Sierra de Francia?",
+      "opciones": [
+        "Sí, atrae visitantes y realza el encanto del pueblo",
+        "No, su impacto es local y no genera un gran atractivo turístico",
+        "Es un buen complemento, pero se necesitan más iniciativas",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "eventos.json",
+      "fecha_creacion": "2026-11-28",
+      "fecha_archivado": "2026-12-06",
+      "resultados": {
+        "Sí, atrae visitantes y realza el encanto del pueblo": 1
+      },
+      "total_votos": 1
+    },
+    {
+      "id": "panorama-politico-2026",
+      "pregunta": "Tras las Elecciones Generales del 29N, donde el Partido Popular se impuso en la provincia y Vox duplicó su representación en Castilla y León, ¿cree que estos resultados auguran cambios significativos en el panorama político provincial?",
+      "opciones": [
+        "Sí, se esperan cambios importantes",
+        "No, la estabilidad política se mantendrá",
+        "Es incierto, dependerá de las alianzas",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-12-01",
+      "fecha_archivado": "2026-12-06",
+      "resultados": {
+        "No, la estabilidad política se mantendrá": 1
+      },
+      "total_votos": 1
     }
   ]
 }

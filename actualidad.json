@@ -1,11 +1,11 @@
 {
   "url_base": "https://www.lagacetadesalamanca.es",
-  "generado_en": "2026-12-05T05:45:28+00:00",
+  "generado_en": "2026-12-06T05:45:22+00:00",
   "periodo_cubierto": {
-    "desde": "2026-12-02",
-    "hasta": "2026-12-05"
+    "desde": "2026-12-03",
+    "hasta": "2026-12-06"
   },
-  "total_urls_analizadas": 166,
+  "total_urls_analizadas": 167,
   "secciones_excluidas": [
     "gente-estilo",
     "nacional",
@@ -17,19 +17,19 @@
   "por_seccion": [
     [
       "provincia",
-      62
+      64
     ],
     [
       "salamanca",
-      50
+      44
     ],
     [
       "deportes",
-      23
+      34
     ],
     [
       "sucesos",
-      17
+      13
     ],
     [
       "campo",
@@ -40,30 +40,22 @@
       3
     ],
     [
+      "castilla-y-leon",
+      2
+    ],
+    [
       "educacion-a-fondo",
       2
-    ],
-    [
-      "toros",
-      2
-    ],
-    [
-      "castilla-y-leon",
-      1
-    ],
-    [
-      "promociones",
-      1
     ]
   ],
   "por_subseccion": [
     [
       "deportes/futbol-local",
-      13
+      20
     ],
     [
       "deportes/baloncesto-local",
-      7
+      10
     ],
     [
       "deportes/deporte-base",
@@ -73,161 +65,135 @@
   "por_tipo_contenido": [
     [
       "noticia",
-      151
+      137
     ],
     [
       "galería",
-      15
+      28
+    ],
+    [
+      "directo / en vivo",
+      2
     ]
   ],
   "heatmap_calendario": [
     {
-      "fecha": "2026-12-02",
-      "total": 44,
-      "provincia": 14,
-      "salamanca": 15,
-      "deportes": 5,
-      "sucesos": 6,
-      "campo": 2,
-      "encuestas": 1,
-      "educacion-a-fondo": 0,
-      "toros": 0,
-      "castilla-y-leon": 0,
-      "promociones": 1
-    },
-    {
       "fecha": "2026-12-03",
-      "total": 46,
-      "provincia": 19,
-      "salamanca": 12,
-      "deportes": 6,
+      "total": 39,
+      "provincia": 17,
+      "salamanca": 9,
+      "deportes": 5,
       "sucesos": 3,
       "campo": 2,
       "encuestas": 1,
-      "educacion-a-fondo": 1,
-      "toros": 1,
       "castilla-y-leon": 1,
-      "promociones": 0
+      "educacion-a-fondo": 1
     },
     {
       "fecha": "2026-12-04",
-      "total": 73,
-      "provincia": 29,
+      "total": 71,
+      "provincia": 28,
       "salamanca": 20,
       "deportes": 12,
       "sucesos": 8,
       "campo": 1,
       "encuestas": 1,
-      "educacion-a-fondo": 1,
-      "toros": 1,
       "castilla-y-leon": 0,
-      "promociones": 0
+      "educacion-a-fondo": 1
     },
     {
       "fecha": "2026-12-05",
-      "total": 3,
+      "total": 53,
+      "provincia": 19,
+      "salamanca": 11,
+      "deportes": 17,
+      "sucesos": 2,
+      "campo": 2,
+      "encuestas": 1,
+      "castilla-y-leon": 1,
+      "educacion-a-fondo": 0
+    },
+    {
+      "fecha": "2026-12-06",
+      "total": 4,
       "provincia": 0,
-      "salamanca": 3,
+      "salamanca": 4,
       "deportes": 0,
       "sucesos": 0,
       "campo": 0,
       "encuestas": 0,
-      "educacion-a-fondo": 0,
-      "toros": 0,
       "castilla-y-leon": 0,
-      "promociones": 0
+      "educacion-a-fondo": 0
     }
   ],
   "conceptos_destacados": [
     {
-      "concepto": "Encendido de Navidad en la provincia",
-      "piezas": 13,
+      "concepto": "Navidad en Salamanca y provincia",
+      "piezas": 14,
       "seccion_principal": "provincia",
-      "desde": "2026-12-02",
+      "desde": "2026-12-03",
       "hasta": "2026-12-05",
       "ejemplos_redactados": [
-        "Diversos municipios de la provincia como Alba de Tormes y Ciudad Rodrigo han estrenado la iluminación y programación navideña.",
-        "Localidades como Béjar han optado por retrasar el encendido de sus luces para ampliar los elementos ornamentales."
+        "Diversas localidades de la provincia han comenzado a encender su iluminación navideña y a organizar mercadillos y actividades tradicionales.",
+        "Se registran aglomeraciones y compras adelantadas en los establecimientos de Salamanca ante la llegada de las fiestas."
       ]
     },
     {
-      "concepto": "Actualidad municipal de Ciudad Rodrigo",
+      "concepto": "Ciudad Rodrigo",
+      "piezas": 10,
+      "seccion_principal": "provincia",
+      "desde": "2026-12-03",
+      "hasta": "2026-12-05",
+      "ejemplos_redactados": [
+        "Ciudad Rodrigo ha desvelado su corte de honor para el carnaval y ha animado el fin de semana con su mercado navideño.",
+        "El municipio afronta diversos proyectos municipales y programaciones culturales de cara a las próximas semanas."
+      ]
+    },
+    {
+      "concepto": "Béjar",
       "piezas": 9,
       "seccion_principal": "provincia",
-      "desde": "2026-12-02",
-      "hasta": "2026-12-04",
+      "desde": "2026-12-03",
+      "hasta": "2026-12-05",
       "ejemplos_redactados": [
-        "El Palacio de Cartago en Ciudad Rodrigo ha perdido una subvención europea destinada a su rehabilitación.",
-        "El municipio ha presentado su programación navideña y la campaña solidaria de Cáritas."
+        "Béjar ha estrenado una muestra de belenes y ha acogido un simulacro de incendio en la comisaría de la Policía Nacional.",
+        "Se han registrado incidencias locales como el atropello a una mujer en el municipio."
       ]
     },
     {
-      "concepto": "Incidencias y simulacros en Béjar",
+      "concepto": "Meins Avenida",
       "piezas": 7,
-      "seccion_principal": "provincia",
-      "desde": "2026-12-02",
-      "hasta": "2026-12-04",
-      "ejemplos_redactados": [
-        "La comisaría de la Policía Nacional en Béjar ha acogido un simulacro de incendio dentro de sus instalaciones.",
-        "Los padres de alumnos han denunciado el mal estado en el que se encuentran los parques infantiles de la localidad."
-      ]
-    },
-    {
-      "concepto": "Compromisos del Meins Avenida",
-      "piezas": 6,
       "seccion_principal": "deportes",
-      "desde": "2026-12-02",
-      "hasta": "2026-12-04",
+      "desde": "2026-12-03",
+      "hasta": "2026-12-05",
       "ejemplos_redactados": [
-        "El Meins Avenida afronta sus próximos duelos de competición oficial tras cerrar su participación europea.",
-        "El equipo salmantino de baloncesto prepara sus siguientes encuentros ligueros con la vista puesta en la parte alta de la clasificación."
+        "El Meins Avenida logró una gran remontada en el pabellón de Würzburg frente al Legánes tras un encuentro muy disputado.",
+        "El equipo afronta sus próximos compromisos deportivos tras analizar las claves de sus recientes victorias."
       ]
     },
     {
-      "concepto": "Actividad institucional en Peñaranda",
+      "concepto": "Peñaranda de Bracamonte",
       "piezas": 6,
       "seccion_principal": "provincia",
       "desde": "2026-12-03",
       "hasta": "2026-12-04",
       "ejemplos_redactados": [
-        "El último pleno municipal de Peñaranda ha reflejado la preocupación existente en torno al proyecto de la planta de biogás.",
-        "El municipio ha encendido su iluminación navideña y ha recordado la figura del sacerdote Agustín Martínez Soler."
+        "Peñaranda ha encendido su iluminación navideña y ha mostrado su preocupación en pleno por la planta de biogás.",
+        "El municipio ha participado en iniciativas solidarias con donaciones destinadas a fines benéficos."
       ]
     },
     {
-      "concepto": "Operativa de Unionistas",
-      "piezas": 5,
-      "seccion_principal": "deportes",
-      "desde": "2026-12-02",
-      "hasta": "2026-12-04",
-      "ejemplos_redactados": [
-        "Unionistas perfila los detalles de su agenda deportiva y de su cuerpo técnico de cara al próximo compromiso liguero.",
-        "El conjunto blanquinegro centra la atención de la afición salmantina en la Primera Federación."
-      ]
-    },
-    {
-      "concepto": "Sucesos y tráfico en las carreteras",
-      "piezas": 4,
-      "seccion_principal": "sucesos",
-      "desde": "2026-12-02",
-      "hasta": "2026-12-04",
-      "ejemplos_redactados": [
-        "Un incendio en un camión cargado de plásticos obligó a cortar temporalmente la autovía A-50 a la altura de Cordovilla.",
-        "Los servicios de emergencia han atendido diversas colisiones de tráfico registradas en distintos puntos de la red viaria."
-      ]
-    },
-    {
-      "concepto": "Ampliación de centros culturales y comerciales",
-      "piezas": 5,
+      "concepto": "Matanza tradicional",
+      "piezas": 3,
       "seccion_principal": "provincia",
-      "desde": "2026-12-02",
-      "hasta": "2026-12-04",
+      "desde": "2026-12-05",
+      "hasta": "2026-12-05",
       "ejemplos_redactados": [
-        "Aldeatejada ha inaugurado su nuevo centro cultural con el nombre de Rafael Rivas.",
-        "Adif ha sacado a licitación la explotación del centro comercial Vialia situado en la estación de Salamanca."
+        "Diferentes municipios salmantinos han celebrado jornadas de matanza tradicional con una alta participación de vecinos.",
+        "Los actos festivos y gastronómicos en torno a la matanza marcan el inicio del puente festivo en la provincia."
       ]
     }
   ],
-  "resumen_borrador": "Se han publicado 166 noticias entre el 2026-12-02 y el 2026-12-05. La actividad se ha concentrado sobre todo en provincia (62 piezas), salamanca (50 piezas), deportes (23 piezas).\n\nLos conceptos con más piezas relacionadas son: Navidad; Ciudad · Rodrigo; Bejar; Meins · Avenida. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
-  "resumen": "El inicio de diciembre en Salamanca y su provincia viene marcado por la puesta en marcha de la iluminación y la programación comercial de Navidad en localidades como Ciudad Rodrigo, Peñaranda de Bracamonte, Guijuelo y Alba de Tormes. La actividad municipal y los plenos de los ayuntamientos centran gran parte de la actualidad política, destacando asuntos como los presupuestos locales y la preocupación en torno a infraestructuras energéticas en la comarca peñarandina. En el ámbito de la provincia, el municipio de Aldeatejada ha estrenado su nuevo centro cultural Rafael Rivas, mientras que Adif ha licitado la explotación del centro comercial Vialia en la capital.\n\nEn el plano de los sucesos y la seguridad, las carreteras salmantinas han registrado incidencias relevantes, como el corte de la autovía A-50 debido al incendio de un camión cargado de plásticos a su paso por Cordovilla. Asimismo, la Policía Nacional y los servicios de emergencia han intervenido en distintos accidentes de tráfico con motoristas implicados y en simulacros de prevención en la provincia.\n\nEn el apartado deportivo, el Meins Avenida ha centrado la atención tras despedir su andadura europea con una victoria y enfocar los siguientes compromisos ligueros. Por su parte, Unionistas y el Salamanca UDS ultiman sus respectivas agendas de competición oficial para el fin de semana, en una semana donde también se han anunciado campañas de vacunación y citas culturales en la provincia."
+  "resumen_borrador": "Se han publicado 167 noticias entre el 2026-12-03 y el 2026-12-06. La actividad se ha concentrado sobre todo en provincia (64 piezas), salamanca (44 piezas), deportes (34 piezas).\n\nLos conceptos con más piezas relacionadas son: Navidad; Ciudad · Rodrigo; Bejar; Meins · Avenida. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
+  "resumen": "Entre el 3 y el 6 de diciembre de 2026, la actualidad en Salamanca ha estado marcada por el arranque oficial de las actividades navideñas y el encendido de luces en la capital y en numerosos municipios de la provincia, como Ciudad Rodrigo, Béjar y Peñaranda. La llegada del puente de la Constitución ha impulsado el turismo local, la celebración de mercados artesanales y las primeras citas gastronómicas en torno a la tradicional matanza en distintos puntos del territorio salmantino.\n\nEn el ámbito deportivo, el protagonismo recayó en el baloncesto femenino con la importante victoria y remontada del Meins Avenida en Würzburg frente al Leganés. Por su parte, el fútbol local registró resultados adversos para el Salamanca UDS tras medirse al Numancia en el estadio Helmántico, mientras que Unionistas afronta nuevos retos deportivos marcados por las bajas en su plantilla. La crónica de sucesos y seguridad también ha tenido espacio con actuaciones policiales e incidencias en carreteras como el incendio de un camión en la autovía A-50."
 }
