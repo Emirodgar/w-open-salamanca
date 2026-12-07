@@ -770,6 +770,18 @@
       ],
       "basado_en": "actualidad.json",
       "fecha_creacion": "2026-11-30"
+    },
+    {
+      "id": "carrera-turron-guijuelo-2026",
+      "pregunta": "La Carrera del Turrón de Guijuelo aspira a reunir a más de un millar de participantes en su edición de diciembre. ¿Cree que este tipo de pruebas populares combinan adecuadamente el fomento del deporte y la dinamización local?",
+      "opciones": [
+        "Sí, impulsan la participación y el ambiente festivo",
+        "No, su impacto en la localidad es escaso",
+        "Son un buen evento deportivo, pero con organización mejorable",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "eventos.json",
+      "fecha_creacion": "2026-12-07"
     }
   ]
 }
