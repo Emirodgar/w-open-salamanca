@@ -1,11 +1,11 @@
 {
   "url_base": "https://www.lagacetadesalamanca.es",
-  "generado_en": "2026-12-07T05:45:22+00:00",
+  "generado_en": "2026-12-08T05:45:16+00:00",
   "periodo_cubierto": {
-    "desde": "2026-12-04",
-    "hasta": "2026-12-07"
+    "desde": "2026-12-05",
+    "hasta": "2026-12-08"
   },
-  "total_urls_analizadas": 171,
+  "total_urls_analizadas": 140,
   "secciones_excluidas": [
     "gente-estilo",
     "nacional",
@@ -17,26 +17,26 @@
   "por_seccion": [
     [
       "provincia",
-      65
+      45
     ],
     [
       "salamanca",
-      47
+      42
     ],
     [
       "deportes",
-      39
+      30
     ],
     [
       "sucesos",
-      10
-    ],
-    [
-      "encuestas",
-      3
+      9
     ],
     [
       "campo",
+      7
+    ],
+    [
+      "encuestas",
       3
     ],
     [
@@ -44,22 +44,22 @@
       2
     ],
     [
-      "castilla-y-leon",
+      "cine-y-series",
       1
     ],
     [
-      "educacion-a-fondo",
+      "castilla-y-leon",
       1
     ]
   ],
   "por_subseccion": [
     [
       "deportes/futbol-local",
-      24
+      19
     ],
     [
       "deportes/baloncesto-local",
-      11
+      8
     ],
     [
       "deportes/carreras-populares",
@@ -69,11 +69,11 @@
   "por_tipo_contenido": [
     [
       "noticia",
-      130
+      104
     ],
     [
       "galería",
-      38
+      33
     ],
     [
       "directo / en vivo",
@@ -82,148 +82,126 @@
   ],
   "heatmap_calendario": [
     {
-      "fecha": "2026-12-04",
-      "total": 57,
-      "provincia": 26,
-      "salamanca": 12,
-      "deportes": 10,
-      "sucesos": 6,
-      "encuestas": 1,
-      "campo": 1,
-      "toros": 0,
-      "castilla-y-leon": 0,
-      "educacion-a-fondo": 1
-    },
-    {
       "fecha": "2026-12-05",
-      "total": 51,
-      "provincia": 18,
-      "salamanca": 10,
-      "deportes": 17,
+      "total": 40,
+      "provincia": 16,
+      "salamanca": 3,
+      "deportes": 15,
       "sucesos": 2,
-      "encuestas": 1,
       "campo": 2,
+      "encuestas": 1,
       "toros": 0,
-      "castilla-y-leon": 1,
-      "educacion-a-fondo": 0
+      "cine-y-series": 0,
+      "castilla-y-leon": 1
     },
     {
       "fecha": "2026-12-06",
-      "total": 60,
+      "total": 58,
       "provincia": 21,
-      "salamanca": 22,
-      "deportes": 12,
+      "salamanca": 21,
+      "deportes": 11,
       "sucesos": 2,
-      "encuestas": 1,
       "campo": 0,
+      "encuestas": 1,
       "toros": 2,
-      "castilla-y-leon": 0,
-      "educacion-a-fondo": 0
+      "cine-y-series": 0,
+      "castilla-y-leon": 0
     },
     {
       "fecha": "2026-12-07",
-      "total": 3,
+      "total": 37,
+      "provincia": 8,
+      "salamanca": 15,
+      "deportes": 4,
+      "sucesos": 5,
+      "campo": 3,
+      "encuestas": 1,
+      "toros": 0,
+      "cine-y-series": 1,
+      "castilla-y-leon": 0
+    },
+    {
+      "fecha": "2026-12-08",
+      "total": 5,
       "provincia": 0,
       "salamanca": 3,
       "deportes": 0,
       "sucesos": 0,
+      "campo": 2,
       "encuestas": 0,
-      "campo": 0,
       "toros": 0,
-      "castilla-y-leon": 0,
-      "educacion-a-fondo": 0
+      "cine-y-series": 0,
+      "castilla-y-leon": 0
     }
   ],
   "conceptos_destacados": [
     {
-      "concepto": "Ciudad Rodrigo",
-      "piezas": 9,
+      "concepto": "Matanzas Tradicionales en la Provincia",
+      "piezas": 8,
       "seccion_principal": "provincia",
-      "desde": "2026-12-04",
-      "hasta": "2026-12-06",
+      "desde": "2026-12-05",
+      "hasta": "2026-12-07",
       "ejemplos_redactados": [
-        "Ciudad Rodrigo ha actualizado los nombramientos en sus siete arciprestazgos durante el fin de semana.",
-        "La localidad ha acogido con éxito su mercado navideño y diversas actividades culturales y festivas."
+        "Diversos municipios salmantinos como Puente Congosto, Candelario o Navamorales celebraron sus tradicionales jornadas matanceras.",
+        "Las citas populares reunieron a vecinos y visitantes en torno a la gastronomía y las costumbres de la tierra."
       ]
     },
     {
-      "concepto": "Meins Avenida",
-      "piezas": 7,
+      "concepto": "Actividad Deportiva del Fin de Semana",
+      "piezas": 6,
       "seccion_principal": "deportes",
-      "desde": "2026-12-04",
-      "hasta": "2026-12-06",
+      "desde": "2026-12-05",
+      "hasta": "2026-12-07",
       "ejemplos_redactados": [
-        "El Meins Avenida ha firmado un nuevo y disputado encuentro en la competición liguera.",
-        "El equipo salmantino ha sabido sufrir en los compases finales para amarrar un resultado positivo."
+        "El Salamanca UDS disputó su encuentro frente al Numancia en el estadio Helmántico.",
+        "El Meins Avenida logró una destacada victoria en el pabellón de Wurzburg ante el Leganés."
       ]
     },
     {
-      "concepto": "Béjar",
-      "piezas": 6,
-      "seccion_principal": "provincia",
-      "desde": "2026-12-04",
-      "hasta": "2026-12-05",
-      "ejemplos_redactados": [
-        "Béjar ha estrenado una muestra de belenes enfocada en la unión de culturas con motivo del puente.",
-        "La actividad comercial y artesana ha marcado el inicio del puente festivo en la ciudad textil."
-      ]
-    },
-    {
-      "concepto": "Peñaranda",
-      "piezas": 6,
-      "seccion_principal": "provincia",
-      "desde": "2026-12-04",
-      "hasta": "2026-12-06",
-      "ejemplos_redactados": [
-        "Peñaranda ha encendido su iluminación navideña para dar la bienvenida a las fiestas.",
-        "La Casa del Pueblo de la localidad ha acogido su tradicional cita anual de confraternidad."
-      ]
-    },
-    {
-      "concepto": "Matanzas Tradicionales",
-      "piezas": 6,
+      "concepto": "Afluencia Turística por el Puente",
+      "piezas": 4,
       "seccion_principal": "provincia",
       "desde": "2026-12-05",
       "hasta": "2026-12-06",
       "ejemplos_redactados": [
-        "Varios municipios de la provincia como El Cabaco, Cantalapiedra o Puente Congosto han celebrado multitudinarias matanzas tradicionales.",
-        "Las jornadas matanceras han reunido a vecinos y visitantes en torno a la gastronomía popular y el arraigo festivo."
+        "Salamanca y su provincia registraron una importante llegada de turistas aprovechando el puente festivo.",
+        "Las localidades organizaron mercados navideños, ferias de artesanía y circuitos de belenes."
       ]
     },
     {
-      "concepto": "Turismo en el Puente",
+      "concepto": "Sucesos e Incidentes en la Provincia",
       "piezas": 5,
+      "seccion_principal": "sucesos",
+      "desde": "2026-12-05",
+      "hasta": "2026-12-07",
+      "ejemplos_redactados": [
+        "Se registraron varias salidas de vía y colisiones de turismos en carreteras de Aldearrubia y La Alberca.",
+        "Los servicios de emergencia atendieron diversos altercados e incendios de chimenea en la provincia."
+      ]
+    },
+    {
+      "concepto": "Ciudad Rodrigo y la Navidad",
+      "piezas": 4,
       "seccion_principal": "provincia",
-      "desde": "2026-12-04",
-      "hasta": "2026-12-06",
+      "desde": "2026-12-05",
+      "hasta": "2026-12-07",
       "ejemplos_redactados": [
-        "Salamanca y sus principales localidades turísticas se han rellenado de visitantes durante el esperado puente de diciembre.",
-        "Los mercados artesanos y la decoración navideña han actuado como principales reclamos para los turistas."
+        "Ciudad Rodrigo se posicionó como finalista en un concurso navideño y desveló su corte de honor para el carnaval.",
+        "El municipio actualizó además los nombramientos de sus arciprestazgos."
       ]
     },
     {
-      "concepto": "Unionistas",
-      "piezas": 5,
-      "seccion_principal": "deportes",
-      "desde": "2026-12-04",
-      "hasta": "2026-12-06",
+      "concepto": "Béjar y su Planificación Local",
+      "piezas": 4,
+      "seccion_principal": "provincia",
+      "desde": "2026-12-05",
+      "hasta": "2026-12-07",
       "ejemplos_redactados": [
-        "Unionistas ha conseguido rascar un valioso empate en su desplazamiento de la jornada.",
-        "El cuerpo técnico ha analizado el esfuerzo realizado por el equipo tras medirse a su rival."
-      ]
-    },
-    {
-      "concepto": "Salamanca UDS",
-      "piezas": 5,
-      "seccion_principal": "deportes",
-      "desde": "2026-12-04",
-      "hasta": "2026-12-05",
-      "ejemplos_redactados": [
-        "El Salamanca UDS cedió puntos en el Helmántico frente al Numancia tras un partido muy disputado.",
-        "El club y su plantilla han valorado los detalles de un encuentro marcado por la intensidad en los minutos finales."
+        "El Ayuntamiento de Béjar destinará un millón de euros de la Diputación a capotar una cinta.",
+        "La localidad estrenó una muestra de belenes centrada en la unión de culturas."
       ]
     }
   ],
-  "resumen_borrador": "Se han publicado 171 noticias entre el 2026-12-04 y el 2026-12-07. La actividad se ha concentrado sobre todo en provincia (65 piezas), salamanca (47 piezas), deportes (39 piezas).\n\nLos conceptos con más piezas relacionadas son: Ciudad · Rodrigo; Meins · Avenida; Bejar; Penaranda. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
-  "resumen": "El puente de diciembre ha dejado en Salamanca y su provincia un balance muy positivo en el sector turístico, con calles y alojamientos concurridos gracias al atractivo de la iluminación navideña, los mercados artesanales y el arranque de las muestras de belenes. Los municipios salmantinos han vivido unas jornadas muy participativas marcadas por las tradicionales fiestas de la matanza popular en localidades como El Cabaco, Cantalapiedra, Puente Congosto y Navamorales, además de celebraciones locales como las festividades de Santa Bárbara.\n\nEn el ámbito deportivo, el fin de semana ha estado protagonizado por los compromisos de los principales clubes de la provincia. El Salamanca UDS no pudo sumar la victoria en el estadio Helmántico frente al Numancia, mientras que Unionistas logró un valioso empate a domicilio. Por su parte, el Meins Avenida firmó un nuevo triunfo muy trabajado ante su afición en el pabellón de Würzburg tras una notable remontada en la segunda parte."
+  "resumen_borrador": "Se han publicado 140 noticias entre el 2026-12-05 y el 2026-12-08. La actividad se ha concentrado sobre todo en provincia (45 piezas), salamanca (42 piezas), deportes (30 piezas).\n\nLos conceptos con más piezas relacionadas son: Ciudad · Rodrigo; Bejar; Numancia; Meins · Avenida. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
+  "resumen": "El periodo comprendido entre el 5 y el 8 de diciembre de 2026 ha estado marcado por la intensa afluencia de visitantes a Salamanca y su provincia con motivo del puente festivo, destacando la celebración de numerosos mercados navideños y las tradicionales fiestas de la matanza en localidades como Puente Congosto, Cantalapiedra o San Pedro Rozados.\n\nEn el ámbito deportivo, el fin de semana dejó citas de relevancia como el enfrentamiento del Salamanca UDS contra el Numancia en el Helmántico y el triunfo del Meins Avenida en Wurzburg frente al Leganés, consolidando la actividad competitiva en un marco de alta participación de la afición local."
 }
