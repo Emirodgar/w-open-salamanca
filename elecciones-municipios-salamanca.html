@@ -7,6 +7,7 @@ folder: Politica
 permalink: elecciones-municipios-salamanca
 dataset_files:
   - elecciones/index.json
+  - elecciones/generales-2026-11.json
   - elecciones/europeas-2024-06.json
   - elecciones/generales-2023-07.json
   - elecciones/senado-2023-07.json
@@ -15,7 +16,7 @@ dataset_files:
   - elecciones/generales-2019-11.json
   - elecciones/municipales-2019-05.json
   - elecciones/autonomicas-2019-05.json
-dataset_temporal: "2019-05-26/2024-06-09"
+dataset_temporal: "2019-05-26/2026-11-29"
 dataset_source: "Ministerio del Interior, ficheros oficiales de resultados electorales"
 dataset_source_url: https://infoelectoral.interior.gob.es
 ---
@@ -53,7 +54,7 @@ dataset_source_url: https://infoelectoral.interior.gob.es
   <canvas id="totalesChart" width="800" height="400"></canvas>
 
 				<h2>Cómo leer este mapa</h2>
-				<p>Cada círculo representa un municipio de la provincia de Salamanca; su tamaño es proporcional a la población (o al censo electoral cuando la fuente no publica población de derecho, como en las autonómicas) y su color corresponde al partido más votado en ese municipio en la convocatoria seleccionada. Los municipios en gris son aquellos sin ningún voto válido a candidaturas (todo su escrutinio fue en blanco o nulo). Al pulsar sobre un municipio se despliega el detalle completo de votos por candidatura, el censo y la participación. Los datos de elecciones generales, municipales, al Senado y europeas proceden de los ficheros oficiales de resultados por municipio que publica el <b>Ministerio del Interior</b> en <a href="https://infoelectoral.interior.gob.es" target="_blank" rel="noopener">infoelectoral.interior.gob.es</a>; los de las elecciones autonómicas a las Cortes de Castilla y León proceden del portal de datos abiertos de la <b>Junta de Castilla y León</b>, agregados aquí desde el detalle por mesa electoral hasta los 362 municipios de la provincia. Para el resultado de las municipales traducido a escaños y gobierno en la capital, consulta la página de <a href="/concejales-ayuntamiento-salamanca">concejales del Ayuntamiento de Salamanca</a>; para el detalle mesa a mesa de las generales de julio de 2023 en la ciudad, consulta <a href="/voto-mesas-salamanca-capital">el voto mesa a mesa en Salamanca capital</a>.</p>
+				<p>Cada círculo representa un municipio de la provincia de Salamanca; su tamaño es proporcional a la población (o al censo electoral cuando la fuente no publica población de derecho, como en las autonómicas) y su color corresponde al partido más votado en ese municipio en la convocatoria seleccionada. Los municipios en gris son aquellos sin ningún voto válido a candidaturas (todo su escrutinio fue en blanco o nulo). Al pulsar sobre un municipio se despliega el detalle completo de votos por candidatura, el censo y la participación. Los datos de elecciones generales, municipales, al Senado y europeas proceden de los ficheros oficiales de resultados por municipio que publica el <b>Ministerio del Interior</b> en <a href="https://infoelectoral.interior.gob.es" target="_blank" rel="noopener">infoelectoral.interior.gob.es</a>; los de las elecciones autonómicas a las Cortes de Castilla y León proceden del portal de datos abiertos de la <b>Junta de Castilla y León</b>, agregados aquí desde el detalle por mesa electoral hasta los 362 municipios de la provincia. Las generales del 29 de noviembre de 2026 proceden, por ahora, del <b>escrutinio provisional</b> publicado por el Ministerio del Interior en <a href="https://resultados.29neleccionesgenerales.es" target="_blank" rel="noopener">resultados.29neleccionesgenerales.es</a> (100 % escrutado) y se sustituirán por los datos definitivos en cuanto infoelectoral los publique. Para el resultado de las municipales traducido a escaños y gobierno en la capital, consulta la página de <a href="/concejales-ayuntamiento-salamanca">concejales del Ayuntamiento de Salamanca</a>; para el detalle mesa a mesa de las generales de julio de 2023 en la ciudad, consulta <a href="/voto-mesas-salamanca-capital">el voto mesa a mesa en Salamanca capital</a>.</p>
 
 				<p>El selector "Comparar con" permite elegir una segunda convocatoria: en ese modo, el color de cada municipio pasa a indicar qué partido más ha subido en porcentaje de voto entre ambas elecciones, y el tamaño del círculo refleja la magnitud de ese cambio. Este visor está pensado para crecer: cada nueva convocatoria (generales, autonómicas, municipales o europeas) se incorpora como un fichero adicional, de modo que con el tiempo será posible comparar la evolución del voto municipio a municipio a través de varias elecciones.</p>
 
@@ -105,6 +106,8 @@ dataset_source_url: https://infoelectoral.interior.gob.es
 			'SUMAR': '#7B2D8B',
 			'UP': '#7B2D8B',
 			'PODEMOS': '#7B2D8B',
+			'FA': '#9B4DCA',
+			'SALF': '#6D6D6D',
 			'CS': '#F4A261',
 			'FO': '#264653',
 			'ESPAÑA VACIADA': '#8D6E63',

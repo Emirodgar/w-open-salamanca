@@ -102,7 +102,7 @@ table.dt tr:last-child td{border-bottom:0}
     <h1>Todas las elecciones, en un solo sitio</h1>
     <p>Mapa por municipio, quién se presenta, comparación entre convocatorias y sondeos. Cada elección que se celebra se archiva aquí, de modo que el histórico crece solo.</p>
     <div class="el-meta">
-      <span class="chip"><b id="dias">—</b> hasta las generales del 29N</span>
+      <span class="chip"><b id="dias">—</b> <span id="diasTxt">hasta las generales del 29N</span></span>
       <span class="chip"><b id="nElec">—</b> convocatorias archivadas</span>
       <span class="chip"><b id="nEnc">—</b> encuestas</span>
       <span class="chip"><b>362</b> municipios</span>
@@ -213,13 +213,13 @@ const J=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u+' '+r.status);return r.j
 const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
 
 /* ---- familias políticas (las siglas cambian entre convocatorias) ---- */
-const FAM={PP:{n:'PP',c:'#1E56A0'},PSOE:{n:'PSOE',c:'#A8201A'},VOX:{n:'VOX',c:'#2C5F2D'},CS:{n:'Cs',c:'#F4A261'},IZQ:{n:'Podemos / IU / Sumar',c:'#7B2D8B'},UPL:{n:'UPL',c:'#B5651D'},EV:{n:'España Vaciada',c:'#2A9D8F'},OTR:{n:'Otras',c:'#8A8A8A'}};
+const FAM={PP:{n:'PP',c:'#1E56A0'},PSOE:{n:'PSOE',c:'#A8201A'},VOX:{n:'VOX',c:'#2C5F2D'},CS:{n:'Cs',c:'#F4A261'},IZQ:{n:'Podemos / IU / Sumar / FA',c:'#7B2D8B'},UPL:{n:'UPL',c:'#B5651D'},EV:{n:'España Vaciada',c:'#2A9D8F'},OTR:{n:'Otras',c:'#8A8A8A'}};
 const FORDER=['PP','PSOE','VOX','CS','IZQ','UPL','EV','OTR'];
 function fam(s){
   const u=String(s).toUpperCase();
   if(u==='PP'||u==='PSOE'||u==='VOX')return u;
   if(u==='CS'||u.indexOf('CIUDADANOS')===0)return 'CS';
-  if(/^(SUMAR|PODEMOS|UP$|IU$|I\.U\.|IU |EC: IU)/.test(u))return 'IZQ';
+  if(/^(SUMAR|PODEMOS|FA$|UP$|IU$|I\.U\.|IU |EC: IU)/.test(u))return 'IZQ';
   if(u==='UPL'||u==='U.P.L.'||u.indexOf('UNION DEL PUEBLO')===0)return 'UPL';
   if(u.indexOf('ESPAÑA VACIADA')===0||u==='SMS-EV')return 'EV';
   return 'OTR';
@@ -268,6 +268,7 @@ function start(idx,raw,prox,gj,pad,encArch,encAt){
   /* cabecera */
   const dd=next?Math.round((new Date(next.fecha+'T00:00:00')-new Date(new Date().toDateString()))/864e5):null;
   $('dias').textContent=dd===null?'—':dd>0?dd+' días':dd===0?'Hoy':'Celebradas';
+  if(next)$('diasTxt').textContent='hasta: '+next.etiqueta;else{const ult=PROX.filter(p=>p.estado==='celebrada').slice(-1)[0];$('dias').textContent='Celebradas';$('diasTxt').textContent=ult?'las '+ult.etiqueta.replace(/^Generales/,'generales')+' (escrutinio provisional)':'';}
   $('nElec').textContent=ELS.length;
 
   /* selectores de convocatoria */
