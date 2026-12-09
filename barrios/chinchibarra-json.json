@@ -1,0 +1,5 @@
+---
+permalink: barrios/chinchibarra.json
+sitemap: false
+---
+{{ site.data.barrios["chinchibarra"] | jsonify }}

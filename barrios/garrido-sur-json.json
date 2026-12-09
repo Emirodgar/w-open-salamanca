@@ -1,0 +1,5 @@
+---
+permalink: barrios/garrido-sur.json
+sitemap: false
+---
+{{ site.data.barrios["garrido-sur"] | jsonify }}

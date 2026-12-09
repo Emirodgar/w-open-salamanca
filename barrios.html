@@ -1,0 +1,133 @@
+---
+layout: default
+title: "Barrios de Salamanca: ficha de datos de cada barrio"
+description: "Los 44 barrios de Salamanca con población residente, uno a uno: habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con mapa, tabla comparativa y la fuente de cada dato"
+date: 10-12-2026
+modified: 10-12-2026
+folder: Demografia
+permalink: barrios
+dataset_name: "Indicadores por barrio de Salamanca"
+dataset_source: "Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl"
+dataset_source_url: https://ide.aytosalamanca.es
+dataset_files:
+  - barrios.json
+---
+{%- assign ix = site.data.barrios_indice -%}
+<style>
+  #mapaBarrios{height:520px;border-radius:8px;border:1px solid #d9dee6;margin:.5em 0}
+  .barrios-tabla{overflow-x:auto}
+  .barrios-tabla th{cursor:pointer;white-space:nowrap}
+  .barrios-tabla th[aria-sort="ascending"]::after{content:" ▲"}
+  .barrios-tabla th[aria-sort="descending"]::after{content:" ▼"}
+  .barrios-tabla td.n{text-align:right;font-variant-numeric:tabular-nums}
+  .barrios-sel{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin:.5em 0;font-size:.9em}
+</style>
+    <section class="featured dataset" id="datos">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ page.title }}</h1>
+                <p class="section-description">{{ page.description }}</p>
+            </div>
+
+            <div id="section-content">
+
+  <p>Cada barrio de Salamanca tiene su ficha con los datos que se han podido verificar: población y edades de la IDE municipal, renta del INE y los colegios, centros de salud, parques, bibliotecas y paradas de autobús que hay dentro de su límite. Hay {{ ix.barrios.size }} fichas: las zonas con menos de 100 habitantes ({{ ix.excluidos | join: ", " }}) no la tienen porque apenas hay población que describir.</p>
+
+  <h2>Mapa de los barrios</h2>
+  <div class="barrios-sel">
+    <span>Colorear por:</span>
+    <label><input type="radio" name="metrica" value="renta" checked> Renta por persona</label>
+    <label><input type="radio" name="metrica" value="pct_65"> % de 65 años o más</label>
+    <label><input type="radio" name="metrica" value="pct_0_14"> % de menores de 15</label>
+    <label><input type="radio" name="metrica" value="densidad"> Densidad</label>
+  </div>
+  <div id="mapaBarrios" role="img" aria-label="Mapa de los barrios de Salamanca coloreados según el indicador elegido; pulsa un barrio para abrir su ficha"></div>
+  <p><small>Más oscuro, valor más alto. Pulsa un barrio para ver sus datos y abrir su ficha. Límites aproximados de la IDE municipal.</small></p>
+
+  <h2>Todos los barrios</h2>
+  <p>Pulsa una columna para ordenar.</p>
+  <div class="barrios-tabla">
+  <table id="tablaBarrios">
+    <thead><tr><th data-k="nombre">Barrio</th><th data-k="habitantes">Habitantes</th><th data-k="densidad">Hab./km²</th><th data-k="pct_0_14">% menores de 15</th><th data-k="pct_65">% 65 o más</th><th data-k="renta">Renta por persona 2024 (€)</th><th data-k="colegios">Colegios</th><th data-k="parques">Parques</th><th data-k="paradas">Paradas de bus</th></tr></thead>
+    <tbody>
+    {%- for b in ix.barrios %}
+      <tr><td data-v="{{ b.nombre }}"><a href="/barrios/{{ b.slug }}">{{ b.nombre }}</a></td><td class="n" data-v="{{ b.habitantes }}">{{ b.habitantes }}</td><td class="n" data-v="{{ b.densidad }}">{{ b.densidad | default: "—" }}</td><td class="n" data-v="{{ b.pct_0_14 }}">{{ b.pct_0_14 }}</td><td class="n" data-v="{{ b.pct_65 }}">{{ b.pct_65 }}</td><td class="n" data-v="{{ b.renta }}">{{ b.renta | default: "—" }}</td><td class="n" data-v="{{ b.colegios }}">{{ b.colegios }}</td><td class="n" data-v="{{ b.parques }}">{{ b.parques }}</td><td class="n" data-v="{{ b.paradas }}">{{ b.paradas }}</td></tr>
+    {%- endfor %}
+      <tr><td><b>Ciudad</b></td><td class="n">{{ ix.ciudad.habitantes }}</td><td class="n">—</td><td class="n">{{ ix.ciudad.pct_0_14 }}</td><td class="n">{{ ix.ciudad.pct_65 }}</td><td class="n">{{ ix.ciudad.renta_2024 }}</td><td class="n">—</td><td class="n">—</td><td class="n">—</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Cómo leer estos datos</h2>
+  <ul>
+    <li><b>Población:</b> capa de indicadores por barrio de la IDE del Ayuntamiento. No indica el año y su total queda por debajo del padrón más reciente; las proporciones son orientativas (<a href="/poblacion-demografia">más detalle</a>).</li>
+    <li><b>Renta:</b> renta neta media por persona de 2024 del INE, calculada por sección censal y agregada a barrios por superficie. Es una aproximación (<a href="/renta-barrios">método</a>). La fila «Ciudad» es el dato del INE para todo el municipio.</li>
+    <li><b>Servicios:</b> se cuentan los que caen dentro del límite del barrio. Un colegio al otro lado de la calle cuenta para el barrio vecino, así que un cero no significa que no haya servicios cerca: para eso está la <a href="/ciudad-15-minutos-salamanca">ciudad de 15 minutos</a>.</li>
+    <li><b>Precio de la vivienda:</b> no se incluye porque el disponible en el portal no tiene fuente verificada.</li>
+    <li>Si buscas dónde vivir según lo que te importa, prueba el buscador <a href="/barrio-ideal">¿qué barrio te encaja?</a>. Todos los datos de esta página se pueden descargar en <a href="/barrios.json">JSON</a>.</li>
+  </ul>
+
+            </div>
+            {% include categories.html %}
+        </div>
+    </section>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function () {
+  var datos = {{ ix.barrios | jsonify }};
+  var fmt = function (n, d) { return n == null ? '—' : n.toLocaleString('es-ES', { maximumFractionDigits: d || 0 }); };
+
+  // Tabla: formato español y orden por columna
+  var tabla = document.getElementById('tablaBarrios');
+  tabla.querySelectorAll('tbody td.n').forEach(function (td) {
+    var v = parseFloat(td.textContent);
+    if (!isNaN(v)) td.textContent = fmt(v, 1);
+  });
+  tabla.querySelectorAll('th').forEach(function (th, i) {
+    th.addEventListener('click', function () {
+      var asc = th.getAttribute('aria-sort') !== 'ascending';
+      tabla.querySelectorAll('th').forEach(function (o) { o.removeAttribute('aria-sort'); });
+      th.setAttribute('aria-sort', asc ? 'ascending' : 'descending');
+      var cuerpo = tabla.tBodies[0];
+      var filas = Array.prototype.slice.call(cuerpo.rows, 0, -1);
+      var total = cuerpo.rows[cuerpo.rows.length - 1];
+      filas.sort(function (a, b) {
+        var x = a.cells[i].dataset.v, y = b.cells[i].dataset.v;
+        var nx = parseFloat(x), ny = parseFloat(y);
+        var r = (!isNaN(nx) && !isNaN(ny)) ? nx - ny : String(x).localeCompare(String(y), 'es');
+        if (isNaN(nx) !== isNaN(ny) && i > 0) return isNaN(nx) ? 1 : -1;
+        return asc ? r : -r;
+      });
+      filas.forEach(function (f) { cuerpo.appendChild(f); });
+      cuerpo.appendChild(total);
+    });
+  });
+
+  // Mapa coroplético
+  var mapa = L.map('mapaBarrios', { scrollWheelZoom: false }).setView([40.965, -5.664], 13);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; OpenStreetMap' }).addTo(mapa);
+  var escala = ['#eff3ff', '#bdd7e7', '#6baed6', '#3182bd', '#08519c'];
+  var capas = datos.map(function (b) {
+    var p = L.polygon(b.limite, { color: '#555', weight: 1, fillOpacity: 0.7 }).addTo(mapa);
+    p.bindPopup('<b>' + b.nombre + '</b><br>' + fmt(b.habitantes) + ' habitantes<br>65 o más: ' + fmt(b.pct_65, 1) + ' %<br>Renta 2024: ' + fmt(b.renta) + ' €/persona<br><a href="/barrios/' + b.slug + '">Ver ficha →</a>');
+    return { b: b, p: p };
+  });
+  mapa.fitBounds(L.featureGroup(capas.map(function (c) { return c.p; })).getBounds());
+  function colorear(k) {
+    var vals = datos.map(function (b) { return b[k]; }).filter(function (v) { return v != null; }).sort(function (a, b) { return a - b; });
+    var corte = function (q) { return vals[Math.floor(q * (vals.length - 1))]; };
+    var cortes = [corte(0.2), corte(0.4), corte(0.6), corte(0.8)];
+    capas.forEach(function (c) {
+      var v = c.b[k];
+      var i = v == null ? -1 : cortes.filter(function (x) { return v > x; }).length;
+      c.p.setStyle({ fillColor: i < 0 ? '#ddd' : escala[i] });
+    });
+  }
+  document.querySelectorAll('input[name="metrica"]').forEach(function (r) {
+    r.addEventListener('change', function () { colorear(r.value); });
+  });
+  colorear('renta');
+})();
+</script>

@@ -1,0 +1,324 @@
+{
+ "slug": "tenerias",
+ "nombre": "Tenerias",
+ "url_canonica": "https://opensalamanca.es/barrios/tenerias",
+ "actualizado": "2026-12-10",
+ "actualizado_texto": "10 de diciembre de 2026",
+ "resumen": "Tenerias es un barrio de Salamanca con 599 habitantes según la capa de indicadores por barrio de la IDE municipal, el 42.º más poblado de los 44 barrios con ficha. El 29,7 % de sus vecinos tiene 65 años o más, por encima del 28,2 % del conjunto de la ciudad. Su renta neta media por persona fue de 20.558 euros en 2024 (INE), un 27,3 % más que la media de la ciudad.",
+ "rapida": [
+  {
+   "k": "Habitantes",
+   "v": "599 (42.º de 44)"
+  },
+  {
+   "k": "Superficie",
+   "v": "0,14 km² (aproximada)"
+  },
+  {
+   "k": "Densidad",
+   "v": "4.279 hab./km² (34.º de 43)"
+  },
+  {
+   "k": "Menores de 15 años",
+   "v": "8,5 % (ciudad: 11,1 %)"
+  },
+  {
+   "k": "65 años o más",
+   "v": "29,7 % (ciudad: 28,2 %)"
+  },
+  {
+   "k": "Renta neta media por persona (2024)",
+   "v": "20.558 € (9.º de 44)"
+  },
+  {
+   "k": "Barrios vecinos",
+   "v": "Arrabal, Chamberí, Hospital, La Fontana, San Vicente, Universidad"
+  }
+ ],
+ "poblacion": {
+  "habitantes": 599,
+  "hombres": 282,
+  "mujeres": 317,
+  "edad_0_14": 51,
+  "edad_15_64": 370,
+  "edad_65_mas": 178,
+  "pct_0_14": 8.5,
+  "pct_15_64": 61.8,
+  "pct_65": 29.7,
+  "pct_mujeres": 52.9,
+  "km2": 0.14,
+  "densidad": 4279,
+  "puesto_habitantes": 42,
+  "puesto_envejecimiento": 23,
+  "de": 44
+ },
+ "ciudad": {
+  "habitantes": 143660,
+  "pct_0_14": 11.1,
+  "pct_65": 28.2,
+  "pct_mujeres": 54.7,
+  "renta_2024": 16150
+ },
+ "renta": {
+  "valor": 20558,
+  "puesto": 9,
+  "de": 44,
+  "vs_ciudad_pct": 27.3,
+  "secciones": 2
+ },
+ "textos": {
+  "poblacion": "Tenerias tiene 599 habitantes: 317 mujeres y 282 hombres. Es el 42.º barrio más poblado de 44 y el 23.º con más peso de mayores de 65 años. Con unos 0,14 km², su densidad ronda los 4.279 habitantes por km².",
+  "renta": "La renta neta media por persona de Tenerias fue de <b>20.558 euros</b> en 2024, frente a los 16.150 euros del conjunto de la ciudad (+27,3 %). Ocupa el puesto 9 de 44 barrios.",
+  "leyenda": {
+   "p0": "8,5",
+   "p15": "61,8",
+   "p65": "29,7",
+   "c0": "11,1",
+   "c65": "28,2"
+  }
+ },
+ "servicios": {
+  "colegios": [],
+  "centros_salud": [],
+  "centro_salud_cercano": {
+   "nombre": "Centro de Salud Casto Prieto",
+   "metros": "940"
+  },
+  "parques": [
+   {
+    "nombre": "Puente Romano",
+    "lat": 40.958893,
+    "lng": -5.669873
+   }
+  ],
+  "bibliotecas": [],
+  "paradas_bus": 3,
+  "lineas_bus": [
+   {
+    "linea": "1",
+    "url": "/linea-1-autobus-salamanca"
+   },
+   {
+    "linea": "3",
+    "url": "/linea-3-autobus-salamanca"
+   },
+   {
+    "linea": "4",
+    "url": "/linea-4-autobus-salamanca"
+   },
+   {
+    "linea": "8",
+    "url": "/linea-8-autobus-salamanca"
+   },
+   {
+    "linea": "9",
+    "url": "/linea-9-autobus-salamanca"
+   },
+   {
+    "linea": "12",
+    "url": "/linea-12-autobus-salamanca"
+   },
+   {
+    "linea": "92",
+    "url": null
+   }
+  ]
+ },
+ "vecinos": [
+  {
+   "nombre": "Arrabal",
+   "slug": "arrabal"
+  },
+  {
+   "nombre": "Chamberí",
+   "slug": "chamberi"
+  },
+  {
+   "nombre": "Hospital",
+   "slug": "hospital"
+  },
+  {
+   "nombre": "La Fontana",
+   "slug": "la-fontana"
+  },
+  {
+   "nombre": "San Vicente",
+   "slug": "san-vicente"
+  },
+  {
+   "nombre": "Universidad",
+   "slug": "universidad"
+  }
+ ],
+ "centro": [
+  40.95876,
+  -5.66909
+ ],
+ "limite": [
+  [
+   [
+    [
+     40.959,
+     -5.6647
+    ],
+    [
+     40.959,
+     -5.6647
+    ],
+    [
+     40.9576,
+     -5.6654
+    ],
+    [
+     40.9558,
+     -5.6663
+    ],
+    [
+     40.9558,
+     -5.6663
+    ],
+    [
+     40.9565,
+     -5.6671
+    ],
+    [
+     40.9566,
+     -5.6673
+    ],
+    [
+     40.957,
+     -5.6679
+    ],
+    [
+     40.9573,
+     -5.6684
+    ],
+    [
+     40.9579,
+     -5.67
+    ],
+    [
+     40.9586,
+     -5.6716
+    ],
+    [
+     40.9586,
+     -5.6717
+    ],
+    [
+     40.9597,
+     -5.6737
+    ],
+    [
+     40.9603,
+     -5.6732
+    ],
+    [
+     40.9604,
+     -5.6731
+    ],
+    [
+     40.9604,
+     -5.6731
+    ],
+    [
+     40.9604,
+     -5.6731
+    ],
+    [
+     40.9603,
+     -5.673
+    ],
+    [
+     40.96,
+     -5.6724
+    ],
+    [
+     40.9599,
+     -5.6721
+    ],
+    [
+     40.9596,
+     -5.6713
+    ],
+    [
+     40.9594,
+     -5.6701
+    ],
+    [
+     40.9594,
+     -5.6689
+    ],
+    [
+     40.9592,
+     -5.6677
+    ],
+    [
+     40.9592,
+     -5.6671
+    ],
+    [
+     40.9591,
+     -5.6667
+    ],
+    [
+     40.9591,
+     -5.6667
+    ],
+    [
+     40.959,
+     -5.6653
+    ],
+    [
+     40.959,
+     -5.6647
+    ]
+   ]
+  ]
+ ],
+ "fuentes": [
+  {
+   "dato": "Población, edades, sexo, superficie y límites",
+   "fuente": "Capa de indicadores por barrio de la IDE del Ayuntamiento de Salamanca (no indica el año)",
+   "url": "https://ide.aytosalamanca.es",
+   "pagina": "/poblacion-demografia"
+  },
+  {
+   "dato": "Renta neta media por persona",
+   "fuente": "INE, Atlas de distribución de renta de los hogares (ADRH), tabla 31178 (Salamanca, secciones censales), indicador «Renta neta media por persona», año 2024",
+   "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=31178",
+   "pagina": "/renta-barrios"
+  },
+  {
+   "dato": "Colegios e institutos",
+   "fuente": "Directorio de centros docentes, datos abiertos de la Junta de Castilla y León",
+   "url": "https://analisis.datosabiertos.jcyl.es/explore/dataset/directorio-de-centros-docentes/",
+   "pagina": "/colegios-centros-educativos-salamanca"
+  },
+  {
+   "dato": "Centros de salud",
+   "fuente": "Sacyl (centros de salud públicos de atención primaria)",
+   "url": "https://www.saludcastillayleon.es",
+   "pagina": "/centros-salud-salamanca"
+  },
+  {
+   "dato": "Parques y bibliotecas",
+   "fuente": "Capas «Parques y jardines» y «Bibliotecas» de la IDE municipal",
+   "url": "https://ide.aytosalamanca.es",
+   "pagina": "/ciudad-15-minutos-salamanca"
+  },
+  {
+   "dato": "Paradas y líneas de autobús",
+   "fuente": "Paradas del autobús urbano de Salamanca publicadas en el portal",
+   "url": null,
+   "pagina": "/transporte-urbano-bus"
+  }
+ ],
+ "limitaciones": [
+  "Los límites de barrio son los de la capa de la IDE municipal y no coinciden exactamente con las secciones censales, por eso la renta es una aproximación (ver /renta-barrios).",
+  "La capa de población no indica el año y su total (143.660) queda por debajo del padrón más reciente: las proporciones son orientativas.",
+  "Los servicios se cuentan si su punto cae dentro del límite del barrio; uno situado justo al otro lado de la calle cuenta para el barrio vecino.",
+  "El centro de salud «más cercano» se mide en línea recta desde el centro aproximado del barrio; no indica qué centro le corresponde por zona básica de salud.",
+  "No se incluye el precio de la vivienda: el disponible en el portal no tiene fuente verificada."
+ ]
+}

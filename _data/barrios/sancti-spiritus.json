@@ -1,0 +1,270 @@
+{
+ "slug": "sancti-spiritus",
+ "nombre": "Sancti Spíritus",
+ "url_canonica": "https://opensalamanca.es/barrios/sancti-spiritus",
+ "actualizado": "2026-12-10",
+ "actualizado_texto": "10 de diciembre de 2026",
+ "resumen": "Sancti Spíritus es un barrio de Salamanca con 1.000 habitantes según la capa de indicadores por barrio de la IDE municipal, el 34.º más poblado de los 44 barrios con ficha. El 38,3 % de sus vecinos tiene 65 años o más, por encima del 28,2 % del conjunto de la ciudad. Su renta neta media por persona fue de 24.363 euros en 2024 (INE), un 50,9 % más que la media de la ciudad.",
+ "rapida": [
+  {
+   "k": "Habitantes",
+   "v": "1.000 (34.º de 44)"
+  },
+  {
+   "k": "Superficie",
+   "v": "0,05 km² (aproximada)"
+  },
+  {
+   "k": "Menores de 15 años",
+   "v": "10,3 % (ciudad: 11,1 %)"
+  },
+  {
+   "k": "65 años o más",
+   "v": "38,3 % (ciudad: 28,2 %)"
+  },
+  {
+   "k": "Renta neta media por persona (2024)",
+   "v": "24.363 € (4.º de 44)"
+  },
+  {
+   "k": "Barrios vecinos",
+   "v": "Alamedilla, Centro, Labradores, Las Claras, San Juan, Santo Tomás"
+  }
+ ],
+ "poblacion": {
+  "habitantes": 1000,
+  "hombres": 417,
+  "mujeres": 583,
+  "edad_0_14": 103,
+  "edad_15_64": 514,
+  "edad_65_mas": 383,
+  "pct_0_14": 10.3,
+  "pct_15_64": 51.4,
+  "pct_65": 38.3,
+  "pct_mujeres": 58.3,
+  "km2": 0.05,
+  "densidad": null,
+  "puesto_habitantes": 34,
+  "puesto_envejecimiento": 6,
+  "de": 44
+ },
+ "ciudad": {
+  "habitantes": 143660,
+  "pct_0_14": 11.1,
+  "pct_65": 28.2,
+  "pct_mujeres": 54.7,
+  "renta_2024": 16150
+ },
+ "renta": {
+  "valor": 24363,
+  "puesto": 4,
+  "de": 44,
+  "vs_ciudad_pct": 50.9,
+  "secciones": 1
+ },
+ "textos": {
+  "poblacion": "Sancti Spíritus tiene 1.000 habitantes: 583 mujeres y 417 hombres. Es el 34.º barrio más poblado de 44 y el 6.º con más peso de mayores de 65 años.",
+  "renta": "La renta neta media por persona de Sancti Spíritus fue de <b>24.363 euros</b> en 2024, frente a los 16.150 euros del conjunto de la ciudad (+50,9 %). Ocupa el puesto 4 de 44 barrios.",
+  "leyenda": {
+   "p0": "10,3",
+   "p15": "51,4",
+   "p65": "38,3",
+   "c0": "11,1",
+   "c65": "28,2"
+  }
+ },
+ "servicios": {
+  "colegios": [
+   {
+    "nombre": "Colegio SAN JUAN BOSCO",
+    "titularidad": "Concertado",
+    "etapas": [
+     "Infantil",
+     "Primaria",
+     "ESO",
+     "Bachillerato"
+    ],
+    "direccion": "PASEO CANALEJAS, 38, 37001 Salamanca",
+    "lat": 40.96591,
+    "lng": -5.65788
+   }
+  ],
+  "centros_salud": [
+   {
+    "nombre": "Centro de Salud Filiberto Villalobos",
+    "lat": 40.964953,
+    "lng": -5.658496
+   }
+  ],
+  "centro_salud_cercano": {
+   "nombre": "Centro de Salud Filiberto Villalobos",
+   "metros": "180"
+  },
+  "parques": [],
+  "bibliotecas": [],
+  "paradas_bus": 2,
+  "lineas_bus": [
+   {
+    "linea": "3",
+    "url": "/linea-3-autobus-salamanca"
+   },
+   {
+    "linea": "4",
+    "url": "/linea-4-autobus-salamanca"
+   },
+   {
+    "linea": "8",
+    "url": "/linea-8-autobus-salamanca"
+   },
+   {
+    "linea": "9",
+    "url": "/linea-9-autobus-salamanca"
+   },
+   {
+    "linea": "13",
+    "url": "/linea-13-autobus-salamanca"
+   },
+   {
+    "linea": "92",
+    "url": null
+   }
+  ]
+ },
+ "vecinos": [
+  {
+   "nombre": "Alamedilla",
+   "slug": "alamedilla"
+  },
+  {
+   "nombre": "Centro",
+   "slug": "centro"
+  },
+  {
+   "nombre": "Labradores",
+   "slug": "labradores"
+  },
+  {
+   "nombre": "Las Claras",
+   "slug": "las-claras"
+  },
+  {
+   "nombre": "San Juan",
+   "slug": "san-juan"
+  },
+  {
+   "nombre": "Santo Tomás",
+   "slug": "santo-tomas"
+  }
+ ],
+ "centro": [
+  40.96651,
+  -5.65896
+ ],
+ "limite": [
+  [
+   [
+    [
+     40.9653,
+     -5.6604
+    ],
+    [
+     40.9673,
+     -5.6592
+    ],
+    [
+     40.9679,
+     -5.6589
+    ],
+    [
+     40.968,
+     -5.6588
+    ],
+    [
+     40.968,
+     -5.6588
+    ],
+    [
+     40.9684,
+     -5.6586
+    ],
+    [
+     40.9684,
+     -5.6586
+    ],
+    [
+     40.9664,
+     -5.6578
+    ],
+    [
+     40.966,
+     -5.6578
+    ],
+    [
+     40.9649,
+     -5.6581
+    ],
+    [
+     40.9649,
+     -5.6585
+    ],
+    [
+     40.965,
+     -5.6591
+    ],
+    [
+     40.9653,
+     -5.6604
+    ],
+    [
+     40.9653,
+     -5.6604
+    ]
+   ]
+  ]
+ ],
+ "fuentes": [
+  {
+   "dato": "Población, edades, sexo, superficie y límites",
+   "fuente": "Capa de indicadores por barrio de la IDE del Ayuntamiento de Salamanca (no indica el año)",
+   "url": "https://ide.aytosalamanca.es",
+   "pagina": "/poblacion-demografia"
+  },
+  {
+   "dato": "Renta neta media por persona",
+   "fuente": "INE, Atlas de distribución de renta de los hogares (ADRH), tabla 31178 (Salamanca, secciones censales), indicador «Renta neta media por persona», año 2024",
+   "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=31178",
+   "pagina": "/renta-barrios"
+  },
+  {
+   "dato": "Colegios e institutos",
+   "fuente": "Directorio de centros docentes, datos abiertos de la Junta de Castilla y León",
+   "url": "https://analisis.datosabiertos.jcyl.es/explore/dataset/directorio-de-centros-docentes/",
+   "pagina": "/colegios-centros-educativos-salamanca"
+  },
+  {
+   "dato": "Centros de salud",
+   "fuente": "Sacyl (centros de salud públicos de atención primaria)",
+   "url": "https://www.saludcastillayleon.es",
+   "pagina": "/centros-salud-salamanca"
+  },
+  {
+   "dato": "Parques y bibliotecas",
+   "fuente": "Capas «Parques y jardines» y «Bibliotecas» de la IDE municipal",
+   "url": "https://ide.aytosalamanca.es",
+   "pagina": "/ciudad-15-minutos-salamanca"
+  },
+  {
+   "dato": "Paradas y líneas de autobús",
+   "fuente": "Paradas del autobús urbano de Salamanca publicadas en el portal",
+   "url": null,
+   "pagina": "/transporte-urbano-bus"
+  }
+ ],
+ "limitaciones": [
+  "Los límites de barrio son los de la capa de la IDE municipal y no coinciden exactamente con las secciones censales, por eso la renta es una aproximación (ver /renta-barrios).",
+  "La capa de población no indica el año y su total (143.660) queda por debajo del padrón más reciente: las proporciones son orientativas.",
+  "Los servicios se cuentan si su punto cae dentro del límite del barrio; uno situado justo al otro lado de la calle cuenta para el barrio vecino.",
+  "El centro de salud «más cercano» se mide en línea recta desde el centro aproximado del barrio; no indica qué centro le corresponde por zona básica de salud.",
+  "No se incluye el precio de la vivienda: el disponible en el portal no tiene fuente verificada."
+ ]
+}

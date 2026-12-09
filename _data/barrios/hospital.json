@@ -1,0 +1,409 @@
+{
+ "slug": "hospital",
+ "nombre": "Hospital",
+ "url_canonica": "https://opensalamanca.es/barrios/hospital",
+ "actualizado": "2026-12-10",
+ "actualizado_texto": "10 de diciembre de 2026",
+ "resumen": "Hospital es un barrio de Salamanca con 466 habitantes según la capa de indicadores por barrio de la IDE municipal, el 44.º más poblado de los 44 barrios con ficha. El 26,4 % de sus vecinos tiene 65 años o más, por debajo del 28,2 % del conjunto de la ciudad. Su renta neta media por persona fue de 16.896 euros en 2024 (INE), un 4,6 % más que la media de la ciudad.",
+ "rapida": [
+  {
+   "k": "Habitantes",
+   "v": "466 (44.º de 44)"
+  },
+  {
+   "k": "Superficie",
+   "v": "0,48 km² (aproximada)"
+  },
+  {
+   "k": "Densidad",
+   "v": "971 hab./km² (42.º de 43)"
+  },
+  {
+   "k": "Menores de 15 años",
+   "v": "5,2 % (ciudad: 11,1 %)"
+  },
+  {
+   "k": "65 años o más",
+   "v": "26,4 % (ciudad: 28,2 %)"
+  },
+  {
+   "k": "Renta neta media por persona (2024)",
+   "v": "16.896 € (17.º de 44)"
+  },
+  {
+   "k": "Barrios vecinos",
+   "v": "Chamberí, Huerta Otea, San Bernardo, San Vicente, Tenerias, Universidad"
+  }
+ ],
+ "poblacion": {
+  "habitantes": 466,
+  "hombres": 181,
+  "mujeres": 285,
+  "edad_0_14": 24,
+  "edad_15_64": 319,
+  "edad_65_mas": 123,
+  "pct_0_14": 5.2,
+  "pct_15_64": 68.5,
+  "pct_65": 26.4,
+  "pct_mujeres": 61.2,
+  "km2": 0.48,
+  "densidad": 971,
+  "puesto_habitantes": 44,
+  "puesto_envejecimiento": 30,
+  "de": 44
+ },
+ "ciudad": {
+  "habitantes": 143660,
+  "pct_0_14": 11.1,
+  "pct_65": 28.2,
+  "pct_mujeres": 54.7,
+  "renta_2024": 16150
+ },
+ "renta": {
+  "valor": 16896,
+  "puesto": 17,
+  "de": 44,
+  "vs_ciudad_pct": 4.6,
+  "secciones": 4
+ },
+ "textos": {
+  "poblacion": "Hospital tiene 466 habitantes: 285 mujeres y 181 hombres. Es el 44.º barrio más poblado de 44 y el 30.º con más peso de mayores de 65 años. Con unos 0,48 km², su densidad ronda los 971 habitantes por km².",
+  "renta": "La renta neta media por persona de Hospital fue de <b>16.896 euros</b> en 2024, frente a los 16.150 euros del conjunto de la ciudad (+4,6 %). Ocupa el puesto 17 de 44 barrios.",
+  "leyenda": {
+   "p0": "5,2",
+   "p15": "68,5",
+   "p65": "26,4",
+   "c0": "11,1",
+   "c65": "28,2"
+  }
+ },
+ "servicios": {
+  "colegios": [
+   {
+    "nombre": "CEIP CAMPO CHARRO",
+    "titularidad": "Público",
+    "etapas": [
+     "Infantil",
+     "Primaria"
+    ],
+    "direccion": "CALLE DEL DONANTE DE SANGRE, S/N, 37007 Salamanca",
+    "lat": 40.96503,
+    "lng": -5.67564
+   },
+   {
+    "nombre": "Colegio MARISTA CHAMPAGNAT",
+    "titularidad": "Concertado",
+    "etapas": [
+     "Infantil",
+     "Primaria",
+     "ESO",
+     "Bachillerato"
+    ],
+    "direccion": "AVENIDA DE LOS MARISTAS, 19-55, 37007 Salamanca",
+    "lat": 40.96684,
+    "lng": -5.67245
+   },
+   {
+    "nombre": "Colegio MISIONERAS DE LA PROVIDENCIA",
+    "titularidad": "Concertado",
+    "etapas": [
+     "Infantil",
+     "Primaria",
+     "ESO",
+     "Bachillerato",
+     "FP"
+    ],
+    "direccion": "AVENIDA DE LOS MARISTAS, 1, 37007 Salamanca",
+    "lat": 40.96596,
+    "lng": -5.67135
+   }
+  ],
+  "centros_salud": [],
+  "centro_salud_cercano": {
+   "nombre": "Centro de Salud Miguel Armijo Moreno",
+   "metros": "700"
+  },
+  "parques": [],
+  "bibliotecas": [],
+  "paradas_bus": 12,
+  "lineas_bus": [
+   {
+    "linea": "4",
+    "url": "/linea-4-autobus-salamanca"
+   },
+   {
+    "linea": "5",
+    "url": "/linea-5-autobus-salamanca"
+   },
+   {
+    "linea": "6",
+    "url": "/linea-6-autobus-salamanca"
+   },
+   {
+    "linea": "10",
+    "url": "/linea-10-autobus-salamanca"
+   },
+   {
+    "linea": "11",
+    "url": "/linea-11-autobus-salamanca"
+   },
+   {
+    "linea": "13",
+    "url": "/linea-13-autobus-salamanca"
+   },
+   {
+    "linea": "91",
+    "url": null
+   }
+  ]
+ },
+ "vecinos": [
+  {
+   "nombre": "Chamberí",
+   "slug": "chamberi"
+  },
+  {
+   "nombre": "Huerta Otea",
+   "slug": "huerta-otea"
+  },
+  {
+   "nombre": "San Bernardo",
+   "slug": "san-bernardo"
+  },
+  {
+   "nombre": "San Vicente",
+   "slug": "san-vicente"
+  },
+  {
+   "nombre": "Tenerias",
+   "slug": "tenerias"
+  },
+  {
+   "nombre": "Universidad",
+   "slug": "universidad"
+  }
+ ],
+ "centro": [
+  40.96359,
+  -5.67455
+ ],
+ "limite": [
+  [
+   [
+    [
+     40.9604,
+     -5.6731
+    ],
+    [
+     40.9603,
+     -5.6732
+    ],
+    [
+     40.9597,
+     -5.6737
+    ],
+    [
+     40.9598,
+     -5.6739
+    ],
+    [
+     40.961,
+     -5.6758
+    ],
+    [
+     40.9617,
+     -5.6772
+    ],
+    [
+     40.9623,
+     -5.6787
+    ],
+    [
+     40.9632,
+     -5.6808
+    ],
+    [
+     40.9653,
+     -5.6804
+    ],
+    [
+     40.966,
+     -5.6801
+    ],
+    [
+     40.9681,
+     -5.6789
+    ],
+    [
+     40.9688,
+     -5.6784
+    ],
+    [
+     40.97,
+     -5.6766
+    ],
+    [
+     40.9692,
+     -5.6755
+    ],
+    [
+     40.968,
+     -5.674
+    ],
+    [
+     40.9667,
+     -5.6722
+    ],
+    [
+     40.9658,
+     -5.6711
+    ],
+    [
+     40.9658,
+     -5.6711
+    ],
+    [
+     40.9657,
+     -5.6712
+    ],
+    [
+     40.9656,
+     -5.6714
+    ],
+    [
+     40.9655,
+     -5.6716
+    ],
+    [
+     40.9651,
+     -5.6721
+    ],
+    [
+     40.9648,
+     -5.6725
+    ],
+    [
+     40.9643,
+     -5.6728
+    ],
+    [
+     40.9639,
+     -5.673
+    ],
+    [
+     40.9636,
+     -5.6732
+    ],
+    [
+     40.9633,
+     -5.6736
+    ],
+    [
+     40.9631,
+     -5.6738
+    ],
+    [
+     40.9631,
+     -5.6738
+    ],
+    [
+     40.9628,
+     -5.6741
+    ],
+    [
+     40.9627,
+     -5.6743
+    ],
+    [
+     40.9624,
+     -5.6746
+    ],
+    [
+     40.9621,
+     -5.6748
+    ],
+    [
+     40.962,
+     -5.6748
+    ],
+    [
+     40.9618,
+     -5.6749
+    ],
+    [
+     40.9615,
+     -5.6748
+    ],
+    [
+     40.9613,
+     -5.6747
+    ],
+    [
+     40.9612,
+     -5.6747
+    ],
+    [
+     40.961,
+     -5.6744
+    ],
+    [
+     40.9609,
+     -5.6743
+    ],
+    [
+     40.9606,
+     -5.6737
+    ],
+    [
+     40.9604,
+     -5.6731
+    ]
+   ]
+  ]
+ ],
+ "fuentes": [
+  {
+   "dato": "Población, edades, sexo, superficie y límites",
+   "fuente": "Capa de indicadores por barrio de la IDE del Ayuntamiento de Salamanca (no indica el año)",
+   "url": "https://ide.aytosalamanca.es",
+   "pagina": "/poblacion-demografia"
+  },
+  {
+   "dato": "Renta neta media por persona",
+   "fuente": "INE, Atlas de distribución de renta de los hogares (ADRH), tabla 31178 (Salamanca, secciones censales), indicador «Renta neta media por persona», año 2024",
+   "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=31178",
+   "pagina": "/renta-barrios"
+  },
+  {
+   "dato": "Colegios e institutos",
+   "fuente": "Directorio de centros docentes, datos abiertos de la Junta de Castilla y León",
+   "url": "https://analisis.datosabiertos.jcyl.es/explore/dataset/directorio-de-centros-docentes/",
+   "pagina": "/colegios-centros-educativos-salamanca"
+  },
+  {
+   "dato": "Centros de salud",
+   "fuente": "Sacyl (centros de salud públicos de atención primaria)",
+   "url": "https://www.saludcastillayleon.es",
+   "pagina": "/centros-salud-salamanca"
+  },
+  {
+   "dato": "Parques y bibliotecas",
+   "fuente": "Capas «Parques y jardines» y «Bibliotecas» de la IDE municipal",
+   "url": "https://ide.aytosalamanca.es",
+   "pagina": "/ciudad-15-minutos-salamanca"
+  },
+  {
+   "dato": "Paradas y líneas de autobús",
+   "fuente": "Paradas del autobús urbano de Salamanca publicadas en el portal",
+   "url": null,
+   "pagina": "/transporte-urbano-bus"
+  }
+ ],
+ "limitaciones": [
+  "Los límites de barrio son los de la capa de la IDE municipal y no coinciden exactamente con las secciones censales, por eso la renta es una aproximación (ver /renta-barrios).",
+  "La capa de población no indica el año y su total (143.660) queda por debajo del padrón más reciente: las proporciones son orientativas.",
+  "Los servicios se cuentan si su punto cae dentro del límite del barrio; uno situado justo al otro lado de la calle cuenta para el barrio vecino.",
+  "El centro de salud «más cercano» se mide en línea recta desde el centro aproximado del barrio; no indica qué centro le corresponde por zona básica de salud.",
+  "No se incluye el precio de la vivienda: el disponible en el portal no tiene fuente verificada."
+ ]
+}

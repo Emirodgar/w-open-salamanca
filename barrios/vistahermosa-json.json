@@ -1,0 +1,5 @@
+---
+permalink: barrios/vistahermosa.json
+sitemap: false
+---
+{{ site.data.barrios["vistahermosa"] | jsonify }}

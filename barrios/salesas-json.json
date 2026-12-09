@@ -1,0 +1,5 @@
+---
+permalink: barrios/salesas.json
+sitemap: false
+---
+{{ site.data.barrios["salesas"] | jsonify }}

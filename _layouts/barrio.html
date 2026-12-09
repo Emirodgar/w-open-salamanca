@@ -1,0 +1,154 @@
+---
+layout: default
+---
+{%- comment -%}
+  Ficha de barrio de Salamanca capital. Fuente única: _data/barrios/<slug>.json (page.slug),
+  generado por scripts/barrios/generar_fichas_barrios.py. El mismo JSON se publica en /barrios/<slug>.json.
+{%- endcomment -%}
+{%- assign b = site.data.barrios[page.slug] -%}
+{%- assign canon = b.url_canonica -%}
+{%- assign p = b.poblacion -%}
+{%- assign c = b.ciudad -%}
+{%- assign s = b.servicios -%}
+<style>
+  .ficha-barrio .ans{background:#eef6ff;border:1px solid #c9dcf3;padding:14px 16px;border-radius:6px;font-size:1.08em;margin:0 0 1.2em}
+  .ficha-barrio dl.rapida{display:grid;grid-template-columns:minmax(150px,260px) 1fr;gap:6px 16px;margin:1em 0}
+  .ficha-barrio dl.rapida dt{font-weight:700}.ficha-barrio dl.rapida dd{margin:0}
+  .ficha-barrio .fu{font-size:.85em;color:#5b6778;margin:.2em 0 0}
+  .ficha-barrio #mapaBarrio{height:380px;border-radius:8px;border:1px solid #d9dee6;margin:.5em 0 .3em}
+  .ficha-barrio .barras{display:grid;gap:10px;max-width:640px;margin:1em 0}
+  .ficha-barrio .barra-fila{display:grid;grid-template-columns:90px 1fr;gap:10px;align-items:center;font-size:.9em}
+  .ficha-barrio .barra{display:flex;height:22px;border-radius:4px;overflow:hidden;background:#eef1f5}
+  .ficha-barrio .barra span{display:block;height:100%}
+  .ficha-barrio .e0{background:#7fb3d5}.ficha-barrio .e1{background:#c9d6e3}.ficha-barrio .e2{background:#1E56A0}
+  .ficha-barrio .leyenda{font-size:.85em;color:#4a4a4a}
+  .ficha-barrio .leyenda i{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 4px 0 10px;vertical-align:middle}
+  .ficha-barrio ul.lista li{margin-bottom:4px}
+  .ficha-barrio .vecinos{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:.5em 0}
+  .ficha-barrio .vecinos li{margin:0}
+  .ficha-barrio .vecinos li::before{content:none}
+  .ficha-barrio .vecinos a{display:inline-block;padding:4px 10px;border:1px solid #d9dee6;border-radius:14px;text-decoration:none}
+  @media (max-width:600px){.ficha-barrio dl.rapida{grid-template-columns:1fr}}
+</style>
+
+<section class="featured dataset ficha-barrio" id="datos">
+  <div class="container">
+    <div class="section-header">
+      <h1 class="section-title">{{ page.title }}</h1>
+      <p class="section-description">{{ page.description }}</p>
+    </div>
+    <div id="section-content">
+      <p class="ans">{{ b.resumen }}</p>
+      <p class="fu">Ficha actualizada el {{ b.actualizado_texto }}. Cada dato lleva su fuente y solo se incluyen datos verificados. Forma parte de las <a href="/barrios">fichas de los barrios de Salamanca</a>. Descarga los datos en <a href="/barrios/{{ b.slug }}.json">JSON</a>.</p>
+
+      <h2>Ficha rápida</h2>
+      <dl class="rapida">
+        {%- for r in b.rapida %}<dt>{{ r.k }}</dt><dd>{{ r.v }}</dd>{%- endfor %}
+      </dl>
+
+      <h2>Mapa del barrio</h2>
+      <div id="mapaBarrio" role="img" aria-label="Límite aproximado del barrio {{ b.nombre }} con sus colegios, centros de salud, parques y bibliotecas"></div>
+      <p class="fu">Límite aproximado de la IDE municipal. <span style="color:#1E56A0">●</span> colegios e institutos · <span style="color:#c0392b">●</span> centros de salud · <span style="color:#2a9d8f">●</span> parques · <span style="color:#8e44ad">●</span> bibliotecas.</p>
+
+      <h2>Población y edad</h2>
+      <p>{{ b.textos.poblacion }}</p>
+      <div class="barras">
+        <div class="barra-fila"><span>{{ b.nombre | truncate: 14 }}</span><div class="barra"><span class="e0" style="width:{{ p.pct_0_14 }}%"></span><span class="e1" style="width:{{ p.pct_15_64 }}%"></span><span class="e2" style="width:{{ p.pct_65 }}%"></span></div></div>
+        {%- assign c15 = 100 | minus: c.pct_0_14 | minus: c.pct_65 %}
+        <div class="barra-fila"><span>Ciudad</span><div class="barra"><span class="e0" style="width:{{ c.pct_0_14 }}%"></span><span class="e1" style="width:{{ c15 }}%"></span><span class="e2" style="width:{{ c.pct_65 }}%"></span></div></div>
+      </div>
+      {%- assign ly = b.textos.leyenda %}
+      <p class="leyenda"><i class="e0"></i>0 a 14 años: {{ ly.p0 }} % (ciudad {{ ly.c0 }} %) <i class="e1"></i>15 a 64: {{ ly.p15 }} % <i class="e2"></i>65 o más: {{ ly.p65 }} % (ciudad {{ ly.c65 }} %)</p>
+      <p class="fu">Fuente: capa de indicadores por barrio de la IDE del Ayuntamiento de Salamanca. Más detalle en <a href="/poblacion-demografia">estructura demográfica por barrios</a>.</p>
+
+      {%- if b.renta %}
+      <h2>Renta</h2>
+      <p>{{ b.textos.renta }}</p>
+      <p class="fu">Fuente: INE, Atlas de distribución de renta de los hogares 2024. El INE publica la renta por sección censal; el valor del barrio es la media de las {{ b.renta.secciones }} secciones que lo cubren, ponderada por superficie. Método en <a href="/renta-barrios">renta por barrios</a>.</p>
+      {%- endif %}
+
+      <h2>Servicios en el barrio</h2>
+      <h3>Colegios e institutos ({{ s.colegios.size }})</h3>
+      {%- if s.colegios.size > 0 %}
+      <ul class="lista">
+        {%- for e in s.colegios %}<li><b>{{ e.nombre }}</b> · {{ e.titularidad }} · {{ e.etapas | join: ", " }}<br><small>{{ e.direccion }}</small></li>{%- endfor %}
+      </ul>
+      {%- else %}
+      <p>No hay ningún centro educativo no universitario dentro del límite del barrio. Consulta los de los barrios vecinos o el <a href="/colegios-centros-educativos-salamanca">mapa de colegios</a>.</p>
+      {%- endif %}
+
+      <h3>Sanidad</h3>
+      {%- if s.centros_salud.size > 0 %}
+      <p>Dentro del barrio: {% for x in s.centros_salud %}<b>{{ x.nombre }}</b>{% unless forloop.last %}, {% endunless %}{% endfor %}.</p>
+      {%- else %}
+      <p>No hay ningún centro de salud dentro del barrio. El más cercano a su centro es <b>{{ s.centro_salud_cercano.nombre }}</b>, a unos {{ s.centro_salud_cercano.metros }} metros en línea recta.</p>
+      {%- endif %}
+      <p class="fu">El centro que te corresponde depende de tu zona básica de salud, no de la distancia: consulta las <a href="/zonas-salud-ceas-salamanca">zonas de salud</a>.</p>
+
+      <h3>Parques y bibliotecas</h3>
+      <p>{% if s.parques.size > 0 %}Parques: {% for x in s.parques %}{{ x.nombre }}{% unless forloop.last %}, {% endunless %}{% endfor %}.{% else %}La capa de parques y jardines de la IDE no recoge ningún parque dentro del barrio.{% endif %}
+      {% if s.bibliotecas.size > 0 %}Bibliotecas: {% for x in s.bibliotecas %}{{ x.nombre }}{% unless forloop.last %}, {% endunless %}{% endfor %}.{% else %}No hay biblioteca municipal en el barrio.{% endif %}</p>
+
+      <h3>Autobús urbano</h3>
+      {%- if s.paradas_bus > 0 %}
+      <p>{{ s.paradas_bus }} paradas dentro del barrio, por las que pasan las líneas {% for l in s.lineas_bus %}{% if l.url %}<a href="{{ l.url }}">{{ l.linea }}</a>{% else %}{{ l.linea }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}.</p>
+      {%- else %}
+      <p>No hay paradas del autobús urbano dentro del límite del barrio.</p>
+      {%- endif %}
+      <p class="fu">Para ver qué hay a 15 minutos andando desde cualquier punto, usa la <a href="/ciudad-15-minutos-salamanca">ciudad de 15 minutos</a>.</p>
+
+      {%- if b.vecinos.size > 0 %}
+      <h2>Barrios vecinos</h2>
+      <ul class="vecinos">{%- for v in b.vecinos %}<li><a href="/barrios/{{ v.slug }}">{{ v.nombre }}</a></li>{%- endfor %}</ul>
+      {%- endif %}
+
+      <h2>Qué hay que tener en cuenta</h2>
+      <ul>{%- for l in b.limitaciones %}<li>{{ l }}</li>{%- endfor %}</ul>
+
+      <h2>Fuentes</h2>
+      <ul>{%- for f in b.fuentes %}<li><b>{{ f.dato }}:</b> {% if f.url %}<a href="{{ f.url }}" rel="nofollow noopener">{{ f.fuente }}</a>{% else %}{{ f.fuente }}{% endif %}{% if f.pagina %} · <a href="{{ f.pagina }}">en Open Salamanca</a>{% endif %}</li>{%- endfor %}</ul>
+
+      <h2>Cómo citar esta ficha</h2>
+      <p>Open Salamanca, «{{ b.nombre }} (Salamanca): población, renta y servicios del barrio», actualizada el {{ b.actualizado_texto }}. {{ canon }}. Datos bajo licencia CC BY 4.0.</p>
+    </div>
+    {% include categories.html %}
+  </div>
+</section>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function () {
+  var lim = {{ b.limite | jsonify }};
+  var mapa = L.map('mapaBarrio', { scrollWheelZoom: false });
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap' }).addTo(mapa);
+  var capa = L.polygon(lim.map(function (poly) { return poly; }), { color: '#1E56A0', weight: 2, fillOpacity: 0.08 }).addTo(mapa);
+  mapa.fitBounds(capa.getBounds(), { padding: [20, 20] });
+  function puntos(lista, color) {
+    lista.forEach(function (x) {
+      L.circleMarker([x.lat, x.lng], { radius: 6, color: '#fff', weight: 1.5, fillColor: color, fillOpacity: 1 }).bindPopup(x.nombre).addTo(mapa);
+    });
+  }
+  puntos({{ s.colegios | jsonify }}, '#1E56A0');
+  puntos({{ s.centros_salud | jsonify }}, '#c0392b');
+  puntos({{ s.parques | jsonify }}, '#2a9d8f');
+  puntos({{ s.bibliotecas | jsonify }}, '#8e44ad');
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "@id": {{ canon | append: "#place" | jsonify }},
+  "name": {{ b.nombre | append: ", Salamanca" | jsonify }},
+  "description": {{ b.resumen | jsonify }},
+  "url": {{ canon | jsonify }},
+  "geo": { "@type": "GeoCoordinates", "latitude": {{ b.centro[0] }}, "longitude": {{ b.centro[1] }} },
+  "address": { "@type": "PostalAddress", "addressLocality": "Salamanca", "addressRegion": "Castilla y León", "addressCountry": "ES" },
+  "containedInPlace": { "@type": "City", "name": "Salamanca", "url": "https://opensalamanca.es/" },
+  "containsPlace": [
+    {%- for e in s.colegios %}{ "@type": "School", "name": {{ e.nombre | jsonify }} }{% unless forloop.last %},{% endunless %}{% endfor %}
+  ]
+}
+</script>

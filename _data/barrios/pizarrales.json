@@ -1,0 +1,487 @@
+{
+ "slug": "pizarrales",
+ "nombre": "Pizarrales",
+ "url_canonica": "https://opensalamanca.es/barrios/pizarrales",
+ "actualizado": "2026-12-10",
+ "actualizado_texto": "10 de diciembre de 2026",
+ "resumen": "Pizarrales es un barrio de Salamanca con 9.657 habitantes según la capa de indicadores por barrio de la IDE municipal, el 2.º más poblado de los 44 barrios con ficha. El 17,9 % de sus vecinos tiene 65 años o más, por debajo del 28,2 % del conjunto de la ciudad. Su renta neta media por persona fue de 13.778 euros en 2024 (INE), un 14,7 % menos que la media de la ciudad.",
+ "rapida": [
+  {
+   "k": "Habitantes",
+   "v": "9.657 (2.º de 44)"
+  },
+  {
+   "k": "Superficie",
+   "v": "0,88 km² (aproximada)"
+  },
+  {
+   "k": "Densidad",
+   "v": "10.974 hab./km² (17.º de 43)"
+  },
+  {
+   "k": "Menores de 15 años",
+   "v": "14,4 % (ciudad: 11,1 %)"
+  },
+  {
+   "k": "65 años o más",
+   "v": "17,9 % (ciudad: 28,2 %)"
+  },
+  {
+   "k": "Renta neta media por persona (2024)",
+   "v": "13.778 € (34.º de 44)"
+  },
+  {
+   "k": "Barrios vecinos",
+   "v": "Blanco, Capuchinos, Carmen, Huerta Otea, San Bernardo"
+  }
+ ],
+ "poblacion": {
+  "habitantes": 9657,
+  "hombres": 4564,
+  "mujeres": 5093,
+  "edad_0_14": 1389,
+  "edad_15_64": 6543,
+  "edad_65_mas": 1725,
+  "pct_0_14": 14.4,
+  "pct_15_64": 67.8,
+  "pct_65": 17.9,
+  "pct_mujeres": 52.7,
+  "km2": 0.88,
+  "densidad": 10974,
+  "puesto_habitantes": 2,
+  "puesto_envejecimiento": 35,
+  "de": 44
+ },
+ "ciudad": {
+  "habitantes": 143660,
+  "pct_0_14": 11.1,
+  "pct_65": 28.2,
+  "pct_mujeres": 54.7,
+  "renta_2024": 16150
+ },
+ "renta": {
+  "valor": 13778,
+  "puesto": 34,
+  "de": 44,
+  "vs_ciudad_pct": -14.7,
+  "secciones": 11
+ },
+ "textos": {
+  "poblacion": "Pizarrales tiene 9.657 habitantes: 5.093 mujeres y 4.564 hombres. Es el 2.º barrio más poblado de 44 y el 35.º con más peso de mayores de 65 años. Con unos 0,88 km², su densidad ronda los 10.974 habitantes por km².",
+  "renta": "La renta neta media por persona de Pizarrales fue de <b>13.778 euros</b> en 2024, frente a los 16.150 euros del conjunto de la ciudad (−14,7 %). Ocupa el puesto 34 de 44 barrios.",
+  "leyenda": {
+   "p0": "14,4",
+   "p15": "67,8",
+   "p65": "17,9",
+   "c0": "11,1",
+   "c65": "28,2"
+  }
+ },
+ "servicios": {
+  "colegios": [
+   {
+    "nombre": "CEIP NICOLÁS RODRÍGUEZ ANICETO",
+    "titularidad": "Público",
+    "etapas": [
+     "Infantil",
+     "Primaria"
+    ],
+    "direccion": "CALLE LA MORAL, 11, 37006 Salamanca",
+    "lat": 40.97616,
+    "lng": -5.67653
+   },
+   {
+    "nombre": "Escuela Infantil (pública) LOS PIZARRALES",
+    "titularidad": "Público",
+    "etapas": [
+     "Infantil"
+    ],
+    "direccion": "CALLE OBISPO ALCOLEA, S/N, 37006 Salamanca",
+    "lat": 40.97985,
+    "lng": -5.67487
+   },
+   {
+    "nombre": "Centro E. Especial (privado) LA CAÑADA",
+    "titularidad": "Concertado",
+    "etapas": [
+     "Educación Especial"
+    ],
+    "direccion": "CALLE LA MORAL, 11, 37006 Salamanca",
+    "lat": 40.97616,
+    "lng": -5.67653
+   }
+  ],
+  "centros_salud": [],
+  "centro_salud_cercano": {
+   "nombre": "Centro de Salud de Pizarrales",
+   "metros": "390"
+  },
+  "parques": [
+   {
+    "nombre": "Parque Valhondo",
+    "lat": 40.975709,
+    "lng": -5.68049
+   },
+   {
+    "nombre": "Plaza de las Islas Baleares",
+    "lat": 40.978058,
+    "lng": -5.677506
+   }
+  ],
+  "bibliotecas": [
+   {
+    "nombre": "Biblioteca Carmen Martín Gaite",
+    "lat": 40.97545,
+    "lng": -5.67796
+   }
+  ],
+  "paradas_bus": 18,
+  "lineas_bus": [
+   {
+    "linea": "2",
+    "url": "/linea-2-autobus-salamanca"
+   },
+   {
+    "linea": "4",
+    "url": "/linea-4-autobus-salamanca"
+   },
+   {
+    "linea": "12",
+    "url": "/linea-12-autobus-salamanca"
+   },
+   {
+    "linea": "91",
+    "url": null
+   }
+  ]
+ },
+ "vecinos": [
+  {
+   "nombre": "Blanco",
+   "slug": "blanco"
+  },
+  {
+   "nombre": "Capuchinos",
+   "slug": "capuchinos"
+  },
+  {
+   "nombre": "Carmen",
+   "slug": "carmen"
+  },
+  {
+   "nombre": "Huerta Otea",
+   "slug": "huerta-otea"
+  },
+  {
+   "nombre": "San Bernardo",
+   "slug": "san-bernardo"
+  }
+ ],
+ "centro": [
+  40.97643,
+  -5.67805
+ ],
+ "limite": [
+  [
+   [
+    [
+     40.9757,
+     -5.6743
+    ],
+    [
+     40.9759,
+     -5.6747
+    ],
+    [
+     40.976,
+     -5.6748
+    ],
+    [
+     40.9757,
+     -5.675
+    ],
+    [
+     40.9761,
+     -5.6762
+    ],
+    [
+     40.9762,
+     -5.6768
+    ],
+    [
+     40.9748,
+     -5.6773
+    ],
+    [
+     40.9743,
+     -5.6774
+    ],
+    [
+     40.9732,
+     -5.6774
+    ],
+    [
+     40.9728,
+     -5.6773
+    ],
+    [
+     40.9721,
+     -5.6808
+    ],
+    [
+     40.9721,
+     -5.6809
+    ],
+    [
+     40.9719,
+     -5.6814
+    ],
+    [
+     40.9717,
+     -5.6816
+    ],
+    [
+     40.9714,
+     -5.6822
+    ],
+    [
+     40.9712,
+     -5.6826
+    ],
+    [
+     40.9711,
+     -5.6828
+    ],
+    [
+     40.9706,
+     -5.6833
+    ],
+    [
+     40.9703,
+     -5.6836
+    ],
+    [
+     40.9703,
+     -5.6837
+    ],
+    [
+     40.971,
+     -5.6847
+    ],
+    [
+     40.9718,
+     -5.6851
+    ],
+    [
+     40.9723,
+     -5.6855
+    ],
+    [
+     40.9735,
+     -5.6872
+    ],
+    [
+     40.9737,
+     -5.6876
+    ],
+    [
+     40.9737,
+     -5.6876
+    ],
+    [
+     40.9737,
+     -5.6877
+    ],
+    [
+     40.9744,
+     -5.6869
+    ],
+    [
+     40.9751,
+     -5.6861
+    ],
+    [
+     40.9766,
+     -5.6845
+    ],
+    [
+     40.9774,
+     -5.6838
+    ],
+    [
+     40.978,
+     -5.6834
+    ],
+    [
+     40.9784,
+     -5.6831
+    ],
+    [
+     40.9787,
+     -5.6827
+    ],
+    [
+     40.9791,
+     -5.6819
+    ],
+    [
+     40.9796,
+     -5.6807
+    ],
+    [
+     40.9803,
+     -5.6792
+    ],
+    [
+     40.981,
+     -5.6777
+    ],
+    [
+     40.9814,
+     -5.6769
+    ],
+    [
+     40.9815,
+     -5.6765
+    ],
+    [
+     40.9818,
+     -5.6758
+    ],
+    [
+     40.9819,
+     -5.6752
+    ],
+    [
+     40.9818,
+     -5.6739
+    ],
+    [
+     40.9817,
+     -5.6723
+    ],
+    [
+     40.9816,
+     -5.6711
+    ],
+    [
+     40.9821,
+     -5.6697
+    ],
+    [
+     40.981,
+     -5.6694
+    ],
+    [
+     40.981,
+     -5.6694
+    ],
+    [
+     40.981,
+     -5.6696
+    ],
+    [
+     40.981,
+     -5.6702
+    ],
+    [
+     40.9798,
+     -5.6704
+    ],
+    [
+     40.9791,
+     -5.6706
+    ],
+    [
+     40.9792,
+     -5.6716
+    ],
+    [
+     40.9793,
+     -5.6728
+    ],
+    [
+     40.9769,
+     -5.6732
+    ],
+    [
+     40.9767,
+     -5.6733
+    ],
+    [
+     40.9767,
+     -5.6733
+    ],
+    [
+     40.9767,
+     -5.6736
+    ],
+    [
+     40.9767,
+     -5.6736
+    ],
+    [
+     40.9764,
+     -5.6737
+    ],
+    [
+     40.9763,
+     -5.6737
+    ],
+    [
+     40.9763,
+     -5.6737
+    ],
+    [
+     40.9757,
+     -5.6743
+    ]
+   ]
+  ]
+ ],
+ "fuentes": [
+  {
+   "dato": "Población, edades, sexo, superficie y límites",
+   "fuente": "Capa de indicadores por barrio de la IDE del Ayuntamiento de Salamanca (no indica el año)",
+   "url": "https://ide.aytosalamanca.es",
+   "pagina": "/poblacion-demografia"
+  },
+  {
+   "dato": "Renta neta media por persona",
+   "fuente": "INE, Atlas de distribución de renta de los hogares (ADRH), tabla 31178 (Salamanca, secciones censales), indicador «Renta neta media por persona», año 2024",
+   "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=31178",
+   "pagina": "/renta-barrios"
+  },
+  {
+   "dato": "Colegios e institutos",
+   "fuente": "Directorio de centros docentes, datos abiertos de la Junta de Castilla y León",
+   "url": "https://analisis.datosabiertos.jcyl.es/explore/dataset/directorio-de-centros-docentes/",
+   "pagina": "/colegios-centros-educativos-salamanca"
+  },
+  {
+   "dato": "Centros de salud",
+   "fuente": "Sacyl (centros de salud públicos de atención primaria)",
+   "url": "https://www.saludcastillayleon.es",
+   "pagina": "/centros-salud-salamanca"
+  },
+  {
+   "dato": "Parques y bibliotecas",
+   "fuente": "Capas «Parques y jardines» y «Bibliotecas» de la IDE municipal",
+   "url": "https://ide.aytosalamanca.es",
+   "pagina": "/ciudad-15-minutos-salamanca"
+  },
+  {
+   "dato": "Paradas y líneas de autobús",
+   "fuente": "Paradas del autobús urbano de Salamanca publicadas en el portal",
+   "url": null,
+   "pagina": "/transporte-urbano-bus"
+  }
+ ],
+ "limitaciones": [
+  "Los límites de barrio son los de la capa de la IDE municipal y no coinciden exactamente con las secciones censales, por eso la renta es una aproximación (ver /renta-barrios).",
+  "La capa de población no indica el año y su total (143.660) queda por debajo del padrón más reciente: las proporciones son orientativas.",
+  "Los servicios se cuentan si su punto cae dentro del límite del barrio; uno situado justo al otro lado de la calle cuenta para el barrio vecino.",
+  "El centro de salud «más cercano» se mide en línea recta desde el centro aproximado del barrio; no indica qué centro le corresponde por zona básica de salud.",
+  "No se incluye el precio de la vivienda: el disponible en el portal no tiene fuente verificada."
+ ]
+}

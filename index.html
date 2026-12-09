@@ -93,6 +93,11 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
                     <span class="home-tool-title">¿Qué barrio te encaja?</span>
                     <span class="home-tool-text">Marca lo que te importa y ordena los barrios de Salamanca según su encaje.</span>
                 </a>
+                <a class="home-tool" href="/barrios">
+                    <span class="home-tool-eyebrow">Fichas</span>
+                    <span class="home-tool-title">Tu barrio en datos</span>
+                    <span class="home-tool-text">Población, renta, colegios, sanidad y autobús de cada uno de los 44 barrios.</span>
+                </a>
                 <a class="home-tool" href="/llegar-a-salamanca">
                     <span class="home-tool-eyebrow">Guía</span>
                     <span class="home-tool-title">Tus primeras dos semanas en Salamanca</span>
@@ -103,7 +108,7 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
     </section>
     <style>
         .home-tools { display: grid; grid-template-columns: 1fr; gap: var(--spacing-md); }
-        @media (min-width: 768px) { .home-tools { grid-template-columns: 1fr 1fr; } }
+        @media (min-width: 768px) { .home-tools { grid-template-columns: repeat(3, 1fr); } }
         .home-tool { display: flex; flex-direction: column; gap: 0.35rem; padding: var(--spacing-lg); background: #fff; border: 1px solid var(--border-color); border-radius: 16px; box-shadow: var(--shadow-sm); text-decoration: none; color: var(--text-color); }
         .home-tool:hover, .home-tool:focus-visible { border-color: var(--primary-color); }
         .home-tool-eyebrow { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; color: #4a4a4a; }

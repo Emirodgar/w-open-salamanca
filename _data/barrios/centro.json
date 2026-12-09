@@ -1,0 +1,477 @@
+{
+ "slug": "centro",
+ "nombre": "Centro",
+ "url_canonica": "https://opensalamanca.es/barrios/centro",
+ "actualizado": "2026-12-10",
+ "actualizado_texto": "10 de diciembre de 2026",
+ "resumen": "Centro es un barrio de Salamanca con 3.415 habitantes según la capa de indicadores por barrio de la IDE municipal, el 16.º más poblado de los 44 barrios con ficha. El 33,8 % de sus vecinos tiene 65 años o más, por encima del 28,2 % del conjunto de la ciudad. Su renta neta media por persona fue de 24.638 euros en 2024 (INE), un 52,6 % más que la media de la ciudad.",
+ "rapida": [
+  {
+   "k": "Habitantes",
+   "v": "3.415 (16.º de 44)"
+  },
+  {
+   "k": "Superficie",
+   "v": "0,26 km² (aproximada)"
+  },
+  {
+   "k": "Densidad",
+   "v": "13.135 hab./km² (15.º de 43)"
+  },
+  {
+   "k": "Menores de 15 años",
+   "v": "7,7 % (ciudad: 11,1 %)"
+  },
+  {
+   "k": "65 años o más",
+   "v": "33,8 % (ciudad: 28,2 %)"
+  },
+  {
+   "k": "Renta neta media por persona (2024)",
+   "v": "24.638 € (3.º de 44)"
+  },
+  {
+   "k": "Barrios vecinos",
+   "v": "Labradores, Las Claras, San Esteban, San Juan, Sancti Spíritus, Universidad, Úrsulas - San Marcos"
+  }
+ ],
+ "poblacion": {
+  "habitantes": 3415,
+  "hombres": 1505,
+  "mujeres": 1910,
+  "edad_0_14": 264,
+  "edad_15_64": 1997,
+  "edad_65_mas": 1154,
+  "pct_0_14": 7.7,
+  "pct_15_64": 58.5,
+  "pct_65": 33.8,
+  "pct_mujeres": 55.9,
+  "km2": 0.26,
+  "densidad": 13135,
+  "puesto_habitantes": 16,
+  "puesto_envejecimiento": 15,
+  "de": 44
+ },
+ "ciudad": {
+  "habitantes": 143660,
+  "pct_0_14": 11.1,
+  "pct_65": 28.2,
+  "pct_mujeres": 54.7,
+  "renta_2024": 16150
+ },
+ "renta": {
+  "valor": 24638,
+  "puesto": 3,
+  "de": 44,
+  "vs_ciudad_pct": 52.6,
+  "secciones": 9
+ },
+ "textos": {
+  "poblacion": "Centro tiene 3.415 habitantes: 1.910 mujeres y 1.505 hombres. Es el 16.º barrio más poblado de 44 y el 15.º con más peso de mayores de 65 años. Con unos 0,26 km², su densidad ronda los 13.135 habitantes por km².",
+  "renta": "La renta neta media por persona de Centro fue de <b>24.638 euros</b> en 2024, frente a los 16.150 euros del conjunto de la ciudad (+52,6 %). Ocupa el puesto 3 de 44 barrios.",
+  "leyenda": {
+   "p0": "7,7",
+   "p15": "58,5",
+   "p65": "33,8",
+   "c0": "11,1",
+   "c65": "28,2"
+  }
+ },
+ "servicios": {
+  "colegios": [
+   {
+    "nombre": "Colegio SAGRADA FAMILIA - SIERVAS DE SAN JOSÉ",
+    "titularidad": "Concertado",
+    "etapas": [
+     "Infantil",
+     "Primaria",
+     "ESO"
+    ],
+    "direccion": "CALLE MARQUESA DE ALMARZA, 1, 37001 Salamanca",
+    "lat": 40.96217,
+    "lng": -5.66234
+   }
+  ],
+  "centros_salud": [],
+  "centro_salud_cercano": {
+   "nombre": "Centro de Salud Filiberto Villalobos",
+   "metros": "410"
+  },
+  "parques": [
+   {
+    "nombre": "Jardines de Colón",
+    "lat": 40.962419,
+    "lng": -5.663909
+   }
+  ],
+  "bibliotecas": [],
+  "paradas_bus": 6,
+  "lineas_bus": [
+   {
+    "linea": "1",
+    "url": "/linea-1-autobus-salamanca"
+   },
+   {
+    "linea": "3",
+    "url": "/linea-3-autobus-salamanca"
+   },
+   {
+    "linea": "4",
+    "url": "/linea-4-autobus-salamanca"
+   },
+   {
+    "linea": "8",
+    "url": "/linea-8-autobus-salamanca"
+   },
+   {
+    "linea": "9",
+    "url": "/linea-9-autobus-salamanca"
+   },
+   {
+    "linea": "91",
+    "url": null
+   }
+  ]
+ },
+ "vecinos": [
+  {
+   "nombre": "Labradores",
+   "slug": "labradores"
+  },
+  {
+   "nombre": "Las Claras",
+   "slug": "las-claras"
+  },
+  {
+   "nombre": "San Esteban",
+   "slug": "san-esteban"
+  },
+  {
+   "nombre": "San Juan",
+   "slug": "san-juan"
+  },
+  {
+   "nombre": "Sancti Spíritus",
+   "slug": "sancti-spiritus"
+  },
+  {
+   "nombre": "Universidad",
+   "slug": "universidad"
+  },
+  {
+   "nombre": "Úrsulas - San Marcos",
+   "slug": "ursulas-san-marcos"
+  }
+ ],
+ "centro": [
+  40.96535,
+  -5.66333
+ ],
+ "limite": [
+  [
+   [
+    [
+     40.968,
+     -5.6588
+    ],
+    [
+     40.9679,
+     -5.6589
+    ],
+    [
+     40.9673,
+     -5.6592
+    ],
+    [
+     40.9653,
+     -5.6604
+    ],
+    [
+     40.9653,
+     -5.6604
+    ],
+    [
+     40.9653,
+     -5.6605
+    ],
+    [
+     40.9645,
+     -5.661
+    ],
+    [
+     40.9644,
+     -5.661
+    ],
+    [
+     40.9634,
+     -5.6616
+    ],
+    [
+     40.9622,
+     -5.6623
+    ],
+    [
+     40.9622,
+     -5.6623
+    ],
+    [
+     40.9612,
+     -5.6628
+    ],
+    [
+     40.9611,
+     -5.6629
+    ],
+    [
+     40.9619,
+     -5.6638
+    ],
+    [
+     40.9619,
+     -5.6639
+    ],
+    [
+     40.962,
+     -5.6643
+    ],
+    [
+     40.962,
+     -5.6643
+    ],
+    [
+     40.962,
+     -5.6643
+    ],
+    [
+     40.9621,
+     -5.6646
+    ],
+    [
+     40.9621,
+     -5.6646
+    ],
+    [
+     40.9627,
+     -5.6654
+    ],
+    [
+     40.9628,
+     -5.6655
+    ],
+    [
+     40.9628,
+     -5.6655
+    ],
+    [
+     40.9625,
+     -5.6657
+    ],
+    [
+     40.9626,
+     -5.6658
+    ],
+    [
+     40.9627,
+     -5.666
+    ],
+    [
+     40.9635,
+     -5.6664
+    ],
+    [
+     40.9647,
+     -5.6665
+    ],
+    [
+     40.965,
+     -5.6665
+    ],
+    [
+     40.965,
+     -5.6666
+    ],
+    [
+     40.9651,
+     -5.6666
+    ],
+    [
+     40.9656,
+     -5.6666
+    ],
+    [
+     40.9657,
+     -5.6666
+    ],
+    [
+     40.9657,
+     -5.6666
+    ],
+    [
+     40.9661,
+     -5.6665
+    ],
+    [
+     40.9661,
+     -5.6665
+    ],
+    [
+     40.9662,
+     -5.6664
+    ],
+    [
+     40.9666,
+     -5.6662
+    ],
+    [
+     40.9667,
+     -5.666
+    ],
+    [
+     40.967,
+     -5.6658
+    ],
+    [
+     40.9668,
+     -5.6654
+    ],
+    [
+     40.9668,
+     -5.6653
+    ],
+    [
+     40.967,
+     -5.6649
+    ],
+    [
+     40.9668,
+     -5.6641
+    ],
+    [
+     40.9668,
+     -5.6641
+    ],
+    [
+     40.9668,
+     -5.6641
+    ],
+    [
+     40.9668,
+     -5.6639
+    ],
+    [
+     40.9667,
+     -5.6633
+    ],
+    [
+     40.9665,
+     -5.6626
+    ],
+    [
+     40.9665,
+     -5.6626
+    ],
+    [
+     40.9668,
+     -5.6623
+    ],
+    [
+     40.9674,
+     -5.6618
+    ],
+    [
+     40.9679,
+     -5.6612
+    ],
+    [
+     40.9678,
+     -5.661
+    ],
+    [
+     40.9676,
+     -5.6608
+    ],
+    [
+     40.9676,
+     -5.6608
+    ],
+    [
+     40.9678,
+     -5.6603
+    ],
+    [
+     40.9679,
+     -5.6603
+    ],
+    [
+     40.9679,
+     -5.6603
+    ],
+    [
+     40.9678,
+     -5.6602
+    ],
+    [
+     40.9676,
+     -5.66
+    ],
+    [
+     40.9676,
+     -5.66
+    ],
+    [
+     40.9678,
+     -5.6593
+    ],
+    [
+     40.968,
+     -5.6588
+    ]
+   ]
+  ]
+ ],
+ "fuentes": [
+  {
+   "dato": "Población, edades, sexo, superficie y límites",
+   "fuente": "Capa de indicadores por barrio de la IDE del Ayuntamiento de Salamanca (no indica el año)",
+   "url": "https://ide.aytosalamanca.es",
+   "pagina": "/poblacion-demografia"
+  },
+  {
+   "dato": "Renta neta media por persona",
+   "fuente": "INE, Atlas de distribución de renta de los hogares (ADRH), tabla 31178 (Salamanca, secciones censales), indicador «Renta neta media por persona», año 2024",
+   "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=31178",
+   "pagina": "/renta-barrios"
+  },
+  {
+   "dato": "Colegios e institutos",
+   "fuente": "Directorio de centros docentes, datos abiertos de la Junta de Castilla y León",
+   "url": "https://analisis.datosabiertos.jcyl.es/explore/dataset/directorio-de-centros-docentes/",
+   "pagina": "/colegios-centros-educativos-salamanca"
+  },
+  {
+   "dato": "Centros de salud",
+   "fuente": "Sacyl (centros de salud públicos de atención primaria)",
+   "url": "https://www.saludcastillayleon.es",
+   "pagina": "/centros-salud-salamanca"
+  },
+  {
+   "dato": "Parques y bibliotecas",
+   "fuente": "Capas «Parques y jardines» y «Bibliotecas» de la IDE municipal",
+   "url": "https://ide.aytosalamanca.es",
+   "pagina": "/ciudad-15-minutos-salamanca"
+  },
+  {
+   "dato": "Paradas y líneas de autobús",
+   "fuente": "Paradas del autobús urbano de Salamanca publicadas en el portal",
+   "url": null,
+   "pagina": "/transporte-urbano-bus"
+  }
+ ],
+ "limitaciones": [
+  "Los límites de barrio son los de la capa de la IDE municipal y no coinciden exactamente con las secciones censales, por eso la renta es una aproximación (ver /renta-barrios).",
+  "La capa de población no indica el año y su total (143.660) queda por debajo del padrón más reciente: las proporciones son orientativas.",
+  "Los servicios se cuentan si su punto cae dentro del límite del barrio; uno situado justo al otro lado de la calle cuenta para el barrio vecino.",
+  "El centro de salud «más cercano» se mide en línea recta desde el centro aproximado del barrio; no indica qué centro le corresponde por zona básica de salud.",
+  "No se incluye el precio de la vivienda: el disponible en el portal no tiene fuente verificada."
+ ]
+}

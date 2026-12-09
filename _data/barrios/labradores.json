@@ -1,0 +1,413 @@
+{
+ "slug": "labradores",
+ "nombre": "Labradores",
+ "url_canonica": "https://opensalamanca.es/barrios/labradores",
+ "actualizado": "2026-12-10",
+ "actualizado_texto": "10 de diciembre de 2026",
+ "resumen": "Labradores es un barrio de Salamanca con 6.020 habitantes según la capa de indicadores por barrio de la IDE municipal, el 6.º más poblado de los 44 barrios con ficha. El 37,1 % de sus vecinos tiene 65 años o más, por encima del 28,2 % del conjunto de la ciudad. Su renta neta media por persona fue de 21.804 euros en 2024 (INE), un 35,0 % más que la media de la ciudad.",
+ "rapida": [
+  {
+   "k": "Habitantes",
+   "v": "6.020 (6.º de 44)"
+  },
+  {
+   "k": "Superficie",
+   "v": "0,19 km² (aproximada)"
+  },
+  {
+   "k": "Densidad",
+   "v": "31.684 hab./km² (4.º de 43)"
+  },
+  {
+   "k": "Menores de 15 años",
+   "v": "9,7 % (ciudad: 11,1 %)"
+  },
+  {
+   "k": "65 años o más",
+   "v": "37,1 % (ciudad: 28,2 %)"
+  },
+  {
+   "k": "Renta neta media por persona (2024)",
+   "v": "21.804 € (5.º de 44)"
+  },
+  {
+   "k": "Barrios vecinos",
+   "v": "Alamedilla, Centro, Estación, Garrido Sur, Oeste, Salesas, San Juan, Sancti Spíritus, Vidal"
+  }
+ ],
+ "poblacion": {
+  "habitantes": 6020,
+  "hombres": 2510,
+  "mujeres": 3510,
+  "edad_0_14": 586,
+  "edad_15_64": 3199,
+  "edad_65_mas": 2235,
+  "pct_0_14": 9.7,
+  "pct_15_64": 53.1,
+  "pct_65": 37.1,
+  "pct_mujeres": 58.3,
+  "km2": 0.19,
+  "densidad": 31684,
+  "puesto_habitantes": 6,
+  "puesto_envejecimiento": 7,
+  "de": 44
+ },
+ "ciudad": {
+  "habitantes": 143660,
+  "pct_0_14": 11.1,
+  "pct_65": 28.2,
+  "pct_mujeres": 54.7,
+  "renta_2024": 16150
+ },
+ "renta": {
+  "valor": 21804,
+  "puesto": 5,
+  "de": 44,
+  "vs_ciudad_pct": 35.0,
+  "secciones": 8
+ },
+ "textos": {
+  "poblacion": "Labradores tiene 6.020 habitantes: 3.510 mujeres y 2.510 hombres. Es el 6.º barrio más poblado de 44 y el 7.º con más peso de mayores de 65 años. Con unos 0,19 km², su densidad ronda los 31.684 habitantes por km².",
+  "renta": "La renta neta media por persona de Labradores fue de <b>21.804 euros</b> en 2024, frente a los 16.150 euros del conjunto de la ciudad (+35,0 %). Ocupa el puesto 5 de 44 barrios.",
+  "leyenda": {
+   "p0": "9,7",
+   "p15": "53,1",
+   "p65": "37,1",
+   "c0": "11,1",
+   "c65": "28,2"
+  }
+ },
+ "servicios": {
+  "colegios": [
+   {
+    "nombre": "Colegio MARÍA AUXILIADORA",
+    "titularidad": "Concertado",
+    "etapas": [
+     "Infantil",
+     "Primaria",
+     "ESO",
+     "Bachillerato"
+    ],
+    "direccion": "CALLE PADRE CÁMARA, 1, 37004 Salamanca",
+    "lat": 40.97049,
+    "lng": -5.65851
+   }
+  ],
+  "centros_salud": [
+   {
+    "nombre": "Centro de Salud San Juan",
+    "lat": 40.971743,
+    "lng": -5.660794
+   },
+   {
+    "nombre": "Servicio de Urgencias de Atención Primaria (SUAP)",
+    "lat": 40.971538,
+    "lng": -5.6609
+   }
+  ],
+  "centro_salud_cercano": {
+   "nombre": "Servicio de Urgencias de Atención Primaria (SUAP)",
+   "metros": "180"
+  },
+  "parques": [],
+  "bibliotecas": [
+   {
+    "nombre": "Biblioteca Gabriel y Galán",
+    "lat": 40.97006,
+    "lng": -5.66185
+   }
+  ],
+  "paradas_bus": 11,
+  "lineas_bus": [
+   {
+    "linea": "1",
+    "url": "/linea-1-autobus-salamanca"
+   },
+   {
+    "linea": "3",
+    "url": "/linea-3-autobus-salamanca"
+   },
+   {
+    "linea": "6",
+    "url": "/linea-6-autobus-salamanca"
+   },
+   {
+    "linea": "9",
+    "url": "/linea-9-autobus-salamanca"
+   },
+   {
+    "linea": "10",
+    "url": "/linea-10-autobus-salamanca"
+   },
+   {
+    "linea": "11",
+    "url": "/linea-11-autobus-salamanca"
+   },
+   {
+    "linea": "12",
+    "url": "/linea-12-autobus-salamanca"
+   },
+   {
+    "linea": "13",
+    "url": "/linea-13-autobus-salamanca"
+   }
+  ]
+ },
+ "vecinos": [
+  {
+   "nombre": "Alamedilla",
+   "slug": "alamedilla"
+  },
+  {
+   "nombre": "Centro",
+   "slug": "centro"
+  },
+  {
+   "nombre": "Estación",
+   "slug": "estacion"
+  },
+  {
+   "nombre": "Garrido Sur",
+   "slug": "garrido-sur"
+  },
+  {
+   "nombre": "Oeste",
+   "slug": "oeste"
+  },
+  {
+   "nombre": "Salesas",
+   "slug": "salesas"
+  },
+  {
+   "nombre": "San Juan",
+   "slug": "san-juan"
+  },
+  {
+   "nombre": "Sancti Spíritus",
+   "slug": "sancti-spiritus"
+  },
+  {
+   "nombre": "Vidal",
+   "slug": "vidal"
+  }
+ ],
+ "centro": [
+  40.97014,
+  -5.65989
+ ],
+ "limite": [
+  [
+   [
+    [
+     40.9713,
+     -5.6581
+    ],
+    [
+     40.9713,
+     -5.6581
+    ],
+    [
+     40.9705,
+     -5.6544
+    ],
+    [
+     40.9705,
+     -5.6544
+    ],
+    [
+     40.9703,
+     -5.6538
+    ],
+    [
+     40.9701,
+     -5.6538
+    ],
+    [
+     40.9701,
+     -5.6538
+    ],
+    [
+     40.9695,
+     -5.6557
+    ],
+    [
+     40.969,
+     -5.6571
+    ],
+    [
+     40.9686,
+     -5.6583
+    ],
+    [
+     40.9686,
+     -5.6584
+    ],
+    [
+     40.9684,
+     -5.6586
+    ],
+    [
+     40.9685,
+     -5.6589
+    ],
+    [
+     40.9686,
+     -5.6592
+    ],
+    [
+     40.9687,
+     -5.6593
+    ],
+    [
+     40.9687,
+     -5.6593
+    ],
+    [
+     40.9691,
+     -5.6601
+    ],
+    [
+     40.9691,
+     -5.6601
+    ],
+    [
+     40.9691,
+     -5.66
+    ],
+    [
+     40.9693,
+     -5.6606
+    ],
+    [
+     40.9693,
+     -5.6607
+    ],
+    [
+     40.9693,
+     -5.6607
+    ],
+    [
+     40.9693,
+     -5.6607
+    ],
+    [
+     40.9697,
+     -5.6622
+    ],
+    [
+     40.9699,
+     -5.6628
+    ],
+    [
+     40.97,
+     -5.6633
+    ],
+    [
+     40.9701,
+     -5.6633
+    ],
+    [
+     40.9701,
+     -5.6633
+    ],
+    [
+     40.9701,
+     -5.6634
+    ],
+    [
+     40.9702,
+     -5.6634
+    ],
+    [
+     40.9704,
+     -5.6635
+    ],
+    [
+     40.9709,
+     -5.6634
+    ],
+    [
+     40.9714,
+     -5.6634
+    ],
+    [
+     40.9723,
+     -5.6633
+    ],
+    [
+     40.9725,
+     -5.6632
+    ],
+    [
+     40.9723,
+     -5.6621
+    ],
+    [
+     40.9722,
+     -5.662
+    ],
+    [
+     40.9721,
+     -5.6616
+    ],
+    [
+     40.9718,
+     -5.6604
+    ],
+    [
+     40.9714,
+     -5.6587
+    ],
+    [
+     40.9713,
+     -5.6581
+    ]
+   ]
+  ]
+ ],
+ "fuentes": [
+  {
+   "dato": "Población, edades, sexo, superficie y límites",
+   "fuente": "Capa de indicadores por barrio de la IDE del Ayuntamiento de Salamanca (no indica el año)",
+   "url": "https://ide.aytosalamanca.es",
+   "pagina": "/poblacion-demografia"
+  },
+  {
+   "dato": "Renta neta media por persona",
+   "fuente": "INE, Atlas de distribución de renta de los hogares (ADRH), tabla 31178 (Salamanca, secciones censales), indicador «Renta neta media por persona», año 2024",
+   "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=31178",
+   "pagina": "/renta-barrios"
+  },
+  {
+   "dato": "Colegios e institutos",
+   "fuente": "Directorio de centros docentes, datos abiertos de la Junta de Castilla y León",
+   "url": "https://analisis.datosabiertos.jcyl.es/explore/dataset/directorio-de-centros-docentes/",
+   "pagina": "/colegios-centros-educativos-salamanca"
+  },
+  {
+   "dato": "Centros de salud",
+   "fuente": "Sacyl (centros de salud públicos de atención primaria)",
+   "url": "https://www.saludcastillayleon.es",
+   "pagina": "/centros-salud-salamanca"
+  },
+  {
+   "dato": "Parques y bibliotecas",
+   "fuente": "Capas «Parques y jardines» y «Bibliotecas» de la IDE municipal",
+   "url": "https://ide.aytosalamanca.es",
+   "pagina": "/ciudad-15-minutos-salamanca"
+  },
+  {
+   "dato": "Paradas y líneas de autobús",
+   "fuente": "Paradas del autobús urbano de Salamanca publicadas en el portal",
+   "url": null,
+   "pagina": "/transporte-urbano-bus"
+  }
+ ],
+ "limitaciones": [
+  "Los límites de barrio son los de la capa de la IDE municipal y no coinciden exactamente con las secciones censales, por eso la renta es una aproximación (ver /renta-barrios).",
+  "La capa de población no indica el año y su total (143.660) queda por debajo del padrón más reciente: las proporciones son orientativas.",
+  "Los servicios se cuentan si su punto cae dentro del límite del barrio; uno situado justo al otro lado de la calle cuenta para el barrio vecino.",
+  "El centro de salud «más cercano» se mide en línea recta desde el centro aproximado del barrio; no indica qué centro le corresponde por zona básica de salud.",
+  "No se incluye el precio de la vivienda: el disponible en el portal no tiene fuente verificada."
+ ]
+}

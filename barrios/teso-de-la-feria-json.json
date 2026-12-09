@@ -1,0 +1,5 @@
+---
+permalink: barrios/teso-de-la-feria.json
+sitemap: false
+---
+{{ site.data.barrios["teso-de-la-feria"] | jsonify }}

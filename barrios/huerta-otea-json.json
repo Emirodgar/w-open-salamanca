@@ -1,0 +1,5 @@
+---
+permalink: barrios/huerta-otea.json
+sitemap: false
+---
+{{ site.data.barrios["huerta-otea"] | jsonify }}

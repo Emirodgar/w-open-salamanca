@@ -1,0 +1,366 @@
+{
+ "slug": "la-fontana",
+ "nombre": "La Fontana",
+ "url_canonica": "https://opensalamanca.es/barrios/la-fontana",
+ "actualizado": "2026-12-10",
+ "actualizado_texto": "10 de diciembre de 2026",
+ "resumen": "La Fontana es un barrio de Salamanca con 503 habitantes según la capa de indicadores por barrio de la IDE municipal, el 43.º más poblado de los 44 barrios con ficha. El 39,2 % de sus vecinos tiene 65 años o más, por encima del 28,2 % del conjunto de la ciudad. Su renta neta media por persona fue de 18.856 euros en 2024 (INE), un 16,8 % más que la media de la ciudad.",
+ "rapida": [
+  {
+   "k": "Habitantes",
+   "v": "503 (43.º de 44)"
+  },
+  {
+   "k": "Superficie",
+   "v": "0,69 km² (aproximada)"
+  },
+  {
+   "k": "Densidad",
+   "v": "729 hab./km² (43.º de 43)"
+  },
+  {
+   "k": "Menores de 15 años",
+   "v": "7,4 % (ciudad: 11,1 %)"
+  },
+  {
+   "k": "65 años o más",
+   "v": "39,2 % (ciudad: 28,2 %)"
+  },
+  {
+   "k": "Renta neta media por persona (2024)",
+   "v": "18.856 € (14.º de 44)"
+  },
+  {
+   "k": "Barrios vecinos",
+   "v": "Arrabal, Las Claras, Prosperidad, San Esteban, Santo Tomás, Tenerias, Tormes, Universidad"
+  }
+ ],
+ "poblacion": {
+  "habitantes": 503,
+  "hombres": 212,
+  "mujeres": 291,
+  "edad_0_14": 37,
+  "edad_15_64": 269,
+  "edad_65_mas": 197,
+  "pct_0_14": 7.4,
+  "pct_15_64": 53.5,
+  "pct_65": 39.2,
+  "pct_mujeres": 57.9,
+  "km2": 0.69,
+  "densidad": 729,
+  "puesto_habitantes": 43,
+  "puesto_envejecimiento": 5,
+  "de": 44
+ },
+ "ciudad": {
+  "habitantes": 143660,
+  "pct_0_14": 11.1,
+  "pct_65": 28.2,
+  "pct_mujeres": 54.7,
+  "renta_2024": 16150
+ },
+ "renta": {
+  "valor": 18856,
+  "puesto": 14,
+  "de": 44,
+  "vs_ciudad_pct": 16.8,
+  "secciones": 5
+ },
+ "textos": {
+  "poblacion": "La Fontana tiene 503 habitantes: 291 mujeres y 212 hombres. Es el 43.º barrio más poblado de 44 y el 5.º con más peso de mayores de 65 años. Con unos 0,69 km², su densidad ronda los 729 habitantes por km².",
+  "renta": "La renta neta media por persona de La Fontana fue de <b>18.856 euros</b> en 2024, frente a los 16.150 euros del conjunto de la ciudad (+16,8 %). Ocupa el puesto 14 de 44 barrios.",
+  "leyenda": {
+   "p0": "7,4",
+   "p15": "53,5",
+   "p65": "39,2",
+   "c0": "11,1",
+   "c65": "28,2"
+  }
+ },
+ "servicios": {
+  "colegios": [
+   {
+    "nombre": "Colegio SAGRADO CORAZÓN",
+    "titularidad": "Concertado",
+    "etapas": [
+     "Infantil",
+     "Primaria",
+     "ESO"
+    ],
+    "direccion": "AVENIDA DE LOS REYES DE ESPAÑA, 3, 37008 Salamanca",
+    "lat": 40.95842,
+    "lng": -5.66491
+   }
+  ],
+  "centros_salud": [],
+  "centro_salud_cercano": {
+   "nombre": "Centro de Salud Prosperidad",
+   "metros": "790"
+  },
+  "parques": [
+   {
+    "nombre": "Parque Fluvial",
+    "lat": 40.956453,
+    "lng": -5.664678
+   },
+   {
+    "nombre": "Parque de Los Jerónimos",
+    "lat": 40.956129,
+    "lng": -5.656523
+   }
+  ],
+  "bibliotecas": [],
+  "paradas_bus": 5,
+  "lineas_bus": [
+   {
+    "linea": "1",
+    "url": "/linea-1-autobus-salamanca"
+   },
+   {
+    "linea": "3",
+    "url": "/linea-3-autobus-salamanca"
+   },
+   {
+    "linea": "9",
+    "url": "/linea-9-autobus-salamanca"
+   },
+   {
+    "linea": "12",
+    "url": "/linea-12-autobus-salamanca"
+   },
+   {
+    "linea": "13",
+    "url": "/linea-13-autobus-salamanca"
+   },
+   {
+    "linea": "92",
+    "url": null
+   }
+  ]
+ },
+ "vecinos": [
+  {
+   "nombre": "Arrabal",
+   "slug": "arrabal"
+  },
+  {
+   "nombre": "Las Claras",
+   "slug": "las-claras"
+  },
+  {
+   "nombre": "Prosperidad",
+   "slug": "prosperidad"
+  },
+  {
+   "nombre": "San Esteban",
+   "slug": "san-esteban"
+  },
+  {
+   "nombre": "Santo Tomás",
+   "slug": "santo-tomas"
+  },
+  {
+   "nombre": "Tenerias",
+   "slug": "tenerias"
+  },
+  {
+   "nombre": "Tormes",
+   "slug": "tormes"
+  },
+  {
+   "nombre": "Universidad",
+   "slug": "universidad"
+  }
+ ],
+ "centro": [
+  40.9573,
+  -5.65618
+ ],
+ "limite": [
+  [
+   [
+    [
+     40.9558,
+     -5.6663
+    ],
+    [
+     40.9576,
+     -5.6654
+    ],
+    [
+     40.959,
+     -5.6647
+    ],
+    [
+     40.959,
+     -5.6647
+    ],
+    [
+     40.9581,
+     -5.6613
+    ],
+    [
+     40.958,
+     -5.6609
+    ],
+    [
+     40.9599,
+     -5.6598
+    ],
+    [
+     40.9593,
+     -5.658
+    ],
+    [
+     40.9588,
+     -5.6567
+    ],
+    [
+     40.9588,
+     -5.6567
+    ],
+    [
+     40.9585,
+     -5.6556
+    ],
+    [
+     40.9583,
+     -5.6546
+    ],
+    [
+     40.9583,
+     -5.6536
+    ],
+    [
+     40.9584,
+     -5.6528
+    ],
+    [
+     40.9589,
+     -5.6499
+    ],
+    [
+     40.9599,
+     -5.6478
+    ],
+    [
+     40.961,
+     -5.6459
+    ],
+    [
+     40.9613,
+     -5.6447
+    ],
+    [
+     40.9599,
+     -5.6449
+    ],
+    [
+     40.9595,
+     -5.646
+    ],
+    [
+     40.9586,
+     -5.647
+    ],
+    [
+     40.9575,
+     -5.6486
+    ],
+    [
+     40.9567,
+     -5.6507
+    ],
+    [
+     40.9561,
+     -5.6526
+    ],
+    [
+     40.9552,
+     -5.6541
+    ],
+    [
+     40.9543,
+     -5.6554
+    ],
+    [
+     40.9537,
+     -5.6569
+    ],
+    [
+     40.9535,
+     -5.6588
+    ],
+    [
+     40.9534,
+     -5.6602
+    ],
+    [
+     40.9536,
+     -5.6617
+    ],
+    [
+     40.9536,
+     -5.6618
+    ],
+    [
+     40.9537,
+     -5.6618
+    ],
+    [
+     40.9543,
+     -5.6638
+    ],
+    [
+     40.9558,
+     -5.6663
+    ]
+   ]
+  ]
+ ],
+ "fuentes": [
+  {
+   "dato": "Población, edades, sexo, superficie y límites",
+   "fuente": "Capa de indicadores por barrio de la IDE del Ayuntamiento de Salamanca (no indica el año)",
+   "url": "https://ide.aytosalamanca.es",
+   "pagina": "/poblacion-demografia"
+  },
+  {
+   "dato": "Renta neta media por persona",
+   "fuente": "INE, Atlas de distribución de renta de los hogares (ADRH), tabla 31178 (Salamanca, secciones censales), indicador «Renta neta media por persona», año 2024",
+   "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=31178",
+   "pagina": "/renta-barrios"
+  },
+  {
+   "dato": "Colegios e institutos",
+   "fuente": "Directorio de centros docentes, datos abiertos de la Junta de Castilla y León",
+   "url": "https://analisis.datosabiertos.jcyl.es/explore/dataset/directorio-de-centros-docentes/",
+   "pagina": "/colegios-centros-educativos-salamanca"
+  },
+  {
+   "dato": "Centros de salud",
+   "fuente": "Sacyl (centros de salud públicos de atención primaria)",
+   "url": "https://www.saludcastillayleon.es",
+   "pagina": "/centros-salud-salamanca"
+  },
+  {
+   "dato": "Parques y bibliotecas",
+   "fuente": "Capas «Parques y jardines» y «Bibliotecas» de la IDE municipal",
+   "url": "https://ide.aytosalamanca.es",
+   "pagina": "/ciudad-15-minutos-salamanca"
+  },
+  {
+   "dato": "Paradas y líneas de autobús",
+   "fuente": "Paradas del autobús urbano de Salamanca publicadas en el portal",
+   "url": null,
+   "pagina": "/transporte-urbano-bus"
+  }
+ ],
+ "limitaciones": [
+  "Los límites de barrio son los de la capa de la IDE municipal y no coinciden exactamente con las secciones censales, por eso la renta es una aproximación (ver /renta-barrios).",
+  "La capa de población no indica el año y su total (143.660) queda por debajo del padrón más reciente: las proporciones son orientativas.",
+  "Los servicios se cuentan si su punto cae dentro del límite del barrio; uno situado justo al otro lado de la calle cuenta para el barrio vecino.",
+  "El centro de salud «más cercano» se mide en línea recta desde el centro aproximado del barrio; no indica qué centro le corresponde por zona básica de salud.",
+  "No se incluye el precio de la vivienda: el disponible en el portal no tiene fuente verificada."
+ ]
+}

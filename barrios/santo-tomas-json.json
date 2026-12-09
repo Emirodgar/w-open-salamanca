@@ -1,0 +1,5 @@
+---
+permalink: barrios/santo-tomas.json
+sitemap: false
+---
+{{ site.data.barrios["santo-tomas"] | jsonify }}
