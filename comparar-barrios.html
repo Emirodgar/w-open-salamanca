@@ -21,7 +21,8 @@ dataset_files:
   .cmp-tabla{overflow-x:auto}
   .cmp-tabla table{min-width:560px}
   .cmp-tabla td.n{font-variant-numeric:tabular-nums}
-  .cmp-tabla th.c0{color:#1E56A0}.cmp-tabla th.c1{color:#c2410c}.cmp-tabla th.c2{color:#2a7a4b}
+  .cmp-tabla th[class^="c"]::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;border:1.5px solid #fff;vertical-align:-1px}
+  .cmp-tabla th.c0::before{background:#1E56A0}.cmp-tabla th.c1::before{background:#c2410c}.cmp-tabla th.c2::before{background:#2a7a4b}
   .cmp-pos{display:block;position:relative;height:4px;background:#e6eaf0;border-radius:2px;margin-top:5px;max-width:140px}
   .cmp-pos i{position:absolute;top:-3px;width:10px;height:10px;border-radius:50%;margin-left:-5px;background:#1E56A0}
   .cmp-tabla td.ciudad{color:#5b6778}

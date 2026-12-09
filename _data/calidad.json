@@ -2,14 +2,14 @@
  "generado": "2026-12-10",
  "con_red": false,
  "resumen": {
-  "datasets": 135,
-  "verificados": 27,
+  "datasets": 137,
+  "verificados": 29,
   "fuente_en_texto": 30,
   "sin_fuente": 62,
   "a_revisar": 16,
   "con_no_verificado": 16,
   "con_series_sospechosas": 6,
-  "con_enlaces_rotos": 2,
+  "con_enlaces_rotos": 3,
   "antiguos": 2,
   "plazos_vencidos": 1
  },
@@ -2038,6 +2038,26 @@
    "estado": "verificado"
   },
   {
+   "url": "/mi-direccion-salamanca",
+   "titulo": "Mi dirección en datos: qué hay cerca de tu casa en Salamanca",
+   "categoria": "Urbanismo",
+   "fuente": "Ayuntamiento de Salamanca (IDE), Junta de Castilla y León, Sacyl y paradas del autobús urbano publicadas en el portal",
+   "fuente_en_texto": false,
+   "fuente_url": "https://ide.aytosalamanca.es",
+   "actualizada": "2026-12-10",
+   "dias": 0,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [
+    "/barrios/' + b.slug + '"
+   ],
+   "alertas": [
+    "enlaces internos rotos"
+   ],
+   "estado": "verificado"
+  },
+  {
    "url": "/autobus-urbano",
    "titulo": "Autobús urbano de Salamanca: viajeros y líneas más utilizadas",
    "categoria": "Movilidad",
@@ -2046,6 +2066,22 @@
    "fuente_url": "https://www.aytosalamanca.es/en/w/el-autob%C3%BAs-urbano-cerr%C3%B3-2025-batiendo-r%C3%A9cord-hist%C3%B3rico-de-viajeros-al-alcanzar-casi-16-millones-de-usuarios",
    "actualizada": "2026-11-28",
    "dias": 12,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/calculadora-ibi-vehiculos-salamanca",
+   "titulo": "Calculadora del IBI y del impuesto de vehículos en Salamanca (2026)",
+   "categoria": "Hacienda Local",
+   "fuente": "Ordenanzas fiscales núm. 1 (IBI) y núm. 2 (IVTM) del Ayuntamiento de Salamanca, publicadas por el OAGER",
+   "fuente_en_texto": false,
+   "fuente_url": "https://www.oager.com/oficinavirtual/informacioncontribuyente/ordenanzasfiscales.aspx",
+   "actualizada": "2026-12-10",
+   "dias": 0,
    "avisos_no_verificado": 0,
    "series_a_revisar": 0,
    "motivos_series": [],

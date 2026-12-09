@@ -1,0 +1,166 @@
+---
+layout: default
+title: "Mi dirección en datos: qué hay cerca de tu casa en Salamanca"
+description: "Escribe una dirección de Salamanca o pincha en el mapa y descubre en qué barrio está y a qué distancia tienes el centro de salud, el colegio, el parque, la biblioteca y la parada de autobús más cercanos"
+date: 10-12-2026
+modified: 10-12-2026
+folder: Urbanismo
+permalink: mi-direccion-salamanca
+dataset_name: "Servicios cercanos a una dirección de Salamanca"
+dataset_source: "Ayuntamiento de Salamanca (IDE), Junta de Castilla y León, Sacyl y paradas del autobús urbano publicadas en el portal"
+dataset_source_url: https://ide.aytosalamanca.es
+dataset_files:
+  - servicios-proximidad-salamanca.json
+  - paradas-bus.json
+  - barrios.json
+---
+<style>
+  .dir-busca{display:flex;flex-wrap:wrap;gap:8px;margin:1rem 0 .4rem}
+  .dir-busca input{flex:1 1 280px;padding:.6rem .8rem;font:inherit;border:1px solid var(--border-color);border-radius:6px}
+  .dir-busca input:focus-visible,.dir-busca button:focus-visible{outline:3px solid var(--accent-color);outline-offset:2px}
+  .dir-busca button{padding:.6rem 1rem;font:inherit;border-radius:6px;border:1px solid var(--primary-color);background:var(--primary-color);color:#fff;cursor:pointer}
+  .dir-busca button.sec{background:#fff;color:var(--primary-color)}
+  .dir-opciones{list-style:none;padding:0;margin:.3rem 0}
+  .dir-opciones li{margin:0}.dir-opciones li::before{content:none}
+  .dir-opciones button{background:none;border:none;padding:.3rem 0;color:var(--primary-color);text-decoration:underline;cursor:pointer;font:inherit;text-align:left}
+  #dirMapa{height:440px;border-radius:8px;border:1px solid #d9dee6;margin:.6rem 0}
+  .dir-res{padding:.9rem 1.1rem;border:1px solid #c9dcf3;border-radius:8px;background:#eef6ff;margin:.6rem 0}
+  .dir-tabla td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+  .dir-aviso{font-size:.85em;color:#5b6778}
+</style>
+    <section class="featured dataset" id="datos">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ page.title }}</h1>
+                <p class="section-description">{{ page.description }}</p>
+            </div>
+
+            <div id="section-content">
+
+  <p>Escribe una calle y un número de Salamanca capital, o pincha directamente en el mapa. Verás en qué barrio cae y a qué distancia están los servicios básicos más cercanos, con enlace a la ficha del barrio.</p>
+
+  <form class="dir-busca" id="dirForm" role="search">
+    <label for="dirTexto" class="sr-only" style="position:absolute;left:-9999px">Dirección</label>
+    <input id="dirTexto" type="text" autocomplete="street-address" placeholder="Por ejemplo, Paseo de Canalejas 50">
+    <button type="submit">Buscar</button>
+    <button type="button" class="sec" id="dirGps">Usar mi ubicación</button>
+  </form>
+  <p class="dir-aviso">La dirección se envía al buscador de OpenStreetMap (Nominatim) para situarla en el mapa; tu ubicación no sale de tu navegador. Open Salamanca no guarda ninguna de las dos.</p>
+  <ul class="dir-opciones" id="dirOpciones"></ul>
+
+  <div id="dirMapa" role="application" aria-label="Mapa de Salamanca: pincha para elegir un punto"></div>
+  <div id="dirRes" aria-live="polite"><p class="dir-res">Elige un punto para ver los datos.</p></div>
+
+  <h2>Cómo se calcula</h2>
+  <ul>
+    <li>Las distancias son <b>en línea recta</b>. Andando, el recorrido real suele ser entre un 20 y un 40 % más largo. Como referencia, en 15 minutos se andan algo más de 1.000 metros en línea recta.</li>
+    <li>El <b>barrio</b> se asigna con los límites aproximados de la IDE municipal. Cerca de una frontera entre barrios, puede caer en el vecino.</li>
+    <li>El <b>centro de salud</b> más cercano no tiene por qué ser el tuyo: te corresponde el de tu zona básica de salud. Consulta las <a href="/zonas-salud-ceas-salamanca">zonas de salud</a>.</li>
+    <li>Los <b>colegios</b> son los centros con Infantil o Primaria del directorio de la Junta de Castilla y León. La cercanía puntúa en la admisión, pero el área de influencia la fija la Junta.</li>
+    <li>Parques y bibliotecas proceden de las capas de la IDE municipal, y las paradas, de los datos del autobús urbano publicados en el portal. Es la misma información que usa la <a href="/ciudad-15-minutos-salamanca">ciudad de 15 minutos</a>.</li>
+  </ul>
+
+            </div>
+            {% include categories.html %}
+        </div>
+    </section>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var f0 = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 0 });
+  var CAT = [
+    ['salud', 'Centro de salud', '#c0392b'],
+    ['colegio', 'Colegio (Infantil o Primaria)', '#1E56A0'],
+    ['parque', 'Parque', '#2a9d8f'],
+    ['biblioteca', 'Biblioteca municipal', '#8e44ad'],
+    ['bus', 'Parada de autobús', '#e67e22']
+  ];
+  var BBOX = [40.92, -5.72, 41.00, -5.60]; // sur, oeste, norte, este (Salamanca capital)
+  var serv = [], paradas = [], barrios = [];
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function metros(a, b, c, d) {
+    var r = 6371000, p1 = a * Math.PI / 180, p2 = c * Math.PI / 180, dp = p2 - p1, dl = (d - b) * Math.PI / 180;
+    var h = Math.sin(dp / 2) * Math.sin(dp / 2) + Math.cos(p1) * Math.cos(p2) * Math.sin(dl / 2) * Math.sin(dl / 2);
+    return 2 * r * Math.asin(Math.sqrt(h));
+  }
+  function pip(lat, lng, ring) {
+    var ins = false;
+    for (var i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+      var yi = ring[i][0], xi = ring[i][1], yj = ring[j][0], xj = ring[j][1];
+      if ((yi > lat) !== (yj > lat) && lng < (xj - xi) * (lat - yi) / (yj - yi) + xi) ins = !ins;
+    }
+    return ins;
+  }
+  function barrioDe(lat, lng) {
+    for (var i = 0; i < barrios.length; i++) {
+      var multi = barrios[i].limite;
+      for (var k = 0; k < multi.length; k++) {
+        if (pip(lat, lng, multi[k][0]) && !multi[k].slice(1).some(function (h) { return pip(lat, lng, h); })) return barrios[i];
+      }
+    }
+    return null;
+  }
+
+  var mapa = L.map('dirMapa', { scrollWheelZoom: false }).setView([40.965, -5.664], 14);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap' }).addTo(mapa);
+  var capa = L.layerGroup().addTo(mapa);
+
+  function analizar(lat, lng, etiqueta) {
+    capa.clearLayers();
+    L.marker([lat, lng]).addTo(capa).bindPopup(esc(etiqueta || 'Punto elegido'));
+    L.circle([lat, lng], { radius: 1000, color: '#1E56A0', weight: 1, fill: false, dashArray: '4 4' }).addTo(capa);
+    var b = barrioDe(lat, lng);
+    var filas = CAT.map(function (c) {
+      var lista = serv.filter(function (s) { return s[0] === c[0]; }).map(function (s) {
+        return { n: s[1], lat: s[2], lng: s[3], d: metros(lat, lng, s[2], s[3]) };
+      }).sort(function (x, y) { return x.d - y.d; });
+      var cerca = lista[0];
+      var en1km = lista.filter(function (x) { return x.d <= 1000; }).length;
+      if (cerca) L.circleMarker([cerca.lat, cerca.lng], { radius: 7, color: '#fff', weight: 1.5, fillColor: c[2], fillOpacity: 1 }).bindPopup(esc(cerca.n)).addTo(capa);
+      var extra = '';
+      if (c[0] === 'bus' && cerca) {
+        var p = paradas.filter(function (q) { return metros(cerca.lat, cerca.lng, q[3], q[4]) < 30; })[0];
+        if (p && p[1].length) extra = ' · líneas ' + p[1].join(', ');
+      }
+      return '<tr><td>' + c[1] + '</td><td>' + (cerca ? esc(cerca.n) + extra : '—') + '</td><td class="n">' + (cerca ? (cerca.d < 10 ? 'menos de 10 m' : f0.format(Math.round(cerca.d / 10) * 10) + ' m') : '—') + '</td><td class="n">' + en1km + '</td></tr>';
+    }).join('');
+    var cab = b
+      ? '<p class="dir-res">Este punto está en el barrio <b>' + esc(b.nombre) + '</b>: ' + f0.format(b.habitantes) + ' habitantes, ' + String(b.pct_65).replace('.', ',') + ' % de mayores de 65 años' + (b.renta ? ' y una renta media de ' + f0.format(b.renta) + ' € por persona (2024)' : '') + '. <a href="/barrios/' + b.slug + '">Ver la ficha del barrio →</a></p>'
+      : '<p class="dir-res">Este punto queda fuera de los barrios con ficha (o en una zona casi sin población). Los servicios cercanos se calculan igualmente.</p>';
+    $('dirRes').innerHTML = cab + '<div style="overflow-x:auto"><table class="dir-tabla"><thead><tr><th>Servicio</th><th>El más cercano</th><th>Distancia</th><th>A menos de 1 km</th></tr></thead><tbody>' + filas + '</tbody></table></div>';
+    mapa.setView([lat, lng], 15);
+  }
+
+  function buscar(q) {
+    $('dirOpciones').innerHTML = '<li>Buscando…</li>';
+    var url = 'https://nominatim.openstreetmap.org/search?format=jsonv2&limit=5&countrycodes=es&bounded=1&viewbox=' +
+      [BBOX[1], BBOX[2], BBOX[3], BBOX[0]].join(',') + '&q=' + encodeURIComponent(q + ', Salamanca');
+    fetch(url, { headers: { 'Accept-Language': 'es' } }).then(function (r) { return r.json(); }).then(function (res) {
+      if (!res.length) { $('dirOpciones').innerHTML = '<li>No se ha encontrado esa dirección dentro de Salamanca. Prueba sin el número o pincha en el mapa.</li>'; return; }
+      if (res.length === 1) { $('dirOpciones').innerHTML = ''; analizar(+res[0].lat, +res[0].lon, res[0].display_name); return; }
+      $('dirOpciones').innerHTML = res.map(function (r, i) { return '<li><button type="button" data-i="' + i + '">' + esc(r.display_name) + '</button></li>'; }).join('');
+      $('dirOpciones').querySelectorAll('button').forEach(function (bt) {
+        bt.addEventListener('click', function () { var r = res[+bt.dataset.i]; $('dirOpciones').innerHTML = ''; analizar(+r.lat, +r.lon, r.display_name); });
+      });
+    }).catch(function () { $('dirOpciones').innerHTML = '<li>El buscador de direcciones no responde ahora mismo. Pincha en el mapa.</li>'; });
+  }
+
+  Promise.all([
+    fetch('/servicios-proximidad-salamanca.json').then(function (r) { return r.json(); }),
+    fetch('/paradas-bus.json').then(function (r) { return r.json(); }),
+    fetch('/barrios.json').then(function (r) { return r.json(); })
+  ]).then(function (d) {
+    serv = d[0].servicios; paradas = d[1]; barrios = d[2].barrios;
+    mapa.on('click', function (e) { $('dirOpciones').innerHTML = ''; analizar(e.latlng.lat, e.latlng.lng); });
+    $('dirForm').addEventListener('submit', function (e) { e.preventDefault(); var q = $('dirTexto').value.trim(); if (q.length > 2) buscar(q); });
+    $('dirGps').addEventListener('click', function () {
+      if (!navigator.geolocation) return;
+      navigator.geolocation.getCurrentPosition(function (p) { analizar(p.coords.latitude, p.coords.longitude, 'Tu ubicación'); },
+        function () { $('dirOpciones').innerHTML = '<li>No se ha podido obtener tu ubicación.</li>'; });
+    });
+  }).catch(function () { $('dirRes').innerHTML = '<p class="dir-res">No se han podido cargar los datos. Inténtalo de nuevo más tarde.</p>'; });
+})();
+</script>

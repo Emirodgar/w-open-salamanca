@@ -84,6 +84,195 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
         </div>
     </section>
 
+    <!-- Salamanca ahora: datos del momento. Temperatura, aire y agenda se piden
+         desde aquí; incidencias, farmacias, embalses y gasolina vienen del Worker
+         cloudflare-worker/salamanca-ahora. Cada tarjeta se muestra solo si su
+         fuente responde: nunca hay un valor de relleno. -->
+    <section class="eventos-highlight" id="ahoraSection" hidden>
+        <div class="container">
+            <div class="eventos-highlight-card ahora-card">
+                <div class="ahora-cabecera">
+                    <h2 class="eventos-highlight-title ahora-titulo">Salamanca ahora</h2>
+                    <span class="ahora-directo"><span class="ahora-punto" aria-hidden="true"></span><span id="ahoraHora">En directo</span></span>
+                </div>
+                <div class="ahora-grid">
+                    <a class="ahora-tile" id="ahora-temperatura" href="/clima-temperaturas-salamanca" hidden>
+                        <span class="ahora-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>Temperatura</span>
+                        <span class="ahora-valor"></span><span class="ahora-sub"></span><span class="ahora-fuente"></span>
+                    </a>
+                    <a class="ahora-tile" id="ahora-aire" href="/calidad-aire" hidden>
+                        <span class="ahora-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h10a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7"/></svg>Calidad del aire</span>
+                        <span class="ahora-valor"></span><span class="ahora-sub"></span><span class="ahora-fuente"></span>
+                    </a>
+                    <a class="ahora-tile" id="ahora-farmacias" href="https://farmaciasguardia.farmaceuticos.com/web_guardias/publico/Provincia_pNew.asp?id=37" rel="noopener" hidden>
+                        <span class="ahora-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg>Farmacias de guardia</span>
+                        <span class="ahora-valor"></span><span class="ahora-sub"></span><span class="ahora-fuente"></span>
+                    </a>
+                    <a class="ahora-tile" id="ahora-incidencias" href="https://infocar.dgt.es/etraffic/" rel="noopener" hidden>
+                        <span class="ahora-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20zM12 10v4M12 17h.01"/></svg>Incidencias en carretera</span>
+                        <span class="ahora-valor"></span><span class="ahora-sub"></span><span class="ahora-fuente"></span>
+                    </a>
+                    <a class="ahora-tile" id="ahora-agenda" href="/actualidad" hidden>
+                        <span class="ahora-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v15H4zM4 10h16M8 3v4M16 3v4"/></svg>Agenda</span>
+                        <span class="ahora-valor"></span><span class="ahora-sub"></span><span class="ahora-fuente"></span>
+                    </a>
+                    <a class="ahora-tile" id="ahora-embalses" href="/embalses-provincia-salamanca" hidden>
+                        <span class="ahora-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>Embalses</span>
+                        <span class="ahora-valor"></span><span class="ahora-sub"></span><span class="ahora-fuente"></span>
+                    </a>
+                    <a class="ahora-tile" id="ahora-gasolina" href="/gasolineras-salamanca" hidden>
+                        <span class="ahora-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M4 10h10M14 8l3 3v6a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg>Gasolina más barata</span>
+                        <span class="ahora-valor"></span><span class="ahora-sub"></span><span class="ahora-fuente"></span>
+                    </a>
+                    <a class="ahora-tile" id="ahora-bus" href="https://salamancadetransportes.com/" rel="noopener">
+                        <span class="ahora-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v13H5zM5 11h14M8 17v3M16 17v3M8 14h.01M16 14h.01"/></svg>Autobús urbano</span>
+                        <span class="ahora-valor">Consultar</span><span class="ahora-sub">Próximas llegadas en Salamanca de Transportes</span><span class="ahora-fuente">Sin datos abiertos en tiempo real</span>
+                    </a>
+                </div>
+                <p class="ahora-nota">Datos en tiempo real de fuentes oficiales, todavía sin validar. Cada tarjeta indica su fuente y la hora del dato; si una fuente no responde, la tarjeta no se muestra.</p>
+            </div>
+        </div>
+    </section>
+    <style>
+        .ahora-cabecera { display: flex; align-items: center; justify-content: space-between; gap: var(--spacing-sm); margin-bottom: var(--spacing-md); }
+        .ahora-titulo { margin: 0; }
+        .ahora-directo { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.78rem; font-weight: 600; color: var(--primary-color); background: rgba(44, 95, 45, 0.08); padding: 0.2rem 0.6rem; border-radius: 999px; }
+        .ahora-punto { width: 7px; height: 7px; border-radius: 50%; background: var(--success-color); animation: ahora-latido 2s ease-in-out infinite; }
+        @keyframes ahora-latido { 50% { opacity: 0.35; } }
+        @media (prefers-reduced-motion: reduce) { .ahora-punto { animation: none; } }
+        .ahora-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: var(--spacing-sm); }
+        .ahora-tile { display: flex; flex-direction: column; gap: 0.2rem; padding: 0.85rem 1rem; border: 1px solid var(--border-color); border-radius: 12px; text-decoration: none; color: var(--text-color); background: #fff; min-width: 0; }
+        .ahora-tile[hidden] { display: none; }
+        .ahora-tile:hover, .ahora-tile:focus-visible { border-color: var(--primary-color); }
+        .ahora-label { display: flex; align-items: center; gap: 0.4rem; font-size: 0.85rem; color: #4a4a4a; }
+        .ahora-label svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+        .ahora-valor { font-size: 1.35rem; font-weight: 700; color: var(--neutral-color); line-height: 1.25; font-variant-numeric: tabular-nums; overflow-wrap: break-word; hyphens: auto; }
+        .ahora-sub { font-size: 0.88rem; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .ahora-fuente { margin-top: auto; padding-top: 0.25rem; font-size: 0.74rem; color: #5f5f5f; }
+        .ahora-nota { margin: var(--spacing-md) 0 0; font-size: 0.8rem; color: #5f5f5f; }
+        .ahora-titulo { white-space: nowrap; }
+        @media (max-width: 600px) {
+            .ahora-card { padding: 1.25rem 1rem; }
+            .ahora-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .ahora-tile { padding: 0.7rem 0.75rem; }
+            .ahora-label { font-size: 0.78rem; }
+            .ahora-valor { font-size: 1.1rem; }
+            .ahora-sub { font-size: 0.8rem; -webkit-line-clamp: 3; }
+            .ahora-directo { font-size: 0.72rem; white-space: nowrap; }
+        }
+    </style>
+    <script>
+    (function () {
+        const AHORA_WORKER = 'https://salamanca-ahora.emirodgar.workers.dev';
+        const LAT = 40.9650, LON = -5.6640; // Plaza Mayor
+        const seccion = document.getElementById('ahoraSection');
+        const nf = (n, d) => n.toLocaleString('es-ES', { minimumFractionDigits: d, maximumFractionDigits: d });
+        const horaDe = iso => new Date(iso).toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Madrid' });
+        const hoyMadrid = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' }); // AAAA-MM-DD
+
+        function pinta(id, valor, sub, fuente, titulo) {
+            const t = document.getElementById('ahora-' + id);
+            t.querySelector('.ahora-valor').textContent = valor;
+            t.querySelector('.ahora-sub').textContent = sub || '';
+            t.querySelector('.ahora-fuente').textContent = fuente || '';
+            if (titulo) t.title = titulo;
+            t.hidden = false;
+            seccion.hidden = false;
+        }
+        const json = url => fetch(url).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); });
+        const fallo = nombre => err => console.warn('Salamanca ahora: sin ' + nombre, err);
+
+        // Temperatura: Open-Meteo (modelo, actualiza cada 15 min).
+        json(`https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}&current=temperature_2m&daily=temperature_2m_max,temperature_2m_min&forecast_days=1&timezone=Europe%2FMadrid`)
+            .then(d => {
+                const t = d.current && d.current.temperature_2m;
+                if (typeof t !== 'number') throw new Error('sin dato');
+                const max = d.daily.temperature_2m_max[0], min = d.daily.temperature_2m_min[0];
+                pinta('temperatura', `${nf(t, 0)} °C`, `Hoy entre ${nf(min, 0)} y ${nf(max, 0)} °C`,
+                    `Open-Meteo · ${d.current.time.slice(11, 16)}`);
+            }).catch(fallo('temperatura'));
+
+        // Calidad del aire: estaciones de la Junta en Salamanca, Índice de Calidad
+        // del Aire del MITECO. NO2, O3 y SO2 con la última hora; PM10 y PM2,5 con
+        // la mediana del día (la media de 24 h oficial se dispara con los picos
+        // erróneos que a veces traen los datos sin validar).
+        const ICA = { NO2: [40, 90, 120, 230, 340], O3: [50, 100, 130, 240, 380], SO2: [100, 200, 350, 500, 750], PM10: [20, 40, 50, 100, 150], PM25: [10, 20, 25, 50, 75] };
+        const ICA_TXT = ['Buena', 'Razonablemente buena', 'Regular', 'Desfavorable', 'Muy desfavorable', 'Extremadamente desfavorable'];
+        const NOMBRE = { NO2: 'NO₂', O3: 'O₃', SO2: 'SO₂', PM10: 'PM10', PM25: 'PM2,5' };
+        const banda = (c, v) => { const u = ICA[c]; let i = 0; while (i < u.length && v > u[i]) i++; return i; };
+        const mediana = a => { const s = [...a].sort((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+        json('https://analisis.datosabiertos.jcyl.es/api/explore/v2.1/catalog/datasets/calidad-del-aire-del-dia-en-curso/exports/json?where=' + encodeURIComponent('nombreprovincia="Salamanca"'))
+            .then(filas => {
+                const regs = filas.map(f => ({ est: f.nombreestacion, c: String(f.contaminantes).split(' ')[0], t: `${f.dia}T${f.hora}`, v: f.valor }))
+                    .filter(r => ICA[r.c] && typeof r.v === 'number' && r.v >= 0);
+                if (!regs.length) throw new Error('sin datos');
+                const ultima = regs.reduce((m, r) => r.t > m ? r.t : m, '');
+                // Hora local de Madrid sin zona: comparar como texto contra "ahora" en Madrid.
+                const ahora = new Date().toLocaleString('sv-SE', { timeZone: 'Europe/Madrid' }).replace(' ', 'T').slice(0, 16);
+                if ((new Date(ahora) - new Date(ultima)) / 36e5 > 6) throw new Error('datos antiguos: ' + ultima);
+                let peor = { b: -1 };
+                const estaciones = [...new Set(regs.map(r => r.est))];
+                for (const est of estaciones) {
+                    for (const c of Object.keys(ICA)) {
+                        const serie = regs.filter(r => r.est === est && r.c === c).sort((a, b) => a.t < b.t ? -1 : 1);
+                        if (!serie.length) continue;
+                        let v;
+                        if (c.startsWith('PM')) v = mediana(serie.map(r => r.v));
+                        else {
+                            const u = serie[serie.length - 1];
+                            if ((new Date(ultima) - new Date(u.t)) / 36e5 > 3) continue;
+                            v = u.v;
+                        }
+                        const b = banda(c, v);
+                        if (b > peor.b) peor = { b, c, est };
+                    }
+                }
+                if (peor.b < 0) throw new Error('sin contaminantes');
+                pinta('aire', ICA_TXT[peor.b], `Índice oficial (ICA) · lo marca ${NOMBRE[peor.c]}`,
+                    `Junta CyL · ${ultima.slice(11, 16)} · sin validar`, `Peor estación: ${peor.est}`);
+            }).catch(fallo('calidad del aire'));
+
+        // Agenda: eventos del propio sitio en marcha hoy.
+        json('/eventos.json').then(d => {
+            const hoy = hoyMadrid();
+            const deHoy = (d.eventos || []).filter(e => e.fecha_inicio <= hoy && hoy <= (e.fecha_fin || e.fecha_inicio));
+            if (!deHoy.length) return;
+            const empiezan = deHoy.filter(e => e.fecha_inicio === hoy).length;
+            pinta('agenda', `${deHoy.length} ${deHoy.length === 1 ? 'evento' : 'eventos'}`,
+                empiezan ? `En marcha hoy · ${empiezan} ${empiezan === 1 ? 'empieza' : 'empiezan'} hoy` : 'En marcha hoy (exposiciones y actividades)',
+                'Agenda de Open Salamanca · diaria');
+        }).catch(fallo('agenda'));
+
+        // Worker: incidencias, farmacias, embalses y gasolina.
+        json(AHORA_WORKER).then(d => {
+            const hora = horaDe(d.generado);
+            document.getElementById('ahoraHora').textContent = 'Actualizado ' + hora;
+            const i = d.incidencias;
+            if (i) {
+                const tipos = Object.entries(i.por_tipo).sort((a, b) => b[1] - a[1]).map(([t, n]) => `${n} ${t}`).join(', ');
+                pinta('incidencias', i.total === 0 ? 'Sin incidencias' : `${i.total} ${i.total === 1 ? 'activa' : 'activas'}`,
+                    i.total ? `Carreteras de la provincia: ${tipos}` : 'Carreteras de la provincia',
+                    `DGT · ${hora}`, i.carreteras.join(', '));
+            }
+            const f = d.farmacias;
+            if (f) pinta('farmacias', f.direcciones[0] + (f.direcciones.length > 1 ? ` y ${f.direcciones.length - 1} más` : ''),
+                `Guardia de ${f.turno === 'noche' ? 'noche' : 'día'}, ${f.horario}${f.direcciones.length > 1 ? ': ' + f.direcciones.slice(1).join(' · ') : ''}`,
+                `Colegios Farmacéuticos · ${hora}`, f.direcciones.join('\n'));
+            const e = d.embalses;
+            if (e) pinta('embalses', `${nf(e.porcentaje, 1)} %`,
+                `Provincia · ${e.variacion_semana_pp > 0 ? '+' : ''}${nf(e.variacion_semana_pp, 1)} puntos en una semana`,
+                `Boletín MITECO · ${e.fecha.replace(/-/g, '/')} (semanal)`);
+            const g = d.gasolina;
+            if (g && (g.gasolina95 || g.diesel)) {
+                const p = g.gasolina95 || g.diesel;
+                pinta('gasolina', `${nf(p.precio, 3)} €/l`,
+                    `${g.gasolina95 ? 'Gasolina 95' : 'Diésel'} en ${p.rotulo}${g.gasolina95 && g.diesel ? ` · diésel desde ${nf(g.diesel.precio, 3)} €` : ''}`,
+                    `Ministerio · ${((g.fecha || '').match(/\d{1,2}:\d{2}/) || [hora])[0]}`, p.direccion);
+            }
+        }).catch(fallo('datos del Worker'));
+    })();
+    </script>
+
     <!-- Herramientas -->
     <section class="eventos-highlight" id="herramientasHighlightSection">
         <div class="container">
@@ -135,7 +324,7 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
                 <div class="home-perfil">
                     <h3>Vivo en Salamanca</h3>
                     <p>Lo que afecta a tu día a día.</p>
-                    <ul><li><a href="/barrios">Mi barrio en datos</a></li><li><a href="/tus-impuestos-ayuntamiento-salamanca">Qué pagas al Ayuntamiento</a></li><li><a href="/plazos-salamanca">Plazos que importan</a></li><li><a href="/centros-salud-salamanca">Centros de salud</a></li></ul>
+                    <ul><li><a href="/mi-direccion-salamanca">Mi dirección en datos</a></li><li><a href="/calculadora-ibi-vehiculos-salamanca">Calcula tu IBI y tu impuesto de vehículos</a></li><li><a href="/tus-impuestos-ayuntamiento-salamanca">Qué pagas al Ayuntamiento</a></li><li><a href="/plazos-salamanca">Plazos que importan</a></li><li><a href="/centros-salud-salamanca">Centros de salud</a></li></ul>
                 </div>
                 <div class="home-perfil">
                     <h3>Me mudo a Salamanca</h3>

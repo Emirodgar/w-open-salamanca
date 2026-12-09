@@ -1,0 +1,187 @@
+---
+layout: default
+title: "Calculadora del IBI y del impuesto de vehículos en Salamanca (2026)"
+description: "Calcula cuánto pagarás de IBI y de impuesto de circulación en Salamanca capital con los tipos y cuotas de las ordenanzas fiscales vigentes, incluidas las bonificaciones por familia numerosa, VPO, energía solar y vehículos eléctricos o ECO"
+date: 10-12-2026
+modified: 10-12-2026
+folder: Hacienda Local
+permalink: calculadora-ibi-vehiculos-salamanca
+dataset_name: "Tipos y cuotas del IBI y del IVTM del Ayuntamiento de Salamanca"
+dataset_source: "Ordenanzas fiscales núm. 1 (IBI) y núm. 2 (IVTM) del Ayuntamiento de Salamanca, publicadas por el OAGER"
+dataset_source_url: https://www.oager.com/oficinavirtual/informacioncontribuyente/ordenanzasfiscales.aspx
+dataset_files:
+  - impuestos-municipales-salamanca.json
+---
+<style>
+  .calc-bloque{border:1px solid var(--border-color);border-radius:10px;padding:1rem 1.2rem;margin:1rem 0;background:#fff}
+  .calc-bloque h2{margin-top:0}
+  .calc-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:.5rem 0}
+  .calc-campo{display:flex;flex-direction:column;gap:.35rem}
+  .calc-campo label{font-weight:600}
+  .calc-campo small{color:#5b6778}
+  .calc-campo input,.calc-campo select{padding:.55rem .7rem;font:inherit;border:1px solid var(--border-color);border-radius:6px;width:100%;box-sizing:border-box;background:#fff}
+  .calc-campo input:focus-visible,.calc-campo select:focus-visible{outline:3px solid var(--accent-color);outline-offset:2px}
+  .calc-res{font-size:1.05em;padding:.8rem 1rem;border:1px solid var(--border-color);border-radius:6px;background:#f4f8f1;margin:.6rem 0 0}
+  .calc-res b{font-size:1.2em}
+  .calc-total{font-size:1.1em;padding:1rem 1.2rem;border-radius:10px;background:#eef6ff;border:1px solid #c9dcf3}
+</style>
+    <section class="featured dataset" id="datos">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ page.title }}</h1>
+                <p class="section-description">{{ page.description }}</p>
+            </div>
+
+            <div id="section-content">
+
+  <p>En Salamanca capital, el IBI urbano se calcula aplicando un tipo del <b id="tipoIbiTxt">0,7125 %</b> al valor catastral de la vivienda, y el impuesto de vehículos (IVTM o «de circulación») es una cuota fija según el tipo de vehículo y su potencia. Esta calculadora usa los tipos y cuotas de las ordenanzas fiscales vigentes, congeladas para 2026 y, según el proyecto de ordenanzas fiscales, también para 2027. El resultado es orientativo: el importe oficial es el del recibo del <a href="https://www.oager.com/" rel="noopener">OAGER</a>.</p>
+
+  <div class="calc-bloque">
+    <h2>IBI de tu vivienda</h2>
+    <form class="calc-form" onsubmit="return false">
+      <div class="calc-campo">
+        <label for="vc">Valor catastral (€)</label>
+        <input id="vc" type="text" inputmode="decimal" autocomplete="off" placeholder="Por ejemplo, 60.000">
+        <small>Está en el recibo del IBI o en la sede electrónica del Catastro. No es el precio de mercado.</small>
+      </div>
+      <div class="calc-campo">
+        <label for="bonIbi">Bonificación</label>
+        <select id="bonIbi">
+          <option value="0">Ninguna</option>
+          <option value="90">Familia numerosa, vivienda habitual (90 %)</option>
+          <option value="50">Vivienda de protección oficial, primeros 8 años (50 %)</option>
+          <option value="25">Vivienda de protección oficial, años 9 y 10 (25 %)</option>
+          <option value="50s">Energía solar para agua caliente o calefacción (50 %, 5 años)</option>
+        </select>
+        <small>Todas hay que pedirlas: no se aplican solas. La de familia numerosa tiene límites de renta.</small>
+      </div>
+    </form>
+    <p class="calc-res" id="resIbi" aria-live="polite">Escribe el valor catastral para ver la cuota.</p>
+  </div>
+
+  <div class="calc-bloque">
+    <h2>Impuesto de vehículos</h2>
+    <form class="calc-form" onsubmit="return false">
+      <div class="calc-campo">
+        <label for="tipoVeh">Vehículo</label>
+        <select id="tipoVeh">
+          <option value="turismo">Turismo (coche)</option>
+          <option value="moto">Motocicleta o ciclomotor</option>
+          <option value="ninguno">No tengo vehículo</option>
+        </select>
+      </div>
+      <div class="calc-campo">
+        <label for="tramo">Potencia o cilindrada</label>
+        <select id="tramo"></select>
+        <small id="tramoAyuda">Los caballos fiscales (CVF) están en la ficha técnica; no son los CV del motor.</small>
+      </div>
+      <div class="calc-campo">
+        <label for="bonVeh">Etiqueta o situación</label>
+        <select id="bonVeh">
+          <option value="0">Sin bonificación (etiqueta B, C o sin etiqueta)</option>
+          <option value="75c">Cero emisiones: eléctrico, de autonomía extendida o enchufable de 40 km o más (75 %)</option>
+          <option value="75e">ECO: híbrido no enchufable, enchufable de menos de 40 km, GNC/GNL o GLP (75 %, 6 años)</option>
+          <option value="100h">Histórico de 50 años o más en las condiciones de la ordenanza (100 %)</option>
+          <option value="50h">Histórico de 30 a 49 años en las condiciones de la ordenanza (50 %)</option>
+          <option value="ex">Exento por discapacidad del 33 % o más (un vehículo por titular)</option>
+        </select>
+        <small>Las bonificaciones son rogadas: hay que solicitarlas.</small>
+      </div>
+    </form>
+    <p class="calc-res" id="resVeh" aria-live="polite"></p>
+  </div>
+
+  <p class="calc-total" id="resTotal" aria-live="polite"></p>
+  <p id="enlaceReparto"></p>
+
+  <h2>Cómo se calcula</h2>
+  <ul>
+    <li><b>IBI:</b> cuota = valor catastral × tipo (0,7125 % para inmuebles urbanos). La bonificación se aplica sobre esa cuota. Los inmuebles urbanos con una cuota líquida inferior a 6 euros están exentos. La base liquidable puede ser algo menor que el valor catastral si tu inmueble tiene una reducción por revisión catastral; en ese caso el recibo será más bajo.</li>
+    <li><b>Vehículos:</b> cuota anual fija por tramo de potencia fiscal (turismos) o cilindrada (motos). Si el coche se matricula o se da de baja a mitad de año, la cuota se prorratea por trimestres.</li>
+    <li>Camiones, autobuses, tractores y remolques tienen cuotas distintas; consúltalas en la <a href="https://www.oager.com/verDoc.aspx?doc=1027&amp;tipo=6" rel="noopener">ordenanza fiscal núm. 2</a>.</li>
+    <li>Si te corresponde más de una bonificación del IBI, la ordenanza fija cómo se combinan: compruébalo en la <a href="https://www.oager.com/verDoc.aspx?doc=1026&amp;tipo=6" rel="noopener">ordenanza fiscal núm. 1</a>.</li>
+    <li>Todos los tipos, bonificaciones y plazos de los cinco impuestos municipales están en <a href="/impuestos-municipales-salamanca">impuestos municipales de Salamanca</a>, y los plazos de pago en <a href="/plazos-salamanca">plazos que importan</a>.</li>
+  </ul>
+
+            </div>
+            {% include categories.html %}
+        </div>
+    </section>
+
+<script>
+(function () {
+  var f2 = new Intl.NumberFormat('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2, useGrouping: 'always' });
+  var IBI = 0.7125, TUR = null, MOTO = null;
+  var TRAMOS = {
+    turismo: [['menos_de_8_CV', 'Menos de 8 CVF'], ['de_8_a_11_99_CV', 'De 8 a 11,99 CVF'], ['de_12_a_15_99_CV', 'De 12 a 15,99 CVF'], ['de_16_a_19_99_CV', 'De 16 a 19,99 CVF'], ['de_20_CV_en_adelante', '20 CVF o más']],
+    moto: [['ciclomotores_y_hasta_125cc', 'Ciclomotor o hasta 125 cc'], ['de_125_a_250cc', 'De 125 a 250 cc'], ['de_250_a_500cc', 'De 250 a 500 cc'], ['de_500_a_1000cc', 'De 500 a 1.000 cc'], ['mas_de_1000cc', 'Más de 1.000 cc']]
+  };
+  var $ = function (id) { return document.getElementById(id); };
+  function num(id) {
+    var s = $(id).value.replace(/\s/g, '').replace(/\.(?=\d{3}(\D|$))/g, '').replace(',', '.');
+    var v = parseFloat(s);
+    return isFinite(v) && v > 0 ? v : 0;
+  }
+  function tramos() {
+    var t = $('tipoVeh').value, sel = $('tramo');
+    sel.innerHTML = '';
+    sel.disabled = t === 'ninguno';
+    $('bonVeh').disabled = t === 'ninguno';
+    (TRAMOS[t] || []).forEach(function (x, i) {
+      var o = document.createElement('option'); o.value = x[0]; o.textContent = x[1]; if (t === 'turismo' && i === 1) o.selected = true; sel.appendChild(o);
+    });
+    $('tramoAyuda').textContent = t === 'moto' ? 'La cilindrada está en la ficha técnica (permiso de circulación).' : 'Los caballos fiscales (CVF) están en la ficha técnica; no son los CV del motor.';
+  }
+  function calcular() {
+    var vc = num('vc'), ibi = null;
+    if (vc > 0) {
+      var cuota = vc * IBI / 100, b = $('bonIbi').value, pct = parseFloat(b) || 0;
+      ibi = cuota * (1 - pct / 100);
+      var txt = 'Cuota íntegra: ' + f2.format(cuota) + ' €.';
+      if (ibi < 6) { txt += (pct ? ' Con la bonificación del ' + pct + ' %, la' : ' La') + ' cuota líquida queda por debajo de 6 €, así que el inmueble está exento.'; ibi = 0; }
+      else txt += (pct ? ' Con la bonificación del ' + pct + ' %, pagarías' : ' Pagarías') + ' unos <b>' + f2.format(ibi) + ' € al año</b> de IBI.';
+      $('resIbi').innerHTML = txt;
+    } else {
+      $('resIbi').textContent = 'Escribe el valor catastral para ver la cuota.';
+    }
+    var t = $('tipoVeh').value, veh = null;
+    if (t !== 'ninguno' && TUR) {
+      var base = (t === 'turismo' ? TUR : MOTO)[$('tramo').value];
+      var bv = $('bonVeh').value, pv = bv === 'ex' ? 100 : (parseFloat(bv) || 0);
+      veh = base * (1 - pv / 100);
+      $('resVeh').innerHTML = 'Cuota de la tarifa: ' + f2.format(base) + ' €.' + (veh > 0
+        ? (pv ? ' Con la bonificación del ' + pv + ' %, pagarías' : ' Pagarías') + ' <b>' + f2.format(veh) + ' € al año</b>.'
+        : (bv === 'ex' ? ' Al estar exento, no pagarías' : ' Con la bonificación del 100 %, no pagarías') + ' impuesto de vehículos.');
+    } else {
+      $('resVeh').textContent = t === 'ninguno' ? 'Sin vehículo, no pagas este impuesto.' : '';
+    }
+    var tot = (ibi || 0) + (veh || 0);
+    if (ibi != null || veh) {
+      $('resTotal').innerHTML = 'Entre IBI e impuesto de vehículos, unos <b>' + f2.format(tot) + ' € al año</b> (' + f2.format(tot / 12) + ' € al mes). No incluye la tasa de basuras ni el agua.';
+      var q = [];
+      if (ibi) q.push('ibi=' + ibi.toFixed(2));
+      if (veh) q.push('ivtm=' + veh.toFixed(2));
+      $('enlaceReparto').innerHTML = q.length ? '<a href="/tus-impuestos-ayuntamiento-salamanca?' + q.join('&') + '">¿En qué gasta el Ayuntamiento esos ' + f2.format(tot) + ' €? →</a>' : '';
+    } else {
+      $('resTotal').textContent = '';
+      $('enlaceReparto').textContent = '';
+    }
+  }
+  fetch('/impuestos-municipales-salamanca.json').then(function (r) { return r.json(); }).then(function (d) {
+    d.impuestos.forEach(function (x) {
+      if (x.siglas === 'IBI') {
+        var v = parseFloat(String(x.tipo_impositivo_vigente.bienes_urbanos).replace('%', '').replace(',', '.'));
+        if (isFinite(v)) { IBI = v; $('tipoIbiTxt').textContent = String(v).replace('.', ',') + ' %'; }
+      }
+      if (x.siglas === 'IVTM') { TUR = x.tipo_impositivo_vigente.turismos_euros_por_CV_fiscal; MOTO = x.tipo_impositivo_vigente.motocicletas_euros; }
+    });
+    calcular();
+  }).catch(function () {
+    $('resVeh').textContent = 'No se han podido cargar las cuotas. Inténtalo de nuevo más tarde.';
+  });
+  ['vc'].forEach(function (id) { $(id).addEventListener('input', calcular); });
+  ['bonIbi', 'tramo', 'bonVeh'].forEach(function (id) { $(id).addEventListener('change', calcular); });
+  $('tipoVeh').addEventListener('change', function () { tramos(); calcular(); });
+  tramos();
+})();
+</script>

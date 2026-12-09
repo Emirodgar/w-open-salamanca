@@ -20,6 +20,8 @@ permalink: tus-impuestos-ayuntamiento-salamanca
 
 <h2>Calcula tu parte</h2>
 
+<p class="pres-nota">¿No sabes cuánto pagas? Estímalo con la <a href="/calculadora-ibi-vehiculos-salamanca">calculadora de IBI e impuesto de vehículos</a>, que trae aquí el resultado.</p>
+
 <form class="imp-form" onsubmit="return false" aria-label="Importes que pagas al Ayuntamiento">
   <div class="imp-campo">
     <label for="impIbi">IBI (€ al año)</label>
@@ -158,6 +160,12 @@ document.addEventListener('DOMContentLoaded', function () {
     var s = document.getElementById('impAnio');
     Object.keys(d.anios).filter(function (y) { return d.anios[y].politicas; }).sort().reverse().forEach(function (y) {
       var o = document.createElement('option'); o.value = y; o.textContent = y; s.appendChild(o);
+    });
+    // Precarga desde la calculadora de IBI e IVTM (?ibi=...&ivtm=...)
+    var qs = new URLSearchParams(location.search);
+    [['ibi', 'impIbi'], ['ivtm', 'impIvtm'], ['tasas', 'impTasas']].forEach(function (x) {
+      var v = parseFloat(qs.get(x[0]));
+      if (isFinite(v) && v > 0) document.getElementById(x[1]).value = String(Math.round(v * 100) / 100).replace('.', ',');
     });
     ['impIbi', 'impIvtm', 'impTasas'].forEach(function (id) { document.getElementById(id).addEventListener('input', pinta); });
     s.addEventListener('change', pinta);
