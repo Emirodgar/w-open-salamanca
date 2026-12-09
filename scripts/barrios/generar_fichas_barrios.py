@@ -187,7 +187,8 @@ def main():
 
         # Textos ya formateados (miles con punto, decimales con coma) para el layout
         txt_pob = (f"{nombre} tiene {miles(hab)} habitantes: {miles(muj)} mujeres y {miles(hom)} hombres. "
-                   f"Es el {puesto(hab, v_hab)}.º barrio más poblado de {n} y el {puesto(p65, v_65)}.º con más peso de mayores de 65 años.")
+                   f"Es {orden_txt} de los {n} barrios con ficha y "
+                   + ("el que tiene más peso de mayores de 65 años." if puesto(p65, v_65) == 1 else f"el {puesto(p65, v_65)}.º con más peso de mayores de 65 años."))
         if dens:
             txt_pob += f" Con unos {dec(km2, 2)} km², su densidad ronda los {miles(dens)} habitantes por km²."
         leyenda = {
