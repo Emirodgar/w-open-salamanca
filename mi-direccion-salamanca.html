@@ -19,7 +19,6 @@ dataset_files:
   .dir-busca input{flex:1 1 280px;padding:.6rem .8rem;font:inherit;border:1px solid var(--border-color);border-radius:6px}
   .dir-busca input:focus-visible,.dir-busca button:focus-visible{outline:3px solid var(--accent-color);outline-offset:2px}
   .dir-busca button{padding:.6rem 1rem;font:inherit;border-radius:6px;border:1px solid var(--primary-color);background:var(--primary-color);color:#fff;cursor:pointer}
-  .dir-busca button.sec{background:#fff;color:var(--primary-color)}
   .dir-opciones{list-style:none;padding:0;margin:.3rem 0}
   .dir-opciones li{margin:0}.dir-opciones li::before{content:none}
   .dir-opciones button{background:none;border:none;padding:.3rem 0;color:var(--primary-color);text-decoration:underline;cursor:pointer;font:inherit;text-align:left}
@@ -43,9 +42,8 @@ dataset_files:
     <label for="dirTexto" class="sr-only" style="position:absolute;left:-9999px">Dirección</label>
     <input id="dirTexto" type="text" autocomplete="street-address" placeholder="Por ejemplo, Paseo de Canalejas 50">
     <button type="submit">Buscar</button>
-    <button type="button" class="sec" id="dirGps">Usar mi ubicación</button>
   </form>
-  <p class="dir-aviso">La dirección se envía al buscador de OpenStreetMap (Nominatim) para situarla en el mapa; tu ubicación no sale de tu navegador. Open Salamanca no guarda ninguna de las dos.</p>
+  <p class="dir-aviso">Solo se buscan direcciones de Salamanca capital: no hace falta escribir la ciudad. La dirección se envía al buscador de OpenStreetMap (Nominatim) para situarla en el mapa; Open Salamanca no la guarda.</p>
   <ul class="dir-opciones" id="dirOpciones"></ul>
 
   <div id="dirMapa" role="application" aria-label="Mapa de Salamanca: pincha para elegir un punto"></div>
@@ -137,7 +135,7 @@ dataset_files:
   function buscar(q) {
     $('dirOpciones').innerHTML = '<li>Buscando…</li>';
     var url = 'https://nominatim.openstreetmap.org/search?format=jsonv2&limit=5&countrycodes=es&bounded=1&viewbox=' +
-      [BBOX[1], BBOX[2], BBOX[3], BBOX[0]].join(',') + '&q=' + encodeURIComponent(q + ', Salamanca');
+      [BBOX[1], BBOX[2], BBOX[3], BBOX[0]].join(',') + '&q=' + encodeURIComponent(q.replace(/,?\s*salamanca\s*$/i, '') + ', Salamanca');
     fetch(url, { headers: { 'Accept-Language': 'es' } }).then(function (r) { return r.json(); }).then(function (res) {
       if (!res.length) { $('dirOpciones').innerHTML = '<li>No se ha encontrado esa dirección dentro de Salamanca. Prueba sin el número o pincha en el mapa.</li>'; return; }
       if (res.length === 1) { $('dirOpciones').innerHTML = ''; analizar(+res[0].lat, +res[0].lon, res[0].display_name); return; }
@@ -156,11 +154,6 @@ dataset_files:
     serv = d[0].servicios; paradas = d[1]; barrios = d[2].barrios;
     mapa.on('click', function (e) { $('dirOpciones').innerHTML = ''; analizar(e.latlng.lat, e.latlng.lng); });
     $('dirForm').addEventListener('submit', function (e) { e.preventDefault(); var q = $('dirTexto').value.trim(); if (q.length > 2) buscar(q); });
-    $('dirGps').addEventListener('click', function () {
-      if (!navigator.geolocation) return;
-      navigator.geolocation.getCurrentPosition(function (p) { analizar(p.coords.latitude, p.coords.longitude, 'Tu ubicación'); },
-        function () { $('dirOpciones').innerHTML = '<li>No se ha podido obtener tu ubicación.</li>'; });
-    });
   }).catch(function () { $('dirRes').innerHTML = '<p class="dir-res">No se han podido cargar los datos. Inténtalo de nuevo más tarde.</p>'; });
 })();
 </script>
