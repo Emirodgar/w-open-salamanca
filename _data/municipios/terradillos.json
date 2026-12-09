@@ -1,0 +1,500 @@
+{
+ "slug": "terradillos",
+ "url_canonica": "https://opensalamanca.es/municipios/terradillos",
+ "nombre": "Terradillos",
+ "codigo_ine": "37322",
+ "provincia": "Salamanca",
+ "comarca": "Tierra de Alba",
+ "actualizado": "2026-12-09",
+ "actualizado_texto": "9 de diciembre de 2026",
+ "estado_ficha": "población, renta, paro, alcalde, pleno y servicios contrastados con fuente oficial o prensa; superficie, operador del autobús, festivos locales y año de llegada de IU a la alcaldía pendientes de fuente oficial",
+ "licencia": "CC BY 4.0",
+ "sameas": [
+  "https://es.wikipedia.org/wiki/Terradillos",
+  "http://ayto-terradillos.com/"
+ ],
+ "geo": {
+  "lat": 40.83972,
+  "lng": -5.5425,
+  "elevation": 882
+ },
+ "resumen": "Terradillos es un municipio de la Tierra de Alba, entre Salamanca y Alba de Tormes, con 3.412 habitantes a 1 de enero de 2026 (INE), el duodécimo de la provincia. Casi toda su población vive en la urbanización El Encinar, a unos 10 km de la capital, y en Los Cisnes; el pueblo de Terradillos tiene menos de 200 vecinos. Tras perder población entre 2010 y 2020, ha ganado 308 habitantes desde 2023. Lo gobierna Izquierda Unida con mayoría absoluta (6 de 11 concejales) y el alcalde es Alejandro Álvarez García.",
+ "rapida": [
+  {
+   "k": "Provincia",
+   "v": "Salamanca (Castilla y León)"
+  },
+  {
+   "k": "Código INE",
+   "v": "37322"
+  },
+  {
+   "k": "Población",
+   "v": "3.412 habitantes (INE, 1 de enero de 2026): 1.753 mujeres y 1.659 hombres; 12.º municipio de la provincia"
+  },
+  {
+   "k": "Núcleos",
+   "v": "El Encinar (2.647 habitantes), Los Cisnes (461) y Terradillos (175), según el padrón de 2025"
+  },
+  {
+   "k": "Situación",
+   "v": "Entre Salamanca y Alba de Tormes: el pueblo está a 2 km de Alba y El Encinar, a unos 10 km de la capital"
+  },
+  {
+   "k": "Alcalde",
+   "v": "Alejandro Álvarez García (Izquierda Unida)"
+  },
+  {
+   "k": "Pleno",
+   "v": "11 concejales: 6 IU, 3 PP y 2 PSOE (mandato 2023-2027)"
+  },
+  {
+   "k": "Renta bruta media 2024",
+   "v": "22.680 € por declaración, 25.ª de los 29 municipios salmantinos con datos propios"
+  },
+  {
+   "k": "Altitud",
+   "v": "882 m (AEMET)"
+  }
+ ],
+ "poblacion": {
+  "texto": "Terradillos tenía 3.412 habitantes a 1 de enero de 2026, 98 más que un año antes (+3,0 %), y es el duodécimo municipio de la provincia por población. Llegó a 3.450 en 2010, bajó hasta 3.041 en 2020 y desde 2023 ha ganado 308 vecinos, un crecimiento del 9,9 % en tres años. En los últimos diez años ha crecido un 10,5 %. Según el padrón por núcleos, la mayor parte de la población vive en El Encinar (2.647 en 2025) y Los Cisnes (461); el pueblo tiene 175. Hay más mujeres que hombres (1.753 frente a 1.659).",
+  "serie": [
+   {
+    "anio": 2005,
+    "habitantes": 3206,
+    "texto": "3.206"
+   },
+   {
+    "anio": 2006,
+    "habitantes": 3283,
+    "texto": "3.283"
+   },
+   {
+    "anio": 2007,
+    "habitantes": 3389,
+    "texto": "3.389"
+   },
+   {
+    "anio": 2008,
+    "habitantes": 3430,
+    "texto": "3.430"
+   },
+   {
+    "anio": 2009,
+    "habitantes": 3438,
+    "texto": "3.438"
+   },
+   {
+    "anio": 2010,
+    "habitantes": 3450,
+    "texto": "3.450"
+   },
+   {
+    "anio": 2011,
+    "habitantes": 3419,
+    "texto": "3.419"
+   },
+   {
+    "anio": 2012,
+    "habitantes": 3371,
+    "texto": "3.371"
+   },
+   {
+    "anio": 2013,
+    "habitantes": 3314,
+    "texto": "3.314"
+   },
+   {
+    "anio": 2014,
+    "habitantes": 3202,
+    "texto": "3.202"
+   },
+   {
+    "anio": 2015,
+    "habitantes": 3152,
+    "texto": "3.152"
+   },
+   {
+    "anio": 2016,
+    "habitantes": 3089,
+    "texto": "3.089"
+   },
+   {
+    "anio": 2017,
+    "habitantes": 3053,
+    "texto": "3.053"
+   },
+   {
+    "anio": 2018,
+    "habitantes": 3051,
+    "texto": "3.051"
+   },
+   {
+    "anio": 2019,
+    "habitantes": 3046,
+    "texto": "3.046"
+   },
+   {
+    "anio": 2020,
+    "habitantes": 3041,
+    "texto": "3.041"
+   },
+   {
+    "anio": 2021,
+    "habitantes": 3096,
+    "texto": "3.096"
+   },
+   {
+    "anio": 2022,
+    "habitantes": 3094,
+    "texto": "3.094"
+   },
+   {
+    "anio": 2023,
+    "habitantes": 3104,
+    "texto": "3.104"
+   },
+   {
+    "anio": 2024,
+    "habitantes": 3220,
+    "texto": "3.220"
+   },
+   {
+    "anio": 2025,
+    "habitantes": 3314,
+    "texto": "3.314"
+   },
+   {
+    "anio": 2026,
+    "habitantes": 3412,
+    "texto": "3.412"
+   }
+  ],
+  "fuente": {
+   "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+   "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+  }
+ },
+ "cifras": [
+  {
+   "concepto": "Población a 1 de enero de 2026",
+   "valor": "3.412 habitantes (12.º municipio de la provincia)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Variación de la población 2023-2026",
+   "valor": "+308 habitantes (+9,9 %)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Variación de la población 2016-2026",
+   "valor": "+10,5 % (de 3.089 a 3.412)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Población por núcleo, 2025",
+   "valor": "El Encinar 2.647, Los Cisnes 461, Terradillos 175",
+   "fuente": {
+    "t": "City Population, localidades de Terradillos según el padrón del INE (fuente secundaria)",
+    "u": "https://citypopulation.de/en/spain/localities/salamanca/37322__terradillos/"
+   }
+  },
+  {
+   "concepto": "Renta bruta media por declaración de IRPF, 2024",
+   "valor": "22.680 € (+0,7 % sobre los 22.515 € de 2023)",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Renta disponible media por declaración, 2024",
+   "valor": "19.206 €",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Puesto por renta bruta media, 2024",
+   "valor": "25.º de los 29 municipios salmantinos con datos propios; 217.º de Castilla y León (23 puestos menos que en 2023) y 2.167.º de España",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Paro registrado, octubre de 2026",
+   "valor": "278 personas: 170 mujeres y 108 hombres; 205 del sector servicios",
+   "fuente": {
+    "t": "SEPE, Paro registrado por municipios, Salamanca, octubre de 2026",
+    "u": "https://www.sepe.es/HomeSepe/dam/jcr:5eb3adbc-2148-4b25-97a1-ec91d1f68833/MUNI_SALAMANCA_1026.pdf"
+   }
+  },
+  {
+   "concepto": "Participación en las municipales de 2023",
+   "valor": "59,7 %",
+   "fuente": {
+    "t": "Ministerio del Interior (infoelectoral), resultados por municipio",
+    "u": "https://infoelectoral.interior.gob.es/"
+   }
+  }
+ ],
+ "nota_cifras": "La participación electoral la calcula Open Salamanca como (votos válidos + nulos) / censo, con datos del Ministerio del Interior. La población por núcleo procede del padrón de 2025 y no suma exactamente el total municipal porque hay población diseminada.",
+ "ayuntamiento": {
+  "texto": "El alcalde es Alejandro Álvarez García, de Izquierda Unida, que firma como alcalde en el BOE de agosto de 2025. IU ganó las municipales de 2019 y 2023 con mayoría absoluta: en 2023 obtuvo el 50,5 % de los votos válidos y 6 de los 11 concejales, frente a 3 del PP y 2 del PSOE. Es uno de los dos municipios de la provincia en los que IU fue la lista más votada en 2023. En las demás elecciones el voto se reparte entre PP y PSOE, casi empatados en las generales de 2023 (36,0 % y 35,3 %), y en las autonómicas de 2022 ganó el PSOE.",
+  "elecciones": [
+   {
+    "eleccion": "Municipales 2023",
+    "url": "/elecciones-municipios-salamanca",
+    "participacion": "59,7 %",
+    "top": [
+     "IU 50,5 % (6 concejales)",
+     "PP 30,1 % (3)",
+     "PSOE 18,8 % (2)"
+    ]
+   },
+   {
+    "eleccion": "Europeas 2024",
+    "url": "/elecciones/",
+    "participacion": "43,1 %",
+    "top": [
+     "PP 38,4 %",
+     "PSOE 34,3 %",
+     "Vox 11,9 %"
+    ]
+   },
+   {
+    "eleccion": "Generales 2023",
+    "url": "/elecciones/",
+    "participacion": "67,0 %",
+    "top": [
+     "PP 36,0 %",
+     "PSOE 35,3 %",
+     "Vox 17,1 %"
+    ]
+   },
+   {
+    "eleccion": "Autonómicas 2022",
+    "url": "/elecciones/",
+    "participacion": "52,1 %",
+    "top": [
+     "PSOE 33,7 %",
+     "PP 28,6 %",
+     "Vox 19,1 %"
+    ]
+   },
+   {
+    "eleccion": "Municipales 2019",
+    "url": "/elecciones-municipios-salamanca",
+    "participacion": "61,7 %",
+    "top": [
+     "IU 47,1 % (6 concejales)",
+     "PP 27,5 % (3)",
+     "PSOE 18,3 % (2)"
+    ]
+   }
+  ],
+  "nota": "Porcentajes sobre votos válidos (candidaturas más votos en blanco), con los datos del Ministerio del Interior que usa el panel de elecciones de Open Salamanca; el reparto de concejales lo calcula Open Salamanca por D'Hondt sobre 11 concejales. El resultado de 2023 coincide con el que publica elDiario.es y con la corporación del Ayuntamiento."
+ },
+ "economia": {
+  "texto": "Terradillos es sobre todo residencial: ninguna de las 99 mayores empresas de la provincia tiene allí su domicilio social y su renta media (22.680 € por declaración en 2024) es la 25.ª de los 29 municipios salmantinos con datos propios, con un crecimiento de solo el 0,7 % sobre 2023. El paro registrado era de 278 personas en octubre de 2026, 205 de ellas del sector servicios.",
+  "empresas": []
+ },
+ "servicios": [
+  {
+   "tipo": "Sanidad",
+   "texto": "Dos consultorios locales, en El Encinar y en el pueblo, dentro de la zona básica de salud de Alba de Tormes.",
+   "fuente": {
+    "t": "Junta de Castilla y León (Sacyl), centros de salud de Salamanca con cita previa",
+    "u": "https://www.saludcastillayleon.es/es/citaprevia/centros-adscritos-sistema-cita-previa/salamanca"
+   }
+  },
+  {
+   "tipo": "Educación",
+   "texto": "En El Encinar están el CEIP Rafael Alberti, el IES Quercus, instituto público en el propio municipio, y una escuela infantil municipal de 0 a 3 años.",
+   "fuente": {
+    "t": "Ayuntamiento de Terradillos, Educación",
+    "u": "http://ayto-terradillos.com/opencms/opencms/areas-municipales/educacion/cursos-educacion/"
+   }
+  },
+  {
+   "tipo": "Transporte",
+   "texto": "Autobús a Salamanca por la carretera de Alba de Tormes. En 2024 se plantearon en las Cortes de Castilla y León preguntas sobre retrasos y sobre autobuses que no entran en Los Cisnes; la Junta confirmó un servicio El Encinar-Salamanca a las 7.45 en periodo escolar.",
+   "fuente": {
+    "t": "Cortes de Castilla y León, BOCCL n.º 313 (14/08/2024): contestación de la Junta sobre el autobús de El Encinar",
+    "u": "https://sirdoc.ccyl.es/Sirdoc/PDF/PUBLOFI/BO/CCL/11L/BOCCL1100313/BOCCL-11-009591.pdf"
+   }
+  },
+  {
+   "tipo": "Agua",
+   "texto": "En junio de 2026 el análisis de arsénico del abastecimiento de El Encinar y Los Cisnes dio 7,8 µg/l, por debajo del límite legal de 10, y el agua se declaró apta para el consumo.",
+   "fuente": {
+    "t": "Ayuntamiento de Terradillos (30/06/2026): análisis de arsénico del abastecimiento de agua",
+    "u": "http://ayto-terradillos.com/opencms/opencms/detalle-noticia/ANALISIS-ARSENICO-ABASTECIMIENTO-DE-AGUA/"
+   }
+  }
+ ],
+ "que_ver": [
+  {
+   "titulo": "Dehesa y Vía de la Plata",
+   "texto": "El término está atravesado por el Camino Natural de la Vía de la Plata, que enlaza la web municipal, y el Ayuntamiento organiza rutas por la dehesa desde el área de autocaravanas de El Encinar.",
+   "fuente": {
+    "t": "Turismo de Castilla y León, área de autocaravanas de El Encinar",
+    "u": "https://www.turismocastillayleon.com/es/servicios/areas-servicio-autocaravanas/area-encinar"
+   }
+  },
+  {
+   "titulo": "Iglesia de la Asunción",
+   "texto": "Iglesia del siglo XVI; sus tablas renacentistas, atribuidas al llamado Maestro de Terradillos, se conservan hoy fuera del templo.",
+   "fuente": {
+    "t": "Wikipedia, Terradillos (fuente secundaria)",
+    "u": "https://es.wikipedia.org/wiki/Terradillos"
+   }
+  },
+  {
+   "titulo": "Fiestas",
+   "texto": "Conversión de San Pablo, patrón, el 25 de enero; Las Águedas, el 5 de febrero; la Asunción, el 15 de agosto, en el pueblo; y la Virgen de la Encina, el 4 de septiembre, en El Encinar. Además, Feria de Abril y una muestra de teatro en octubre.",
+   "fuente": {
+    "t": "Ayuntamiento de Terradillos, Ferias y fiestas",
+    "u": "http://ayto-terradillos.com/opencms/opencms/municipio/ferias-y-fiestas/"
+   }
+  }
+ ],
+ "en_open_salamanca": [
+  {
+   "t": "Renta por municipio en Salamanca",
+   "u": "/municipios-mayor-renta-salamanca",
+   "por_que": "Terradillos frente al resto de municipios de más de 1.000 habitantes"
+  },
+  {
+   "t": "Alba de Tormes, datos del municipio",
+   "u": "/municipios/alba-de-tormes",
+   "por_que": "el municipio vecino, cabecera de la zona de salud de Terradillos"
+  },
+  {
+   "t": "Resultados electorales por municipio",
+   "u": "/elecciones-municipios-salamanca",
+   "por_que": "el mapa del partido más votado en los 362 municipios, donde Terradillos es uno de los dos con IU como lista más votada en 2023"
+  }
+ ],
+ "no_verificado": [
+  "Año en que IU llegó a la alcaldía (2015 según Wikipedia) y resultado de 2019 por una fuente distinta del Ministerio del Interior.",
+  "Causa del aumento de población desde 2023: ninguna fuente lo explica.",
+  "Operador y frecuencias del autobús a Salamanca: la web municipal publica el horario en una imagen.",
+  "Festivos locales de 2026: no se ha encontrado el BOP.",
+  "Superficie (33,11 km²), gentilicio y dolmen de Piedras Hitas: solo los recogen Wikipedia o guías no oficiales.",
+  "Tasa de paro: el SEPE no publica población activa por municipio."
+ ],
+ "faq": [
+  {
+   "q": "¿Cuántos habitantes tiene Terradillos?",
+   "a": "3.412 a 1 de enero de 2026, según las cifras oficiales del INE: 1.753 mujeres y 1.659 hombres. Es el duodécimo municipio de la provincia de Salamanca y ha ganado 308 habitantes desde 2023."
+  },
+  {
+   "q": "¿El Encinar pertenece a Terradillos?",
+   "a": "Sí. La urbanización El Encinar, en la carretera de Salamanca a Alba de Tormes, es el núcleo principal del municipio de Terradillos, con 2.647 de sus habitantes en 2025. Los otros núcleos son Los Cisnes (461) y el propio pueblo de Terradillos (175)."
+  },
+  {
+   "q": "¿Quién es el alcalde de Terradillos?",
+   "a": "Alejandro Álvarez García, de Izquierda Unida, que gobierna con mayoría absoluta: 6 de los 11 concejales tras las municipales de 2023, en las que IU obtuvo el 50,5 % de los votos válidos."
+  },
+  {
+   "q": "¿Tiene instituto Terradillos?",
+   "a": "Sí. El IES Quercus está en El Encinar, junto al CEIP Rafael Alberti y una escuela infantil municipal."
+  },
+  {
+   "q": "¿Cuál es la renta media en Terradillos?",
+   "a": "22.680 € de renta bruta media por declaración de IRPF en 2024, la 25.ª de los 29 municipios salmantinos con datos propios, según la Agencia Tributaria."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+   "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+  },
+  {
+   "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+   "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+  },
+  {
+   "t": "SEPE, Paro registrado por municipios, Salamanca, octubre de 2026",
+   "u": "https://www.sepe.es/HomeSepe/dam/jcr:5eb3adbc-2148-4b25-97a1-ec91d1f68833/MUNI_SALAMANCA_1026.pdf"
+  },
+  {
+   "t": "Ministerio del Interior (infoelectoral), resultados por municipio",
+   "u": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "t": "elDiario.es, resultados de las municipales de 2023 en Terradillos",
+   "u": "https://elecciones.eldiario.es/municipales/28-mayo-2023/castilla-y-leon/salamanca/terradillos"
+  },
+  {
+   "t": "Ayuntamiento de Terradillos, Corporación municipal",
+   "u": "http://ayto-terradillos.com/opencms/opencms/ayuntamiento/corporacion-municipal/"
+  },
+  {
+   "t": "BOE-A-2025-17096 (22/08/2025): resolución del Ayuntamiento de Terradillos firmada por el alcalde",
+   "u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-17096"
+  },
+  {
+   "t": "Ayuntamiento de Terradillos, Núcleos de población",
+   "u": "http://ayto-terradillos.com/opencms/opencms/ayuntamiento/nucleos-de-poblacion/"
+  },
+  {
+   "t": "City Population, localidades de Terradillos según el padrón del INE (fuente secundaria)",
+   "u": "https://citypopulation.de/en/spain/localities/salamanca/37322__terradillos/"
+  },
+  {
+   "t": "Ayuntamiento de Terradillos, Equipamientos",
+   "u": "http://ayto-terradillos.com/opencms/opencms/ayuntamiento/equipamientos/"
+  },
+  {
+   "t": "Junta de Castilla y León (Sacyl), centros de salud de Salamanca con cita previa",
+   "u": "https://www.saludcastillayleon.es/es/citaprevia/centros-adscritos-sistema-cita-previa/salamanca"
+  },
+  {
+   "t": "Ayuntamiento de Terradillos, Educación",
+   "u": "http://ayto-terradillos.com/opencms/opencms/areas-municipales/educacion/cursos-educacion/"
+  },
+  {
+   "t": "Cortes de Castilla y León, BOCCL n.º 313 (14/08/2024): contestación de la Junta sobre el autobús de El Encinar",
+   "u": "https://sirdoc.ccyl.es/Sirdoc/PDF/PUBLOFI/BO/CCL/11L/BOCCL1100313/BOCCL-11-009591.pdf"
+  },
+  {
+   "t": "Ayuntamiento de Terradillos (30/06/2026): análisis de arsénico del abastecimiento de agua",
+   "u": "http://ayto-terradillos.com/opencms/opencms/detalle-noticia/ANALISIS-ARSENICO-ABASTECIMIENTO-DE-AGUA/"
+  },
+  {
+   "t": "Ayuntamiento de Terradillos (06/11/2025): fondos Next Generation para instalaciones fotovoltaicas",
+   "u": "http://ayto-terradillos.com/opencms/opencms/detalle-noticia/FONDOS-NEXT-GENERATION/"
+  },
+  {
+   "t": "Ayuntamiento de Terradillos, Ferias y fiestas",
+   "u": "http://ayto-terradillos.com/opencms/opencms/municipio/ferias-y-fiestas/"
+  },
+  {
+   "t": "Turismo de Castilla y León, área de autocaravanas de El Encinar",
+   "u": "https://www.turismocastillayleon.com/es/servicios/areas-servicio-autocaravanas/area-encinar"
+  },
+  {
+   "t": "AEMET, predicción para Terradillos (altitud)",
+   "u": "https://www.aemet.es/es/eltiempo/prediccion/municipios/terradillos-id37322"
+  },
+  {
+   "t": "Wikipedia, Terradillos (fuente secundaria)",
+   "u": "https://es.wikipedia.org/wiki/Terradillos"
+  }
+ ],
+ "como_citar": "Open Salamanca, «Terradillos (Salamanca): datos del municipio», actualizado el 9 de diciembre de 2026, https://opensalamanca.es/municipios/terradillos. Licencia CC BY 4.0."
+}
