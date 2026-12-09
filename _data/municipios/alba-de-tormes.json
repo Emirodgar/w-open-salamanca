@@ -1,0 +1,576 @@
+{
+ "slug": "alba-de-tormes",
+ "url_canonica": "https://opensalamanca.es/municipios/alba-de-tormes",
+ "nombre": "Alba de Tormes",
+ "codigo_ine": "37008",
+ "provincia": "Salamanca",
+ "comarca": "Tierra de Alba",
+ "actualizado": "2026-12-09",
+ "actualizado_texto": "9 de diciembre de 2026",
+ "estado_ficha": "población, renta, paro, alcaldesa, pleno, patrimonio y servicios contrastados con fuente oficial o prensa; festivos locales y oferta actual de FP pendientes de fuente oficial",
+ "licencia": "CC BY 4.0",
+ "sameas": [
+  "https://es.wikipedia.org/wiki/Alba_de_Tormes",
+  "https://albadetormes.com/"
+ ],
+ "geo": {
+  "lat": 40.82472,
+  "lng": -5.51611,
+  "elevation": 830
+ },
+ "resumen": "Alba de Tormes es una villa a orillas del Tormes, a 22 km al sureste de Salamanca, con 5.207 habitantes a 1 de enero de 2026 (INE), el décimo municipio de la provincia. En la basílica de la Anunciación, del convento de las Carmelitas, está el sepulcro de Santa Teresa de Jesús; su casco es conjunto histórico desde 2012 y tiene tres iglesias declaradas Bien de Interés Cultural. Conserva además una tradición alfarera con museo y feria propios. La alcaldesa es Concepción Miguélez Simón, en el cargo desde 2007, que gobierna en minoría desde la ruptura del pacto con Vox en marzo de 2025 y ha anunciado que dejará la alcaldía en 2027.",
+ "rapida": [
+  {
+   "k": "Provincia",
+   "v": "Salamanca (Castilla y León)"
+  },
+  {
+   "k": "Código INE",
+   "v": "37008"
+  },
+  {
+   "k": "Población",
+   "v": "5.207 habitantes (INE, 1 de enero de 2026): 2.624 hombres y 2.583 mujeres; 10.º municipio de la provincia"
+  },
+  {
+   "k": "Situación",
+   "v": "A orillas del Tormes, a 22 km de Salamanca; núcleos de Amatos, El Pinar, Palomares y Torrejón"
+  },
+  {
+   "k": "Superficie y altitud",
+   "v": "46,51 km² y 830 m (Ayuntamiento)"
+  },
+  {
+   "k": "Alcaldesa",
+   "v": "María Concepción Miguélez Simón, alcaldesa desde 2007; elegida en la lista del PP, se dio de baja como afiliada en septiembre de 2024"
+  },
+  {
+   "k": "Pleno",
+   "v": "13 concejales: 6 del grupo PP, 4 PSOE, 2 Ciudadanos y 1 no adscrito (elegido por Vox) (mandato 2023-2027)"
+  },
+  {
+   "k": "Renta bruta media 2024",
+   "v": "25.611 € por declaración, 16.ª de los 29 municipios salmantinos con datos propios"
+  },
+  {
+   "k": "Gentilicio",
+   "v": "albense"
+  }
+ ],
+ "poblacion": {
+  "texto": "Alba de Tormes tenía 5.207 habitantes a 1 de enero de 2026, 108 más que un año antes (+2,1 %), y es el décimo municipio de la provincia por población. Alcanzó su máximo de la serie en 2011 (5.401), bajó hasta 5.058 en 2023 y desde entonces se ha recuperado en parte. En los últimos diez años la población está prácticamente estable (−0,4 %) y desde 2005 ha crecido un 5,1 %. Hay algo más de hombres que de mujeres (2.624 frente a 2.583).",
+  "serie": [
+   {
+    "anio": 2005,
+    "habitantes": 4953,
+    "texto": "4.953"
+   },
+   {
+    "anio": 2006,
+    "habitantes": 5021,
+    "texto": "5.021"
+   },
+   {
+    "anio": 2007,
+    "habitantes": 5134,
+    "texto": "5.134"
+   },
+   {
+    "anio": 2008,
+    "habitantes": 5242,
+    "texto": "5.242"
+   },
+   {
+    "anio": 2009,
+    "habitantes": 5331,
+    "texto": "5.331"
+   },
+   {
+    "anio": 2010,
+    "habitantes": 5391,
+    "texto": "5.391"
+   },
+   {
+    "anio": 2011,
+    "habitantes": 5401,
+    "texto": "5.401"
+   },
+   {
+    "anio": 2012,
+    "habitantes": 5382,
+    "texto": "5.382"
+   },
+   {
+    "anio": 2013,
+    "habitantes": 5365,
+    "texto": "5.365"
+   },
+   {
+    "anio": 2014,
+    "habitantes": 5341,
+    "texto": "5.341"
+   },
+   {
+    "anio": 2015,
+    "habitantes": 5309,
+    "texto": "5.309"
+   },
+   {
+    "anio": 2016,
+    "habitantes": 5229,
+    "texto": "5.229"
+   },
+   {
+    "anio": 2017,
+    "habitantes": 5198,
+    "texto": "5.198"
+   },
+   {
+    "anio": 2018,
+    "habitantes": 5166,
+    "texto": "5.166"
+   },
+   {
+    "anio": 2019,
+    "habitantes": 5186,
+    "texto": "5.186"
+   },
+   {
+    "anio": 2020,
+    "habitantes": 5166,
+    "texto": "5.166"
+   },
+   {
+    "anio": 2021,
+    "habitantes": 5159,
+    "texto": "5.159"
+   },
+   {
+    "anio": 2022,
+    "habitantes": 5092,
+    "texto": "5.092"
+   },
+   {
+    "anio": 2023,
+    "habitantes": 5058,
+    "texto": "5.058"
+   },
+   {
+    "anio": 2024,
+    "habitantes": 5122,
+    "texto": "5.122"
+   },
+   {
+    "anio": 2025,
+    "habitantes": 5099,
+    "texto": "5.099"
+   },
+   {
+    "anio": 2026,
+    "habitantes": 5207,
+    "texto": "5.207"
+   }
+  ],
+  "fuente": {
+   "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+   "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+  }
+ },
+ "cifras": [
+  {
+   "concepto": "Población a 1 de enero de 2026",
+   "valor": "5.207 habitantes (10.º municipio de la provincia)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Variación de la población 2016-2026",
+   "valor": "−0,4 % (de 5.229 a 5.207)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Variación de la población 2005-2026",
+   "valor": "+5,1 % (de 4.953 a 5.207)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Renta bruta media por declaración de IRPF, 2024",
+   "valor": "25.611 € (+5,7 % sobre los 24.241 € de 2023)",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Renta disponible media por declaración, 2024",
+   "valor": "21.285 €",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Puesto por renta bruta media, 2024",
+   "valor": "16.º de los 29 municipios salmantinos con datos propios; 154.º de Castilla y León (ocho puestos menos que en 2023) y 1.561.º de España",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Paro registrado, octubre de 2026",
+   "valor": "295 personas: 189 mujeres y 106 hombres; 222 del sector servicios",
+   "fuente": {
+    "t": "SEPE, Paro registrado por municipios, Salamanca, octubre de 2026",
+    "u": "https://www.sepe.es/HomeSepe/dam/jcr:5eb3adbc-2148-4b25-97a1-ec91d1f68833/MUNI_SALAMANCA_1026.pdf"
+   }
+  },
+  {
+   "concepto": "Visitantes durante la veneración de los restos de Santa Teresa (12-26 de mayo de 2025)",
+   "valor": "más de 90.000",
+   "fuente": {
+    "t": "La Gaceta de Salamanca (20/08/2025), pág. 16: más de 90.000 visitantes durante la veneración de los restos de Santa Teresa",
+    "u": "https://www.santamartadetormes.es/pics/secciones/la-gaceta-20082025-16.pdf"
+   }
+  },
+  {
+   "concepto": "Empresas entre las 99 mayores de la provincia por ventas 2024",
+   "valor": "2: Granja Rodríguez Serrano y Gruponani",
+   "fuente": {
+    "t": "InfoNIF (Economía3), ranking de ventas de empresas de Salamanca, 2024",
+    "u": "https://infonif.economia3.com/ranking/ventas-empresas/salamanca"
+   }
+  },
+  {
+   "concepto": "Participación en las municipales de 2023",
+   "valor": "75,0 %",
+   "fuente": {
+    "t": "Ministerio del Interior (infoelectoral), resultados por municipio",
+    "u": "https://infoelectoral.interior.gob.es/"
+   }
+  }
+ ],
+ "nota_cifras": "La participación electoral la calcula Open Salamanca como (votos válidos + nulos) / censo, con datos del Ministerio del Interior.",
+ "ayuntamiento": {
+  "texto": "La alcaldesa es María Concepción Miguélez Simón, alcaldesa desde 2007, que firma como tal en el BOE en 2026. Fue elegida en la lista del PP, que en 2023 ganó con el 44,9 % de los votos válidos y 6 de los 13 concejales, y gobernó con el concejal de Vox. En septiembre de 2024 se dio de baja como afiliada del PP, aunque la web municipal mantiene su grupo como PP. En marzo de 2025 se rompió el pacto con Vox y el gobierno quedó en minoría; en mayo de 2025 el concejal de Vox dejó el partido y pasó a no adscrito. En octubre de 2026 la alcaldesa anunció que dejará el cargo al terminar la legislatura, en 2027. En las demás elecciones gana el PP, con el 53,6 % en las europeas de 2024.",
+  "elecciones": [
+   {
+    "eleccion": "Municipales 2023",
+    "url": "/elecciones-municipios-salamanca",
+    "participacion": "75,0 %",
+    "top": [
+     "PP 44,9 % (6 concejales)",
+     "PSOE 32,2 % (4)",
+     "Cs 13,4 % (2)"
+    ]
+   },
+   {
+    "eleccion": "Europeas 2024",
+    "url": "/elecciones/",
+    "participacion": "55,6 %",
+    "top": [
+     "PP 53,6 %",
+     "PSOE 23,4 %",
+     "Vox 12,9 %"
+    ]
+   },
+   {
+    "eleccion": "Generales 2023",
+    "url": "/elecciones/",
+    "participacion": "76,7 %",
+    "top": [
+     "PP 50,5 %",
+     "PSOE 26,4 %",
+     "Vox 15,2 %"
+    ]
+   },
+   {
+    "eleccion": "Autonómicas 2022",
+    "url": "/elecciones/",
+    "participacion": "63,0 %",
+    "top": [
+     "PP 41,3 %",
+     "PSOE 25,5 %",
+     "Vox 21,7 %"
+    ]
+   },
+   {
+    "eleccion": "Municipales 2019",
+    "url": "/elecciones-municipios-salamanca",
+    "participacion": "78,3 %",
+    "top": [
+     "PP 42,0 % (6 concejales)",
+     "PSOE 38,5 % (5)",
+     "Cs 13,5 % (2)"
+    ]
+   }
+  ],
+  "nota": "Porcentajes sobre votos válidos (candidaturas más votos en blanco), con los datos del Ministerio del Interior que usa el panel de elecciones de Open Salamanca. En 2023 Vox (8,3 %) obtuvo un concejal. El reparto de 2023 coincide con la corporación que publica el Ayuntamiento."
+ },
+ "economia": {
+  "texto": "La propia alcaldesa describe el turismo, sobre todo el religioso ligado a Santa Teresa, como el motor principal de la economía albense: solo en las dos semanas de mayo de 2025 en que se expusieron los restos de la santa llegaron más de 90.000 visitantes. Dos de las 99 mayores empresas de la provincia tienen aquí su domicilio social: Granja Rodríguez Serrano, del sector agroganadero, y Gruponani, de automoción. El paro (295 personas en octubre de 2026) se concentra en los servicios: 222 de ellas.",
+  "empresas": [
+   {
+    "orden": 63,
+    "ficha": "granja-rodriguez-serrano",
+    "nombre": "Granja Rodríguez Serrano",
+    "sector": "agricultura, ganadería y pesca"
+   },
+   {
+    "orden": 82,
+    "ficha": "gruponani",
+    "nombre": "Gruponani",
+    "sector": "automoción"
+   }
+  ],
+  "nota": "Orden y sector según el ranking de ventas 2024 de InfoNIF; se cuenta el municipio del domicilio social."
+ },
+ "servicios": [
+  {
+   "tipo": "Sanidad",
+   "texto": "Centro de salud de Alba de Tormes, cabecera de su zona básica de salud, que atiende también a municipios de su entorno.",
+   "fuente": {
+    "t": "Junta de Castilla y León (Sacyl), Centro de Salud Alba de Tormes",
+    "u": "https://saludcastillayleon.es/es/mapa-centros-salud-castilla-leon/121918/"
+   }
+  },
+  {
+   "tipo": "Educación",
+   "texto": "CEIP Santa Teresa (público) y colegio concertado Santa Isabel, de las Terciarias Franciscanas. Instituto público IES Leonardo da Vinci, con ciclos de FP de grado medio de Electromecánica de Vehículos y, desde 2023, de Cuidados Auxiliares de Enfermería.",
+   "fuente": {
+    "t": "Junta de Castilla y León, Dirección Provincial de Educación de Salamanca: criterios complementarios de admisión 2025 (centros de Alba de Tormes)",
+    "u": "https://www.educa.jcyl.es/dpsalamanca/en/informacion-especifica-dp-salamanca/alumnos/admision-primer-ciclo-educacion-infantil-0-3-anos.files/1766150-CRITERIOS%20COMPLEMENTARIOS_7%20DE%20MARZO%202025.pdf"
+   }
+  },
+  {
+   "tipo": "Transporte",
+   "texto": "Autobús a Salamanca operado por Linecar, con un trayecto de 30 a 45 minutos.",
+   "fuente": {
+    "t": "Ayuntamiento de Alba de Tormes, Transportes",
+    "u": "https://albadetormes.com/opencms/opencms/el-municipio/Transportes.html"
+   }
+  }
+ ],
+ "que_ver": [
+  {
+   "titulo": "Sepulcro de Santa Teresa de Jesús",
+   "texto": "En la basílica de la Anunciación, del convento de las Carmelitas. Del 12 al 26 de mayo de 2025 se abrió el sepulcro y se expusieron los restos de la santa. Junto a él, el museo CARMUS (Museo Carmelitano Teresa de Jesús).",
+   "fuente": {
+    "t": "EFE/Infobae (26/05/2025): los restos de Santa Teresa salen a las calles de Alba antes de regresar a su sepulcro",
+    "u": "https://www.infobae.com/espana/agencias/2025/05/26/los-restos-de-santa-teresa-salen-a-las-calles-de-alba-antes-de-regresar-a-su-sepulcro/"
+   }
+  },
+  {
+   "titulo": "Conjunto histórico",
+   "texto": "La villa es conjunto histórico desde 2012; la declaración destaca la torre de la armería del antiguo castillo de los duques de Alba como seña de identidad.",
+   "fuente": {
+    "t": "BOE de 15/09/2012: Acuerdo 69/2012 de la Junta de Castilla y León, Conjunto Histórico de la Villa de Alba de Tormes",
+    "u": "https://www.boe.es/boe/dias/2012/09/15/pdfs/BOE-A-2012-11665.pdf"
+   }
+  },
+  {
+   "titulo": "Iglesias declaradas Bien de Interés Cultural",
+   "texto": "San Juan (1993), Santiago (1996) y la iglesia del convento de las Madres Isabeles (1996).",
+   "fuente": {
+    "t": "BOE de 26/11/1996: Decretos 242/1996 y 243/1996, iglesia de Santiago e iglesia del convento de las Madres Isabeles, Bienes de Interés Cultural",
+    "u": "https://boe.es/boe/dias/1996/11/26/pdfs/A35717-35717.pdf"
+   }
+  },
+  {
+   "titulo": "Alfarería",
+   "texto": "Tradición alfarera con museo propio, en obras de mejora desde septiembre de 2025, y Feria del Barro, que en 2026 se celebró el 10 y 11 de octubre. Alba pertenece a la Asociación Española de Ciudades de la Cerámica.",
+   "fuente": {
+    "t": "Ayuntamiento de Alba de Tormes, Alfarería y CeramiTUR",
+    "u": "https://albadetormes.com/opencms/opencms/areas-municipales/cultura/alfareria/ceramitur/"
+   }
+  },
+  {
+   "titulo": "Fiestas de Santa Teresa",
+   "texto": "En octubre, en torno al 15, fiesta de la santa; a finales de agosto se celebra además la Transverberación.",
+   "fuente": {
+    "t": "La Gaceta de Salamanca (04/10/2026): Concepción Miguélez dejará la alcaldía al terminar la legislatura",
+    "u": "https://www.lagacetadesalamanca.es/provincia/concepcion-miguelez-dejara-alcaldia-alba-tormes-finalizar-20261004204043-nt.html"
+   }
+  }
+ ],
+ "en_open_salamanca": [
+  {
+   "t": "Incendios forestales en la provincia",
+   "u": "/incendios-provincia-salamanca",
+   "por_que": "el incendio del 3 de agosto de 2026 en Alba, uno de los cuatro de la declaración de zona afectada gravemente"
+  },
+  {
+   "t": "Gastronomía de Salamanca",
+   "u": "/gastronomia-salamanca",
+   "por_que": "las almendras garrapiñadas de Alba entre la repostería de la provincia"
+  },
+  {
+   "t": "Museos de Salamanca",
+   "u": "/museos-salamanca",
+   "por_que": "el legado religioso de Alba entre los museos de la provincia"
+  },
+  {
+   "t": "Renta por municipio en Salamanca",
+   "u": "/municipios-mayor-renta-salamanca",
+   "por_que": "Alba frente al resto de municipios de más de 1.000 habitantes"
+  },
+  {
+   "t": "Resultados electorales por municipio",
+   "u": "/elecciones-municipios-salamanca",
+   "por_que": "el mapa del partido más votado en los 362 municipios"
+  }
+ ],
+ "no_verificado": [
+  "Festivos locales de 2026: no se ha encontrado el BOP; previsiblemente incluyen el 15 de octubre, Santa Teresa.",
+  "Oferta actual de FP del IES Leonardo da Vinci: la fuente es de 2023.",
+  "Colegio Santa Isabel: un directorio no oficial afirma que ha cerrado; no se ha podido confirmar.",
+  "Protección del torreón del castillo: no hay declaración individual localizada; los castillos están protegidos con carácter general desde el decreto de 1949.",
+  "Número anual de visitantes: solo hay cifra para la veneración de los restos de mayo de 2025.",
+  "Tasa de paro: el SEPE no publica población activa por municipio."
+ ],
+ "faq": [
+  {
+   "q": "¿Cuántos habitantes tiene Alba de Tormes?",
+   "a": "5.207 a 1 de enero de 2026, según las cifras oficiales del INE: 2.624 hombres y 2.583 mujeres. Es el décimo municipio de la provincia de Salamanca y ganó 108 habitantes en el último año."
+  },
+  {
+   "q": "¿Quién es la alcaldesa de Alba de Tormes?",
+   "a": "María Concepción Miguélez Simón, alcaldesa desde 2007. Fue elegida en la lista del PP, se dio de baja como afiliada en septiembre de 2024 y gobierna en minoría desde que se rompió el pacto con Vox en marzo de 2025. Ha anunciado que no seguirá tras las elecciones de 2027."
+  },
+  {
+   "q": "¿Dónde está enterrada Santa Teresa de Jesús?",
+   "a": "En Alba de Tormes, en la basílica de la Anunciación del convento de las Carmelitas, donde murió en 1582. En mayo de 2025 se abrió el sepulcro durante dos semanas y acudieron más de 90.000 visitantes."
+  },
+  {
+   "q": "¿Qué ver en Alba de Tormes?",
+   "a": "El sepulcro de Santa Teresa y el museo CARMUS, el conjunto histórico con la torre del antiguo castillo de los duques de Alba, las iglesias de San Juan, Santiago y las Madres Isabeles, declaradas Bien de Interés Cultural, y el museo de alfarería."
+  },
+  {
+   "q": "¿Cómo se llama a los habitantes de Alba de Tormes?",
+   "a": "Albenses, gentilicio que usa el propio Ayuntamiento."
+  },
+  {
+   "q": "¿Cuál es la renta media en Alba de Tormes?",
+   "a": "25.611 € de renta bruta media por declaración de IRPF en 2024, la 16.ª de los 29 municipios salmantinos con datos propios, según la Agencia Tributaria."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+   "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+  },
+  {
+   "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+   "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+  },
+  {
+   "t": "SEPE, Paro registrado por municipios, Salamanca, octubre de 2026",
+   "u": "https://www.sepe.es/HomeSepe/dam/jcr:5eb3adbc-2148-4b25-97a1-ec91d1f68833/MUNI_SALAMANCA_1026.pdf"
+  },
+  {
+   "t": "Ministerio del Interior (infoelectoral), resultados por municipio",
+   "u": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "t": "Ayuntamiento de Alba de Tormes, Información general del municipio",
+   "u": "https://albadetormes.com/opencms/opencms/el-municipio/informacion-general/"
+  },
+  {
+   "t": "Ayuntamiento de Alba de Tormes, Corporación municipal",
+   "u": "https://albadetormes.com/ayuntamiento/corporacion-municipal/"
+  },
+  {
+   "t": "BOE-A-2026-104 (02/01/2026): anuncio del Ayuntamiento de Alba de Tormes firmado por la alcaldesa",
+   "u": "https://boe.es/boe/dias/2026/01/02/pdfs/BOE-A-2026-104.pdf"
+  },
+  {
+   "t": "Salamanca24horas (06/02/2025): la alcaldesa de Alba se dio de baja del PP en septiembre de 2024",
+   "u": "https://www.salamanca24horas.com/provincia/alba-de-tormes/pp-salamanca-celebra-absolucion-alcaldesa"
+  },
+  {
+   "t": "La Gaceta de Salamanca (04/07/2023), pág. 14: gobierno de PP y Vox en Alba de Tormes",
+   "u": "https://www.santamartadetormes.es/pics/secciones/la-gaceta-04072023-14.pdf"
+  },
+  {
+   "t": "La Gaceta de Salamanca (13/03/2025): se rompe el pacto de gobierno de PP y Vox en Alba",
+   "u": "https://www.lagacetadesalamanca.es/provincia/ruptura-pacto-gobierno-pp-vox-alba-deja-20250313195114-nt.html"
+  },
+  {
+   "t": "Salamanca RTV al Día (30/05/2025): Juan Antonio Pascual deja Vox y pasa a concejal no adscrito",
+   "u": "https://salamancartvaldia.es/noticia/2025-05-30-juan-antonio-pascual-da-portazo-a-vox-y-pasa-a-ser-concejal-no-adscrito-solo-piensan-en-su-beneficio-369978"
+  },
+  {
+   "t": "La Gaceta de Salamanca (04/10/2026): Concepción Miguélez dejará la alcaldía al terminar la legislatura",
+   "u": "https://www.lagacetadesalamanca.es/provincia/concepcion-miguelez-dejara-alcaldia-alba-tormes-finalizar-20261004204043-nt.html"
+  },
+  {
+   "t": "Junta de Castilla y León (Sacyl), Centro de Salud Alba de Tormes",
+   "u": "https://saludcastillayleon.es/es/mapa-centros-salud-castilla-leon/121918/"
+  },
+  {
+   "t": "Junta de Castilla y León, Dirección Provincial de Educación de Salamanca: criterios complementarios de admisión 2025 (centros de Alba de Tormes)",
+   "u": "https://www.educa.jcyl.es/dpsalamanca/en/informacion-especifica-dp-salamanca/alumnos/admision-primer-ciclo-educacion-infantil-0-3-anos.files/1766150-CRITERIOS%20COMPLEMENTARIOS_7%20DE%20MARZO%202025.pdf"
+  },
+  {
+   "t": "La Gaceta de Salamanca (28/06/2023), pág. 15: nuevo ciclo de FP en el IES Leonardo da Vinci",
+   "u": "https://www.santamartadetormes.es/pics/secciones/la-gaceta-28062023-15.pdf"
+  },
+  {
+   "t": "Ayuntamiento de Alba de Tormes, Transportes",
+   "u": "https://albadetormes.com/opencms/opencms/el-municipio/Transportes.html"
+  },
+  {
+   "t": "EFE/Infobae (26/05/2025): los restos de Santa Teresa salen a las calles de Alba antes de regresar a su sepulcro",
+   "u": "https://www.infobae.com/espana/agencias/2025/05/26/los-restos-de-santa-teresa-salen-a-las-calles-de-alba-antes-de-regresar-a-su-sepulcro/"
+  },
+  {
+   "t": "La Gaceta de Salamanca (20/08/2025), pág. 16: más de 90.000 visitantes durante la veneración de los restos de Santa Teresa",
+   "u": "https://www.santamartadetormes.es/pics/secciones/la-gaceta-20082025-16.pdf"
+  },
+  {
+   "t": "BOE de 15/09/2012: Acuerdo 69/2012 de la Junta de Castilla y León, Conjunto Histórico de la Villa de Alba de Tormes",
+   "u": "https://www.boe.es/boe/dias/2012/09/15/pdfs/BOE-A-2012-11665.pdf"
+  },
+  {
+   "t": "BOE de 07/08/1993: Decreto 145/1993, iglesia de San Juan, Bien de Interés Cultural",
+   "u": "https://www.boe.es/boe/dias/1993/08/07/pdfs/A24044-24044.pdf"
+  },
+  {
+   "t": "BOE de 26/11/1996: Decretos 242/1996 y 243/1996, iglesia de Santiago e iglesia del convento de las Madres Isabeles, Bienes de Interés Cultural",
+   "u": "https://boe.es/boe/dias/1996/11/26/pdfs/A35717-35717.pdf"
+  },
+  {
+   "t": "Turismo de Castilla y León, CARMUS, Museo Carmelitano Teresa de Jesús",
+   "u": "https://www.turismocastillayleon.com/es/patrimonio-cultura/carmus-museo-carmelitano-teresa-jesus"
+  },
+  {
+   "t": "Ayuntamiento de Alba de Tormes, Alfarería y CeramiTUR",
+   "u": "https://albadetormes.com/opencms/opencms/areas-municipales/cultura/alfareria/ceramitur/"
+  },
+  {
+   "t": "La Gaceta de Salamanca (03/08/2026): incendio forestal en Alba de Tormes",
+   "u": "https://www.lagacetadesalamanca.es/sucesos/activo-incendio-forestal-alba-tormes-medios-desplegados-20260803131021-nt.html"
+  },
+  {
+   "t": "Salamancahoy (15/09/2026): zonas de Salamanca declaradas afectadas gravemente por incendios forestales",
+   "u": "https://www.salamancahoy.es/salamanca/provincia/zonas-salamanca-declaradas-afectadas-gravemente-incendios-forestales-20260915134016-nt.html"
+  },
+  {
+   "t": "InfoNIF (Economía3), ranking de ventas de empresas de Salamanca, 2024",
+   "u": "https://infonif.economia3.com/ranking/ventas-empresas/salamanca"
+  },
+  {
+   "t": "Wikipedia, Alba de Tormes (fuente secundaria)",
+   "u": "https://es.wikipedia.org/wiki/Alba_de_Tormes"
+  }
+ ],
+ "como_citar": "Open Salamanca, «Alba de Tormes (Salamanca): datos del municipio», actualizado el 9 de diciembre de 2026, https://opensalamanca.es/municipios/alba-de-tormes. Licencia CC BY 4.0."
+}

@@ -1,0 +1,5 @@
+---
+permalink: municipios/penaranda-de-bracamonte.json
+sitemap: false
+---
+{{ site.data.municipios["penaranda-de-bracamonte"] | jsonify }}

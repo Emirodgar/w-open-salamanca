@@ -1,0 +1,617 @@
+{
+ "slug": "penaranda-de-bracamonte",
+ "url_canonica": "https://opensalamanca.es/municipios/penaranda-de-bracamonte",
+ "nombre": "Peñaranda de Bracamonte",
+ "codigo_ine": "37246",
+ "provincia": "Salamanca",
+ "comarca": "Tierra de Peñaranda",
+ "actualizado": "2026-12-09",
+ "actualizado_texto": "9 de diciembre de 2026",
+ "estado_ficha": "población, renta, paro, alcaldesa, pleno, patrimonio y servicios contrastados con fuente oficial o prensa; superficie, colegios de primaria y mercado semanal pendientes de fuente oficial",
+ "licencia": "CC BY 4.0",
+ "sameas": [
+  "https://es.wikipedia.org/wiki/Pe%C3%B1aranda_de_Bracamonte"
+ ],
+ "geo": {
+  "lat": 40.90173,
+  "lng": -5.19797,
+  "elevation": 903
+ },
+ "resumen": "Peñaranda de Bracamonte es la cabecera de la Tierra de Peñaranda, al nordeste de la provincia de Salamanca, y tiene 6.316 habitantes a 1 de enero de 2026 (INE), el octavo municipio de la provincia. Tras perder población de 2012 a 2024, ha ganado 253 vecinos en dos años. Su casco antiguo es conjunto histórico-artístico desde 1973, tiene estación de tren en la línea Madrid-Ávila-Salamanca y acoge el Centro de Desarrollo Sociocultural de la Fundación Germán Sánchez Ruipérez. La alcaldesa es Carmen Ávila de Manueles (PSOE), que gobierna en minoría con 6 de los 13 concejales.",
+ "rapida": [
+  {
+   "k": "Provincia",
+   "v": "Salamanca (Castilla y León)"
+  },
+  {
+   "k": "Código INE",
+   "v": "37246"
+  },
+  {
+   "k": "Población",
+   "v": "6.316 habitantes (INE, 1 de enero de 2026): 3.218 mujeres y 3.098 hombres; 8.º municipio de la provincia"
+  },
+  {
+   "k": "Comarca",
+   "v": "Tierra de Peñaranda, de la que es cabecera"
+  },
+  {
+   "k": "Alcaldesa",
+   "v": "María del Carmen Ávila de Manueles (PSOE), en el cargo desde 2015"
+  },
+  {
+   "k": "Pleno",
+   "v": "13 concejales: 6 PSOE, 5 PP, 1 Vox y 1 Peñaranda en Común (mandato 2023-2027)"
+  },
+  {
+   "k": "Renta bruta media 2024",
+   "v": "23.609 € por declaración, 23.ª de los 29 municipios salmantinos con datos propios"
+  },
+  {
+   "k": "Altitud",
+   "v": "903 m (AEMET)"
+  },
+  {
+   "k": "Patrimonio protegido",
+   "v": "Conjunto histórico-artístico (1973) y convento de las Carmelitas Descalzas, Bien de Interés Cultural (1997)"
+  }
+ ],
+ "poblacion": {
+  "texto": "Peñaranda de Bracamonte tenía 6.316 habitantes a 1 de enero de 2026, 154 más que un año antes (+2,5 %), y es el octavo municipio de la provincia por población. Llegó a su máximo de la serie en 2012 (6.800) y perdió población cada año hasta 2024 (6.063); desde entonces ha ganado 253 vecinos. En los últimos diez años la población ha bajado un 2,4 % y desde 2005, un 1,6 %. Entre 2021 y 2025 fue el sexto municipio de la provincia con más llegadas desde el extranjero (425), según la estadística de migraciones recogida por la prensa. Hay más mujeres que hombres (3.218 frente a 3.098).",
+  "serie": [
+   {
+    "anio": 2005,
+    "habitantes": 6419,
+    "texto": "6.419"
+   },
+   {
+    "anio": 2006,
+    "habitantes": 6427,
+    "texto": "6.427"
+   },
+   {
+    "anio": 2007,
+    "habitantes": 6510,
+    "texto": "6.510"
+   },
+   {
+    "anio": 2008,
+    "habitantes": 6685,
+    "texto": "6.685"
+   },
+   {
+    "anio": 2009,
+    "habitantes": 6769,
+    "texto": "6.769"
+   },
+   {
+    "anio": 2010,
+    "habitantes": 6744,
+    "texto": "6.744"
+   },
+   {
+    "anio": 2011,
+    "habitantes": 6766,
+    "texto": "6.766"
+   },
+   {
+    "anio": 2012,
+    "habitantes": 6800,
+    "texto": "6.800"
+   },
+   {
+    "anio": 2013,
+    "habitantes": 6776,
+    "texto": "6.776"
+   },
+   {
+    "anio": 2014,
+    "habitantes": 6672,
+    "texto": "6.672"
+   },
+   {
+    "anio": 2015,
+    "habitantes": 6557,
+    "texto": "6.557"
+   },
+   {
+    "anio": 2016,
+    "habitantes": 6471,
+    "texto": "6.471"
+   },
+   {
+    "anio": 2017,
+    "habitantes": 6420,
+    "texto": "6.420"
+   },
+   {
+    "anio": 2018,
+    "habitantes": 6308,
+    "texto": "6.308"
+   },
+   {
+    "anio": 2019,
+    "habitantes": 6260,
+    "texto": "6.260"
+   },
+   {
+    "anio": 2020,
+    "habitantes": 6161,
+    "texto": "6.161"
+   },
+   {
+    "anio": 2021,
+    "habitantes": 6123,
+    "texto": "6.123"
+   },
+   {
+    "anio": 2022,
+    "habitantes": 6099,
+    "texto": "6.099"
+   },
+   {
+    "anio": 2023,
+    "habitantes": 6079,
+    "texto": "6.079"
+   },
+   {
+    "anio": 2024,
+    "habitantes": 6063,
+    "texto": "6.063"
+   },
+   {
+    "anio": 2025,
+    "habitantes": 6162,
+    "texto": "6.162"
+   },
+   {
+    "anio": 2026,
+    "habitantes": 6316,
+    "texto": "6.316"
+   }
+  ],
+  "fuente": {
+   "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+   "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+  }
+ },
+ "cifras": [
+  {
+   "concepto": "Población a 1 de enero de 2026",
+   "valor": "6.316 habitantes (8.º municipio de la provincia)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Variación de la población 2025-2026",
+   "valor": "+154 habitantes (+2,5 %)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Variación de la población 2016-2026",
+   "valor": "−2,4 % (de 6.471 a 6.316)",
+   "fuente": {
+    "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+    "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+   }
+  },
+  {
+   "concepto": "Llegadas desde el extranjero, 2021-2025",
+   "valor": "425, sexto municipio de la provincia",
+   "fuente": {
+    "t": "Salamancahoy (04/12/2026): los pueblos de Salamanca preferidos por los extranjeros para establecerse",
+    "u": "https://www.salamancahoy.es/salamanca/provincia/pueblos-salamanca-preferidos-extranjeros-establecerse-buscando-nuevo-20261204113011-nt.html"
+   }
+  },
+  {
+   "concepto": "Renta bruta media por declaración de IRPF, 2024",
+   "valor": "23.609 € (+5,9 % sobre los 22.299 € de 2023)",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Renta disponible media por declaración, 2024",
+   "valor": "19.907 €",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Puesto por renta bruta media, 2024",
+   "valor": "23.º de los 29 municipios salmantinos con datos propios; 201.º de Castilla y León (el mismo puesto que en 2023) y 1.983.º de España",
+   "fuente": {
+    "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+    "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+   }
+  },
+  {
+   "concepto": "Paro registrado, octubre de 2026",
+   "valor": "331 personas: 219 mujeres y 112 hombres; 239 del sector servicios y 47 de la industria",
+   "fuente": {
+    "t": "SEPE, Paro registrado por municipios, Salamanca, octubre de 2026",
+    "u": "https://www.sepe.es/HomeSepe/dam/jcr:5eb3adbc-2148-4b25-97a1-ec91d1f68833/MUNI_SALAMANCA_1026.pdf"
+   }
+  },
+  {
+   "concepto": "Empresas entre las 99 mayores de la provincia por ventas 2024",
+   "valor": "2: Dulca y Cauchos Bracamonte",
+   "fuente": {
+    "t": "InfoNIF (Economía3), ranking de ventas de empresas de Salamanca, 2024",
+    "u": "https://infonif.economia3.com/ranking/ventas-empresas/salamanca"
+   }
+  },
+  {
+   "concepto": "Participación en las municipales de 2023",
+   "valor": "70,9 %",
+   "fuente": {
+    "t": "Ministerio del Interior (infoelectoral), resultados por municipio",
+    "u": "https://infoelectoral.interior.gob.es/"
+   }
+  }
+ ],
+ "nota_cifras": "La participación electoral la calcula Open Salamanca como (votos válidos + nulos) / censo, con datos del Ministerio del Interior. Algunos medios dan 6.308 habitantes para 2026; la cifra oficial del INE es 6.316.",
+ "ayuntamiento": {
+  "texto": "La alcaldesa es María del Carmen Ávila de Manueles, del PSOE, alcaldesa desde 2015 y también diputada provincial; firma como alcaldesa en el BOE de junio de 2026. En 2023 el PSOE ganó con el 46,0 % de los votos válidos pero perdió la mayoría absoluta: 6 de 13 concejales, uno menos que en 2019. Ávila fue investida con los votos del PSOE y del concejal de Peñaranda en Común (7), frente a los 6 de PP y Vox. Gobierna en minoría: el presupuesto de 2025 salió adelante con el apoyo de Vox y el de 2026, con el de Peñaranda en Común. En las demás elecciones gana el PP, con el 49,3 % en las europeas de 2024.",
+  "elecciones": [
+   {
+    "eleccion": "Municipales 2023",
+    "url": "/elecciones-municipios-salamanca",
+    "participacion": "70,9 %",
+    "top": [
+     "PSOE 46,0 % (6 concejales)",
+     "PP 37,7 % (5)",
+     "Vox 8,0 % (1)"
+    ]
+   },
+   {
+    "eleccion": "Europeas 2024",
+    "url": "/elecciones/",
+    "participacion": "56,3 %",
+    "top": [
+     "PP 49,3 %",
+     "PSOE 33,2 %",
+     "Vox 8,7 %"
+    ]
+   },
+   {
+    "eleccion": "Generales 2023",
+    "url": "/elecciones/",
+    "participacion": "75,9 %",
+    "top": [
+     "PP 46,1 %",
+     "PSOE 35,1 %",
+     "Vox 12,4 %"
+    ]
+   },
+   {
+    "eleccion": "Autonómicas 2022",
+    "url": "/elecciones/",
+    "participacion": "63,6 %",
+    "top": [
+     "PP 37,0 %",
+     "PSOE 34,2 %",
+     "Vox 17,8 %"
+    ]
+   },
+   {
+    "eleccion": "Municipales 2019",
+    "url": "/elecciones-municipios-salamanca",
+    "participacion": "74,1 %",
+    "top": [
+     "PSOE 45,2 % (7 concejales)",
+     "PP 25,4 % (3)",
+     "Cs 18,9 % (2)"
+    ]
+   }
+  ],
+  "nota": "Porcentajes sobre votos válidos (candidaturas más votos en blanco), con los datos del Ministerio del Interior que usa el panel de elecciones de Open Salamanca; el reparto de concejales lo calcula Open Salamanca por D'Hondt. Peñaranda en Común obtuvo un concejal en 2023 (7,2 %) y en 2019 (9,0 %). El reparto de 2023 coincide con el que publicó la prensa."
+ },
+ "economia": {
+  "texto": "Además de los servicios, Peñaranda tiene industria propia. Dos de las 99 mayores empresas de la provincia tienen aquí su domicilio social: Dulca, de bollería y repostería industrial, que en enero de 2025 recibió incentivos regionales para una inversión de 12,9 millones de euros y 30 empleos y en diciembre de 2026 otros 1,98 millones; y Cauchos Bracamonte, que fabrica caucho en el polígono El Inestal. La Diputación mantiene en el municipio uno de sus tres viveros de empresas. El paro (331 personas en octubre de 2026) se concentra en los servicios (239); otras 47 personas proceden de la industria.",
+  "empresas": [
+   {
+    "orden": 30,
+    "ficha": "dulca",
+    "nombre": "Dulca",
+    "sector": "alimentación"
+   },
+   {
+    "orden": 67,
+    "ficha": "cauchos-bracamonte",
+    "nombre": "Cauchos Bracamonte",
+    "sector": "fabricación de caucho (InfoNIF la clasifica en industria maderera)"
+   }
+  ],
+  "nota": "Orden y sector según el ranking de ventas 2024 de InfoNIF; se cuenta el municipio del domicilio social. Las ayudas a Dulca de 2025 y 2026 pueden corresponder a fases del mismo proyecto."
+ },
+ "servicios": [
+  {
+   "tipo": "Sanidad",
+   "texto": "Centro de salud de Peñaranda, cabecera de su zona básica de salud. La Junta lo está ampliando (unos 906.600 euros, con 280 m² nuevos para fisioterapia y urgencias); las obras empezaron en 2026.",
+   "fuente": {
+    "t": "Salamanca RTV al Día (11/03/2026): comienzan los trabajos de ampliación del centro de salud de Peñaranda",
+    "u": "https://salamancartvaldia.es/noticia/2026-03-11-comienzan-los-trabajos-de-excavacion-para-la-ampliacion-del-centro-de-salud-387097"
+   }
+  },
+  {
+   "tipo": "Educación",
+   "texto": "Instituto público IES Peñaranda de Bracamonte, nacido en 2017 de la fusión de los IES Germán Sánchez Ruipérez y Tomás y Valiente, con ciclo de FP de Gestión Administrativa. En primaria, según los directorios de centros, los colegios públicos Miguel de Unamuno y Severiano Montero y el concertado La Encarnación, además de un centro de educación de adultos.",
+   "fuente": {
+    "t": "BOCYL de 19/06/2017: Acuerdo 30/2017 de la Junta de Castilla y León (creación del IES Peñaranda de Bracamonte por fusión de dos institutos)",
+    "u": "https://www.educa.jcyl.es/es/resumenbocyl/acuerdo-30-2017-15-junio-junta-castilla-leon-crean-modifica.ficheros/1028979-BOCYL-D-19062017-17.pdf"
+   }
+  },
+  {
+   "tipo": "Tren",
+   "texto": "Estación de Adif en la línea Madrid (Príncipe Pío)-Ávila-Salamanca, con servicios de Media Distancia de Renfe. En octubre de 2026 el mal estado de la vía obligó a limitar la velocidad a 60 km/h en el tramo.",
+   "fuente": {
+    "t": "Adif, estación de Peñaranda de Bracamonte",
+    "u": "https://www.adif.es/w/34010-pe%C3%B1aranda-bracam."
+   }
+  },
+  {
+   "tipo": "Autobús",
+   "texto": "Parada de la línea Salamanca-Madrid de Monbus y autobús de la red autonómica a Salamanca.",
+   "fuente": {
+    "t": "Salamancahoy (13/08/2024): Monbus y la línea de autobús Salamanca-Madrid",
+    "u": "https://www.salamancahoy.es/salamanca/ciudad/monbus-venta-web-billetes-bus-salamancamadrid-20240813205051-nt.html"
+   }
+  },
+  {
+   "tipo": "Cultura",
+   "texto": "Centro de Desarrollo Sociocultural de la Fundación Germán Sánchez Ruipérez, cuyo edificio donó la Fundación al Ayuntamiento en 2016. Alberga la Biblioteca Pública Municipal, Premio María Moliner 2026 por su proyecto «Reto lector: un libro al mes».",
+   "fuente": {
+    "t": "Salamanca RTV al Día (28/09/2026): la Biblioteca Municipal de Peñaranda, Premio María Moliner 2026",
+    "u": "https://salamancartvaldia.es/noticia/2026-09-28-la-biblioteca-municipal-de-penaranda-premio-nacional-maria-moliner-2026-por-su-proyecto-reto-lector-un-libro-al-mes-398190"
+   }
+  }
+ ],
+ "que_ver": [
+  {
+   "titulo": "Casco antiguo",
+   "texto": "Conjunto histórico-artístico declarado en 1973, con la Plaza de España y la Plaza Nueva entre sus espacios principales.",
+   "fuente": {
+    "t": "BOE de 21/11/1973: Decreto 2935/1973, declaración de conjunto histórico-artístico de Peñaranda de Bracamonte",
+    "u": "https://www.boe.es/boe/dias/1973/11/21/pdfs/A22521-22521.pdf"
+   }
+  },
+  {
+   "titulo": "Convento de las Carmelitas Descalzas",
+   "texto": "Fundado en 1661 por Gaspar de Bracamonte, Bien de Interés Cultural desde 1997, con museo propio.",
+   "fuente": {
+    "t": "BOE de 04/04/1997: Decreto 15/1997, declaración como Bien de Interés Cultural del convento de las Carmelitas Descalzas",
+    "u": "https://www.boe.es/boe/dias/1997/04/04/pdfs/A10934-10934.pdf"
+   }
+  },
+  {
+   "titulo": "Memoria del polvorín de 1939",
+   "texto": "El 9 de julio de 1939 explotó un tren cargado de explosivos junto al polvorín, cerca de la estación. Murieron más de un centenar de personas, según la prensa actual (la de 1939 daba entre 80 y 86), y la cifra exacta nunca se fijó. Cada año se celebra un homenaje a las víctimas.",
+   "fuente": {
+    "t": "La Gaceta de Salamanca (09/07/2025): Peñaranda recuerda a las víctimas del polvorín",
+    "u": "https://www.lagacetadesalamanca.es/provincia/penaranda-recuerda-victimas-polvorin-anos-despues-20250709153249-nt.html"
+   }
+  },
+  {
+   "titulo": "Premio Nacional de Poesía",
+   "texto": "Lo convoca la Hermandad de Cofradías de Semana Santa de Peñaranda; en 2026 llegó a su 33.ª edición.",
+   "fuente": {
+    "t": "Escritores.org: XXXIII Premio Nacional de Poesía de la Hermandad de Cofradías de Semana Santa de Peñaranda de Bracamonte (2026)",
+    "u": "https://www.escritores.org/recursos-para-escritores/41250-xxxiii-premio-nacional-de-poesia-hermandad-de-cofradias-de-semana-santa-de-penaranda-de-bracamonte"
+   }
+  },
+  {
+   "titulo": "Ferias y Fiestas de agosto",
+   "texto": "En 2026, del 17 al 24 de agosto.",
+   "fuente": {
+    "t": "La Gaceta de Salamanca (31/07/2026): Peñaranda conoce el programa de Ferias y Fiestas",
+    "u": "https://www.lagacetadesalamanca.es/provincia/penaranda-conoce-programa-ferias-fiestas-20260731195217-nt.html"
+   }
+  },
+  {
+   "titulo": "Fiestas de San Miguel",
+   "texto": "Del 24 al 29 de septiembre de 2026, con el 29 como día grande y la Feria Agroalimentaria.",
+   "fuente": {
+    "t": "Salamanca RTV al Día (18/09/2026): programa de las fiestas de San Miguel",
+    "u": "https://salamancartvaldia.es/noticia/2026-09-18-penaranda-presenta-el-programa-de-las-fiestas-de-san-miguel-con-una-semana-de-actos-y-la-iv-feria-agroalimentaria-como-gran-atractivo-397680"
+   }
+  }
+ ],
+ "en_open_salamanca": [
+  {
+   "t": "Mayores empresas de la provincia",
+   "u": "/empresas-salamanca",
+   "por_que": "las 99 sociedades que más venden, dos de ellas con domicilio en Peñaranda"
+  },
+  {
+   "t": "Espacios de innovación de la provincia",
+   "u": "/espacios-innovacion-provincia-salamanca",
+   "por_que": "el vivero de empresas de Peñaranda entre los de la Diputación"
+  },
+  {
+   "t": "Escritores salmantinos contemporáneos",
+   "u": "/escritores-salmantinos-contemporaneos",
+   "por_que": "la vida literaria de los pueblos, con Peñaranda y su premio de poesía"
+  },
+  {
+   "t": "Renta por municipio en Salamanca",
+   "u": "/municipios-mayor-renta-salamanca",
+   "por_que": "Peñaranda frente al resto de municipios de más de 1.000 habitantes"
+  },
+  {
+   "t": "Resultados electorales por municipio",
+   "u": "/elecciones-municipios-salamanca",
+   "por_que": "el mapa del partido más votado en los 362 municipios"
+  }
+ ],
+ "no_verificado": [
+  "Nombres de los colegios de primaria y del concertado: proceden de directorios de centros, no del directorio oficial de la Junta.",
+  "Operador del autobús a Salamanca: la prensa cita a Linecar y el listado de BUSCyL de 2025 a AUPSA.",
+  "Frecuencias de tren en 2026: el último dato oficial encontrado es de 2022 (8 trenes diarios a Salamanca y 8 a Madrid).",
+  "Mercado semanal de los jueves en la Plaza de España: solo lo recoge un portal de mercadillos.",
+  "Festivos locales de 2026: no se ha encontrado el BOP; previsiblemente incluyen el 29 de septiembre, San Miguel.",
+  "Patrona (Santa María Reina, según copias de Wikipedia) y gentilicio (peñarandino, peñarandina): sin fuente oficial.",
+  "Superficie (22,96 km²): solo la recoge Wikipedia.",
+  "Causa del aumento de población de 2025 y 2026: ninguna fuente la explica."
+ ],
+ "faq": [
+  {
+   "q": "¿Cuántos habitantes tiene Peñaranda de Bracamonte?",
+   "a": "6.316 a 1 de enero de 2026, según las cifras oficiales del INE: 3.218 mujeres y 3.098 hombres. Es el octavo municipio de la provincia de Salamanca. Ganó 154 habitantes en el último año, después de perder población cada año entre 2012 y 2024."
+  },
+  {
+   "q": "¿Quién es la alcaldesa de Peñaranda de Bracamonte?",
+   "a": "María del Carmen Ávila de Manueles, del PSOE, alcaldesa desde 2015. Desde 2023 gobierna en minoría, con 6 de los 13 concejales, y fue investida con el apoyo del concejal de Peñaranda en Común."
+  },
+  {
+   "q": "¿Tiene tren Peñaranda de Bracamonte?",
+   "a": "Sí. Tiene estación de Adif en la línea Madrid (Príncipe Pío)-Ávila-Salamanca, con trenes de Media Distancia de Renfe. También tiene parada la línea de autobús Salamanca-Madrid."
+  },
+  {
+   "q": "¿Qué ver en Peñaranda de Bracamonte?",
+   "a": "El casco antiguo, conjunto histórico-artístico desde 1973, con la Plaza de España y la Plaza Nueva; el convento de las Carmelitas Descalzas, Bien de Interés Cultural con museo; y el Centro de Desarrollo Sociocultural de la Fundación Germán Sánchez Ruipérez, con la biblioteca municipal."
+  },
+  {
+   "q": "¿Qué pasó en Peñaranda en 1939?",
+   "a": "El 9 de julio de 1939 explotó un tren cargado de explosivos junto al polvorín, cerca de la estación. Murieron más de un centenar de personas según la prensa actual y la cifra exacta nunca se determinó. Cada año se rinde homenaje a las víctimas."
+  },
+  {
+   "q": "¿Cuál es la renta media en Peñaranda de Bracamonte?",
+   "a": "23.609 € de renta bruta media por declaración de IRPF en 2024, la 23.ª de los 29 municipios salmantinos con datos propios, según la Agencia Tributaria."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "INE, Cifras oficiales de población de los municipios españoles (tabla 2891, Salamanca), serie 2005-2026",
+   "u": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891"
+  },
+  {
+   "t": "Agencia Tributaria, Estadística de los declarantes del IRPF por municipios 2024",
+   "u": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2024/home.html"
+  },
+  {
+   "t": "SEPE, Paro registrado por municipios, Salamanca, octubre de 2026",
+   "u": "https://www.sepe.es/HomeSepe/dam/jcr:5eb3adbc-2148-4b25-97a1-ec91d1f68833/MUNI_SALAMANCA_1026.pdf"
+  },
+  {
+   "t": "Ministerio del Interior (infoelectoral), resultados por municipio",
+   "u": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "t": "BOE-A-2026-13241 (18/06/2026): anuncio del Ayuntamiento de Peñaranda de Bracamonte firmado por la alcaldesa",
+   "u": "https://www.boe.es/boe/dias/2026/06/18/pdfs/BOE-A-2026-13241.pdf"
+  },
+  {
+   "t": "Salamanca RTV al Día (17/06/2023): Carmen Ávila recoge el bastón de mando como alcaldesa de Peñaranda",
+   "u": "https://salamancartvaldia.es/noticia/2023-06-17-carmen-avila-recoge-el-baston-de-mando-como-alcaldesa-de-penaranda-324393"
+  },
+  {
+   "t": "La Gaceta de Salamanca (28/05/2023): el PSOE gana en Peñaranda pero pierde la mayoría absoluta",
+   "u": "https://www.lagacetadesalamanca.es/especiales/elecciones-municipales-salamanca-2023/psoe-gana-penaranda-bracamonte-pierde-mayoria-absoluta-20230528233707-nt.html"
+  },
+  {
+   "t": "La Gaceta de Salamanca (05/02/2025): Vox salva el presupuesto socialista en Peñaranda",
+   "u": "https://www.lagacetadesalamanca.es/provincia/vox-salva-presupuesto-socialista-calidad-vida-penaranda-20250205081251-nt.html"
+  },
+  {
+   "t": "La Gaceta de Salamanca (05/03/2026): Peñaranda incrementa su presupuesto",
+   "u": "https://www.lagacetadesalamanca.es/provincia/penaranda-incrementa-presupuesto-200000-euros-20260305154141-nt.html"
+  },
+  {
+   "t": "Salamanca RTV al Día (11/03/2026): comienzan los trabajos de ampliación del centro de salud de Peñaranda",
+   "u": "https://salamancartvaldia.es/noticia/2026-03-11-comienzan-los-trabajos-de-excavacion-para-la-ampliacion-del-centro-de-salud-387097"
+  },
+  {
+   "t": "La Gaceta de Salamanca (07/03/2025): la Junta ampliará el centro de salud de Peñaranda",
+   "u": "https://www.lagacetadesalamanca.es/provincia/junta-castilla-leon-ampliara-centro-salud-penaranda-20250307131708-nt.html"
+  },
+  {
+   "t": "BOCYL de 19/06/2017: Acuerdo 30/2017 de la Junta de Castilla y León (creación del IES Peñaranda de Bracamonte por fusión de dos institutos)",
+   "u": "https://www.educa.jcyl.es/es/resumenbocyl/acuerdo-30-2017-15-junio-junta-castilla-leon-crean-modifica.ficheros/1028979-BOCYL-D-19062017-17.pdf"
+  },
+  {
+   "t": "Adif, estación de Peñaranda de Bracamonte",
+   "u": "https://www.adif.es/w/34010-pe%C3%B1aranda-bracam."
+  },
+  {
+   "t": "La Gaceta de Salamanca (25/10/2026): el mal estado de la vía obliga a limitar la velocidad a 60 km/h",
+   "u": "https://www.lagacetadesalamanca.es/salamanca/mal-estado-via-obliga-limitar-kmh-velocidad-20261025061500-nt.html"
+  },
+  {
+   "t": "Salamancahoy (13/08/2024): Monbus y la línea de autobús Salamanca-Madrid",
+   "u": "https://www.salamancahoy.es/salamanca/ciudad/monbus-venta-web-billetes-bus-salamancamadrid-20240813205051-nt.html"
+  },
+  {
+   "t": "Fundación Germán Sánchez Ruipérez, Centro de Desarrollo Sociocultural de Peñaranda",
+   "u": "https://cds.fundaciongsr.org/"
+  },
+  {
+   "t": "Salamanca RTV al Día (28/09/2026): la Biblioteca Municipal de Peñaranda, Premio María Moliner 2026",
+   "u": "https://salamancartvaldia.es/noticia/2026-09-28-la-biblioteca-municipal-de-penaranda-premio-nacional-maria-moliner-2026-por-su-proyecto-reto-lector-un-libro-al-mes-398190"
+  },
+  {
+   "t": "BOE de 21/11/1973: Decreto 2935/1973, declaración de conjunto histórico-artístico de Peñaranda de Bracamonte",
+   "u": "https://www.boe.es/boe/dias/1973/11/21/pdfs/A22521-22521.pdf"
+  },
+  {
+   "t": "BOE de 04/04/1997: Decreto 15/1997, declaración como Bien de Interés Cultural del convento de las Carmelitas Descalzas",
+   "u": "https://www.boe.es/boe/dias/1997/04/04/pdfs/A10934-10934.pdf"
+  },
+  {
+   "t": "Turismo de Castilla y León, Monasterio de las Carmelitas de Peñaranda",
+   "u": "https://www.turismocastillayleon.com/es/patrimonio-cultura/monasterio-carmelitas"
+  },
+  {
+   "t": "La Gaceta de Salamanca (09/07/2025): Peñaranda recuerda a las víctimas del polvorín",
+   "u": "https://www.lagacetadesalamanca.es/provincia/penaranda-recuerda-victimas-polvorin-anos-despues-20250709153249-nt.html"
+  },
+  {
+   "t": "Escritores.org: XXXIII Premio Nacional de Poesía de la Hermandad de Cofradías de Semana Santa de Peñaranda de Bracamonte (2026)",
+   "u": "https://www.escritores.org/recursos-para-escritores/41250-xxxiii-premio-nacional-de-poesia-hermandad-de-cofradias-de-semana-santa-de-penaranda-de-bracamonte"
+  },
+  {
+   "t": "Salamancahoy (04/01/2025): una empresa de Peñaranda recibirá dos millones para crear 30 puestos",
+   "u": "https://www.salamancahoy.es/salamanca/provincia/empresa-penaranda-recibira-dos-millones-crear-puestos-20250104114317-nt.html"
+  },
+  {
+   "t": "Salamanca RTV al Día (02/12/2026): Dulca recibe cerca de dos millones en incentivos regionales",
+   "u": "https://salamancartvaldia.es/noticia/2026-12-02-dulca-recibe-cerca-de-dos-millones-de-euros-en-incentivos-regionales-para-impulsar-su-actividad-en-penaranda-401893"
+  },
+  {
+   "t": "La Gaceta de Salamanca (18/06/2025), pág. 15: la Diputación financia los viveros de empresas de Béjar, Ciudad Rodrigo y Peñaranda",
+   "u": "https://www.santamartadetormes.es/pics/secciones/la-gaceta-18062025-15.pdf"
+  },
+  {
+   "t": "Salamancahoy (04/12/2026): los pueblos de Salamanca preferidos por los extranjeros para establecerse",
+   "u": "https://www.salamancahoy.es/salamanca/provincia/pueblos-salamanca-preferidos-extranjeros-establecerse-buscando-nuevo-20261204113011-nt.html"
+  },
+  {
+   "t": "La Gaceta de Salamanca (31/07/2026): Peñaranda conoce el programa de Ferias y Fiestas",
+   "u": "https://www.lagacetadesalamanca.es/provincia/penaranda-conoce-programa-ferias-fiestas-20260731195217-nt.html"
+  },
+  {
+   "t": "Salamanca RTV al Día (18/09/2026): programa de las fiestas de San Miguel",
+   "u": "https://salamancartvaldia.es/noticia/2026-09-18-penaranda-presenta-el-programa-de-las-fiestas-de-san-miguel-con-una-semana-de-actos-y-la-iv-feria-agroalimentaria-como-gran-atractivo-397680"
+  },
+  {
+   "t": "AEMET, predicción para Peñaranda de Bracamonte (altitud)",
+   "u": "https://www.aemet.es/es/eltiempo/prediccion/municipios/penaranda-de-bracamonte-id37246"
+  },
+  {
+   "t": "InfoNIF (Economía3), ranking de ventas de empresas de Salamanca, 2024",
+   "u": "https://infonif.economia3.com/ranking/ventas-empresas/salamanca"
+  },
+  {
+   "t": "Wikipedia, Peñaranda de Bracamonte (fuente secundaria)",
+   "u": "https://es.wikipedia.org/wiki/Pe%C3%B1aranda_de_Bracamonte"
+  }
+ ],
+ "como_citar": "Open Salamanca, «Peñaranda de Bracamonte (Salamanca): datos del municipio», actualizado el 9 de diciembre de 2026, https://opensalamanca.es/municipios/penaranda-de-bracamonte. Licencia CC BY 4.0."
+}
