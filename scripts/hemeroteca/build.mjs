@@ -4,13 +4,14 @@
 // Uso: node scripts/hemeroteca/build.mjs
 // (se ejecuta desde la raíz del repo, vía .github/workflows/hemeroteca.yml)
 
-import { readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(__dirname, '..', '..');
 const OUTPUT_PATH = path.join(REPO_ROOT, 'hemeroteca.json');
+const ARCHIVO_DIR = path.join(REPO_ROOT, 'hemeroteca-archivo');
 
 const DIAS_VENTANA = 20;
 const CONCURRENCIA_TITULOS = 8;
@@ -287,6 +288,44 @@ async function main() {
 
 	await writeFile(OUTPUT_PATH, JSON.stringify(salida, null, 2) + '\n', 'utf8');
 	console.log(`hemeroteca.json actualizado: ${noticias.length} noticias.`);
+
+	await archivar(noticias);
+}
+
+// Archivo permanente: hemeroteca.json solo guarda 20 días, así que cada noticia se copia
+// también a hemeroteca-archivo/AAAA-MM.json. Solo añade: nunca borra ni pisa una noticia
+// ya archivada. Una noticia por línea para que los diffs de git sean pequeños.
+async function archivar(noticias) {
+	const porMes = new Map();
+	for (const n of noticias) {
+		const mes = n.fecha.slice(0, 7);
+		if (!porMes.has(mes)) porMes.set(mes, []);
+		porMes.get(mes).push(n);
+	}
+	await mkdir(ARCHIVO_DIR, { recursive: true });
+	for (const [mes, nuevas] of porMes) {
+		const ruta = path.join(ARCHIVO_DIR, `${mes}.json`);
+		let previas = [];
+		try {
+			previas = JSON.parse(await readFile(ruta, 'utf8'));
+		} catch (err) {
+			// Solo un fichero inexistente cuenta como mes vacío: si existe pero no se puede leer,
+			// se aborta en vez de sobrescribirlo y perder lo archivado.
+			if (err.code !== 'ENOENT') throw new Error(`No se pudo leer ${ruta}: ${err.message}`);
+		}
+		const porUrl = new Map(previas.map((n) => [n.url, n]));
+		let nuevasArchivadas = 0;
+		for (const n of nuevas) {
+			if (!porUrl.has(n.url)) {
+				porUrl.set(n.url, n);
+				nuevasArchivadas++;
+			}
+		}
+		if (!nuevasArchivadas) continue;
+		const lista = Array.from(porUrl.values()).sort((a, b) => a.fecha_hora.localeCompare(b.fecha_hora));
+		await writeFile(ruta, '[\n' + lista.map((n) => JSON.stringify(n)).join(',\n') + '\n]\n', 'utf8');
+		console.log(`Archivo ${mes}: +${nuevasArchivadas} (total ${lista.length}).`);
+	}
 }
 
 main().catch((err) => {

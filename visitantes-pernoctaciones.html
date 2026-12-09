@@ -1,9 +1,12 @@
 ---
 layout: default
 title: Visitantes y pernoctaciones en Salamanca
-description: Evolución del turismo, procedencia de viajeros y estacionalidad hotelera en Salamanca
+description: Viajeros y pernoctaciones en los alojamientos de la provincia de Salamanca (2018-2026), con su procedencia y la estancia media, según la Junta de Castilla y León
 date: 29-08-2026
-modified: 2026-11-04
+modified: 2026-12-09
+dataset_source: "Junta de Castilla y León, boletín de coyuntura turística (datos del INE)"
+dataset_source_url: https://analisis.datosabiertos.jcyl.es/explore/dataset/demanda-boletin-coyuntura-turistica/
+dataset_temporal: "2018-01/2026-08"
 folder: Turismo
 permalink: visitantes-pernoctaciones
 ---
@@ -21,20 +24,20 @@ permalink: visitantes-pernoctaciones
   <canvas id="turismoHistoricoChart" width="800" height="400"></canvas>
 
  
-			<h2>Análisis de la demanda y estacionalidad turística</h2>
-			
-				<p>
-El sector turístico en Salamanca muestra una <b>elevada capacidad de atracción cultural e histórica</b>, superando holgadamente los 1,1 millones de pernoctaciones anuales en <a href="/viviendas-turisticas-alojamiento">establecimientos hoteleros</a>. El perfil del viajero combina el turismo patrimonial de fin de semana con el turismo de congresos y el flujo constante de estudiantes de español para extranjeros.</p>
+			<h2>Análisis de la demanda turística</h2>
 
-<h3>Indicadores clave de la fluidez turística</h3>
+				<p>En 2025 los alojamientos turísticos de la provincia de Salamanca (hoteles, hostales, pensiones, turismo rural, campings, albergues, apartamentos y viviendas de uso turístico) recibieron <b>1.595.404 viajeros</b>, que pasaron <b>2.598.694 noches</b>. De ellas, 1.776.222 fueron en <a href="/viviendas-turisticas-alojamiento">hoteles y hostales</a>, con un grado de ocupación medio del 49,5 %. Son cifras algo por debajo del récord de 2024 (1.622.930 viajeros y 2.691.686 pernoctaciones), y la tendencia sigue a la baja en 2026: <b>entre enero y agosto llegaron 1.025.277 viajeros, un 4,7 % menos</b> que en los mismos meses de 2025.</p>
+
+<h3>Claves de la demanda</h3>
 <ul>
-<li><b>Predominio del mercado nacional</b>: El turismo doméstico representa aproximadamente el 65% del total de viajeros, procedente de Madrid, Andalucía y la propia Castilla y León.</li>
-<li><b>Recuperación del turismo internacional</b>: Los visitantes internacionales (liderados por Portugal, Francia, Estados Unidos e Italia) registran una estancia media ligeramente superior a la del viajero nacional (1,85 noches frente a 1,55 noches).</li>
+<li><b>Dos de cada tres viajeros son españoles</b>: en 2025, 1.040.816 residentes en España frente a 554.588 extranjeros. El peso del turismo internacional ha crecido de forma sostenida, del 29,8 % de los viajeros en 2018 al 34,8 % en 2025.</li>
+<li><b>Estancias cada vez más cortas</b>: la estancia media ha bajado de 1,92 noches en 2018 a 1,63 en 2025. El viajero español se queda algo más (1,70 noches) que el extranjero (1,50).</li>
+<li><b>La ciudad, en récord pese a todo</b>: en octubre de 2026 los hoteles de la capital registraron 71.603 viajeros y 116.318 pernoctaciones, su mejor octubre, con una ocupación del 61,3 %, según la Encuesta de Ocupación Hotelera del INE recogida por <a href="https://www.lagacetadesalamanca.es/salamanca/octubre-turistico-historia-pernoctaciones-crecen-ciudad-salamanca-20261123095547-nt.html" rel="nofollow noopener">La Gaceta de Salamanca</a>.</li>
 </ul>
 
 <h3>Turismo rural en la provincia, septiembre de 2026</h3>
 <p>Fuera de la ciudad, los alojamientos de turismo rural de la provincia registraron en septiembre de 2026 <b>16.415 pernoctaciones</b> (un 6,8 % más que un año antes) y <b>8.198 viajeros</b> (un 2,3 % más), con una estancia media de <b>dos días</b>, según la encuesta de ocupación extrahotelera del INE recogida por <a href="https://www.tribunasalamanca.com/noticias/465020/salamanca-aumenta-un-6-8-las-pernoctaciones-rurales-en-septiembre-y-supera-las-16-400-noches" rel="nofollow noopener">Tribuna de Salamanca</a>. Solo Segovia (2,20 días), León (2,05) y Ávila (2,04) superan esa estancia entre las provincias de Castilla y León. Por volumen de noches, Salamanca es quinta de la comunidad: Burgos lidera con 26.650, seguida de León (23.923), Segovia (21.539) y Ávila (19.060), y detrás quedan Soria (12.952), Palencia (10.478), Valladolid (9.284) y Zamora (8.170). Castilla y León en conjunto sumó 148.470 pernoctaciones rurales (un 0,08 % menos) y 74.801 viajeros (un 2,99 % más), y fue segunda de España en ambos indicadores, tras Baleares. Son datos de turismo rural de toda la provincia y no son comparables con las cifras hoteleras de la ciudad de esta página.</p>
-  <h2>Distribución por procedencia de viajeros (%)</h2>
+  <h2>Procedencia de los viajeros, 2025</h2>
   <div class="chart-wrapper-sm">
   <canvas id="turismoProcedenciaChart" width="800" height="400"></canvas>
   </div>
@@ -47,20 +50,25 @@ El sector turístico en Salamanca muestra una <b>elevada capacidad de atracción
 			<table border="1" cellpadding="5" cellspacing="0">
 			  <thead>
 				<tr>
-				  <th>Mes / Periodo</th>
-				  <th>Viajeros Totales</th>
+				  <th>Año</th>
+				  <th>Viajeros</th>
 				  <th>Pernoctaciones</th>
-				  <th>Estancia Media (días)</th>
-				  <th>Ocupación Hotelera (%)</th>
+				  <th>Viajeros extranjeros</th>
+				  <th>Estancia media (noches)</th>
 				</tr>
 			  </thead>
 			  <tbody>
-				<tr><td>Primer Trimestre (Ene-Mar)</td><td>135.000</td><td>228.000</td><td>1.68</td><td>42.5%</td></tr>
-				<tr><td>Segundo Trimestre (Abr-Jun)</td><td>210.000</td><td>365.000</td><td>1.73</td><td>68.2%</td></tr>
-				<tr><td>Tercer Trimestre (Jul-Sep)</td><td>195.000</td><td>331.000</td><td>1.69</td><td>61.4%</td></tr>
-				<tr><td>Cuarto Trimestre (Oct-Dic)</td><td>185.000</td><td>314.000</td><td>1.69</td><td>58.9%</td></tr>
+				<tr><td>2018</td><td>1.391.281</td><td>2.667.407</td><td>29,8 %</td><td>1,92</td></tr>
+				<tr><td>2019</td><td>1.479.704</td><td>2.787.230</td><td>29,5 %</td><td>1,88</td></tr>
+				<tr><td>2020</td><td>498.757</td><td>861.928</td><td>21,3 %</td><td>1,73</td></tr>
+				<tr><td>2021</td><td>751.046</td><td>1.326.883</td><td>18,0 %</td><td>1,77</td></tr>
+				<tr><td>2022</td><td>1.291.975</td><td>2.260.557</td><td>27,4 %</td><td>1,75</td></tr>
+				<tr><td>2023</td><td>1.484.785</td><td>2.550.136</td><td>30,3 %</td><td>1,72</td></tr>
+				<tr><td>2024</td><td>1.622.930</td><td>2.691.686</td><td>32,6 %</td><td>1,66</td></tr>
+				<tr><td>2025</td><td>1.595.404</td><td>2.598.694</td><td>34,8 %</td><td>1,63</td></tr>
 			  </tbody>
 			</table>
+			<p style="font-size:0.85em;color:#777;margin-top:10px;">Fuente: Junta de Castilla y León, <a href="https://analisis.datosabiertos.jcyl.es/explore/dataset/demanda-boletin-coyuntura-turistica/" rel="noopener">boletín de coyuntura turística</a> (datos del INE), provincia de Salamanca, todos los tipos de alojamiento, suma de enero a diciembre. Datos publicados hasta agosto de 2026.</p>
 
 			</div>
 			
@@ -70,7 +78,7 @@ El sector turístico en Salamanca muestra una <b>elevada capacidad de atracción
     </section>
 
 	<script>
-    // Gráfico 1: Evolución de Viajeros y Pernoctaciones (2018-2025)
+    // Gráfico 1: viajeros y pernoctaciones, provincia, todos los alojamientos (Junta de CyL, 2018-2025)
     const ctxTurHist = document.getElementById('turismoHistoricoChart').getContext('2d');
     const turismoHistoricoChart = new Chart(ctxTurHist, {
       type: 'line',
@@ -78,8 +86,8 @@ El sector turístico en Salamanca muestra una <b>elevada capacidad de atracción
         labels: ['2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025'],
         datasets: [
           {
-            label: 'Pernoctaciones Totales',
-            data: [1180000, 1210000, 420000, 680000, 1020000, 1160000, 1220000, 1238000],
+            label: 'Pernoctaciones',
+            data: [2667407, 2787230, 861928, 1326883, 2260557, 2550136, 2691686, 2598694],
             borderColor: '#1E56A0',
             backgroundColor: 'rgba(30, 86, 160, 0.1)',
             borderWidth: 2,
@@ -87,8 +95,8 @@ El sector turístico en Salamanca muestra una <b>elevada capacidad de atracción
             fill: true
           },
           {
-            label: 'Viajeros Alojados',
-            data: [710000, 735000, 260000, 410000, 615000, 695000, 725000, 740000],
+            label: 'Viajeros',
+            data: [1391281, 1479704, 498757, 751046, 1291975, 1484785, 1622930, 1595404],
             borderColor: '#2C5F2D',
             backgroundColor: 'transparent',
             borderWidth: 2,
@@ -100,21 +108,21 @@ El sector turístico en Salamanca muestra una <b>elevada capacidad de atracción
       options: {
         responsive: true,
         scales: {
-          y: { title: { display: true, text: 'Número de Personas / Noches' }, beginAtZero: false },
+          y: { title: { display: true, text: 'Viajeros / noches' }, beginAtZero: true },
           x: { title: { display: true, text: 'Año' } }
         }
       }
     });
 
-    // Gráfico 2: Queso / Donut de Procedencia
+    // Gráfico 2: procedencia de los viajeros, 2025 (Junta de CyL)
     const ctxTurProc = document.getElementById('turismoProcedenciaChart').getContext('2d');
     const turismoProcedenciaChart = new Chart(ctxTurProc, {
       type: 'doughnut',
       data: {
-        labels: ['Nacional (Madrid, CyL, otros)', 'Francia y Portugal', 'Resto de Europa', 'Estados Unidos y América', 'Asia y otros'],
+        labels: ['Residentes en España', 'Residentes en el extranjero'],
         datasets: [{
-          data: [64, 14, 11, 7, 4],
-          backgroundColor: ['#1E56A0', '#2C5F2D', '#F4A261', '#E63946', '#264653']
+          data: [1040816, 554588],
+          backgroundColor: ['#1E56A0', '#F4A261']
         }]
       },
       options: {

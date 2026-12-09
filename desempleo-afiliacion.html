@@ -1,8 +1,12 @@
 ---
 layout: default
 title: "Desempleo y afiliación en Salamanca: evolución"
-description: Análisis histórico del paro, filiación a la Seguridad Social y distribución por sectores en Salamanca
+description: Evolución del paro registrado en Salamanca capital y provincia (2018-2026) según el SEPE
 date: 29-08-2026
+modified: 2026-12-09
+dataset_source: "SEPE, paro registrado por municipios; Junta de Castilla y León"
+dataset_source_url: https://www.sepe.es/HomeSepe/que-es-el-sepe/estadisticas/datos-estadisticos/municipios.html
+dataset_temporal: "2018-01/2026-11"
 folder: Mercado Laboral
 permalink: desempleo-afiliacion
 ---
@@ -16,52 +20,47 @@ permalink: desempleo-afiliacion
             </div>
 			
 			<div id="section-content">
-						
+
   <canvas id="paroHistoricoChart" width="800" height="400"></canvas>
 
- 
-			<h2>Análisis del mercado de trabajo y estructura ocupacional</h2>
-			
-				<p>
-El mercado laboral salmantino presenta una <b>fuerte dependencia del sector servicios</b>, dinamizado principalmente por el ámbito universitario, el turismo y la función pública. La cifra de desempleados ha consolidado una tendencia descendente tras el impacto de 2020, situándose en cifras mínimas del último decenio.</p>
+			<h2>Análisis del paro registrado</h2>
 
-<h3>Claves del comportamiento laboral</h3>
+				<p>El paro registrado en Salamanca capital ha bajado de una media de 11.507 personas en 2018 a <b>8.143 en 2025</b>, un 29 % menos. En la provincia, la media pasó de 23.685 a 16.542 en el mismo periodo. El único repunte fue el de 2020, el año de la pandemia: en diciembre de ese año la capital llegó a 13.100 parados.</p>
+
+<h3>Claves</h3>
 <ul>
-<li><b>Predominio del sector servicios</b>: Supone más del 76% de las personas demandantes de empleo y de las altas en la Seguridad Social, reflejando el peso de la hostelería, <a href="/comercio-actividad-empresarial">el comercio</a> y el sector educativo.</li>
-<li><b>Brecha de edad y desempleo juvenil</b>: A pesar de la reducción general del paro, la franja de menores de 25 años y la de mayores de 52 años continúan concentrando los mayores retos de inserción y estabilidad laboral.</li>
+<li><b>Mínimos de la serie en 2025</b>: diciembre de 2025 cerró con 7.909 parados en la capital y 16.159 en la provincia.</li>
+<li><b>Último dato</b>: en noviembre de 2026 había 8.305 parados en la capital y 16.792 en la provincia.</li>
+<li><b>La capital reúne la mitad</b>: alrededor del 49 % del paro provincial se registra en el municipio de Salamanca.</li>
 </ul>
-
-<p>Este descenso del paro puede completarse con el análisis específico de la <a href="/empleo-afiliacion-paro">afiliación a la Seguridad Social por sectores</a>, que detalla con mayor profundidad la distribución de los trabajadores dados de alta y la tasa de actividad municipal.</p>
-
-  <h2>Distribución del desempleo por sectores económicos (%)</h2>
-  <div class="chart-wrapper-sm">
-  <canvas id="paroSectoresChart" width="800" height="400"></canvas>
-  </div>
-
+<p>La otra cara de esta evolución es la <a href="/empleo-afiliacion-paro">afiliación a la Seguridad Social</a>, que ha crecido en el mismo periodo.</p>
 			</div>
-			
+
 			<div id="section-table">
 			<table border="1" cellpadding="5" cellspacing="0">
 			  <thead>
 				<tr>
-				  <th>Sector Económico</th>
-				  <th>Parados Registrados</th>
-				  <th>% sobre el Total</th>
-				  <th>Afiliados Seguridad Social</th>
-				  <th>Variación Anual</th>
+				  <th>Año</th>
+				  <th>Capital, diciembre</th>
+				  <th>Capital, media anual</th>
+				  <th>Provincia, diciembre</th>
+				  <th>Provincia, media anual</th>
 				</tr>
 			  </thead>
 			  <tbody>
-				<tr><td>Servicios (Comercio, Hostelería, Educación)</td><td>8.450</td><td>76.2%</td><td>43.200</td><td>+2.4%</td></tr>
-				<tr><td>Sin Empleo Anterior</td><td>1.120</td><td>10.1%</td><td>&mdash;</td><td>-1.5%</td></tr>
-				<tr><td>Construcción</td><td>640</td><td>5.8%</td><td>4.850</td><td>+1.1%</td></tr>
-				<tr><td>Industria</td><td>580</td><td>5.2%</td><td>4.100</td><td>+0.8%</td></tr>
-				<tr><td>Agricultura y Ganadería</td><td>300</td><td>2.7%</td><td>1.950</td><td>-0.5%</td></tr>
+				<tr><td>2018</td><td>11.104</td><td>11.507</td><td>23.037</td><td>23.685</td></tr>
+				<tr><td>2019</td><td>10.664</td><td>10.928</td><td>22.082</td><td>22.333</td></tr>
+				<tr><td>2020</td><td>13.100</td><td>12.385</td><td>26.014</td><td>24.882</td></tr>
+				<tr><td>2021</td><td>9.722</td><td>11.751</td><td>19.953</td><td>23.636</td></tr>
+				<tr><td>2022</td><td>9.570</td><td>9.580</td><td>19.401</td><td>19.636</td></tr>
+				<tr><td>2023</td><td>8.912</td><td>9.028</td><td>18.050</td><td>18.255</td></tr>
+				<tr><td>2024</td><td>8.653</td><td>8.588</td><td>17.419</td><td>17.452</td></tr>
+				<tr><td>2025</td><td>7.909</td><td>8.143</td><td>16.159</td><td>16.542</td></tr>
 			  </tbody>
 			</table>
-
+			<p style="font-size:0.85em;color:#777;margin-top:10px;">Fuentes: SEPE, <a href="https://www.sepe.es/HomeSepe/que-es-el-sepe/estadisticas/datos-estadisticos/municipios.html" rel="noopener">paro registrado por municipios</a> (capital, código INE 37274; la media anual se calcula con los doce ficheros mensuales), y Junta de Castilla y León, <a href="https://analisis.datosabiertos.jcyl.es/explore/dataset/paro-provincias/" rel="noopener">paro registrado por provincias</a>. Último dato: noviembre de 2026.</p>
 			</div>
-			
+
 			<div class="ficha-relacionados" style="margin:1.5em 0;padding:12px 16px;border:1px solid #d9dee6;border-radius:6px;background:#f7f9fc">
 <h2 style="margin-top:0">Empresas y personas de referencia</h2>
 <p>Para conocer las mayores empresas de la provincia, consulta el <a href="/empresas-salamanca">listado por ventas 2024</a> y el <a href="/ranking-empresas-facturacion">ranking de facturación</a>. La patronal provincial es CEOE CEPYME Salamanca, presidida por <a href="/personas/paulino-benito">Paulino Benito</a>.</p>
@@ -72,47 +71,20 @@ El mercado laboral salmantino presenta una <b>fuerte dependencia del sector serv
     </section>
 
 	<script>
-    // Gráfico 1: Evolución del Paro Registrado (2018-2025)
-    const ctxParoHist = document.getElementById('paroHistoricoChart').getContext('2d');
-    const paroHistoricoChart = new Chart(ctxParoHist, {
+    // Paro registrado, media anual. Fuentes: SEPE (capital, INE 37274) y Junta de CyL (provincia)
+    new Chart(document.getElementById('paroHistoricoChart').getContext('2d'), {
       type: 'line',
       data: {
         labels: ['2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025'],
-        datasets: [{
-          label: 'Total Parados Registrados (Capital)',
-          data: [14200, 13400, 16800, 14500, 12800, 11900, 11400, 11090],
-          borderColor: '#E63946',
-          backgroundColor: 'rgba(230, 57, 70, 0.1)',
-          borderWidth: 2,
-          tension: 0.2,
-          fill: true
-        }]
+        datasets: [
+          { label: 'Salamanca capital', data: [11506.9, 10928.3, 12385.1, 11751.1, 9579.7, 9028.1, 8588.0, 8142.6], borderColor: '#A8201A', backgroundColor: 'rgba(168,32,26,0.1)', borderWidth: 2, tension: 0.2 },
+          { label: 'Provincia', data: [23684.8, 22332.8, 24881.9, 23636.4, 19635.7, 18254.6, 17451.6, 16542.4], borderColor: '#1E56A0', backgroundColor: 'rgba(30,86,160,0.1)', borderWidth: 2, tension: 0.2 }
+        ]
       },
       options: {
         responsive: true,
-        scales: {
-          y: { title: { display: true, text: 'Número de Personas' }, beginAtZero: false },
-          x: { title: { display: true, text: 'Año' } }
-        }
-      }
-    });
-
-    // Gráfico 2: Desglose por Sectores
-    const ctxParoSect = document.getElementById('paroSectoresChart').getContext('2d');
-    const paroSectoresChart = new Chart(ctxParoSect, {
-      type: 'pie',
-      data: {
-        labels: ['Servicios', 'Sin Empleo Anterior', 'Construcción', 'Industria', 'Agricultura'],
-        datasets: [{
-          data: [76.2, 10.1, 5.8, 5.2, 2.7],
-          backgroundColor: ['#1E56A0', '#F4A261', '#264653', '#2C5F2D', '#E63946']
-        }]
-      },
-      options: {
-        responsive: true,
-        plugins: {
-          legend: { position: 'bottom' }
-        }
+        plugins: { title: { display: true, text: 'Paro registrado, media anual (2018-2025)' } },
+        scales: { y: { beginAtZero: true, title: { display: true, text: 'Personas' } } }
       }
     });
   </script>

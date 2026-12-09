@@ -27,7 +27,7 @@ El sector universitario no solo actúa como un potente atractor de talento, sino
 
 <h3>Estructura presupuestaria y evolución</h3>
 <ul>
-<li><b>Presupuesto expansivo de la USAL</b>: La Universidad de Salamanca aprobó para 2025 un presupuesto de 300,12 millones de euros, una cifra que <a href="/comparativa-usal-upsa">contrasta con el modelo de financiación privada de la UPSA</a>. Esta cifra supone un aumento del 4,3% respecto a 2024, reafirmando una política financiera expansiva.</li>
+<li><b>Presupuesto expansivo de la USAL</b>: El presupuesto de la Universidad de Salamanca ha pasado de 236,24 millones de euros en 2021 a 310,41 millones en 2026, y el de 2027, aprobado por el Consejo Social el 27 de noviembre de 2026, sube a <b>333,86 millones</b> (+7,55 %), a falta de su publicación en el BOCYL. Es un modelo de financiación pública que <a href="/comparativa-usal-upsa">contrasta con el de la UPSA</a>.</li>
 <li><b>Esfuerzo en investigación y captación de fondos</b>: Gran parte de las partidas presupuestarias están orientadas a consolidar las inversiones en retención de personal investigador y en proyectos captados a través de fondos competitivos nacionales y europeos (Next Generation).</li>
 </ul>
 
@@ -50,7 +50,7 @@ El sector universitario no solo actúa como un potente atractor de talento, sino
 				</tr>
 			  </thead>
 			  <tbody>
-				<tr><td>Universidad de Salamanca (USAL)</td><td>300,12 millones de € (2025)</td><td>+4,3% (vs 2024)</td><td>Transferencias Públicas / Subvenciones y Tasas</td><td>Mercado de alquiler, I+D Parque Científico, Hostelería</td></tr>
+				<tr><td>Universidad de Salamanca (USAL)</td><td>310,41 millones de € (2026)</td><td>+3,4% (vs 2025)</td><td>Transferencias Públicas / Subvenciones y Tasas</td><td>Mercado de alquiler, I+D Parque Científico, Hostelería</td></tr>
 				<tr><td>Universidad Pontificia (UPSA)</td><td>~45 millones de € (Estimado)</td><td>Estable (+1.5%)</td><td>Tasas académicas y fondos privados</td><td>Sector residencial privado, servicios educativos y colegios mayores</td></tr>
 			  </tbody>
 			</table>
@@ -67,15 +67,15 @@ El sector universitario no solo actúa como un potente atractor de talento, sino
     </section>
 
 	<script>
-    // Gráfico 1: Evolución del Presupuesto de la USAL (2021-2025)
+    // Gráfico 1: presupuesto inicial de la USAL (2021-2027). Fuente: documentos de presupuesto de usal.es; 2023 según la comparativa del presupuesto de 2024; 2027 aprobado por el Consejo Social, pendiente del BOCYL
     const ctxPresUsal = document.getElementById('presupuestoUsalChart').getContext('2d');
     const presupuestoUsalChart = new Chart(ctxPresUsal, {
       type: 'line',
       data: {
-        labels: ['2021', '2022', '2023', '2024', '2025'],
+        labels: ['2021', '2022', '2023', '2024', '2025', '2026', '2027'],
         datasets: [{
           label: 'Presupuesto USAL (Millones de €)',
-          data: [238.4, 252.1, 275.5, 287.7, 300.1], // Data progresiva terminando en el dato oficial de 300.1 para 2025
+          data: [236.24, 250.81, 270.10, 287.74, 300.12, 310.41, 333.86],
           borderColor: '#A8201A',
           backgroundColor: 'rgba(168, 32, 26, 0.1)',
           borderWidth: 2,
