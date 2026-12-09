@@ -100,7 +100,7 @@ layout: default
       {%- if e.schema_type == "Dataset" %}
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "dateModified": {{ e.actualizado | jsonify }},
-      "creator": { "@type": "Organization", "name": "Open Salamanca", "url": "https://opensalamanca.es" },
+      "creator": { "@id": "https://opensalamanca.es/#organization" },
       {%- endif %}
       "mainEntityOfPage": { "@id": {{ canon | jsonify }} },
       "areaServed": { "@type": "City", "name": "Salamanca" }

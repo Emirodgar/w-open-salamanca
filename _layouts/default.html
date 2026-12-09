@@ -45,11 +45,12 @@
     <!-- Datos estructurados (JSON-LD) -->
     {%- assign org_id = "/#organization" | absolute_url -%}
     {%- assign site_id = "/#website" | absolute_url -%}
-    {%- assign person_id = "/autor#person" | absolute_url -%}
+    {%- comment -%} Entidad de Emilio: la ficha completa vive en emirodgar.com; aquí solo se referencia por su @id. {%- endcomment -%}
+    {%- assign person_id = "https://emirodgar.com/#person" -%}
     {%- assign page_id = canonical | append: "#webpage" -%}
     {%- assign crumb_id = canonical | append: "#breadcrumb" -%}
     {%- if page.url == "/autor" -%}
-        {%- assign page_type = "ProfilePage" -%}
+        {%- assign page_type = "AboutPage" -%}
     {%- elsif page.category and page.category != "" -%}
         {%- assign page_type = "CollectionPage" -%}
     {%- else -%}
@@ -84,34 +85,25 @@
             "contactType": "customer support",
             "url": {{ "/contacto" | absolute_url | jsonify }},
             "availableLanguage": "es"
-          },
-          "sameAs": [
-            "https://x.com/Emirodgar"
-          ]
+          }
         },
         {
           "@type": "Person",
           "@id": {{ person_id | jsonify }},
           "name": "Emilio Rodríguez García",
-          "url": {{ "/autor" | absolute_url | jsonify }},
-          "jobTitle": "Director SEO",
-          "worksFor": [
-            { "@type": "Organization", "name": "Smartup" },
-            { "@type": "CollegeOrUniversity", "name": "Universidad de Salamanca" }
-          ],
-          "sameAs": [
-            "https://www.linkedin.com/in/emirodgar/",
-            "https://x.com/Emirodgar",
-            "https://emirodgar.com"
-          ]
+          "alternateName": "Emirodgar",
+          "url": "https://emirodgar.com/emilio-rodriguez",
+          "image": "https://emirodgar.com/assets/images/emirodgar.jpg"
         },
         {
           "@type": "WebSite",
           "@id": {{ site_id | jsonify }},
-          "name": {{ site_name | jsonify }},
           "url": {{ "/" | absolute_url | jsonify }},
+          "name": {{ site_name | jsonify }},
+          "description": {{ site_desc_default | jsonify }},
           "inLanguage": "es",
-          "publisher": { "@id": {{ org_id | jsonify }} }
+          "creator": { "@id": {{ person_id | jsonify }} },
+          "publisher": { "@id": {{ person_id | jsonify }} }
         },
         {
           "@type": {{ page_type | jsonify }},
@@ -122,7 +114,7 @@
           "inLanguage": "es",
           "isPartOf": { "@id": {{ site_id | jsonify }} }
           {%- if page.url == "/autor" %},
-          "mainEntity": { "@id": {{ person_id | jsonify }} }
+          "about": { "@id": {{ person_id | jsonify }} }
           {%- else %},
           "publisher": { "@id": {{ org_id | jsonify }} },
           "author": { "@id": {{ person_id | jsonify }} }
@@ -361,7 +353,8 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <h4>Open Salamanca</h4>
-                    <p>Portal de datos abiertos y colaborativos de la ciudad de Salamanca. Creado y mantenido por <b>Emilio</b>.</p>
+                    <p>Portal de datos abiertos y colaborativos de la ciudad de Salamanca.</p>
+                    <p>Open Salamanca es un proyecto independiente creado por <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García (Emirodgar)</a>, consultor SEO y especialista en IA y datos, profesor en la Universidad de Salamanca, Deusto y UNIR.</p>
                     <div class="social-links">
                         <a href="https://x.com/Emirodgar" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
@@ -416,7 +409,7 @@
             </div>
 
             <div class="footer-bottom">
-                <p>&copy; <span id="footerYear">{{ site.time | date: "%Y" }}</span> Open Salamanca. Proyecto creado por <a href="/autor">Emilio</a>.</p>
+                <p>&copy; <span id="footerYear">{{ site.time | date: "%Y" }}</span> Open Salamanca.</p>
                 <p>Datos bajo licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="/acerca-de">Acerca de</a> · <a href="/sobre-nosotros">Sobre nosotros</a> · <a href="/metodologia">Metodología</a> · <a href="/autor">Autor</a> · <a href="/contacto">Contacto</a> · <a href="/privacidad">Privacidad</a></p>
             </div>
         </div>

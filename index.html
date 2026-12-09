@@ -471,13 +471,16 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
             {%- for fo in folders %}
             {%- assign n = 0 %}
             {%- for d in ds_pages %}{% if d.folder == fo and d.sitemap != false %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
-                <div class="home-index-card">
+                <div class="home-index-card{% if n > 10 %} is-collapsed{% endif %}">
                     <h3 class="home-index-cat"><span>{% include categoria-nombre.html n=fo %}</span><span class="home-index-count">{{ n }}</span></h3>
                     <ul>
                         {%- for d in ds_pages %}{% if d.folder == fo and d.sitemap != false %}
                         <li><a href="{{ d.url }}">{{ d.title }}</a></li>
                         {%- endif %}{% endfor %}
                     </ul>
+                    {%- if n > 10 %}
+                    <button type="button" class="home-index-more" aria-expanded="false" data-more="Mostrar {{ n | minus: 10 }} más" data-less="Mostrar menos" onclick="var c=this.parentNode,o=c.classList.toggle('is-collapsed');this.setAttribute('aria-expanded',!o);this.textContent=o?this.dataset.more:this.dataset.less;">Mostrar {{ n | minus: 10 }} más</button>
+                    {%- endif %}
                 </div>
             {%- endfor %}
             </div>

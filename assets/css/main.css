@@ -1110,6 +1110,21 @@ li a:hover {
     color: var(--primary-color);
     text-decoration: none;
 }
+/* Solo se ven los 10 primeros; el resto sigue en el HTML y se muestra con el botón */
+.home-index-card.is-collapsed li:nth-child(n+11) { display: none; }
+.home-index-more {
+    margin-top: var(--spacing-sm);
+    padding: 0.3rem 0;
+    background: none;
+    border: 0;
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    cursor: pointer;
+}
+.home-index-more:hover { text-decoration: underline; }
+.home-index-more:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 2px; border-radius: 4px; }
 
 /* Botón discreto para volver arriba */
 .back-to-top {
