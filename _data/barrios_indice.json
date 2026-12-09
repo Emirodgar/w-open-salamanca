@@ -26,6 +26,13 @@
    "colegios": 3,
    "parques": 1,
    "paradas": 5,
+   "km2": 0.12,
+   "centros_salud": 1,
+   "bibliotecas": 0,
+   "lineas": 6,
+   "salud_cercano_m": 160.0,
+   "renta_vs_ciudad_pct": 32.8,
+   "puesto_renta": 6,
    "limite": [
     [
      [
@@ -148,6 +155,13 @@
    "colegios": 0,
    "parques": 2,
    "paradas": 6,
+   "km2": 0.36,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 4,
+   "salud_cercano_m": 800.0,
+   "renta_vs_ciudad_pct": -0.7,
+   "puesto_renta": 24,
    "limite": [
     [
      [
@@ -282,6 +296,13 @@
    "colegios": 1,
    "parques": 1,
    "paradas": 5,
+   "km2": 0.2,
+   "centros_salud": 1,
+   "bibliotecas": 0,
+   "lineas": 2,
+   "salud_cercano_m": 240.0,
+   "renta_vs_ciudad_pct": -18.7,
+   "puesto_renta": 41,
    "limite": [
     [
      [
@@ -424,6 +445,13 @@
    "colegios": 1,
    "parques": 1,
    "paradas": 5,
+   "km2": 0.33,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 3,
+   "salud_cercano_m": 1610.0,
+   "renta_vs_ciudad_pct": -41.6,
+   "puesto_renta": 44,
    "limite": [
     [
      [
@@ -542,6 +570,13 @@
    "colegios": 3,
    "parques": 1,
    "paradas": 16,
+   "km2": 0.34,
+   "centros_salud": 1,
+   "bibliotecas": 0,
+   "lineas": 3,
+   "salud_cercano_m": 380.0,
+   "renta_vs_ciudad_pct": 0.4,
+   "puesto_renta": 22,
    "limite": [
     [
      [
@@ -704,6 +739,13 @@
    "colegios": 1,
    "parques": 0,
    "paradas": 4,
+   "km2": 0.12,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 2,
+   "salud_cercano_m": 180.0,
+   "renta_vs_ciudad_pct": -30.7,
+   "puesto_renta": 43,
    "limite": [
     [
      [
@@ -802,6 +844,13 @@
    "colegios": 1,
    "parques": 1,
    "paradas": 6,
+   "km2": 0.26,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 6,
+   "salud_cercano_m": 410.0,
+   "renta_vs_ciudad_pct": 52.6,
+   "puesto_renta": 3,
    "limite": [
     [
      [
@@ -1076,6 +1125,13 @@
    "colegios": 1,
    "parques": 0,
    "paradas": 16,
+   "km2": 0.52,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 5,
+   "salud_cercano_m": 420.0,
+   "renta_vs_ciudad_pct": -5.6,
+   "puesto_renta": 28,
    "limite": [
     [
      [
@@ -1258,6 +1314,13 @@
    "colegios": 6,
    "parques": 2,
    "paradas": 13,
+   "km2": 0.47,
+   "centros_salud": 1,
+   "bibliotecas": 1,
+   "lineas": 5,
+   "salud_cercano_m": 340.0,
+   "renta_vs_ciudad_pct": 3.0,
+   "puesto_renta": 19,
    "limite": [
     [
      [
@@ -1392,6 +1455,13 @@
    "colegios": 2,
    "parques": 0,
    "paradas": 8,
+   "km2": 0.48,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 2,
+   "salud_cercano_m": 500.0,
+   "renta_vs_ciudad_pct": 8.5,
+   "puesto_renta": 15,
    "limite": [
     [
      [
@@ -1510,6 +1580,13 @@
    "colegios": 1,
    "parques": 0,
    "paradas": 3,
+   "km2": 0.14,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 3,
+   "salud_cercano_m": 290.0,
+   "renta_vs_ciudad_pct": 2.9,
+   "puesto_renta": 20,
    "limite": [
     [
      [
@@ -1668,6 +1745,13 @@
    "colegios": 1,
    "parques": 0,
    "paradas": 6,
+   "km2": 0.47,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 3,
+   "salud_cercano_m": 930.0,
+   "renta_vs_ciudad_pct": 4.7,
+   "puesto_renta": 16,
    "limite": [
     [
      [
@@ -1926,6 +2010,13 @@
    "colegios": 6,
    "parques": 3,
    "paradas": 12,
+   "km2": 0.51,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 6,
+   "salud_cercano_m": 590.0,
+   "renta_vs_ciudad_pct": -15.5,
+   "puesto_renta": 36,
    "limite": [
     [
      [
@@ -2080,6 +2171,13 @@
    "colegios": 0,
    "parques": 0,
    "paradas": 9,
+   "km2": 0.18,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 6,
+   "salud_cercano_m": 320.0,
+   "renta_vs_ciudad_pct": -5.1,
+   "puesto_renta": 27,
    "limite": [
     [
      [
@@ -2178,6 +2276,13 @@
    "colegios": 3,
    "parques": 0,
    "paradas": 12,
+   "km2": 0.48,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 7,
+   "salud_cercano_m": 700.0,
+   "renta_vs_ciudad_pct": 4.6,
+   "puesto_renta": 17,
    "limite": [
     [
      [
@@ -2364,6 +2469,13 @@
    "colegios": 1,
    "parques": 2,
    "paradas": 11,
+   "km2": 0.75,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 3,
+   "salud_cercano_m": 930.0,
+   "renta_vs_ciudad_pct": 2.0,
+   "puesto_renta": 21,
    "limite": [
     [
      [
@@ -2542,6 +2654,13 @@
    "colegios": 1,
    "parques": 2,
    "paradas": 5,
+   "km2": 0.69,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 6,
+   "salud_cercano_m": 790.0,
+   "renta_vs_ciudad_pct": 16.8,
+   "puesto_renta": 14,
    "limite": [
     [
      [
@@ -2696,6 +2815,13 @@
    "colegios": 0,
    "parques": 0,
    "paradas": 3,
+   "km2": 0.13,
+   "centros_salud": 0,
+   "bibliotecas": 1,
+   "lineas": 3,
+   "salud_cercano_m": 410.0,
+   "renta_vs_ciudad_pct": -16.6,
+   "puesto_renta": 39,
    "limite": [
     [
      [
@@ -2750,6 +2876,13 @@
    "colegios": 1,
    "parques": 0,
    "paradas": 11,
+   "km2": 0.19,
+   "centros_salud": 2,
+   "bibliotecas": 1,
+   "lineas": 8,
+   "salud_cercano_m": 180.0,
+   "renta_vs_ciudad_pct": 35.0,
+   "puesto_renta": 5,
    "limite": [
     [
      [
@@ -2932,6 +3065,13 @@
    "colegios": 0,
    "parques": 0,
    "paradas": 4,
+   "km2": 0.13,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 8,
+   "salud_cercano_m": 290.0,
+   "renta_vs_ciudad_pct": 30.9,
+   "puesto_renta": 7,
    "limite": [
     [
      [
@@ -3034,6 +3174,13 @@
    "colegios": 0,
    "parques": 0,
    "paradas": 9,
+   "km2": 0.2,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 3,
+   "salud_cercano_m": 710.0,
+   "renta_vs_ciudad_pct": -13.7,
+   "puesto_renta": 33,
    "limite": [
     [
      [
@@ -3236,6 +3383,13 @@
    "colegios": 1,
    "parques": 0,
    "paradas": 6,
+   "km2": 0.25,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 4,
+   "salud_cercano_m": 500.0,
+   "renta_vs_ciudad_pct": 19.9,
+   "puesto_renta": 12,
    "limite": [
     [
      [
@@ -3382,6 +3536,13 @@
    "colegios": 3,
    "parques": 2,
    "paradas": 18,
+   "km2": 0.88,
+   "centros_salud": 0,
+   "bibliotecas": 1,
+   "lineas": 4,
+   "salud_cercano_m": 390.0,
+   "renta_vs_ciudad_pct": -14.7,
+   "puesto_renta": 34,
    "limite": [
     [
      [
@@ -3652,6 +3813,13 @@
    "colegios": 0,
    "parques": 1,
    "paradas": 17,
+   "km2": 0.97,
+   "centros_salud": 1,
+   "bibliotecas": 0,
+   "lineas": 4,
+   "salud_cercano_m": 230.0,
+   "renta_vs_ciudad_pct": 0.3,
+   "puesto_renta": 23,
    "limite": [
     [
      [
@@ -3906,6 +4074,13 @@
    "colegios": 1,
    "parques": 1,
    "paradas": 20,
+   "km2": 0.52,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 2,
+   "salud_cercano_m": 1550.0,
+   "renta_vs_ciudad_pct": -16.6,
+   "puesto_renta": 38,
    "limite": [
     [
      [
@@ -4076,6 +4251,13 @@
    "colegios": 4,
    "parques": 1,
    "paradas": 22,
+   "km2": 0.49,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 5,
+   "salud_cercano_m": 680.0,
+   "renta_vs_ciudad_pct": -3.1,
+   "puesto_renta": 25,
    "limite": [
     [
      [
@@ -4350,6 +4532,13 @@
    "colegios": 1,
    "parques": 1,
    "paradas": 7,
+   "km2": 0.22,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 5,
+   "salud_cercano_m": 270.0,
+   "renta_vs_ciudad_pct": 3.0,
+   "puesto_renta": 18,
    "limite": [
     [
      [
@@ -4440,6 +4629,13 @@
    "colegios": 6,
    "parques": 2,
    "paradas": 17,
+   "km2": 0.41,
+   "centros_salud": 1,
+   "bibliotecas": 0,
+   "lineas": 8,
+   "salud_cercano_m": 30.0,
+   "renta_vs_ciudad_pct": -8.9,
+   "puesto_renta": 32,
    "limite": [
     [
      [
@@ -4594,6 +4790,13 @@
    "colegios": 0,
    "parques": 0,
    "paradas": 1,
+   "km2": 0.11,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 3,
+   "salud_cercano_m": 560.0,
+   "renta_vs_ciudad_pct": 27.4,
+   "puesto_renta": 8,
    "limite": [
     [
      [
@@ -4704,6 +4907,13 @@
    "colegios": 1,
    "parques": 0,
    "paradas": 4,
+   "km2": 0.08,
+   "centros_salud": 0,
+   "bibliotecas": 1,
+   "lineas": 4,
+   "salud_cercano_m": 530.0,
+   "renta_vs_ciudad_pct": -8.6,
+   "puesto_renta": 31,
    "limite": [
     [
      [
@@ -4822,6 +5032,13 @@
    "colegios": 6,
    "parques": 0,
    "paradas": 14,
+   "km2": 0.61,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 5,
+   "salud_cercano_m": 430.0,
+   "renta_vs_ciudad_pct": -26.6,
+   "puesto_renta": 42,
    "limite": [
     [
      [
@@ -4988,6 +5205,13 @@
    "colegios": 2,
    "parques": 0,
    "paradas": 2,
+   "km2": 0.1,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 4,
+   "salud_cercano_m": 350.0,
+   "renta_vs_ciudad_pct": 64.3,
+   "puesto_renta": 2,
    "limite": [
     [
      [
@@ -5182,6 +5406,13 @@
    "colegios": 3,
    "parques": 0,
    "paradas": 3,
+   "km2": 0.17,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 5,
+   "salud_cercano_m": 750.0,
+   "renta_vs_ciudad_pct": 21.4,
+   "puesto_renta": 11,
    "limite": [
     [
      [
@@ -5420,6 +5651,13 @@
    "colegios": 1,
    "parques": 0,
    "paradas": 2,
+   "km2": 0.05,
+   "centros_salud": 1,
+   "bibliotecas": 0,
+   "lineas": 6,
+   "salud_cercano_m": 180.0,
+   "renta_vs_ciudad_pct": 50.9,
+   "puesto_renta": 4,
    "limite": [
     [
      [
@@ -5494,6 +5732,13 @@
    "colegios": 4,
    "parques": 1,
    "paradas": 4,
+   "km2": 0.3,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 2,
+   "salud_cercano_m": 480.0,
+   "renta_vs_ciudad_pct": 18.0,
+   "puesto_renta": 13,
    "limite": [
     [
      [
@@ -5616,6 +5861,13 @@
    "colegios": 0,
    "parques": 6,
    "paradas": 19,
+   "km2": 1.25,
+   "centros_salud": 1,
+   "bibliotecas": 0,
+   "lineas": 4,
+   "salud_cercano_m": 570.0,
+   "renta_vs_ciudad_pct": -15.3,
+   "puesto_renta": 35,
    "limite": [
     [
      [
@@ -5918,6 +6170,13 @@
    "colegios": 0,
    "parques": 1,
    "paradas": 3,
+   "km2": 0.14,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 7,
+   "salud_cercano_m": 940.0,
+   "renta_vs_ciudad_pct": 27.3,
+   "puesto_renta": 9,
    "limite": [
     [
      [
@@ -6052,6 +6311,13 @@
    "colegios": 1,
    "parques": 1,
    "paradas": 4,
+   "km2": 0.21,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 4,
+   "salud_cercano_m": 730.0,
+   "renta_vs_ciudad_pct": -5.6,
+   "puesto_renta": 29,
    "limite": [
     [
      [
@@ -6154,6 +6420,13 @@
    "colegios": 1,
    "parques": 0,
    "paradas": 4,
+   "km2": 0.21,
+   "centros_salud": 1,
+   "bibliotecas": 0,
+   "lineas": 3,
+   "salud_cercano_m": 230.0,
+   "renta_vs_ciudad_pct": -16.5,
+   "puesto_renta": 37,
    "limite": [
     [
      [
@@ -6224,6 +6497,13 @@
    "colegios": 1,
    "parques": 4,
    "paradas": 2,
+   "km2": 0.3,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 2,
+   "salud_cercano_m": 910.0,
+   "renta_vs_ciudad_pct": 27.2,
+   "puesto_renta": 10,
    "limite": [
     [
      [
@@ -6442,6 +6722,13 @@
    "colegios": 3,
    "parques": 0,
    "paradas": 16,
+   "km2": 0.29,
+   "centros_salud": 0,
+   "bibliotecas": 1,
+   "lineas": 6,
+   "salud_cercano_m": 540.0,
+   "renta_vs_ciudad_pct": -7.9,
+   "puesto_renta": 30,
    "limite": [
     [
      [
@@ -6576,6 +6863,13 @@
    "colegios": 0,
    "parques": 1,
    "paradas": 10,
+   "km2": 0.39,
+   "centros_salud": 0,
+   "bibliotecas": 1,
+   "lineas": 2,
+   "salud_cercano_m": 770.0,
+   "renta_vs_ciudad_pct": -4.1,
+   "puesto_renta": 26,
    "limite": [
     [
      [
@@ -6750,6 +7044,13 @@
    "colegios": 2,
    "parques": 2,
    "paradas": 7,
+   "km2": 0.91,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 2,
+   "salud_cercano_m": 1370.0,
+   "renta_vs_ciudad_pct": -16.8,
+   "puesto_renta": 40,
    "limite": [
     [
      [
@@ -6852,6 +7153,13 @@
    "colegios": 1,
    "parques": 1,
    "paradas": 2,
+   "km2": 0.14,
+   "centros_salud": 0,
+   "bibliotecas": 0,
+   "lineas": 5,
+   "salud_cercano_m": 620.0,
+   "renta_vs_ciudad_pct": 64.6,
+   "puesto_renta": 1,
    "limite": [
     [
      [

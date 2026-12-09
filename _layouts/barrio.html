@@ -100,6 +100,9 @@ layout: default
       {%- if b.vecinos.size > 0 %}
       <h2>Barrios vecinos</h2>
       <ul class="vecinos">{%- for v in b.vecinos %}<li><a href="/barrios/{{ v.slug }}">{{ v.nombre }}</a></li>{%- endfor %}</ul>
+      <p><a href="/comparar-barrios?b={{ b.slug }}{% for v in b.vecinos limit:2 %},{{ v.slug }}{% endfor %}">Compara {{ b.nombre }} con sus vecinos →</a></p>
+      {%- else %}
+      <p><a href="/comparar-barrios?b={{ b.slug }},centro">Compara {{ b.nombre }} con otro barrio →</a></p>
       {%- endif %}
 
       <h2>Qué hay que tener en cuenta</h2>

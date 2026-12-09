@@ -295,6 +295,10 @@ dataset_files:
             "pct_65": p65, "pct_0_14": p0,
             "renta": renta_info["valor"] if renta_info else None,
             "colegios": len(colegios), "parques": len(parques), "paradas": len(par),
+            "km2": km2, "centros_salud": len(salud_d), "bibliotecas": len(biblios),
+            "lineas": len(lineas), "salud_cercano_m": round(metros(c, (cerc["lat"], cerc["lng"])), -1),
+            "renta_vs_ciudad_pct": renta_info["vs_ciudad_pct"] if renta_info else None,
+            "puesto_renta": renta_info["puesto"] if renta_info else None,
             "limite": multi,
         })
 

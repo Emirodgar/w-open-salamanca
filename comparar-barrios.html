@@ -1,0 +1,146 @@
+---
+layout: default
+title: "Comparador de barrios de Salamanca: pon dos o tres barrios frente a frente"
+description: "Compara población, edad, densidad, renta media, colegios, centros de salud, parques y autobús de hasta tres barrios de Salamanca, con datos de la IDE municipal, el INE y la Junta"
+date: 10-12-2026
+modified: 10-12-2026
+folder: Demografia
+permalink: comparar-barrios
+dataset_name: "Indicadores por barrio de Salamanca"
+dataset_source: "Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl"
+dataset_source_url: https://ide.aytosalamanca.es
+dataset_files:
+  - barrios.json
+---
+{%- assign ix = site.data.barrios_indice -%}
+<style>
+  .cmp-sel{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:1em 0}
+  .cmp-sel label{display:flex;flex-direction:column;gap:4px;font-size:.9em;font-weight:600}
+  .cmp-sel select{padding:8px;border:1px solid #c9d1db;border-radius:6px;font:inherit;font-weight:400;background:#fff}
+  .cmp-sel .c0{color:#1E56A0}.cmp-sel .c1{color:#c2410c}.cmp-sel .c2{color:#2a7a4b}
+  .cmp-tabla{overflow-x:auto}
+  .cmp-tabla table{min-width:560px}
+  .cmp-tabla td.n{font-variant-numeric:tabular-nums}
+  .cmp-tabla th.c0{color:#1E56A0}.cmp-tabla th.c1{color:#c2410c}.cmp-tabla th.c2{color:#2a7a4b}
+  .cmp-pos{display:block;position:relative;height:4px;background:#e6eaf0;border-radius:2px;margin-top:5px;max-width:140px}
+  .cmp-pos i{position:absolute;top:-3px;width:10px;height:10px;border-radius:50%;margin-left:-5px;background:#1E56A0}
+  .cmp-tabla td.ciudad{color:#5b6778}
+  #mapaCmp{height:420px;border-radius:8px;border:1px solid #d9dee6;margin:.5em 0}
+  .cmp-enlace{font-size:.9em}
+</style>
+    <section class="featured dataset" id="datos">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ page.title }}</h1>
+                <p class="section-description">{{ page.description }}</p>
+            </div>
+
+            <div id="section-content">
+
+  <p>Elige dos o tres barrios para ver sus datos uno al lado del otro. Bajo cada cifra, el punto indica dónde queda ese barrio entre los {{ ix.barrios.size }} de la ciudad: a la izquierda, el valor más bajo; a la derecha, el más alto. No hay barrio «mejor»: depende de lo que busques. Si quieres ordenarlos según tus prioridades, usa <a href="/barrio-ideal">¿qué barrio te encaja?</a></p>
+
+  <div class="cmp-sel">
+    {%- for i in (0..2) %}
+    <label class="c{{ i }}">Barrio {{ i | plus: 1 }}{% if i == 2 %} (opcional){% endif %}
+      <select data-i="{{ i }}">
+        {%- if i == 2 %}<option value="">— ninguno —</option>{% endif %}
+        {%- for b in ix.barrios %}<option value="{{ b.slug }}"{% if i == 0 and b.slug == "centro" %} selected{% elsif i == 1 and b.slug == "garrido-norte" %} selected{% endif %}>{{ b.nombre }}</option>{%- endfor %}
+      </select>
+    </label>
+    {%- endfor %}
+  </div>
+
+  <div class="cmp-tabla">
+    <table>
+      <thead><tr id="cmpCab"><th>Dato</th><th class="c0">Centro</th><th class="c1">Garrido Norte</th><th>Ciudad</th></tr></thead>
+      <tbody id="cmpCuerpo"></tbody>
+    </table>
+  </div>
+  <p class="cmp-enlace">Enlace a esta comparación: <a id="cmpLink" href="/comparar-barrios?b=centro,garrido-norte">copiar</a> · Fichas completas: <span id="cmpFichas"><a href="/barrios/centro">Centro</a>, <a href="/barrios/garrido-norte">Garrido Norte</a></span></p>
+
+  <h2>En el mapa</h2>
+  <div id="mapaCmp" role="img" aria-label="Límites de los barrios elegidos"></div>
+
+  <h2>Cómo leer la comparación</h2>
+  <ul>
+    <li><b>Población, edad y superficie:</b> capa de indicadores por barrio de la IDE municipal, que no indica el año. Las proporciones son orientativas.</li>
+    <li><b>Renta:</b> renta neta media por persona de 2024 del INE, agregada de secciones censales a barrios por superficie (<a href="/renta-barrios">método</a>).</li>
+    <li><b>Servicios:</b> solo cuentan los que están dentro del límite del barrio. Un barrio pequeño puede tener cero colegios y estar rodeado de ellos; la distancia al centro de salud más cercano ayuda a matizarlo. Para ver lo que hay a pie, usa la <a href="/ciudad-15-minutos-salamanca">ciudad de 15 minutos</a>.</li>
+    <li>No se compara el precio de la vivienda porque el disponible en el portal no tiene fuente verificada. Todos los datos están en <a href="/barrios.json">barrios.json</a> y en las <a href="/barrios">fichas de cada barrio</a>.</li>
+  </ul>
+
+            </div>
+            {% include categories.html %}
+        </div>
+    </section>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function () {
+  var datos = {{ ix.barrios | jsonify }};
+  var ciudad = {{ ix.ciudad | jsonify }};
+  var porSlug = {}; datos.forEach(function (b) { porSlug[b.slug] = b; });
+  var colores = ['#1E56A0', '#c2410c', '#2a7a4b'];
+  var fmt = function (n, d) { return n == null ? '—' : n.toLocaleString('es-ES', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 }); };
+  var filas = [
+    { t: 'Habitantes', k: 'habitantes', c: ciudad.habitantes },
+    { t: 'Superficie (km²)', k: 'km2', d: 2 },
+    { t: 'Densidad (hab./km²)', k: 'densidad' },
+    { t: 'Menores de 15 años (%)', k: 'pct_0_14', d: 1, c: ciudad.pct_0_14 },
+    { t: '65 años o más (%)', k: 'pct_65', d: 1, c: ciudad.pct_65 },
+    { t: 'Renta neta media por persona, 2024 (€)', k: 'renta', c: ciudad.renta_2024 },
+    { t: 'Colegios e institutos en el barrio', k: 'colegios' },
+    { t: 'Centros de salud en el barrio', k: 'centros_salud' },
+    { t: 'Centro de salud más cercano (m, en línea recta)', k: 'salud_cercano_m' },
+    { t: 'Parques', k: 'parques' },
+    { t: 'Bibliotecas municipales', k: 'bibliotecas' },
+    { t: 'Paradas de autobús', k: 'paradas' },
+    { t: 'Líneas de autobús que paran', k: 'lineas' }
+  ];
+  var rangos = {};
+  filas.forEach(function (f) {
+    var v = datos.map(function (b) { return b[f.k]; }).filter(function (x) { return x != null; });
+    rangos[f.k] = [Math.min.apply(null, v), Math.max.apply(null, v)];
+  });
+  var selects = Array.prototype.slice.call(document.querySelectorAll('.cmp-sel select'));
+
+  // Barrios de la URL (?b=a,b,c), si son válidos
+  var q = new URLSearchParams(location.search).get('b');
+  if (q) q.split(',').slice(0, 3).forEach(function (s, i) { if (porSlug[s]) selects[i].value = s; });
+
+  var mapa = L.map('mapaCmp', { scrollWheelZoom: false });
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; OpenStreetMap' }).addTo(mapa);
+  var capa = L.featureGroup().addTo(mapa);
+
+  function pintar() {
+    var sel = [];
+    selects.forEach(function (s, i) { if (s.value) sel.push({ b: porSlug[s.value], i: i }); });
+    document.getElementById('cmpCab').innerHTML = '<th>Dato</th>' + sel.map(function (x) {
+      return '<th class="c' + x.i + '">' + x.b.nombre + '</th>';
+    }).join('') + '<th>Ciudad</th>';
+    document.getElementById('cmpCuerpo').innerHTML = filas.map(function (f) {
+      var r = rangos[f.k];
+      return '<tr><td>' + f.t + '</td>' + sel.map(function (x) {
+        var v = x.b[f.k];
+        var pos = (v == null || r[1] === r[0]) ? '' : '<span class="cmp-pos" title="Posición entre los barrios"><i style="left:' + (100 * (v - r[0]) / (r[1] - r[0])).toFixed(1) + '%;background:' + colores[x.i] + '"></i></span>';
+        return '<td class="n">' + fmt(v, f.d) + pos + '</td>';
+      }).join('') + '<td class="n ciudad">' + (f.c != null ? fmt(f.c, f.d) : '—') + '</td></tr>';
+    }).join('');
+    var slugs = sel.map(function (x) { return x.b.slug; });
+    var url = '/comparar-barrios?b=' + slugs.join(',');
+    var a = document.getElementById('cmpLink');
+    a.href = url; a.textContent = location.origin + url;
+    document.getElementById('cmpFichas').innerHTML = sel.map(function (x) { return '<a href="/barrios/' + x.b.slug + '">' + x.b.nombre + '</a>'; }).join(', ');
+    if (history.replaceState) history.replaceState(null, '', url);
+    capa.clearLayers();
+    sel.forEach(function (x) {
+      L.polygon(x.b.limite, { color: colores[x.i], weight: 2, fillColor: colores[x.i], fillOpacity: 0.25 })
+        .bindTooltip(x.b.nombre, { permanent: false }).addTo(capa);
+    });
+    if (sel.length) mapa.fitBounds(capa.getBounds(), { padding: [30, 30] });
+  }
+  selects.forEach(function (s) { s.addEventListener('change', pintar); });
+  pintar();
+})();
+</script>

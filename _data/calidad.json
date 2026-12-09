@@ -2,14 +2,14 @@
  "generado": "2026-12-10",
  "con_red": false,
  "resumen": {
-  "datasets": 134,
-  "verificados": 26,
+  "datasets": 135,
+  "verificados": 27,
   "fuente_en_texto": 30,
   "sin_fuente": 62,
   "a_revisar": 16,
   "con_no_verificado": 16,
   "con_series_sospechosas": 6,
-  "con_enlaces_rotos": 1,
+  "con_enlaces_rotos": 2,
   "antiguos": 2,
   "plazos_vencidos": 1
  },
@@ -2011,6 +2011,26 @@
    "motivos_series": [],
    "enlaces_rotos": [
     "/barrios/' + b.slug + '"
+   ],
+   "alertas": [
+    "enlaces internos rotos"
+   ],
+   "estado": "verificado"
+  },
+  {
+   "url": "/comparar-barrios",
+   "titulo": "Comparador de barrios de Salamanca: pon dos o tres barrios frente a frente",
+   "categoria": "Demografia",
+   "fuente": "Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl",
+   "fuente_en_texto": true,
+   "fuente_url": "https://ide.aytosalamanca.es",
+   "actualizada": "2026-12-10",
+   "dias": 0,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [
+    "/barrios/' + x.b.slug + '"
    ],
    "alertas": [
     "enlaces internos rotos"

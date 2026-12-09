@@ -127,6 +127,60 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
         </div>
     </section>
 
+    <!-- Perfiles: navegación por necesidad -->
+    <section class="eventos-highlight" id="perfilesHighlightSection">
+        <div class="container">
+            <h2 class="home-perfiles-titulo">¿Qué necesitas?</h2>
+            <div class="home-perfiles">
+                <div class="home-perfil">
+                    <h3>Vivo en Salamanca</h3>
+                    <p>Lo que afecta a tu día a día.</p>
+                    <ul><li><a href="/barrios">Mi barrio en datos</a></li><li><a href="/tus-impuestos-ayuntamiento-salamanca">Qué pagas al Ayuntamiento</a></li><li><a href="/plazos-salamanca">Plazos que importan</a></li><li><a href="/centros-salud-salamanca">Centros de salud</a></li></ul>
+                </div>
+                <div class="home-perfil">
+                    <h3>Me mudo a Salamanca</h3>
+                    <p>Para elegir dónde vivir.</p>
+                    <ul><li><a href="/barrio-ideal">¿Qué barrio te encaja?</a></li><li><a href="/comparar-barrios">Comparador de barrios</a></li><li><a href="/colegios-centros-educativos-salamanca">Colegios</a></li><li><a href="/llegar-a-salamanca">Tus primeras dos semanas</a></li></ul>
+                </div>
+                <div class="home-perfil">
+                    <h3>Estudio aquí</h3>
+                    <p>Universidad y ciudad.</p>
+                    <ul><li><a href="/centros-universitarios-salamanca">Centros universitarios</a></li><li><a href="/ciudad-15-minutos-salamanca">Qué tienes a 15 minutos</a></li><li><a href="/llegar-a-salamanca">Guía de llegada</a></li><li><a href="/museos-salamanca">Museos</a></li></ul>
+                </div>
+                <div class="home-perfil">
+                    <h3>Tengo una empresa</h3>
+                    <p>Economía y mercado local.</p>
+                    <ul><li><a href="/empresas-salamanca">Mayores empresas</a></li><li><a href="/empleo-afiliacion-paro">Paro y afiliación</a></li><li><a href="/renta-barrios">Renta por barrios</a></li><li><a href="/presupuestos-salamanca-ejecucion">Qué gasta el Ayuntamiento</a></li></ul>
+                </div>
+                <div class="home-perfil">
+                    <h3>Soy periodista</h3>
+                    <p>Contexto y cifras con fuente.</p>
+                    <ul><li><a href="/actualidad">Actualidad de la semana</a></li><li><a href="/hemeroteca">Hemeroteca</a></li><li><a href="/elecciones/">Elecciones</a></li><li><a href="/calidad">Qué datos están verificados</a></li></ul>
+                </div>
+                <div class="home-perfil">
+                    <h3>Investigo o reutilizo datos</h3>
+                    <p>Descargas y método.</p>
+                    <ul><li><a href="/datasets.json">Catálogo en JSON</a></li><li><a href="/metodologia">Metodología</a></li><li><a href="/calidad.json">Auditoría de calidad (JSON)</a></li><li><a href="/llms.txt">Índice para asistentes de IA</a></li></ul>
+                </div>
+                <div class="home-perfil">
+                    <h3>Quiero mejorar mi ciudad</h3>
+                    <p>Participación y transparencia.</p>
+                    <ul><li><a href="/opina">Opina: la pregunta de la semana</a></li><li><a href="/reparte-presupuesto-ayuntamiento-salamanca">Reparte el presupuesto</a></li><li><a href="/asociaciones-vecinales-salamanca">Asociaciones vecinales</a></li><li><a href="/espacios-participacion-ciudadana-salamanca">Espacios de participación</a></li></ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <style>
+        .home-perfiles-titulo { font-size: 1.35rem; margin: 0 0 var(--spacing-md); color: var(--neutral-color); }
+        .home-perfiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: var(--spacing-md); }
+        .home-perfil { padding: var(--spacing-md) var(--spacing-lg); background: #fff; border: 1px solid var(--border-color); border-radius: 12px; }
+        .home-perfil h3 { font-size: 1.05rem; margin: 0; color: var(--primary-color); }
+        .home-perfil p { margin: 0.2rem 0 0.6rem; font-size: 0.88rem; color: #4a4a4a; }
+        .home-perfil ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.3rem; }
+        .home-perfil li { margin: 0; padding: 0; font-size: 0.93rem; }
+        .home-perfil li::before { content: none; }
+    </style>
+
     <!-- Eventos Highlight Section -->
     <section class="eventos-highlight" id="eventosHighlightSection" style="display:none;">
         <div class="container">
