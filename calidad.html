@@ -1,0 +1,91 @@
+---
+layout: default
+title: "Calidad de los datos de Open Salamanca: qué está verificado y qué no"
+description: "Auditoría automática de las páginas de datos de Open Salamanca: cuáles citan su fuente, cuáles contienen cifras sin verificar, cuáles tienen series sospechosas y cuándo se revisaron"
+date: 10-12-2026
+folder:
+permalink: calidad
+---
+{%- assign cal = site.data.calidad -%}
+{%- assign r = cal.resumen -%}
+    <section class="featured dataset" id="calidad">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ page.title }}</h1>
+                <p class="section-description">{{ page.description }}</p>
+            </div>
+
+            <div id="section-content">
+
+  <p>Un portal de datos solo es útil si se puede confiar en él. Esta página la genera un script de auditoría que revisa cada página de datos y señala lo que hay que comprobar a mano. No arregla nada por sí solo: sirve para saber qué falta y para que cualquiera pueda verlo. Última auditoría: <b>{{ cal.generado | date: "%d/%m/%Y" }}</b>{% if cal.con_red %}, con comprobación de que las fuentes responden{% endif %}.</p>
+
+  <div class="calidad-cifras">
+    <div class="calidad-cifra calidad-ok"><span>{{ r.verificados }}</span>con fuente declarada y sin avisos</div>
+    <div class="calidad-cifra calidad-texto"><span>{{ r.fuente_en_texto }}</span>citan la fuente solo en el texto</div>
+    <div class="calidad-cifra calidad-sin"><span>{{ r.sin_fuente }}</span>sin fuente identificable</div>
+    <div class="calidad-cifra calidad-revisar"><span>{{ r.a_revisar }}</span>con datos sin verificar o series sospechosas</div>
+  </div>
+  <p><small>De {{ r.datasets }} páginas de datos. {{ r.con_no_verificado }} contienen avisos «No verificado», {{ r.con_series_sospechosas }} tienen alguna serie con patrón sospechoso, {{ r.antiguos }} llevan más de un año sin revisarse{% if r.fuentes_caidas %} y en {{ r.fuentes_caidas }} la fuente no respondió{% endif %}.</small></p>
+
+  <h2>Qué se comprueba</h2>
+  <ul>
+    <li><b>Fuente.</b> Si la página declara de dónde salen los datos (en sus metadatos, que es lo que leen buscadores y asistentes) o al menos los cita con un enlace en el texto.</li>
+    <li><b>Datos sin verificar.</b> Las cifras heredadas de versiones antiguas que no se han podido contrastar se mantienen marcadas como «No verificado» hasta que se sustituyen o se retiran.</li>
+    <li><b>Series sospechosas.</b> Series de seis o más valores todos múltiplos de 100, o que suben o bajan siempre lo mismo. Es la huella típica de una cifra inventada, pero no una prueba: hay series reales redondas, y por eso se revisan a mano.</li>
+    <li><b>Antigüedad.</b> Días desde la última revisión de la página.</li>
+    <li><b>Enlaces internos rotos</b> y <b>plazos vencidos</b> que siguen en el calendario de <a href="/plazos-salamanca">plazos</a>.</li>
+  </ul>
+
+  <h2>Páginas que hay que revisar</h2>
+  <div class="calidad-scroll">
+  <table class="calidad-tabla">
+    <thead><tr><th>Página</th><th>Categoría</th><th>Qué pasa</th><th>Última revisión</th></tr></thead>
+    <tbody>
+    {%- for p in cal.paginas %}{% if p.estado == "revisar" or p.estado == "sin_fuente" %}
+      <tr><td><a href="{{ p.url }}">{{ p.titulo }}</a></td><td>{{ p.categoria }}</td><td>{{ p.alertas | join: "; " }}</td><td>{% if p.actualizada %}{{ p.actualizada | date: "%d/%m/%Y" }}{% else %}—{% endif %}</td></tr>
+    {%- endif %}{% endfor %}
+    </tbody>
+  </table>
+  </div>
+
+  <details>
+    <summary>Páginas que citan la fuente solo en el texto ({{ r.fuente_en_texto }})</summary>
+    <ul>
+    {%- for p in cal.paginas %}{% if p.estado == "fuente_en_texto" %}
+      <li><a href="{{ p.url }}">{{ p.titulo }}</a></li>
+    {%- endif %}{% endfor %}
+    </ul>
+  </details>
+
+  <details>
+    <summary>Páginas con fuente declarada y sin avisos ({{ r.verificados }})</summary>
+    <ul>
+    {%- for p in cal.paginas %}{% if p.estado == "verificado" %}
+      <li><a href="{{ p.url }}">{{ p.titulo }}</a> · {{ p.fuente }}</li>
+    {%- endif %}{% endfor %}
+    </ul>
+  </details>
+
+  <h2>Cómo leer esta página</h2>
+  <ul>
+    <li>«Con fuente declarada y sin avisos» no significa que el dato sea perfecto: significa que tiene una fuente identificada y que la auditoría automática no ha encontrado nada raro.</li>
+    <li>Si detectas un error en cualquier página, <a href="/contacto">escríbenos</a>. Las correcciones se anotan en la propia página.</li>
+    <li>Los criterios generales están en la <a href="/metodologia">metodología</a>. Los datos de esta auditoría se pueden descargar en <a href="/calidad.json">calidad.json</a>.</li>
+  </ul>
+
+            </div>
+        </div>
+    </section>
+<style>
+  .calidad-cifras { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: var(--spacing-sm); margin: var(--spacing-md) 0 var(--spacing-sm); }
+  .calidad-cifra { padding: 0.9rem 1rem; border-radius: 8px; border: 1px solid var(--border-color); font-size: 0.9rem; line-height: 1.35; background: #fff; }
+  .calidad-cifra span { display: block; font-size: 1.9rem; font-weight: 700; }
+  .calidad-ok span { color: #1f7a6f; }
+  .calidad-texto span { color: #4f7a3f; }
+  .calidad-sin span { color: #8a6a00; }
+  .calidad-revisar span { color: #a52a2a; }
+  .calidad-scroll { overflow-x: auto; }
+  .calidad-tabla td { font-size: 0.9rem; vertical-align: top; }
+  #section-content details { margin: var(--spacing-sm) 0; }
+  #section-content details summary { cursor: pointer; font-weight: 600; }
+</style>

@@ -1,5 +1,12 @@
-{%- assign plazos_items = site.data.plazos.items | sort: "fecha" -%}
+{%- comment -%}
+Los plazos vencidos se filtran dos veces: aquí, al generar el sitio (lo que
+ven buscadores, asistentes de IA y lectores sin JS), y en el script de abajo,
+por si el sitio lleva días sin regenerarse.
+{%- endcomment -%}
+{%- assign plazos_hoy = site.time | date: "%Y-%m-%d" -%}
+{%- assign plazos_items = site.data.plazos.items | where_exp: "p", "p.fecha >= plazos_hoy" | sort: "fecha" -%}
 <div class="plazos" id="plazosBloque">
+	{%- if plazos_items.size > 0 %}
 	<ul class="plazos-lista">
 	{%- for p in plazos_items %}
 		<li class="plazos-item" data-fecha="{{ p.fecha }}">
@@ -17,7 +24,11 @@
 		</li>
 	{%- endfor %}
 	</ul>
-	<p class="plazos-vacio" id="plazosVacio" style="display:none;">Ahora mismo no hay ningún plazo con fecha confirmada. Preferimos no mostrar nada antes que mostrar una fecha dudosa.</p>
+	{%- endif %}
+	{%- comment -%} El aviso solo va en el HTML si no hay plazos: así ningún lector ve a la vez un plazo y el «no hay plazos». {%- endcomment -%}
+	{%- if plazos_items.size == 0 %}
+	<p class="plazos-vacio">Ahora mismo no hay ningún plazo con fecha confirmada. Preferimos no mostrar nada antes que mostrar una fecha dudosa.</p>
+	{%- endif %}
 </div>
 <style>
 	/* El sitio añade viñeta, sangría y márgenes a todos los ul/li/p: aquí se anulan */
@@ -47,6 +58,11 @@
 		el.textContent = dias === 0 ? 'hoy' : dias === 1 ? 'mañana' : 'faltan ' + dias + ' días';
 		if (dias <= 14) li.classList.add('plazos-urgente');
 	});
-	if (!visibles) document.getElementById('plazosVacio').style.display = '';
+	if (!visibles && !document.querySelector('#plazosBloque .plazos-vacio')) {
+		const p = document.createElement('p');
+		p.className = 'plazos-vacio';
+		p.textContent = 'Ahora mismo no hay ningún plazo con fecha confirmada. Preferimos no mostrar nada antes que mostrar una fecha dudosa.';
+		document.getElementById('plazosBloque').appendChild(p);
+	}
 })();
 </script>

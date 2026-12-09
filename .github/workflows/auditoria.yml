@@ -1,0 +1,44 @@
+name: Auditoría de calidad de los datos
+
+on:
+  schedule:
+    # Una vez por semana (miércoles, 5:40 UTC). Comprueba también que las
+    # fuentes respondan, así que no conviene lanzarlo más a menudo. Como en
+    # los demás workflows, el minuto no va en punto.
+    - cron: '40 5 * * 3'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auditoria
+  cancel-in-progress: false
+
+jobs:
+  auditar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Ejecutar la auditoría (con comprobación de fuentes)
+        run: python3 scripts/auditoria/auditar.py --red
+
+      - name: Commit si hay cambios
+        run: |
+          git add _data/calidad.json
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "Actualiza la auditoría de calidad de los datos"
+          git pull --rebase
+          git push

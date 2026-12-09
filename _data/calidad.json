@@ -1,0 +1,2401 @@
+{
+ "generado": "2026-12-10",
+ "con_red": false,
+ "resumen": {
+  "datasets": 133,
+  "verificados": 25,
+  "fuente_en_texto": 30,
+  "sin_fuente": 62,
+  "a_revisar": 16,
+  "con_no_verificado": 16,
+  "con_series_sospechosas": 6,
+  "con_enlaces_rotos": 0,
+  "antiguos": 2,
+  "plazos_vencidos": 1
+ },
+ "plazos_vencidos": [
+  {
+   "titulo": "Pago voluntario del IAE (recibos de 2026)",
+   "fecha": "2026-11-30"
+  }
+ ],
+ "paginas": [
+  {
+   "url": "/calles-negocios-trafico-salamanca",
+   "titulo": "Arterias de Salamanca: comercio y tráfico",
+   "categoria": "Urbanismo",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-01",
+   "dias": 100,
+   "avisos_no_verificado": 1,
+   "series_a_revisar": 1,
+   "motivos_series": [
+    "todos los valores son múltiplos de 100"
+   ],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente",
+    "contiene datos no verificados",
+    "series con patrón sospechoso"
+   ],
+   "estado": "revisar"
+  },
+  {
+   "url": "/bibliotecas-cultura",
+   "titulo": "Bibliotecas y centros culturales de Salamanca",
+   "categoria": "Cultura y Ocio",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-06",
+   "dias": 65,
+   "avisos_no_verificado": 8,
+   "series_a_revisar": 2,
+   "motivos_series": [
+    "todos los valores son múltiplos de 100"
+   ],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos",
+    "contiene datos no verificados",
+    "series con patrón sospechoso"
+   ],
+   "estado": "revisar"
+  },
+  {
+   "url": "/movilidad-ciclable-peatonal",
+   "titulo": "Carriles bici y zonas peatonales de Salamanca",
+   "categoria": "Movilidad",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-08-29",
+   "dias": 103,
+   "avisos_no_verificado": 1,
+   "series_a_revisar": 1,
+   "motivos_series": [
+    "todos los valores son múltiplos de 100"
+   ],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente",
+    "contiene datos no verificados",
+    "series con patrón sospechoso"
+   ],
+   "estado": "revisar"
+  },
+  {
+   "url": "/impacto-gratuidad-transporte-menores",
+   "titulo": "Gratuidad del transporte para menores en Salamanca",
+   "categoria": "Movilidad",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-01",
+   "dias": 100,
+   "avisos_no_verificado": 1,
+   "series_a_revisar": 4,
+   "motivos_series": [
+    "crece o baja siempre lo mismo",
+    "todos los valores son múltiplos de 100"
+   ],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente",
+    "contiene datos no verificados",
+    "series con patrón sospechoso"
+   ],
+   "estado": "revisar"
+  },
+  {
+   "url": "/poblacion-demografia",
+   "titulo": "Estructura demográfica de Salamanca y su evolución",
+   "categoria": "Demografia",
+   "fuente": "Infraestructura de Datos Espaciales (IDE) del Ayuntamiento de Salamanca",
+   "fuente_en_texto": false,
+   "fuente_url": "https://ide.aytosalamanca.es",
+   "actualizada": "2026-10-06",
+   "dias": 65,
+   "avisos_no_verificado": 13,
+   "series_a_revisar": 2,
+   "motivos_series": [
+    "todos los valores son múltiplos de 100"
+   ],
+   "enlaces_rotos": [],
+   "alertas": [
+    "contiene datos no verificados",
+    "series con patrón sospechoso"
+   ],
+   "estado": "revisar"
+  },
+  {
+   "url": "/precio-vivienda",
+   "titulo": "Evolución del precio de la vivienda en Salamanca",
+   "categoria": "Urbanismo",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-10-06",
+   "dias": 65,
+   "avisos_no_verificado": 13,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente",
+    "contiene datos no verificados"
+   ],
+   "estado": "revisar"
+  },
+  {
+   "url": "/evolucion-demografica",
+   "titulo": "Evolución demográfica de Salamanca: pirámide de edad",
+   "categoria": "Demografia",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-10-06",
+   "dias": 65,
+   "avisos_no_verificado": 18,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente",
+    "contiene datos no verificados"
+   ],
+   "estado": "revisar"
+  },
+  {
+   "url": "/grandes-fortunas-patrimonio-salamanca",
+   "titulo": "Grandes fortunas y grupos empresariales familiares de Salamanca",
+   "categoria": "Economia",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-11-27",
+   "dias": 13,
+   "avisos_no_verificado": 1,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente",
+    "contiene datos no verificados"
+   ],
+   "estado": "revisar"
+  },
+  {
+   "url": "/precio-vivienda-alquiler",
+   "titulo": "Mercado inmobiliario de Salamanca: precio y alquiler",
+   "categoria": "Urbanismo",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-10-06",
+   "dias": 65,
+   "avisos_no_verificado": 16,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente",
+    "contiene datos no verificados"
+   ],
+   "estado": "revisar"
+  },
+  {
+   "url": "/parkings",
+   "titulo": "Parkings y aparcamientos de Salamanca",
+   "categoria": "Movilidad",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-10-06",
+   "dias": 65,
+   "avisos_no_verificado": 1,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente",
+    "contiene datos no verificados"
+   ],
+   "estado": "revisar"
+  },
+  {
+   "url": "/parques-infantiles-salamanca",
+   "titulo": "Parques infantiles de Salamanca",
+   "categoria": "Medio Ambiente",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-06",
+   "dias": 65,
+   "avisos_no_verificado": 4,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos",
+    "contiene datos no verificados"
+   ],
+   "estado": "revisar"
+  },
+  {
+   "url": "/zonas-verdes",
+   "titulo": "Parques y jardines de Salamanca",
+   "categoria": "Medio Ambiente",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-06",
+   "dias": 65,
+   "avisos_no_verificado": 3,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos",
+    "contiene datos no verificados"
+   ],
+   "estado": "revisar"
+  },
+  {
+   "url": "/red-ciclista",
+   "titulo": "Red ciclista de Salamanca y servicio SALenBICI",
+   "categoria": "Movilidad",
+   "fuente": "Infraestructura de Datos Espaciales (IDE) del Ayuntamiento de Salamanca",
+   "fuente_en_texto": false,
+   "fuente_url": "https://ide.aytosalamanca.es",
+   "actualizada": "2026-10-06",
+   "dias": 65,
+   "avisos_no_verificado": 5,
+   "series_a_revisar": 1,
+   "motivos_series": [
+    "todos los valores son múltiplos de 100"
+   ],
+   "enlaces_rotos": [],
+   "alertas": [
+    "contiene datos no verificados",
+    "series con patrón sospechoso"
+   ],
+   "estado": "revisar"
+  },
+  {
+   "url": "/barrio-ideal",
+   "titulo": "¿Qué barrio de Salamanca te encaja?",
+   "categoria": "Urbanismo",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-11-13",
+   "dias": 27,
+   "avisos_no_verificado": 3,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente",
+    "contiene datos no verificados"
+   ],
+   "estado": "revisar"
+  },
+  {
+   "url": "/estructura-hostelera",
+   "titulo": "Estructura hostelera y restauración de Salamanca",
+   "categoria": "Turismo",
+   "fuente": "Infraestructura de Datos Espaciales (IDE) del Ayuntamiento de Salamanca",
+   "fuente_en_texto": false,
+   "fuente_url": "https://ide.aytosalamanca.es",
+   "actualizada": "2026-10-06",
+   "dias": 65,
+   "avisos_no_verificado": 12,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "contiene datos no verificados"
+   ],
+   "estado": "revisar"
+  },
+  {
+   "url": "/transporte-urbano-bus",
+   "titulo": "Uso del transporte público y autobús en Salamanca",
+   "categoria": "Movilidad",
+   "fuente": "Infraestructura de Datos Espaciales (IDE) del Ayuntamiento de Salamanca",
+   "fuente_en_texto": true,
+   "fuente_url": "https://ide.aytosalamanca.es",
+   "actualizada": "2026-10-15",
+   "dias": 56,
+   "avisos_no_verificado": 16,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "contiene datos no verificados"
+   ],
+   "estado": "revisar"
+  },
+  {
+   "url": "/poblacion",
+   "titulo": "Evolución de la población de Salamanca (2015-2025)",
+   "categoria": "Demografia",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2025-08-13",
+   "dias": 484,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente",
+    "sin revisar en más de un año"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/poblacion-genero-edad",
+   "titulo": "Población de Salamanca por edad y género",
+   "categoria": "Demografia",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2025-09-03",
+   "dias": 463,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente",
+    "sin revisar en más de un año"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/alcaldes-salamanca",
+   "titulo": "Alcaldes de Salamanca: historia y gobernabilidad municipal",
+   "categoria": "Politica",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-08-31",
+   "dias": 101,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/alquiler-propiedad-vivienda-salamanca",
+   "titulo": "Alquiler y propiedad de la vivienda en Salamanca",
+   "categoria": "Urbanismo",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-11-12",
+   "dias": 28,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/calidad-aire",
+   "titulo": "Calidad del aire y contaminación en Salamanca",
+   "categoria": "Medio Ambiente",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-08-29",
+   "dias": 103,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/carreras-populares-salamanca",
+   "titulo": "Carreras populares en Salamanca: calendario y análisis",
+   "categoria": "Cultura y Ocio",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-11-05",
+   "dias": 35,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/normas-carril-bici-salamanca",
+   "titulo": "Carriles bici de Salamanca: mapa y normas",
+   "categoria": "Movilidad",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-25",
+   "dias": 76,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/centros-comerciales-salamanca",
+   "titulo": "Centros comerciales de Salamanca: Vialia, Los Cipreses, El Tormes",
+   "categoria": "Economia",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-25",
+   "dias": 76,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/cofradias-semana-santa-salamanca",
+   "titulo": "Cofradías de Salamanca: procesiones y Semana Santa",
+   "categoria": "Cultura y Ocio",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-25",
+   "dias": 76,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/comunidad-estudiantil-universidades",
+   "titulo": "Comunidad estudiantil y oferta académica en Salamanca",
+   "categoria": "Educacion",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-08-30",
+   "dias": 102,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/concejales-ayuntamiento-salamanca",
+   "titulo": "Concejales del Ayuntamiento de Salamanca (2015-2026)",
+   "categoria": "Politica",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-22",
+   "dias": 79,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/contratacion-licitaciones-publicas",
+   "titulo": "Contratación pública y licitaciones en Salamanca",
+   "categoria": "Hacienda Local",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-08-30",
+   "dias": 102,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/densidad-comercial",
+   "titulo": "Densidad comercial y tejido empresarial de Salamanca",
+   "categoria": "Mercado Laboral",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-08-29",
+   "dias": 103,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/deuda-impuestos",
+   "titulo": "Deuda municipal e impuestos en Salamanca: evolución",
+   "categoria": "Hacienda Local",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-08-29",
+   "dias": 103,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/voto-mesas-salamanca-capital",
+   "titulo": "El voto mesa a mesa en Salamanca capital",
+   "categoria": "Politica",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-21",
+   "dias": 80,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/escritores-salmantinos-contemporaneos",
+   "titulo": "Escritores salmantinos contemporáneos y sus libros",
+   "categoria": "Cultura y Ocio",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-10-01",
+   "dias": 70,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/espacios-innovacion-provincia-salamanca",
+   "titulo": "Espacios de innovación en Salamanca: parques y coworkings",
+   "categoria": "Economia",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-10-01",
+   "dias": 70,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/estudiantes-residencias-universitarias-salamanca",
+   "titulo": "Estudiantes y residencias universitarias en Salamanca",
+   "categoria": "Educacion",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-17",
+   "dias": 84,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/eventos-tradicionales-salamanca",
+   "titulo": "Eventos tradicionales y festivales de Salamanca",
+   "categoria": "Cultura y Ocio",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-10",
+   "dias": 91,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/inmigracion",
+   "titulo": "Evolución de la inmigración en Salamanca",
+   "categoria": "Demografia",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-18",
+   "dias": 83,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/flora-autoctona-salamanca",
+   "titulo": "Flora autóctona y de bajo mantenimiento en Salamanca",
+   "categoria": "Medio Ambiente",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-23",
+   "dias": 78,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/gasolineras-salamanca",
+   "titulo": "Gasolineras de Salamanca",
+   "categoria": "Movilidad",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-10-07",
+   "dias": 64,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/gastronomia-salamanca",
+   "titulo": "Gastronomía típica de Salamanca",
+   "categoria": "Cultura y Ocio",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-21",
+   "dias": 80,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/historia-cines-salamanca",
+   "titulo": "Historia de los cines de Salamanca",
+   "categoria": "Cultura y Ocio",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-10-01",
+   "dias": 70,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/informe-pisa-castilla-y-leon-salamanca",
+   "titulo": "Informe PISA: Castilla y León en el contexto educativo",
+   "categoria": "Educacion",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-01",
+   "dias": 100,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/ingreso-minimo-vital-salamanca",
+   "titulo": "Ingreso mínimo vital en Salamanca: beneficiarios",
+   "categoria": "Economia",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-13",
+   "dias": 88,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/instalaciones-deportivas",
+   "titulo": "Instalaciones deportivas de Salamanca y su ocupación",
+   "categoria": "Cultura y Ocio",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-11-04",
+   "dias": 36,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/licencias-obras-urbanismo",
+   "titulo": "Licencias de obra y rehabilitación en Salamanca",
+   "categoria": "Urbanismo",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-08-29",
+   "dias": 103,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/pueblos-mas-bonitos-salamanca",
+   "titulo": "Los pueblos más bonitos de la provincia de Salamanca",
+   "categoria": "Turismo",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-12-04",
+   "dias": 6,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/mapa-capas",
+   "titulo": "Mapa de capas de Salamanca",
+   "categoria": "Urbanismo",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-01",
+   "dias": 100,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/medios-comunicacion-prensa-salamanca",
+   "titulo": "Medios de comunicación en Salamanca: evolución",
+   "categoria": "Cultura y Ocio",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-08-31",
+   "dias": 101,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/obras-publicas-terminadas-salamanca",
+   "titulo": "Obras públicas terminadas en Salamanca",
+   "categoria": "Urbanismo",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-10-05",
+   "dias": 66,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/parques-caninos-salamanca",
+   "titulo": "Parques caninos de Salamanca (ZEC)",
+   "categoria": "Medio Ambiente",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-10-06",
+   "dias": 65,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/percepcion-ciudadana-salamanca-2023",
+   "titulo": "Percepción ciudadana de los servicios de Salamanca (2023)",
+   "categoria": "Politica",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-10-05",
+   "dias": 66,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/personas-influyentes-historia-salamanca",
+   "titulo": "Personajes históricos e influyentes de Salamanca",
+   "categoria": "Cultura y Ocio",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-08-31",
+   "dias": 101,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/personas-salamanca",
+   "titulo": "Personas relevantes de Salamanca",
+   "categoria": "Economia",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-11-27",
+   "dias": 13,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/playas-mas-cercanas-salamanca",
+   "titulo": "Playas cerca de Salamanca: la más cercana está a 69 km",
+   "categoria": "Turismo",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-20",
+   "dias": 81,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/plazos-salamanca",
+   "titulo": "Plazos que importan en Salamanca",
+   "categoria": "Hacienda Local",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-11-13",
+   "dias": 27,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/poblacion-calles-distritos-salamanca",
+   "titulo": "Población de Salamanca por calles y distritos",
+   "categoria": "Demografia",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-10-22",
+   "dias": 49,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/poligonos-industriales-salamanca",
+   "titulo": "Polígonos industriales de Salamanca: Montalvo y Puerto Seco",
+   "categoria": "Economia",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-25",
+   "dias": 76,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/presupuesto-impacto-economico-universidades",
+   "titulo": "Presupuesto e impacto económico universitario en Salamanca",
+   "categoria": "Educacion",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-08-30",
+   "dias": 102,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/presupuesto-inversion-municipal",
+   "titulo": "Presupuesto municipal de Salamanca: ingresos y gasto",
+   "categoria": "Hacienda Local",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-08-30",
+   "dias": 102,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/presupuesto-municipal",
+   "titulo": "Presupuesto municipal de Salamanca: inversión por barrios",
+   "categoria": "Hacienda Local",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-08-29",
+   "dias": 103,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/imserso-viajes-mayores-salamanca",
+   "titulo": "Programa de turismo del Imserso en Salamanca",
+   "categoria": "Turismo",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-15",
+   "dias": 86,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/renta-desigualdad",
+   "titulo": "Renta por habitante y desigualdad en Salamanca",
+   "categoria": "Demografia",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-11-27",
+   "dias": 13,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/residencias-mayores-salamanca",
+   "titulo": "Residencias de mayores en Salamanca: plazas y gestores",
+   "categoria": "Salud",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-25",
+   "dias": 76,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/ruido-edificios-salamanca",
+   "titulo": "Ruido en los edificios de Salamanca",
+   "categoria": "Medio Ambiente",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-10-06",
+   "dias": 65,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/comparativa-salamanca-unionistas",
+   "titulo": "Salamanca CF UDS y Unionistas: comparativa de clubes",
+   "categoria": "Cultura y Ocio",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-20",
+   "dias": 81,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/salmantinos-famosos",
+   "titulo": "Salmantinos famosos de todos los tiempos",
+   "categoria": "Cultura y Ocio",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-10-25",
+   "dias": 46,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/servicios-ciudad-salamanca",
+   "titulo": "Servicios de Salamanca: farmacias, desfibriladores y más",
+   "categoria": "Urbanismo",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-10-06",
+   "dias": 65,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/subvenciones-ayuntamiento-salamanca",
+   "titulo": "Subvenciones municipales de Salamanca: evolución y tipos",
+   "categoria": "Economia",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-01",
+   "dias": 100,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/comercio-actividad-empresarial",
+   "titulo": "Tejido empresarial y comercio local de Salamanca",
+   "categoria": "Economia",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-08-29",
+   "dias": 103,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/clima-temperaturas-salamanca",
+   "titulo": "Temperaturas mínimas en Salamanca: los puntos más fríos de la provincia",
+   "categoria": "Medio Ambiente",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-10-26",
+   "dias": 45,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/llegar-a-salamanca",
+   "titulo": "Tus primeras dos semanas en Salamanca",
+   "categoria": "Educacion",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-11-13",
+   "dias": 27,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/comparativa-usal-upsa",
+   "titulo": "USAL y UPSA: comparativa institucional",
+   "categoria": "Educacion",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-08-30",
+   "dias": 102,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/historia-union-deportiva-salamanca",
+   "titulo": "Unión Deportiva Salamanca: historia (1923-2013)",
+   "categoria": "Cultura y Ocio",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-20",
+   "dias": 81,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/vivienda-alquiler-turismo-salamanca",
+   "titulo": "Vivienda y turismo en Salamanca: alquiler y VUT",
+   "categoria": "Urbanismo",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-01",
+   "dias": 100,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/viviendas-turisticas",
+   "titulo": "Viviendas de uso turístico (VUT) en Salamanca",
+   "categoria": "Turismo",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-08-29",
+   "dias": 103,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/viviendas-turisticas-alojamiento",
+   "titulo": "Viviendas turísticas y capacidad hotelera en Salamanca",
+   "categoria": "Turismo",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-08-30",
+   "dias": 102,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/webs-oficiales-salamanca",
+   "titulo": "Webs oficiales de Salamanca",
+   "categoria": "Politica",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-11-24",
+   "dias": 16,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/zonas-de-bano-provincia-salamanca",
+   "titulo": "Zonas de baño de la provincia de Salamanca",
+   "categoria": "Turismo",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-20",
+   "dias": 81,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/arbolado-zonas-verdes-salamanca",
+   "titulo": "Árboles y vegetación en las zonas verdes de Salamanca",
+   "categoria": "Medio Ambiente",
+   "fuente": null,
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-11-04",
+   "dias": 36,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "sin fuente"
+   ],
+   "estado": "sin_fuente"
+  },
+  {
+   "url": "/asociaciones-vecinales-salamanca",
+   "titulo": "Asociaciones vecinales de Salamanca",
+   "categoria": "Politica",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-11-09",
+   "dias": 31,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/banos-publicos-salamanca",
+   "titulo": "Baños públicos de Salamanca",
+   "categoria": "Urbanismo",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-05",
+   "dias": 66,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/bibliotecas-municipales-salamanca",
+   "titulo": "Bibliotecas municipales de Salamanca",
+   "categoria": "Cultura y Ocio",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-07",
+   "dias": 64,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/cementerios-salamanca",
+   "titulo": "Cementerios de Salamanca: San Carlos Borromeo y Virgen de la Salud",
+   "categoria": "Cultura y Ocio",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-07",
+   "dias": 64,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/centros-universitarios-salamanca",
+   "titulo": "Centros universitarios de Salamanca",
+   "categoria": "Educacion",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-07",
+   "dias": 64,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/poblacion-universitaria",
+   "titulo": "Cuántos universitarios hay en Salamanca: más de 30.000",
+   "categoria": "Demografia",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-08-29",
+   "dias": 103,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/edificios-municipales-salamanca",
+   "titulo": "Edificios municipales de Salamanca",
+   "categoria": "Urbanismo",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-08",
+   "dias": 63,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/espacios-participacion-ciudadana-salamanca",
+   "titulo": "Espacios de participación ciudadana de Salamanca",
+   "categoria": "Politica",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-06",
+   "dias": 65,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/historia-salamanca",
+   "titulo": "Historia de Salamanca: nacimiento y grandes hitos",
+   "categoria": "Cultura y Ocio",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-09-21",
+   "dias": 80,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/hospitales-salamanca",
+   "titulo": "Hospitales de Salamanca: CAUSA, HM Santísima Trinidad y mapa",
+   "categoria": "Salud",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-09-22",
+   "dias": 79,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/impuestos-municipales-salamanca",
+   "titulo": "Impuestos municipales de Salamanca: tipos vigentes",
+   "categoria": "Hacienda Local",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-15",
+   "dias": 56,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/incendios-provincia-salamanca",
+   "titulo": "Incendios más graves de la provincia de Salamanca",
+   "categoria": "Medio Ambiente",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-12-04",
+   "dias": 6,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/listas-espera-quirurgica-salamanca",
+   "titulo": "Listas de espera quirúrgicas en Salamanca, pacientes y demora media",
+   "categoria": "Salud",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-31",
+   "dias": 40,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/embalses-provincia-salamanca",
+   "titulo": "Los embalses de la provincia de Salamanca",
+   "categoria": "Medio Ambiente",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-20",
+   "dias": 51,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/miradores-salamanca",
+   "titulo": "Miradores de Salamanca",
+   "categoria": "Turismo",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-06",
+   "dias": 65,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/museos-salamanca",
+   "titulo": "Museos de Salamanca",
+   "categoria": "Cultura y Ocio",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-08",
+   "dias": 63,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/paradas-taxi-salamanca",
+   "titulo": "Paradas de taxi en Salamanca: mapa de las 31 paradas",
+   "categoria": "Movilidad",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-20",
+   "dias": 51,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/puntos-carga-coche-electrico-salamanca",
+   "titulo": "Puntos de carga para coche eléctrico en Salamanca",
+   "categoria": "Movilidad",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-07",
+   "dias": 64,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/puntos-limpios-salamanca",
+   "titulo": "Puntos limpios de Salamanca: ubicación y horarios",
+   "categoria": "Medio Ambiente",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-12",
+   "dias": 59,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/puntos-wifi-salamanca",
+   "titulo": "Puntos wifi municipales de Salamanca",
+   "categoria": "Urbanismo",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-07",
+   "dias": 64,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/radares",
+   "titulo": "Radares de velocidad en Salamanca",
+   "categoria": "Movilidad",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-06",
+   "dias": 65,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/colegios-centros-educativos-salamanca",
+   "titulo": "Radiografía escolar de Salamanca: alumnos y centros",
+   "categoria": "Educacion",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-09-01",
+   "dias": 100,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/municipios-mayor-renta-salamanca",
+   "titulo": "Renta por municipio en Salamanca: ranking 2023-2024",
+   "categoria": "Economia",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-21",
+   "dias": 50,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/reparte-presupuesto-ayuntamiento-salamanca",
+   "titulo": "Reparte tú el presupuesto del Ayuntamiento de Salamanca",
+   "categoria": "Hacienda Local",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-11-27",
+   "dias": 13,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/rutas-senderismo-salamanca",
+   "titulo": "Rutas de senderismo de la provincia de Salamanca",
+   "categoria": "Turismo",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-09-21",
+   "dias": 80,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/rutas-turisticas-salamanca",
+   "titulo": "Rutas turísticas de Salamanca",
+   "categoria": "Turismo",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-23",
+   "dias": 48,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/trafico-atropellos-salamanca",
+   "titulo": "Tráfico y atropellos en Salamanca",
+   "categoria": "Movilidad",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-06",
+   "dias": 65,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/zonas-biosaludables-salamanca",
+   "titulo": "Zonas biosaludables y calistenia en Salamanca",
+   "categoria": "Salud",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-05",
+   "dias": 66,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/zonas-salud-ceas-salamanca",
+   "titulo": "Zonas básicas de salud y CEAS de Salamanca",
+   "categoria": "Salud",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-10-06",
+   "dias": 65,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/tus-impuestos-ayuntamiento-salamanca",
+   "titulo": "¿A dónde van tus impuestos municipales? Calculadora para vecinos de Salamanca",
+   "categoria": "Hacienda Local",
+   "fuente": null,
+   "fuente_en_texto": true,
+   "fuente_url": null,
+   "actualizada": "2026-11-12",
+   "dias": 28,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [
+    "fuente solo en el texto, no en los metadatos"
+   ],
+   "estado": "fuente_en_texto"
+  },
+  {
+   "url": "/autobus-urbano",
+   "titulo": "Autobús urbano de Salamanca: viajeros y líneas más utilizadas",
+   "categoria": "Movilidad",
+   "fuente": "Ayuntamiento de Salamanca (balances anuales del servicio de autobús urbano)",
+   "fuente_en_texto": true,
+   "fuente_url": "https://www.aytosalamanca.es/en/w/el-autob%C3%BAs-urbano-cerr%C3%B3-2025-batiendo-r%C3%A9cord-hist%C3%B3rico-de-viajeros-al-alcanzar-casi-16-millones-de-usuarios",
+   "actualizada": "2026-11-28",
+   "dias": 12,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/centros-salud-salamanca",
+   "titulo": "Centros de salud de Salamanca: mapa y direcciones",
+   "categoria": "Salud",
+   "fuente": "Sacyl y Junta de Castilla y León",
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-22",
+   "dias": 79,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/ciudad-15-minutos-salamanca",
+   "titulo": "Ciudad de 15 minutos: ¿qué tienes a tiro de piedra en tu barrio de Salamanca?",
+   "categoria": "Urbanismo",
+   "fuente": "Sacyl, Junta de Castilla y León, IDE del Ayuntamiento de Salamanca y Salamanca de Transportes (ubicación de servicios); padrón por barrios del Ayuntamiento",
+   "fuente_en_texto": false,
+   "fuente_url": "/servicios-proximidad-salamanca.json",
+   "actualizada": "2026-11-28",
+   "dias": 12,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/corredor-verde-salamanca",
+   "titulo": "Corredor verde del Tormes en Salamanca",
+   "categoria": "Medio Ambiente",
+   "fuente": "Infraestructura de Datos Espaciales (IDE) del Ayuntamiento de Salamanca",
+   "fuente_en_texto": true,
+   "fuente_url": "https://ide.aytosalamanca.es",
+   "actualizada": "2026-10-06",
+   "dias": 65,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/desempleo-afiliacion",
+   "titulo": "Desempleo y afiliación en Salamanca: evolución",
+   "categoria": "Mercado Laboral",
+   "fuente": "SEPE, paro registrado por municipios; Junta de Castilla y León",
+   "fuente_en_texto": true,
+   "fuente_url": "https://www.sepe.es/HomeSepe/que-es-el-sepe/estadisticas/datos-estadisticos/municipios.html",
+   "actualizada": "2026-12-09",
+   "dias": 1,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/renta-per-capita",
+   "titulo": "Evolución de la renta per cápita en Salamanca",
+   "categoria": "Economia",
+   "fuente": "INE, Atlas de distribución de renta de los hogares (ADRH)",
+   "fuente_en_texto": false,
+   "fuente_url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177088&menu=ultiDatos&idp=1254735976608",
+   "actualizada": "2026-11-28",
+   "dias": 12,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/fallecimientos",
+   "titulo": "Fallecimientos en Salamanca: evolución y datos",
+   "categoria": "Demografia",
+   "fuente": "Junta de Castilla y León, Mortalidad. Avance de datos definitivos (datos del INE)",
+   "fuente_en_texto": true,
+   "fuente_url": "https://estadistica.jcyl.es/web/es/mortalidad/principales-resultados.html",
+   "actualizada": "2026-12-09",
+   "dias": 1,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/huertos-urbanos-salamanca",
+   "titulo": "Huertos urbanos de Salamanca",
+   "categoria": "Medio Ambiente",
+   "fuente": "Infraestructura de Datos Espaciales (IDE) del Ayuntamiento de Salamanca",
+   "fuente_en_texto": true,
+   "fuente_url": "https://ide.aytosalamanca.es",
+   "actualizada": "2026-10-06",
+   "dias": 65,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/listado-colegios-salamanca",
+   "titulo": "Listado de colegios y centros educativos de Salamanca",
+   "categoria": "Educacion",
+   "fuente": "Directorio de Centros Docentes (datos abiertos de la Junta de Castilla y León)",
+   "fuente_en_texto": false,
+   "fuente_url": null,
+   "actualizada": "2026-09-21",
+   "dias": 80,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/mapa-lineas-autobus",
+   "titulo": "Mapa y líneas de autobús urbano de Salamanca: recorridos y paradas",
+   "categoria": "Movilidad",
+   "fuente": "Salamanca de Transportes (información de líneas)",
+   "fuente_en_texto": false,
+   "fuente_url": "https://salamancadetransportes.com/informacion-de-lineas/lineas/",
+   "actualizada": "2026-08-31",
+   "dias": 101,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/empresas-salamanca",
+   "titulo": "Mayores empresas de la provincia de Salamanca por ventas 2024",
+   "categoria": "Economia",
+   "fuente": "InfoNIF (Economía3), ranking de ventas de empresas de Salamanca",
+   "fuente_en_texto": false,
+   "fuente_url": "https://infonif.economia3.com/ranking/ventas-empresas/salamanca",
+   "actualizada": "2026-11-27",
+   "dias": 13,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/empleo-afiliacion-paro",
+   "titulo": "Mercado laboral en Salamanca: afiliación y paro",
+   "categoria": "Mercado Laboral",
+   "fuente": "Seguridad Social; Junta de Castilla y León",
+   "fuente_en_texto": true,
+   "fuente_url": "https://analisis.datosabiertos.jcyl.es/explore/dataset/afiliacion-media-a-la-seguridad-social-en-las-provincias-de-castilla-y-leon/",
+   "actualizada": "2026-12-09",
+   "dias": 1,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/presupuestos-salamanca-ejecucion",
+   "titulo": "Presupuestado frente a gastado: ¿cumple el Ayuntamiento de Salamanca lo que presupuesta? (2010-2024)",
+   "categoria": "Hacienda Local",
+   "fuente": "Ministerio de Hacienda, CONPREL (presupuestos y liquidaciones de las entidades locales)",
+   "fuente_en_texto": true,
+   "fuente_url": "https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL",
+   "actualizada": "2026-11-12",
+   "dias": 28,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/presupuestos-salamanca",
+   "titulo": "Presupuestos de Salamanca: en qué se gasta el dinero público y cómo ha evolucionado (2005-2024)",
+   "categoria": "Hacienda Local",
+   "fuente": "Ministerio de Hacienda, CONPREL (presupuestos y liquidaciones de las entidades locales)",
+   "fuente_en_texto": true,
+   "fuente_url": "https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL",
+   "actualizada": "2026-11-11",
+   "dias": 29,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/municipios-salamanca",
+   "titulo": "Pueblos y municipios de la provincia de Salamanca: población, renta y datos",
+   "categoria": "Demografia",
+   "fuente": "INE, Agencia Tributaria, Ministerio del Interior e InfoNIF",
+   "fuente_en_texto": false,
+   "fuente_url": "https://www.ine.es/jaxiT3/Tabla.htm?t=2891",
+   "actualizada": "2026-12-04",
+   "dias": 6,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/ranking-empresas-facturacion",
+   "titulo": "Ranking de empresas de Salamanca por facturación",
+   "categoria": "Economia",
+   "fuente": "InfoNIF (orden), elEconomista, Infotaller, Alimarket y webs de las empresas",
+   "fuente_en_texto": false,
+   "fuente_url": "https://infonif.economia3.com/ranking/ventas-empresas/salamanca",
+   "actualizada": "2026-11-27",
+   "dias": 13,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/reciclaje-salamanca",
+   "titulo": "Reciclaje en Salamanca: contenedores y puntos limpios",
+   "categoria": "Medio Ambiente",
+   "fuente": "Infraestructura de Datos Espaciales (IDE) del Ayuntamiento de Salamanca",
+   "fuente_en_texto": true,
+   "fuente_url": "https://ide.aytosalamanca.es",
+   "actualizada": "2026-10-12",
+   "dias": 59,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/renta-barrios",
+   "titulo": "Renta per cápita por barrios y municipios de Salamanca (INE 2024)",
+   "categoria": "Economia",
+   "fuente": "INE, Atlas de distribución de renta de los hogares (ADRH), año 2024",
+   "fuente_en_texto": true,
+   "fuente_url": "https://www.ine.es/jaxiT3/Tabla.htm?t=31178",
+   "actualizada": "2026-11-27",
+   "dias": 13,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/renta-sexo",
+   "titulo": "Renta por sexo en Salamanca: ingresos bajos y altos de hombres y mujeres",
+   "categoria": "Economia",
+   "fuente": "INE, Atlas de distribución de renta de los hogares (ADRH)",
+   "fuente_en_texto": false,
+   "fuente_url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177088&menu=ultiDatos&idp=1254735976608",
+   "actualizada": "2026-11-28",
+   "dias": 12,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/elecciones-municipios-salamanca",
+   "titulo": "Resultados electorales por municipio de Salamanca",
+   "categoria": "Politica",
+   "fuente": "Ministerio del Interior, ficheros oficiales de resultados electorales",
+   "fuente_en_texto": false,
+   "fuente_url": "https://infoelectoral.interior.gob.es",
+   "actualizada": "2026-09-21",
+   "dias": 80,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/presupuestos-salamanca-comparativa",
+   "titulo": "Salamanca frente a otras ciudades: cuánto gasta por habitante y en qué (2010-2024)",
+   "categoria": "Hacienda Local",
+   "fuente": "Ministerio de Hacienda, CONPREL (presupuestos y liquidaciones de las entidades locales)",
+   "fuente_en_texto": true,
+   "fuente_url": "https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL",
+   "actualizada": "2026-11-12",
+   "dias": 28,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/visitantes-pernoctaciones",
+   "titulo": "Visitantes y pernoctaciones en Salamanca",
+   "categoria": "Turismo",
+   "fuente": "Junta de Castilla y León, boletín de coyuntura turística (datos del INE)",
+   "fuente_en_texto": true,
+   "fuente_url": "https://analisis.datosabiertos.jcyl.es/explore/dataset/demanda-boletin-coyuntura-turistica/",
+   "actualizada": "2026-12-09",
+   "dias": 1,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/aparcamientos-estacionamiento-ora",
+   "titulo": "Zona azul y verde en Salamanca (ORA): horario, tarifas y calles",
+   "categoria": "Movilidad",
+   "fuente": "Infraestructura de Datos Espaciales (IDE) del Ayuntamiento de Salamanca",
+   "fuente_en_texto": true,
+   "fuente_url": "https://ide.aytosalamanca.es",
+   "actualizada": "2026-10-06",
+   "dias": 65,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/zona-bajas-emisiones-salamanca",
+   "titulo": "¿Hay ZBE en Salamanca? Mapa de la zona de bajas emisiones",
+   "categoria": "Movilidad",
+   "fuente": "Infraestructura de Datos Espaciales (IDE) del Ayuntamiento de Salamanca",
+   "fuente_en_texto": true,
+   "fuente_url": "https://ide.aytosalamanca.es",
+   "actualizada": "2026-10-06",
+   "dias": 65,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  },
+  {
+   "url": "/cobertura-autobus-urbano-salamanca",
+   "titulo": "¿Llega el autobús a tu barrio? Cobertura del bus urbano de Salamanca",
+   "categoria": "Movilidad",
+   "fuente": "Salamanca de Transportes (líneas y paradas) y padrón por barrios del Ayuntamiento de Salamanca",
+   "fuente_en_texto": true,
+   "fuente_url": "https://salamancadetransportes.com/informacion-de-lineas/lineas/",
+   "actualizada": "2026-11-27",
+   "dias": 13,
+   "avisos_no_verificado": 0,
+   "series_a_revisar": 0,
+   "motivos_series": [],
+   "enlaces_rotos": [],
+   "alertas": [],
+   "estado": "verificado"
+  }
+ ]
+}
