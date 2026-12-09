@@ -1,0 +1,6 @@
+name = "salamanca-ahora"
+main = "src/index.js"
+compatibility_date = "2024-09-23"
+
+# Sin KV ni cron: el Worker responde bajo demanda y guarda la respuesta
+# 10 minutos en la caché de Cloudflare (ver TTL_RESPUESTA en src/index.js).
