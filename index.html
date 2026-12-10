@@ -42,6 +42,7 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
                         <a href="/elecciones/" class="btn btn-secondary">Elecciones</a>
                         <!--<button class="btn btn-secondary" onclick="scrollToSection('contribuir')">Contribuir</button>-->
                     </div>
+                    <p class="hero-atajos"><span>Accesos directos:</span> <a href="/barrios">Mi barrio</a> <a href="/mi-direccion-salamanca">Mi dirección</a> <a href="/calculadora-ibi-vehiculos-salamanca">Calcula tu IBI</a> <a href="/plazos-salamanca">Plazos</a> <a href="/calidad">Calidad de los datos</a></p>
                 </div>
 
                 <div class="hero-stats">
@@ -66,29 +67,19 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
         </div>
     </section>
 
-    <!-- Actualidad Highlight Section -->
-    <section class="actualidad-highlight">
-        <div class="container">
-            <div class="actualidad-highlight-card">
-                <div class="actualidad-highlight-text">
-                    <span class="actualidad-highlight-eyebrow">Actualidad</span>
-                    <h3 class="actualidad-highlight-title">Lo más destacado de esta semana</h3>
-                    <p class="actualidad-highlight-summary" id="actualidadHighlightSummary"{% if actualidad_resumen != "" %} data-ssr="1"{% endif %}>{% if actualidad_resumen != "" %}{{ actualidad_resumen | split: "</p>" | first | remove_first: "<p>" }}{% else %}El resumen semanal se actualiza cada pocos días. Consulta el <a href="/actualidad">análisis de actualidad</a>.{% endif %}</p>
-                    <p class="actualidad-highlight-meta" id="actualidadHighlightMeta">{{ actualidad_periodo }}</p>
-                </div>
-                <div class="actualidad-highlight-actions">
-                    <a href="/actualidad" class="btn btn-primary">Análisis de actualidad</a>
-                    <a href="/hemeroteca" class="btn btn-secondary">Hemeroteca</a>
-                </div>
-            </div>
-        </div>
-    </section>
+    <style>
+        .hero-atajos { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin: var(--spacing-lg) 0 0; font-size: 0.9rem; }
+        .hero-atajos span { color: #4a4a4a; margin-right: 0.2rem; }
+        .hero-atajos a { padding: 0.3rem 0.75rem; border-radius: 999px; background: #fff; border: 1px solid var(--border-color); text-decoration: none; }
+        .hero-atajos a:hover, .hero-atajos a:focus-visible { border-color: var(--primary-color); }
+        .home-ahora { padding-top: var(--spacing-2xl); padding-bottom: var(--spacing-xl); }
+    </style>
 
     <!-- Salamanca ahora: datos del momento. Temperatura, aire y agenda se piden
          desde aquí; incidencias, farmacias, embalses y gasolina vienen del Worker
          cloudflare-worker/salamanca-ahora. Cada tarjeta se muestra solo si su
          fuente responde: nunca hay un valor de relleno. -->
-    <section class="eventos-highlight" id="ahoraSection" hidden>
+    <section class="eventos-highlight home-ahora" id="ahoraSection" hidden>
         <div class="container">
             <div class="eventos-highlight-card ahora-card">
                 <div class="ahora-cabecera">
@@ -129,7 +120,6 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
                         <span class="ahora-valor">Consultar</span><span class="ahora-sub">Próximas llegadas en Salamanca de Transportes</span><span class="ahora-fuente">Sin datos abiertos en tiempo real</span>
                     </a>
                 </div>
-                <p class="ahora-nota">Datos en tiempo real de fuentes oficiales, todavía sin validar. Cada tarjeta indica su fuente y la hora del dato; si una fuente no responde, la tarjeta no se muestra.</p>
             </div>
         </div>
     </section>
@@ -149,7 +139,6 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
         .ahora-valor { font-size: 1.35rem; font-weight: 700; color: var(--neutral-color); line-height: 1.25; font-variant-numeric: tabular-nums; overflow-wrap: break-word; hyphens: auto; }
         .ahora-sub { font-size: 0.88rem; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
         .ahora-fuente { margin-top: auto; padding-top: 0.25rem; font-size: 0.74rem; color: #5f5f5f; }
-        .ahora-nota { margin: var(--spacing-md) 0 0; font-size: 0.8rem; color: #5f5f5f; }
         .ahora-titulo { white-space: nowrap; }
         @media (max-width: 600px) {
             .ahora-card { padding: 1.25rem 1rem; }
@@ -229,7 +218,7 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
                 }
                 if (peor.b < 0) throw new Error('sin contaminantes');
                 pinta('aire', ICA_TXT[peor.b], `Índice oficial (ICA) · lo marca ${NOMBRE[peor.c]}`,
-                    `Junta CyL · ${ultima.slice(11, 16)} · sin validar`, `Peor estación: ${peor.est}`);
+                    `Junta CyL · ${ultima.slice(11, 16)}`, `Peor estación: ${peor.est}`);
             }).catch(fallo('calidad del aire'));
 
         // Agenda: eventos del propio sitio en marcha hoy.
@@ -273,108 +262,28 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
     })();
     </script>
 
-    <!-- Herramientas -->
-    <section class="eventos-highlight" id="herramientasHighlightSection">
+    <!-- Esta semana: actualidad, plazos y próximos eventos en una misma franja -->
+    <section class="home-banda home-banda-tinte" id="estaSemana">
         <div class="container">
-            <div class="home-tools">
-                <a class="home-tool" href="/barrio-ideal">
-                    <span class="home-tool-eyebrow">Herramienta</span>
-                    <span class="home-tool-title">¿Qué barrio te encaja?</span>
-                    <span class="home-tool-text">Marca lo que te importa y ordena los barrios de Salamanca según su encaje.</span>
-                </a>
-                <a class="home-tool" href="/barrios">
-                    <span class="home-tool-eyebrow">Fichas</span>
-                    <span class="home-tool-title">Tu barrio en datos</span>
-                    <span class="home-tool-text">Población, renta, colegios, sanidad y autobús de cada uno de los 44 barrios.</span>
-                </a>
-                <a class="home-tool" href="/llegar-a-salamanca">
-                    <span class="home-tool-eyebrow">Guía</span>
-                    <span class="home-tool-title">Tus primeras dos semanas en Salamanca</span>
-                    <span class="home-tool-text">Lista de pasos para quien llega a la ciudad, con los datos para cada decisión.</span>
-                </a>
+            <div class="home-cab">
+                <span class="home-cab-eyebrow">Esta semana</span>
+                <h2 class="home-cab-titulo">Qué está pasando en Salamanca</h2>
             </div>
-        </div>
-    </section>
-    <style>
-        .home-tools { display: grid; grid-template-columns: 1fr; gap: var(--spacing-md); }
-        @media (min-width: 768px) { .home-tools { grid-template-columns: repeat(3, 1fr); } }
-        .home-tool { display: flex; flex-direction: column; gap: 0.35rem; padding: var(--spacing-lg); background: #fff; border: 1px solid var(--border-color); border-radius: 16px; box-shadow: var(--shadow-sm); text-decoration: none; color: var(--text-color); }
-        .home-tool:hover, .home-tool:focus-visible { border-color: var(--primary-color); }
-        .home-tool-eyebrow { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; color: #4a4a4a; }
-        .home-tool-title { font-size: 1.15rem; font-weight: 600; color: var(--primary-color); }
-        .home-tool-text { font-size: 0.95rem; line-height: 1.5; }
-    </style>
-
-    <!-- Plazos que importan -->
-    <section class="eventos-highlight" id="plazosHighlightSection">
-        <div class="container">
-            <div class="eventos-highlight-card">
-                <h3 class="eventos-highlight-title">Plazos que importan</h3>
-                {% include plazos.html %}
-                <p class="eventos-highlight-vermas"><a href="/plazos-salamanca">Ver detalle y fuentes →</a></p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Perfiles: navegación por necesidad -->
-    <section class="eventos-highlight" id="perfilesHighlightSection">
-        <div class="container">
-            <h2 class="home-perfiles-titulo">¿Qué necesitas?</h2>
-            <div class="home-perfiles">
-                <div class="home-perfil">
-                    <h3>Vivo en Salamanca</h3>
-                    <p>Lo que afecta a tu día a día.</p>
-                    <ul><li><a href="/mi-direccion-salamanca">Mi dirección en datos</a></li><li><a href="/calculadora-ibi-vehiculos-salamanca">Calcula tu IBI y tu impuesto de vehículos</a></li><li><a href="/tus-impuestos-ayuntamiento-salamanca">Qué pagas al Ayuntamiento</a></li><li><a href="/plazos-salamanca">Plazos que importan</a></li><li><a href="/centros-salud-salamanca">Centros de salud</a></li></ul>
-                </div>
-                <div class="home-perfil">
-                    <h3>Me mudo a Salamanca</h3>
-                    <p>Para elegir dónde vivir.</p>
-                    <ul><li><a href="/barrio-ideal">¿Qué barrio te encaja?</a></li><li><a href="/comparar-barrios">Comparador de barrios</a></li><li><a href="/colegios-centros-educativos-salamanca">Colegios</a></li><li><a href="/llegar-a-salamanca">Tus primeras dos semanas</a></li></ul>
-                </div>
-                <div class="home-perfil">
-                    <h3>Estudio aquí</h3>
-                    <p>Universidad y ciudad.</p>
-                    <ul><li><a href="/centros-universitarios-salamanca">Centros universitarios</a></li><li><a href="/ciudad-15-minutos-salamanca">Qué tienes a 15 minutos</a></li><li><a href="/llegar-a-salamanca">Guía de llegada</a></li><li><a href="/museos-salamanca">Museos</a></li></ul>
-                </div>
-                <div class="home-perfil">
-                    <h3>Tengo una empresa</h3>
-                    <p>Economía y mercado local.</p>
-                    <ul><li><a href="/empresas-salamanca">Mayores empresas</a></li><li><a href="/empleo-afiliacion-paro">Paro y afiliación</a></li><li><a href="/renta-barrios">Renta por barrios</a></li><li><a href="/presupuestos-salamanca-ejecucion">Qué gasta el Ayuntamiento</a></li></ul>
-                </div>
-                <div class="home-perfil">
-                    <h3>Soy periodista</h3>
-                    <p>Contexto y cifras con fuente.</p>
-                    <ul><li><a href="/actualidad">Actualidad de la semana</a></li><li><a href="/hemeroteca">Hemeroteca</a></li><li><a href="/elecciones/">Elecciones</a></li><li><a href="/calidad">Qué datos están verificados</a></li></ul>
-                </div>
-                <div class="home-perfil">
-                    <h3>Investigo o reutilizo datos</h3>
-                    <p>Descargas y método.</p>
-                    <ul><li><a href="/datasets.json">Catálogo en JSON</a></li><li><a href="/metodologia">Metodología</a></li><li><a href="/calidad.json">Auditoría de calidad (JSON)</a></li><li><a href="/llms.txt">Índice para asistentes de IA</a></li></ul>
-                </div>
-                <div class="home-perfil">
-                    <h3>Quiero mejorar mi ciudad</h3>
-                    <p>Participación y transparencia.</p>
-                    <ul><li><a href="/opina">Opina: la pregunta de la semana</a></li><li><a href="/reparte-presupuesto-ayuntamiento-salamanca">Reparte el presupuesto</a></li><li><a href="/asociaciones-vecinales-salamanca">Asociaciones vecinales</a></li><li><a href="/espacios-participacion-ciudadana-salamanca">Espacios de participación</a></li></ul>
+            <div class="semana-grid">
+                <article class="semana-panel semana-actualidad">
+                    <h3 class="semana-titulo">Lo más destacado de la semana</h3>
+                    <p class="actualidad-highlight-summary" id="actualidadHighlightSummary"{% if actualidad_resumen != "" %} data-ssr="1"{% endif %}>{% if actualidad_resumen != "" %}{{ actualidad_resumen | split: "</p>" | first | remove_first: "<p>" }}{% else %}El resumen semanal se actualiza cada pocos días. Consulta el <a href="/actualidad">análisis de actualidad</a>.{% endif %}</p>
+                    <p class="actualidad-highlight-meta" id="actualidadHighlightMeta">{{ actualidad_periodo }}</p>
+                    <p class="semana-acciones"><a href="/actualidad" class="btn btn-primary">Análisis de actualidad</a> <a href="/hemeroteca" class="btn btn-secondary">Hemeroteca</a></p>
+                </article>
+                <div class="semana-panel semana-plazos">
+                    <h3 class="semana-titulo">Plazos que importan</h3>
+                    {% include plazos.html %}
+                    <p class="eventos-highlight-vermas"><a href="/plazos-salamanca">Ver detalle y fuentes →</a></p>
                 </div>
             </div>
-        </div>
-    </section>
-    <style>
-        .home-perfiles-titulo { font-size: 1.35rem; margin: 0 0 var(--spacing-md); color: var(--neutral-color); }
-        .home-perfiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: var(--spacing-md); }
-        .home-perfil { padding: var(--spacing-md) var(--spacing-lg); background: #fff; border: 1px solid var(--border-color); border-radius: 12px; }
-        .home-perfil h3 { font-size: 1.05rem; margin: 0; color: var(--primary-color); }
-        .home-perfil p { margin: 0.2rem 0 0.6rem; font-size: 0.88rem; color: #4a4a4a; }
-        .home-perfil ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.3rem; }
-        .home-perfil li { margin: 0; padding: 0; font-size: 0.93rem; }
-        .home-perfil li::before { content: none; }
-    </style>
-
-    <!-- Eventos Highlight Section -->
-    <section class="eventos-highlight" id="eventosHighlightSection" style="display:none;">
-        <div class="container">
-            <div class="eventos-highlight-card">
-                <h3 class="eventos-highlight-title">Próximos eventos</h3>
+            <div class="semana-panel semana-eventos" id="eventosHighlightSection" style="display:none;">
+                <h3 class="semana-titulo">Próximos eventos</h3>
                 <div class="eventos-table-wrap">
                     <table class="eventos-table" id="eventosHighlightTable"></table>
                 </div>
@@ -382,6 +291,163 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
             </div>
         </div>
     </section>
+    <style>
+        .home-banda { padding: var(--spacing-2xl) 0; }
+        .home-banda-tinte { background: #F3F6F1; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); }
+        .home-cab { margin-bottom: var(--spacing-lg); }
+        .home-cab-eyebrow { display: block; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--primary-color); margin-bottom: 0.2rem; }
+        .home-cab-titulo { font-size: 1.6rem; line-height: 1.25; margin: 0; color: var(--neutral-color); }
+        .semana-grid { display: grid; gap: var(--spacing-md); }
+        @media (min-width: 900px) { .semana-grid { grid-template-columns: 3fr 2fr; } }
+        .semana-panel { background: #fff; border: 1px solid var(--border-color); border-radius: 14px; padding: var(--spacing-lg); min-width: 0; }
+        .semana-titulo { font-size: 1.1rem; margin: 0 0 var(--spacing-sm); color: var(--primary-color); }
+        .semana-actualidad .actualidad-highlight-summary { max-width: none; }
+        .semana-acciones { display: flex; flex-wrap: wrap; gap: var(--spacing-sm); margin: var(--spacing-md) 0 0; }
+        .semana-eventos { margin-top: var(--spacing-md); }
+    </style>
+
+    <!-- Herramientas -->
+    <section class="home-banda" id="herramientasHighlightSection">
+        <div class="container">
+            <div class="home-cab">
+                <span class="home-cab-eyebrow">Herramientas</span>
+                <h2 class="home-cab-titulo">Resuelve una duda con datos</h2>
+            </div>
+            <div class="home-tools">
+                <a class="home-tool" href="/barrio-ideal">
+                    <span class="home-tool-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><path d="m9.5 9.5 1.8 1.8 3.4-3.4"/></svg></span>
+                    <span class="home-tool-title">¿Qué barrio te encaja?</span>
+                    <span class="home-tool-text">Marca lo que te importa y ordena los barrios según su encaje.</span>
+                </a>
+                <a class="home-tool" href="/barrios">
+                    <span class="home-tool-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V10l5-4 5 4v11M13 21V13h8v8M3 21h18M7 14h2M7 17h2M16 16h2"/></svg></span>
+                    <span class="home-tool-title">Tu barrio en datos</span>
+                    <span class="home-tool-text">Población, renta, colegios, sanidad y autobús de los 44 barrios.</span>
+                </a>
+                <a class="home-tool" href="/comparar-barrios">
+                    <span class="home-tool-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3v18M16 3v18M4 7h8M12 17h8"/></svg></span>
+                    <span class="home-tool-title">Comparador de barrios</span>
+                    <span class="home-tool-text">Pon dos o tres barrios frente a frente.</span>
+                </a>
+                <a class="home-tool" href="/mi-direccion-salamanca">
+                    <span class="home-tool-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/></svg></span>
+                    <span class="home-tool-title">Mi dirección en datos</span>
+                    <span class="home-tool-text">Escribe tu calle y mira qué servicios tienes cerca.</span>
+                </a>
+                <a class="home-tool" href="/calculadora-ibi-vehiculos-salamanca">
+                    <span class="home-tool-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h6M9 11h2M13 11h2M9 15h2M13 15h2"/></svg></span>
+                    <span class="home-tool-title">Calcula tu IBI</span>
+                    <span class="home-tool-text">Y el impuesto de vehículos, con sus bonificaciones.</span>
+                </a>
+                <a class="home-tool" href="/llegar-a-salamanca">
+                    <span class="home-tool-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h11l5 5v9H4zM15 5v5h5M8 13h8M8 16h5"/></svg></span>
+                    <span class="home-tool-title">Tus primeras dos semanas</span>
+                    <span class="home-tool-text">Pasos para quien llega a la ciudad, con los datos de cada decisión.</span>
+                </a>
+            </div>
+        </div>
+    </section>
+    <style>
+        .home-tools { display: grid; grid-template-columns: 1fr; gap: var(--spacing-md); }
+        @media (min-width: 640px) { .home-tools { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 1000px) { .home-tools { grid-template-columns: repeat(3, 1fr); } }
+        .home-tool { display: grid; grid-template-columns: auto 1fr; column-gap: 0.9rem; row-gap: 0.15rem; align-items: start; padding: var(--spacing-md) var(--spacing-lg); background: #fff; border: 1px solid var(--border-color); border-radius: 14px; text-decoration: none; color: var(--text-color); transition: border-color .15s, transform .15s; }
+        .home-tool:hover, .home-tool:focus-visible { border-color: var(--primary-color); transform: translateY(-1px); }
+        @media (prefers-reduced-motion: reduce) { .home-tool { transition: none; } .home-tool:hover { transform: none; } }
+        .home-tool-ico { grid-row: 1 / span 2; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 10px; background: var(--heat-0); color: var(--primary-color); }
+        .home-tool-ico svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+        .home-tool-title { font-size: 1.05rem; font-weight: 600; color: var(--primary-color); }
+        .home-tool-text { font-size: 0.9rem; line-height: 1.45; color: #4a4a4a; }
+    </style>
+
+    <!-- Perfiles: navegación por necesidad (pestañas; sin JavaScript se ven todos) -->
+    <section class="home-banda home-banda-tinte" id="perfilesHighlightSection">
+        <div class="container">
+            <div class="home-cab">
+                <span class="home-cab-eyebrow">Por dónde empezar</span>
+                <h2 class="home-cab-titulo">¿Qué necesitas?</h2>
+            </div>
+            <div class="perfiles">
+                <div class="perfiles-tabs" role="tablist" aria-label="Perfiles"><button type="button" role="tab" id="perfTab0" aria-controls="perfPanel0" aria-selected="true">Vivo en Salamanca</button><button type="button" role="tab" id="perfTab1" aria-controls="perfPanel1" aria-selected="false" tabindex="-1">Me mudo a Salamanca</button><button type="button" role="tab" id="perfTab2" aria-controls="perfPanel2" aria-selected="false" tabindex="-1">Estudio aquí</button><button type="button" role="tab" id="perfTab3" aria-controls="perfPanel3" aria-selected="false" tabindex="-1">Tengo una empresa</button><button type="button" role="tab" id="perfTab4" aria-controls="perfPanel4" aria-selected="false" tabindex="-1">Soy periodista</button><button type="button" role="tab" id="perfTab5" aria-controls="perfPanel5" aria-selected="false" tabindex="-1">Investigo o reutilizo datos</button><button type="button" role="tab" id="perfTab6" aria-controls="perfPanel6" aria-selected="false" tabindex="-1">Quiero mejorar mi ciudad</button></div>
+                <div class="perfil-panel" role="tabpanel" id="perfPanel0" aria-labelledby="perfTab0">
+                    <h3 class="perfil-panel-titulo">Vivo en Salamanca</h3>
+                    <p class="perfil-panel-texto">Lo que afecta a tu día a día.</p>
+                    <ul class="perfil-enlaces"><li><a href="/mi-direccion-salamanca">Mi dirección en datos</a></li><li><a href="/calculadora-ibi-vehiculos-salamanca">Calcula tu IBI y tu impuesto de vehículos</a></li><li><a href="/tus-impuestos-ayuntamiento-salamanca">Qué pagas al Ayuntamiento</a></li><li><a href="/plazos-salamanca">Plazos que importan</a></li><li><a href="/centros-salud-salamanca">Centros de salud</a></li></ul>
+                </div>
+                <div class="perfil-panel" role="tabpanel" id="perfPanel1" aria-labelledby="perfTab1">
+                    <h3 class="perfil-panel-titulo">Me mudo a Salamanca</h3>
+                    <p class="perfil-panel-texto">Para elegir dónde vivir.</p>
+                    <ul class="perfil-enlaces"><li><a href="/barrio-ideal">¿Qué barrio te encaja?</a></li><li><a href="/comparar-barrios">Comparador de barrios</a></li><li><a href="/colegios-centros-educativos-salamanca">Colegios</a></li><li><a href="/llegar-a-salamanca">Tus primeras dos semanas</a></li></ul>
+                </div>
+                <div class="perfil-panel" role="tabpanel" id="perfPanel2" aria-labelledby="perfTab2">
+                    <h3 class="perfil-panel-titulo">Estudio aquí</h3>
+                    <p class="perfil-panel-texto">Universidad y ciudad.</p>
+                    <ul class="perfil-enlaces"><li><a href="/centros-universitarios-salamanca">Centros universitarios</a></li><li><a href="/ciudad-15-minutos-salamanca">Qué tienes a 15 minutos</a></li><li><a href="/llegar-a-salamanca">Guía de llegada</a></li><li><a href="/museos-salamanca">Museos</a></li></ul>
+                </div>
+                <div class="perfil-panel" role="tabpanel" id="perfPanel3" aria-labelledby="perfTab3">
+                    <h3 class="perfil-panel-titulo">Tengo una empresa</h3>
+                    <p class="perfil-panel-texto">Economía y mercado local.</p>
+                    <ul class="perfil-enlaces"><li><a href="/empresas-salamanca">Mayores empresas</a></li><li><a href="/empleo-afiliacion-paro">Paro y afiliación</a></li><li><a href="/renta-barrios">Renta por barrios</a></li><li><a href="/presupuestos-salamanca-ejecucion">Qué gasta el Ayuntamiento</a></li></ul>
+                </div>
+                <div class="perfil-panel" role="tabpanel" id="perfPanel4" aria-labelledby="perfTab4">
+                    <h3 class="perfil-panel-titulo">Soy periodista</h3>
+                    <p class="perfil-panel-texto">Contexto y cifras con fuente.</p>
+                    <ul class="perfil-enlaces"><li><a href="/actualidad">Actualidad de la semana</a></li><li><a href="/hemeroteca">Hemeroteca</a></li><li><a href="/elecciones/">Elecciones</a></li><li><a href="/calidad">Qué datos están verificados</a></li></ul>
+                </div>
+                <div class="perfil-panel" role="tabpanel" id="perfPanel5" aria-labelledby="perfTab5">
+                    <h3 class="perfil-panel-titulo">Investigo o reutilizo datos</h3>
+                    <p class="perfil-panel-texto">Descargas y método.</p>
+                    <ul class="perfil-enlaces"><li><a href="/datasets.json">Catálogo en JSON</a></li><li><a href="/metodologia">Metodología</a></li><li><a href="/calidad.json">Auditoría de calidad (JSON)</a></li><li><a href="/llms.txt">Índice para asistentes de IA</a></li></ul>
+                </div>
+                <div class="perfil-panel" role="tabpanel" id="perfPanel6" aria-labelledby="perfTab6">
+                    <h3 class="perfil-panel-titulo">Quiero mejorar mi ciudad</h3>
+                    <p class="perfil-panel-texto">Participación y transparencia.</p>
+                    <ul class="perfil-enlaces"><li><a href="/opina">Opina: la pregunta de la semana</a></li><li><a href="/reparte-presupuesto-ayuntamiento-salamanca">Reparte el presupuesto</a></li><li><a href="/asociaciones-vecinales-salamanca">Asociaciones vecinales</a></li><li><a href="/espacios-participacion-ciudadana-salamanca">Espacios de participación</a></li></ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <style>
+        .perfiles { background: #fff; border: 1px solid var(--border-color); border-radius: 14px; padding: var(--spacing-lg); }
+        .perfiles-tabs { display: none; flex-wrap: wrap; gap: 0.4rem; margin-bottom: var(--spacing-lg); }
+        .perfiles.js .perfiles-tabs { display: flex; }
+        .perfiles-tabs button { font: inherit; font-size: 0.92rem; padding: 0.45rem 0.9rem; border-radius: 999px; border: 1px solid var(--border-color); background: #fff; color: var(--text-color); cursor: pointer; }
+        .perfiles-tabs button:hover { border-color: var(--primary-color); }
+        .perfiles-tabs button[aria-selected="true"] { background: var(--primary-color); border-color: var(--primary-color); color: #fff; }
+        .perfiles-tabs button:focus-visible { outline: 3px solid var(--accent-color); outline-offset: 2px; }
+        .perfil-panel + .perfil-panel { margin-top: var(--spacing-lg); }
+        .perfiles.js .perfil-panel + .perfil-panel { margin-top: 0; }
+        .perfiles.js .perfil-panel-titulo { display: none; }
+        .perfil-panel-titulo { font-size: 1.05rem; margin: 0; color: var(--primary-color); }
+        .perfil-panel-texto { margin: 0 0 var(--spacing-sm); color: #4a4a4a; }
+        .perfil-enlaces { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.5rem; }
+        .perfil-enlaces li { margin: 0; padding: 0; }
+        .perfil-enlaces li::before { content: none; }
+        .perfil-enlaces a { display: block; padding: 0.65rem 0.9rem; border-radius: 10px; background: var(--heat-0); text-decoration: none; font-weight: 500; }
+        .perfil-enlaces a:hover, .perfil-enlaces a:focus-visible { background: var(--heat-1); }
+    </style>
+    <script>
+    (function () {
+        const caja = document.querySelector('.perfiles');
+        const tabs = [...caja.querySelectorAll('[role="tab"]')];
+        const paneles = [...caja.querySelectorAll('[role="tabpanel"]')];
+        caja.classList.add('js');
+        function activa(i, foco) {
+            tabs.forEach((t, k) => { t.setAttribute('aria-selected', k === i); t.tabIndex = k === i ? 0 : -1; });
+            paneles.forEach((p, k) => { p.hidden = k !== i; });
+            if (foco) tabs[i].focus();
+        }
+        tabs.forEach((t, i) => {
+            t.addEventListener('click', () => activa(i));
+            t.addEventListener('keydown', e => {
+                const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+                if (d) { e.preventDefault(); activa((i + d + tabs.length) % tabs.length, true); }
+            });
+        });
+        activa(0);
+    })();
+    </script>
+
 
     <!-- Opina Highlight Section -->
     <section class="opina-highlight" id="opinaHighlightSection" style="display:none;">
