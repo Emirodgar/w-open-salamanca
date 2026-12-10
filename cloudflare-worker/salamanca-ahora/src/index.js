@@ -139,7 +139,8 @@ async function farmacias() {
 	} else {
 		turno = minutos >= 22 * 60 ? 'noche' : 'dia';
 	}
-	const fecha = `${dia.dia}/${dia.mes}/${dia.anio}`;
+	// Sin ceros a la izquierda: con «09/12/2026» la web devuelve una página sin guardias.
+	const fecha = `${+dia.dia}/${+dia.mes}/${dia.anio}`;
 	const html = await texto(`${FUENTES.farmacias}?date=${fecha}&provincia=37&vzona=37000001`, 1800, 'windows-1252');
 	const corte = html.indexOf('GUARDIAS DE NOCHE');
 	if (corte === -1) throw new Error('Farmacias: formato inesperado');
@@ -181,7 +182,11 @@ async function embalses() {
 // ---------- Gasolina ----------
 
 async function gasolina() {
-	const d = JSON.parse(await texto(FUENTES.gasolina, 3600));
+	// La API del Ministerio devuelve 503 a ratos: un reintento antes de dar el bloque por perdido.
+	let crudo;
+	try { crudo = await texto(FUENTES.gasolina, 3600); }
+	catch { await new Promise(r => setTimeout(r, 1500)); crudo = await texto(FUENTES.gasolina, 3600); }
+	const d = JSON.parse(crudo);
 	const estaciones = (d.ListaEESSPrecio || []).filter(e => (e.Municipio || '').trim().toLowerCase() === 'salamanca');
 	const masBarata = campo => {
 		let mejor = null;
