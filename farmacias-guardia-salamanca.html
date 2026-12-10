@@ -1,0 +1,216 @@
+---
+layout: default
+title: "Farmacias de guardia en Salamanca hoy y listado de farmacias"
+description: Qué farmacias están de guardia ahora mismo en Salamanca capital, con su dirección y cómo llegar, y el listado completo de las oficinas de farmacia de la provincia según el registro de la Junta de Castilla y León
+date: 10-12-2026
+folder: Salud
+permalink: farmacias-guardia-salamanca
+dataset_name: Farmacias de guardia y oficinas de farmacia de Salamanca
+dataset_source: "Consejo General de Colegios Farmacéuticos (guardias) y Junta de Castilla y León (registro de establecimientos farmacéuticos)"
+dataset_source_url: https://analisis.datosabiertos.jcyl.es/explore/dataset/registro-de-establecimientos-farmaceuticos-de-castilla-y-leon/
+---
+{%- assign F = site.data.farmacias -%}
+{%- assign municipios = F.farmacias | map: "municipio" | uniq | sort -%}
+
+    <section class="featured dataset" id="datos">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ page.title }}</h1>
+                <p class="section-description">{{ page.description }}</p>
+            </div>
+
+			<div id="section-content">
+				<!-- Guardias de hoy: en directo desde el Worker salamanca-ahora
+				     (farmaciasguardia.farmaceuticos.com). Sin JavaScript o si falla,
+				     queda el enlace a la web del Colegio. -->
+				<div class="fg-hoy" id="fgHoy">
+					<div class="fg-hoy-cab">
+						<span class="fg-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg></span>
+						<div class="fg-hoy-titulos">
+							<h2 class="fg-hoy-titulo">De guardia ahora en Salamanca capital</h2>
+							<p class="fg-hoy-turno" id="fgTurno">Consultando el turno de hoy…</p>
+						</div>
+						<span class="fg-directo" id="fgDirecto" hidden><span class="fg-punto" aria-hidden="true"></span><span id="fgHora"></span></span>
+					</div>
+					<ul class="fg-lista" id="fgLista"></ul>
+					<p class="fg-aviso" id="fgAviso">Si no ves el listado, consulta las guardias en la <a href="https://farmaciasguardia.farmaceuticos.com/web_guardias/publico/Provincia_pNew.asp?id=37" rel="noopener">web de los Colegios Farmacéuticos</a>.</p>
+				</div>
+
+				<h2>Cómo funcionan las guardias</h2>
+				<p>En Salamanca capital hay dos turnos de guardia: <b>de día, de 9:30 a 22:00</b>, y <b>de noche, de 22:00 a 9:30</b> del día siguiente. Las farmacias de guardia cambian cada día. El listado de arriba se consulta en directo a la web de los Colegios Farmacéuticos y se refresca cada pocos minutos; de madrugada muestra la guardia de noche que empezó el día anterior. Para los pueblos de la provincia, consulta la <a href="https://farmaciasguardia.farmaceuticos.com/web_guardias/publico/Provincia_pNew.asp?id=37" rel="noopener">guardia de cada zona</a>.</p>
+
+				<h2 id="todas">Todas las farmacias de la provincia</h2>
+				<p>La provincia de Salamanca tiene <b>{{ F.total }} oficinas de farmacia</b> en {{ F.municipios }} municipios, <b>{{ F.capital }}</b> de ellas en la capital. Las direcciones y titulares son los del <a href="{{ F.fuente_url }}" rel="noopener">registro de establecimientos farmacéuticos de la Junta</a> (descargado el {{ F.actualizado | date: "%d/%m/%Y" }}), tal como figuran allí, sin tildes. El registro no incluye teléfonos ni horarios.</p>
+
+				<div class="fg-buscador" role="search">
+					<div class="fg-campo">
+						<label for="fgQ">Busca por calle o titular</label>
+						<input type="search" id="fgQ" placeholder="Ej.: Zamora, Gran Vía, Garrido" autocomplete="off">
+					</div>
+					<div class="fg-campo">
+						<label for="fgMuni">Municipio</label>
+						<select id="fgMuni">
+							<option value="">Toda la provincia</option>
+							{%- for m in municipios %}
+							<option value="{{ m | escape }}"{% if m == "Salamanca" %} selected{% endif %}>{{ m }}</option>
+							{%- endfor %}
+						</select>
+					</div>
+					<p class="fg-cuenta" id="fgCuenta" aria-live="polite"></p>
+				</div>
+
+				<div class="fg-tabla-wrap">
+					<table class="data-table fg-tabla">
+						<thead><tr><th>Dirección</th><th>Titular</th><th>Municipio</th><th><span class="sr-only">Mapa</span></th></tr></thead>
+						<tbody id="fgTbody">
+							{%- for f in F.farmacias %}
+							<tr data-muni="{{ f.municipio | escape }}" data-calle="{{ f.calle | escape }}" data-num="{{ f.numero }}">
+								<td><b>{{ f.direccion }}</b>{% if f.cp != "" %}<span class="fg-cp"> · {{ f.cp }}</span>{% endif %}</td>
+								<td>{{ f.titular }}</td>
+								<td>{{ f.municipio }}</td>
+								<td class="fg-mapa"><a href="https://www.google.com/maps/search/?api=1&amp;query={{ 'Farmacia ' | append: f.direccion | append: ', ' | append: f.localidad | url_encode }}" rel="noopener">Mapa</a></td>
+							</tr>
+							{%- endfor %}
+						</tbody>
+					</table>
+				</div>
+				<p class="fg-fuente">Fuentes: guardias, <a href="https://farmaciasguardia.farmaceuticos.com/web_guardias/publico/Provincia_pNew.asp?id=37" rel="noopener">Consejo General de Colegios Farmacéuticos</a>; listado, <a href="{{ F.fuente_url }}" rel="noopener">{{ F.fuente }}</a>. Para urgencias sanitarias, llama al 112. Mira también los <a href="/centros-salud-salamanca">centros de salud</a> y los <a href="/hospitales-salamanca">hospitales</a> de Salamanca.</p>
+			</div>
+        </div>
+    </section>
+
+	<style>
+	.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+	#section-content .fg-hoy { background: #fff; border: 1px solid var(--border-color); border-radius: 16px; box-shadow: var(--shadow-md); padding: var(--spacing-lg) var(--spacing-xl); margin-bottom: var(--spacing-xl); }
+	#section-content .fg-hoy-cab { display: flex; align-items: center; gap: var(--spacing-md); margin-bottom: var(--spacing-lg); }
+	#section-content .fg-ico { width: 2.75rem; height: 2.75rem; flex: none; display: grid; place-items: center; border-radius: 12px; background: rgba(44, 95, 45, 0.1); }
+	#section-content .fg-ico svg { width: 1.4rem; height: 1.4rem; fill: var(--primary-color); }
+	#section-content .fg-hoy-titulos { flex: 1; min-width: 0; }
+	#section-content .fg-hoy-titulo { margin: 0; font-size: 1.35rem; line-height: 1.25; color: var(--neutral-color); }
+	#section-content .fg-hoy-turno { margin: 0.15rem 0 0; font-size: 0.95rem; color: #4a4a4a; }
+	#section-content .fg-directo { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.78rem; font-weight: 600; color: var(--primary-color); background: rgba(44, 95, 45, 0.08); padding: 0.35rem 0.8rem; border-radius: 999px; white-space: nowrap; }
+	#section-content .fg-directo[hidden] { display: none; }
+	#section-content .fg-punto { width: 7px; height: 7px; border-radius: 50%; background: var(--success-color); animation: fg-latido 2s ease-in-out infinite; }
+	@keyframes fg-latido { 50% { opacity: 0.35; } }
+	@media (prefers-reduced-motion: reduce) { .fg-punto { animation: none; } }
+	#section-content .fg-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--spacing-sm); grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr)); }
+	#section-content .fg-lista:empty { display: none; }
+	#section-content .fg-lista li { display: block; margin: 0; padding: 0; }
+	#section-content .fg-lista li::before { content: none; }
+	#section-content .fg-lista a { height: 100%; display: flex; flex-direction: column; gap: 0.3rem; padding: 0.9rem 1rem; border: 1px solid var(--border-color); border-radius: 12px; background: #F7F9F6; text-decoration: none; color: var(--neutral-color); }
+	#section-content .fg-lista a:hover, #section-content .fg-lista a:focus-visible { border-color: var(--primary-color); background: #fff; color: var(--neutral-color); text-decoration: none; }
+	#section-content .fg-dir { font-weight: 700; font-size: 1.05rem; line-height: 1.3; }
+	#section-content .fg-nota, #section-content .fg-titular { font-size: 0.86rem; color: #4a4a4a; line-height: 1.35; }
+	#section-content .fg-ir { margin-top: auto; padding-top: 0.3rem; font-size: 0.86rem; font-weight: 600; color: var(--primary-color); }
+	#section-content .fg-aviso { margin: var(--spacing-md) 0 0; font-size: 0.85rem; color: #5f5f5f; }
+	#section-content .fg-buscador { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: var(--spacing-sm) var(--spacing-md); align-items: end; margin: var(--spacing-md) 0; }
+	#section-content .fg-campo label { display: block; font-weight: 700; font-size: 0.9rem; margin-bottom: 0.3rem; }
+	#section-content .fg-campo input, #section-content .fg-campo select { width: 100%; box-sizing: border-box; font: inherit; font-size: 1rem; padding: 0.6rem 0.8rem; border: 1px solid var(--border-color); border-radius: 8px; background: #fff; }
+	#section-content .fg-campo input:focus, #section-content .fg-campo select:focus { outline: 3px solid var(--accent-color); outline-offset: 1px; border-color: var(--primary-color); }
+	#section-content .fg-cuenta { grid-column: 1 / -1; margin: 0; font-size: 0.88rem; color: #4a4a4a; }
+	#section-content .fg-tabla-wrap { overflow-x: auto; }
+	#section-content .fg-tabla td { vertical-align: top; }
+	#section-content .fg-cp { color: #5f5f5f; font-size: 0.86rem; }
+	#section-content .fg-mapa { text-align: right; white-space: nowrap; }
+	#section-content .fg-tabla tr.es-guardia td { background: rgba(44, 95, 45, 0.08); }
+	#section-content .fg-badge { display: inline-block; margin-left: 0.4rem; padding: 0.1rem 0.5rem; border-radius: 999px; background: var(--primary-color); color: #fff; font-size: 0.75rem; font-weight: 700; vertical-align: 0.1em; }
+	#section-content .fg-fuente { margin-top: var(--spacing-md); font-size: 0.85rem; color: #5f5f5f; }
+	@media (max-width: 900px) { .fg-lista { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+	@media (max-width: 600px) {
+		#section-content .fg-hoy { padding: var(--spacing-md); }
+		#section-content .fg-hoy-cab { flex-wrap: wrap; gap: var(--spacing-sm); }
+		#section-content .fg-hoy-titulos { flex: 1 1 calc(100% - 3.5rem); }
+		#section-content .fg-ico { width: 2.4rem; height: 2.4rem; }
+		#section-content .fg-directo { margin-left: 3.15rem; }
+		#section-content .fg-hoy-titulo { font-size: 1.15rem; }
+		#section-content .fg-lista { grid-template-columns: 1fr; }
+		#section-content .fg-buscador { grid-template-columns: 1fr; }
+		/* Tabla como tarjetas en móvil */
+		#section-content .fg-tabla { white-space: normal; box-shadow: none; }
+		#section-content .fg-tabla thead { display: none; }
+		#section-content .fg-tabla, #section-content .fg-tabla tbody, #section-content .fg-tabla tr, #section-content .fg-tabla td { display: block; width: 100%; }
+		#section-content .fg-tabla tr { border-bottom: 1px solid var(--border-color); padding: 0.6rem 0.25rem; }
+		#section-content .fg-tabla td { border: none; padding: 0.1rem 0.5rem; text-align: left; }
+		#section-content .fg-tabla td:nth-child(3) { color: #5f5f5f; font-size: 0.88rem; }
+		#section-content .fg-mapa { text-align: left; }
+	}
+	</style>
+
+	<script>
+	(function () {
+		const WORKER = 'https://salamanca-ahora.emirodgar.workers.dev';
+		const tbody = document.getElementById('fgTbody');
+		const filas = [...tbody.rows];
+		const q = document.getElementById('fgQ'), muni = document.getElementById('fgMuni'), cuenta = document.getElementById('fgCuenta');
+		const sinTildes = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+
+		// ---- Filtro del listado ----
+		function filtra() {
+			const t = sinTildes(q.value).trim().split(/\s+/).filter(Boolean), m = muni.value;
+			let n = 0;
+			for (const f of filas) {
+				const ok = (!m || f.dataset.muni === m) && t.every(p => sinTildes(f.textContent).includes(p));
+				f.hidden = !ok;
+				if (ok) n++;
+			}
+			cuenta.textContent = `${n} ${n === 1 ? 'farmacia' : 'farmacias'}${m ? ' en ' + m : ' en la provincia'}`;
+		}
+		q.addEventListener('input', filtra);
+		muni.addEventListener('change', filtra);
+		filtra();
+
+		// ---- Cruce guardia ↔ registro ----
+		// «Plaza Del Oeste, 2» (Colegio) frente a «Plaza Oeste» + «2» (Junta).
+		const VACIAS = new Set(['calle', 'c', 'plaza', 'pza', 'avda', 'avenida', 'paseo', 'p', 'po', 'del', 'de', 'la', 'las', 'los', 'el', 'doctor', 'dr', 'ctra', 'carretera', 'camino', 'plazuela', 'y']);
+		const palabras = s => sinTildes(s).replace(/[^a-z0-9ñ ]/g, ' ').split(/\s+/).filter(w => w && !VACIAS.has(w) && !/^\d+$/.test(w));
+		const capital = filas.filter(f => f.dataset.muni === 'Salamanca').map(f => ({ fila: f, pal: palabras(f.dataset.calle), num: f.dataset.num }));
+		function busca(dir) {
+			const [, calle, num] = dir.match(/^(.*?)(?:,\s*(\d+))?\s*$/) || [, dir];
+			const p = palabras(calle);
+			if (!p.length) return null;
+			const cand = capital.filter(c => p.every(w => c.pal.includes(w)) || (c.pal.length && c.pal.every(w => p.includes(w))));
+			return cand.find(c => num && c.num === num) || (cand.length === 1 ? cand[0] : null);
+		}
+
+		// ---- Guardias de hoy ----
+		const lista = document.getElementById('fgLista');
+		fetch(WORKER).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+			const f = d.farmacias;
+			if (!f || !f.direcciones || !f.direcciones.length) throw new Error('sin guardias');
+			const hora = new Date(d.generado).toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Madrid' });
+			document.getElementById('fgTurno').textContent =
+				`${f.direcciones.length} ${f.direcciones.length === 1 ? 'farmacia' : 'farmacias'} · guardia de ${f.turno === 'noche' ? 'noche' : 'día'}, ${f.horario}`;
+			document.getElementById('fgHora').textContent = 'Actualizado ' + hora;
+			document.getElementById('fgDirecto').hidden = false;
+			document.getElementById('fgAviso').textContent = 'Fuente: Consejo General de Colegios Farmacéuticos. Los titulares salen del registro de la Junta cuando la dirección coincide.';
+			const n = f.direcciones.length;
+			lista.style.setProperty('--cols', n <= 4 ? n : Math.ceil(n / Math.ceil(n / 4)));
+			lista.replaceChildren(...f.direcciones.map(dir => {
+				const m = dir.match(/^(.*?)\s*\((.*)\)\s*$/); // «Zamora, 86 (Frente Iglesia San Marcos)»
+				const base = m ? m[1] : dir;
+				const reg = busca(base);
+				if (reg) {
+					reg.fila.classList.add('es-guardia');
+					const b = document.createElement('span');
+					b.className = 'fg-badge';
+					b.textContent = 'De guardia';
+					reg.fila.cells[0].append(b);
+				}
+				const li = document.createElement('li');
+				const a = document.createElement('a');
+				a.href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`Farmacia ${base}, Salamanca`);
+				a.rel = 'noopener';
+				const add = (cls, txt) => { const s = document.createElement('span'); s.className = cls; s.textContent = txt; a.append(s); };
+				add('fg-dir', base);
+				if (m) add('fg-nota', m[2]);
+				if (reg) add('fg-titular', 'Titular: ' + reg.fila.cells[1].textContent.trim());
+				add('fg-ir', 'Cómo llegar →');
+				li.append(a);
+				return li;
+			}));
+		}).catch(err => {
+			console.warn('Farmacias de guardia: sin datos', err);
+			document.getElementById('fgTurno').textContent = 'Ahora mismo no podemos consultar el turno de hoy.';
+		});
+	})();
+	</script>

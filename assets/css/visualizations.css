@@ -1280,6 +1280,22 @@
     padding-left: 0.75rem;
 }
 
+/* Móvil: cada evento pasa a ser una tarjeta (título, fechas · lugar, calendario).
+   La tabla de 4 columnas obligaba a deslizar de lado y algunos navegadores
+   agrandaban su texto. */
+@media (max-width: 768px) {
+    .eventos-table { display: block; white-space: normal; overflow: visible; box-shadow: none; border: none; background: transparent; font-size: 0.9rem; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    .eventos-table thead { display: none; }
+    .eventos-table tbody, .eventos-table tr, .eventos-table td { display: block; }
+    .eventos-table tr { padding: 0.75rem 0.75rem; border-bottom: 1px solid var(--border-color); background: transparent !important; }
+    .eventos-table tr:last-child { border-bottom: none; }
+    .eventos-table td, .eventos-table td:first-child { padding: 0; border: none; }
+    .eventos-table .eventos-col-titulo { font-size: 0.92rem; line-height: 1.35; margin-bottom: 0.2rem; }
+    .eventos-table .eventos-col-fechas, .eventos-table .eventos-col-lugar { display: inline; font-size: 0.8rem; line-height: 1.45; }
+    .eventos-table .eventos-col-fechas::after { content: " · "; font-family: var(--font-family); color: var(--neutral-color); }
+    .eventos-table .eventos-col-calendario { text-align: left; margin-top: 0.5rem; }
+}
+
 .eventos-col-titulo {
     color: var(--primary-color);
     font-weight: 600;

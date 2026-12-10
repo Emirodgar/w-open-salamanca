@@ -3,6 +3,7 @@ layout: default
 title: "Open Salamanca: datos abiertos y conocimiento de la ciudad"
 description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca. Explora, visualiza y contribuye con datos públicos.
 ---
+{%- assign cat_pages = site.pages | where_exp: "p", "p.category" | sort: "title" -%}
 {%- capture actualidad_periodo -%}{% include actualidad-periodo.html %}{%- endcapture -%}
 {%- capture actualidad_resumen -%}{% include actualidad-resumen.html %}{%- endcapture -%}
 
@@ -24,7 +25,7 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
                     <p class="hero-atajos"><span>Accesos directos:</span> <a href="/barrios">Mi barrio</a> <a href="/mi-direccion-salamanca">Mi dirección</a> <a href="/calculadora-ibi-vehiculos-salamanca">Calcula tu IBI</a> <a href="/plazos-salamanca">Plazos</a> <a href="/calidad">Calidad de los datos</a></p>
                 </div>
 
-                <!-- Cuatro datos del momento. Se rellenan en el navegador (script de
+                <!-- Seis datos del momento. Se rellenan en el navegador (script de
                      «Salamanca ahora», más abajo); si una fuente falla, la tarjeta
                      lo dice y enlaza a la página del tema: nunca un valor de relleno. -->
                 <div class="hero-stats hero-vivo" aria-live="polite">
@@ -48,6 +49,16 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
                         <span class="vivo-valor"><span class="vivo-cargando" aria-label="Cargando"></span></span>
                         <span class="vivo-sub">&nbsp;</span>
                     </a>
+                    <a class="stat-card vivo-card" id="vivo-farmacia" href="/farmacias-guardia-salamanca">
+                        <span class="vivo-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg>Farmacias</span>
+                        <span class="vivo-valor"><span class="vivo-cargando" aria-label="Cargando"></span></span>
+                        <span class="vivo-sub">&nbsp;</span>
+                    </a>
+                    <a class="stat-card vivo-card" id="vivo-embalses" href="/embalses-provincia-salamanca">
+                        <span class="vivo-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>Agua embalsada</span>
+                        <span class="vivo-valor"><span class="vivo-cargando" aria-label="Cargando"></span></span>
+                        <span class="vivo-sub">&nbsp;</span>
+                    </a>
                 </div>
             </div>
         </div>
@@ -60,56 +71,6 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
         .hero-atajos a:hover, .hero-atajos a:focus-visible { border-color: var(--primary-color); }
     </style>
 
-    <!-- Farmacia de guardia: viene del Worker cloudflare-worker/salamanca-ahora
-         (Colegios Farmacéuticos). La sección solo aparece si el Worker responde. -->
-    <section class="home-guardia" id="guardiaSection" hidden>
-        <div class="container">
-            <div class="guardia-card">
-                <div class="guardia-cabecera">
-                    <span class="guardia-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg></span>
-                    <div class="guardia-titulos">
-                        <h2 class="guardia-titulo">Farmacia de guardia</h2>
-                        <p class="guardia-turno" id="guardiaTurno"></p>
-                    </div>
-                    <span class="guardia-directo"><span class="guardia-punto" aria-hidden="true"></span><span id="guardiaHora">En directo</span></span>
-                </div>
-                <ul class="guardia-lista" id="guardiaLista"></ul>
-                <p class="guardia-pie">Fuente: Consejo General de Colegios Farmacéuticos · <a href="https://farmaciasguardia.farmaceuticos.com/web_guardias/publico/Provincia_pNew.asp?id=37" rel="noopener">Guardias de toda la provincia →</a></p>
-            </div>
-        </div>
-    </section>
-    <!-- Agua embalsada: total provincial y los dos embalses que más importan
-         (Santa Teresa abastece a la capital; Almendra es el 74 % de la capacidad).
-         Viene del Worker (embalses.net, boletín semanal del MITECO). Si falla, no se muestra. -->
-    <section class="home-embalses" id="embalsesSection" hidden>
-        <div class="container">
-            <div class="guardia-card">
-                <div class="guardia-cabecera">
-                    <span class="guardia-ico embalses-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></span>
-                    <div class="guardia-titulos">
-                        <h2 class="guardia-titulo">Agua embalsada</h2>
-                        <p class="guardia-turno">Embalses de la provincia de Salamanca</p>
-                    </div>
-                    <span class="guardia-directo embalses-fecha" id="embalsesFecha"></span>
-                </div>
-                <div class="embalses-cuerpo" id="embalsesCuerpo">
-                    <div class="embalses-total">
-                        <svg class="embalses-anillo" viewBox="0 0 120 120" aria-hidden="true">
-                            <circle cx="60" cy="60" r="52" class="anillo-fondo"/>
-                            <circle cx="60" cy="60" r="52" class="anillo-valor" id="embalsesAnillo"/>
-                        </svg>
-                        <div class="embalses-total-txt">
-                            <span class="embalses-pct" id="embalsesPct"></span>
-                            <span class="embalses-vol" id="embalsesVol"></span>
-                            <span class="embalses-var" id="embalsesVar"></span>
-                        </div>
-                    </div>
-                    <ul class="embalses-lista" id="embalsesLista"></ul>
-                </div>
-                <p class="guardia-pie">Fuente: embalses.net (boletín hidrológico semanal del MITECO) · <a href="/embalses-provincia-salamanca">Los 8 embalses de la provincia →</a></p>
-            </div>
-        </div>
-    </section>
     <style>
         /* Tarjetas del hero: mismo tamaño las cuatro, valor centrado y una sola línea de detalle */
         .hero-vivo { grid-auto-rows: 1fr; }
@@ -122,6 +83,7 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
         .vivo-valor.sin-dato { font-size: 1.05rem; color: #5f5f5f; font-weight: 600; }
         .vivo-sub { font-size: 0.82rem; color: #4a4a4a; text-align: center; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
         .vivo-semaforo { width: 0.7rem; height: 0.7rem; border-radius: 50%; flex: none; box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.05); }
+        @media (prefers-reduced-motion: reduce) { .vivo-cargando { animation: none; } }
         .vivo-cargando { display: block; width: 4.5rem; height: 1.6rem; border-radius: 6px; background: linear-gradient(90deg, #eef1ec 25%, #f7f9f6 50%, #eef1ec 75%); background-size: 200% 100%; animation: vivo-brillo 1.4s ease-in-out infinite; }
         @keyframes vivo-brillo { to { background-position: -200% 0; } }
         @media (max-width: 600px) {
@@ -132,75 +94,6 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
             .vivo-sub { font-size: 0.74rem; }
         }
 
-        /* Farmacia de guardia */
-        .home-guardia { padding: var(--spacing-2xl) 0 var(--spacing-xl); }
-        .home-guardia[hidden] { display: none; }
-        .guardia-card { background: #fff; border: 1px solid var(--border-color); border-radius: 16px; box-shadow: var(--shadow-md); padding: var(--spacing-lg) var(--spacing-xl); }
-        .guardia-cabecera { display: flex; align-items: center; gap: var(--spacing-md); margin-bottom: var(--spacing-lg); }
-        .guardia-ico { width: 2.75rem; height: 2.75rem; flex: none; display: grid; place-items: center; border-radius: 12px; background: rgba(44, 95, 45, 0.1); }
-        .guardia-ico svg { width: 1.4rem; height: 1.4rem; fill: var(--primary-color); }
-        .guardia-titulos { flex: 1; min-width: 0; }
-        .guardia-titulo { margin: 0; font-size: 1.45rem; line-height: 1.2; color: var(--neutral-color); }
-        .guardia-turno { margin: 0.15rem 0 0; font-size: 0.95rem; color: #4a4a4a; }
-        .guardia-directo { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.78rem; font-weight: 600; color: var(--primary-color); background: rgba(44, 95, 45, 0.08); padding: 0.35rem 0.8rem; border-radius: 999px; white-space: nowrap; }
-        .guardia-punto { width: 7px; height: 7px; border-radius: 50%; background: var(--success-color); animation: guardia-latido 2s ease-in-out infinite; }
-        @keyframes guardia-latido { 50% { opacity: 0.35; } }
-        @media (prefers-reduced-motion: reduce) { .guardia-punto, .vivo-cargando { animation: none; } }
-        .guardia-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--spacing-sm); grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr)); }
-        .guardia-item { display: block; padding: 0; margin: 0; }
-        .guardia-item::before { content: none; }
-        .guardia-item a { height: 100%; display: flex; flex-direction: column; gap: 0.3rem; padding: 0.9rem 1rem; border: 1px solid var(--border-color); border-radius: 12px; background: #F7F9F6; text-decoration: none; color: var(--neutral-color); }
-        .guardia-item a:hover, .guardia-item a:focus-visible { border-color: var(--primary-color); background: #fff; color: var(--neutral-color); text-decoration: none; }
-        .guardia-dir { font-weight: 700; font-size: 1rem; line-height: 1.3; overflow-wrap: anywhere; }
-        .guardia-nota { font-size: 0.84rem; color: #4a4a4a; line-height: 1.3; }
-        .guardia-mapa { margin-top: auto; padding-top: 0.2rem; font-size: 0.84rem; font-weight: 600; color: var(--primary-color); }
-        .guardia-pie { margin: var(--spacing-md) 0 0; font-size: 0.8rem; color: #5f5f5f; }
-
-        /* Agua embalsada (reutiliza la tarjeta y la cabecera de la farmacia) */
-        .home-embalses { padding: 0 0 var(--spacing-2xl); }
-        .home-embalses[hidden] { display: none; }
-        .embalses-ico { background: rgba(31, 111, 168, 0.1); }
-        .embalses-ico svg { fill: #1F6FA8; }
-        .embalses-fecha { color: #1F6FA8; background: rgba(31, 111, 168, 0.08); }
-        .embalses-cuerpo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--spacing-lg); align-items: center; }
-        .embalses-cuerpo.solo-total { grid-template-columns: 1fr; justify-items: center; }
-        .embalses-total { display: flex; align-items: center; justify-content: center; gap: var(--spacing-lg); }
-        .embalses-anillo { width: 8.5rem; height: 8.5rem; flex: none; transform: rotate(-90deg); }
-        .anillo-fondo, .anillo-valor { fill: none; stroke-width: 12; }
-        .anillo-fondo { stroke: #E4EEF6; }
-        .anillo-valor { stroke: #1F6FA8; stroke-linecap: round; stroke-dasharray: 0 999; }
-        .embalses-total-txt { display: flex; flex-direction: column; gap: 0.2rem; }
-        .embalses-pct { font-size: 2.6rem; font-weight: 700; line-height: 1; color: #1F6FA8; font-variant-numeric: tabular-nums; }
-        .embalses-vol { font-size: 0.95rem; color: var(--neutral-color); }
-        .embalses-var { font-size: 0.88rem; color: #4a4a4a; }
-        .embalses-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--spacing-sm); }
-        .embalses-lista li { display: block; padding: 0; margin: 0; }
-        .embalses-lista li::before { content: none; }
-        .embalses-lista a { display: grid; gap: 0.35rem; padding: 0.85rem 1rem; border: 1px solid var(--border-color); border-radius: 12px; background: #F7F9F6; text-decoration: none; color: var(--neutral-color); }
-        .embalses-lista a:hover, .embalses-lista a:focus-visible { border-color: #1F6FA8; background: #fff; color: var(--neutral-color); text-decoration: none; }
-        .emb-fila { display: flex; align-items: baseline; justify-content: space-between; gap: var(--spacing-sm); }
-        .emb-nombre { font-weight: 700; font-size: 1rem; }
-        .emb-pct { font-weight: 700; font-size: 1.1rem; color: #1F6FA8; font-variant-numeric: tabular-nums; }
-        .emb-papel { font-size: 0.84rem; color: #4a4a4a; }
-        .emb-barra { height: 8px; border-radius: 999px; background: #E4EEF6; overflow: hidden; }
-        .emb-barra span { display: block; height: 100%; border-radius: inherit; background: #1F6FA8; }
-        .emb-detalle { font-size: 0.84rem; color: #4a4a4a; font-variant-numeric: tabular-nums; }
-        @media (max-width: 760px) {
-            .embalses-cuerpo { grid-template-columns: 1fr; }
-            .embalses-total { justify-content: flex-start; gap: var(--spacing-md); }
-            .embalses-anillo { width: 6.5rem; height: 6.5rem; }
-            .embalses-pct { font-size: 2.1rem; }
-        }
-        @media (max-width: 900px) { .guardia-lista { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-        @media (max-width: 600px) {
-            .guardia-card { padding: var(--spacing-md); }
-            .guardia-cabecera { flex-wrap: wrap; gap: var(--spacing-sm); }
-            .guardia-titulos { flex: 1 1 calc(100% - 3.5rem); }
-            .guardia-ico { width: 2.4rem; height: 2.4rem; }
-            .guardia-directo { order: 3; margin-left: 3.15rem; }
-            .guardia-titulo { font-size: 1.25rem; }
-            .guardia-lista { grid-template-columns: 1fr; }
-        }
     </style>
     <script>
     (function () {
@@ -310,7 +203,7 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
                 { titulo: deHoy.map(e => e.titulo || e.nombre).filter(Boolean).join('\n') });
         }).catch(sinDato('eventos'));
 
-        // Worker: incidencias (hero), farmacia de guardia y agua embalsada (secciones propias).
+        // Worker: incidencias, farmacias de guardia y agua embalsada.
         json(AHORA_WORKER).then(d => {
             const hora = horaDe(d.generado);
             const i = d.incidencias;
@@ -323,76 +216,20 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
 
             const f = d.farmacias;
             if (f && f.direcciones && f.direcciones.length) {
-                document.getElementById('guardiaHora').textContent = 'Actualizado ' + hora;
-                document.getElementById('guardiaTurno').textContent =
-                    `${f.direcciones.length} ${f.direcciones.length === 1 ? 'farmacia' : 'farmacias'} en Salamanca capital · guardia de ${f.turno === 'noche' ? 'noche' : 'día'}, ${f.horario}`;
-                const lista = document.getElementById('guardiaLista');
                 const n = f.direcciones.length;
-                lista.style.setProperty('--cols', n <= 4 ? n : Math.ceil(n / Math.ceil(n / 4)));
-                lista.replaceChildren(...f.direcciones.map(dir => {
-                    const m = dir.match(/^(.*?)\s*\((.*)\)\s*$/); // «Zamora, 86 (Frente Iglesia San Marcos)»
-                    const li = document.createElement('li');
-                    li.className = 'guardia-item';
-                    const a = document.createElement('a');
-                    a.href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`Farmacia ${m ? m[1] : dir}, Salamanca`);
-                    a.rel = 'noopener';
-                    const nom = document.createElement('span');
-                    nom.className = 'guardia-dir';
-                    nom.textContent = m ? m[1] : dir;
-                    a.append(nom);
-                    if (m) {
-                        const nota = document.createElement('span');
-                        nota.className = 'guardia-nota';
-                        nota.textContent = m[2];
-                        a.append(nota);
-                    }
-                    const mapa = document.createElement('span');
-                    mapa.className = 'guardia-mapa';
-                    mapa.textContent = 'Cómo llegar →';
-                    a.append(mapa);
-                    li.append(a);
-                    return li;
-                }));
-                document.getElementById('guardiaSection').hidden = false;
-            }
+                const hasta = (f.horario.match(/(\d{1,2}:\d{2})\s*$/) || [])[1];
+                vivo('farmacia', String(n), `de guardia${hasta ? ' · hasta ' + hasta : ''}`,
+                    { titulo: `Guardia en Salamanca capital (Colegios Farmacéuticos, ${hora}):\n${f.direcciones.join('\n')}` });
+            } else sinDato('farmacia')(d.errores && d.errores.farmacias);
 
             const e = d.embalses;
             if (e && typeof e.porcentaje === 'number') {
-                const signo = v => (v > 0 ? '+' : v < 0 ? '−' : '') + nf(Math.abs(v), 1);
-                document.getElementById('embalsesFecha').textContent = `Boletín del ${e.fecha.replace(/-/g, '/')}`;
-                document.getElementById('embalsesPct').textContent = `${nf(e.porcentaje, 1)} %`;
-                document.getElementById('embalsesVol').textContent = `${e.volumen_hm3.toLocaleString('es-ES', { useGrouping: 'always' })} de ${e.capacidad_hm3.toLocaleString('es-ES', { useGrouping: 'always' })} hm³`;
-                document.getElementById('embalsesVar').textContent = `${signo(e.variacion_semana_pp)} puntos en una semana`;
-                const anillo = document.getElementById('embalsesAnillo');
-                const largo = 2 * Math.PI * 52;
-                anillo.style.strokeDasharray = `${largo * Math.min(e.porcentaje, 100) / 100} ${largo}`;
-                const PAPEL = { 151: 'Abastece de agua a Salamanca capital', 71: 'El más grande de la provincia' };
-                const elegidos = (e.lista || []).filter(x => PAPEL[x.id]).sort((a, b) => (a.id === 151 ? -1 : 1));
-                const lista = document.getElementById('embalsesLista');
-                if (elegidos.length) {
-                    lista.replaceChildren(...elegidos.map(x => {
-                        const li = document.createElement('li');
-                        const a = document.createElement('a');
-                        a.href = x.url;
-                        a.rel = 'noopener';
-                        const varTxt = typeof x.variacion_semana_hm3 === 'number' ? ` · ${signo(x.variacion_semana_hm3).replace(',0', '')} hm³ en una semana` : '';
-                        a.innerHTML = '<span class="emb-fila"><span class="emb-nombre"></span><span class="emb-pct"></span></span>'
-                            + '<span class="emb-papel"></span><span class="emb-barra"><span></span></span><span class="emb-detalle"></span>';
-                        a.querySelector('.emb-nombre').textContent = x.nombre;
-                        a.querySelector('.emb-pct').textContent = `${nf(x.porcentaje, 1)} %`;
-                        a.querySelector('.emb-papel').textContent = PAPEL[x.id];
-                        a.querySelector('.emb-barra span').style.width = `${Math.min(x.porcentaje, 100)}%`;
-                        a.querySelector('.emb-detalle').textContent = `${x.volumen_hm3.toLocaleString('es-ES', { useGrouping: 'always' })} de ${x.capacidad_hm3.toLocaleString('es-ES', { useGrouping: 'always' })} hm³${varTxt}`;
-                        li.append(a);
-                        return li;
-                    }));
-                } else {
-                    lista.remove();
-                    document.getElementById('embalsesCuerpo').classList.add('solo-total');
-                }
-                document.getElementById('embalsesSection').hidden = false;
-            }
-        }).catch(err => { sinDato('carreteras')(err); });
+                const v = e.variacion_semana_pp;
+                vivo('embalses', `${nf(e.porcentaje, 1)} %`,
+                    `${v > 0 ? '+' : v < 0 ? '−' : ''}${nf(Math.abs(v), 1)} puntos en 7 días`,
+                    { titulo: `Provincia de Salamanca: ${e.volumen_hm3.toLocaleString('es-ES', { useGrouping: 'always' })} de ${e.capacidad_hm3.toLocaleString('es-ES', { useGrouping: 'always' })} hm³. Boletín del ${e.fecha.replace(/-/g, '/')}` });
+            } else sinDato('embalses')(d.errores && d.errores.embalses);
+        }).catch(err => { ['carreteras', 'farmacia', 'embalses'].forEach(id => sinDato(id)(err)); });
     })();
     </script>
 
@@ -507,7 +344,7 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
                 <h2 class="home-cab-titulo">¿Qué necesitas?</h2>
             </div>
             <div class="perfiles">
-                <div class="perfiles-tabs" role="tablist" aria-label="Perfiles"><button type="button" role="tab" id="perfTab0" aria-controls="perfPanel0" aria-selected="true">Vivo en Salamanca</button><button type="button" role="tab" id="perfTab1" aria-controls="perfPanel1" aria-selected="false" tabindex="-1">Me mudo a Salamanca</button><button type="button" role="tab" id="perfTab2" aria-controls="perfPanel2" aria-selected="false" tabindex="-1">Estudio aquí</button><button type="button" role="tab" id="perfTab3" aria-controls="perfPanel3" aria-selected="false" tabindex="-1">Tengo una empresa</button><button type="button" role="tab" id="perfTab4" aria-controls="perfPanel4" aria-selected="false" tabindex="-1">Soy periodista</button><button type="button" role="tab" id="perfTab5" aria-controls="perfPanel5" aria-selected="false" tabindex="-1">Investigo o reutilizo datos</button><button type="button" role="tab" id="perfTab6" aria-controls="perfPanel6" aria-selected="false" tabindex="-1">Quiero mejorar mi ciudad</button></div>
+                <div class="perfiles-tabs" role="tablist" aria-label="Perfiles" aria-orientation="vertical"><button type="button" role="tab" id="perfTab0" aria-controls="perfPanel0" aria-selected="true"><span class="perfil-tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-6h4v6"/></svg></span><span class="perfil-tab-txt">Vivo en Salamanca</span></button><button type="button" role="tab" id="perfTab1" aria-controls="perfPanel1" aria-selected="false" tabindex="-1"><span class="perfil-tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7M6.5 19a1.5 1.5 0 1 0 0-.01M17.5 19a1.5 1.5 0 1 0 0-.01"/></svg></span><span class="perfil-tab-txt">Me mudo a Salamanca</span></button><button type="button" role="tab" id="perfTab2" aria-controls="perfPanel2" aria-selected="false" tabindex="-1"><span class="perfil-tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5M22 9v5"/></svg></span><span class="perfil-tab-txt">Estudio aquí</span></button><button type="button" role="tab" id="perfTab3" aria-controls="perfPanel3" aria-selected="false" tabindex="-1"><span class="perfil-tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 8h18v12H3zM8 8V5h8v3M3 13h18"/></svg></span><span class="perfil-tab-txt">Tengo una empresa</span></button><button type="button" role="tab" id="perfTab4" aria-controls="perfPanel4" aria-selected="false" tabindex="-1"><span class="perfil-tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7M7 16h4"/></svg></span><span class="perfil-tab-txt">Soy periodista</span></button><button type="button" role="tab" id="perfTab5" aria-controls="perfPanel5" aria-selected="false" tabindex="-1"><span class="perfil-tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V11M10 20V5M16 20v-6M2 20h20"/></svg></span><span class="perfil-tab-txt">Investigo o reutilizo datos</span></button><button type="button" role="tab" id="perfTab6" aria-controls="perfPanel6" aria-selected="false" tabindex="-1"><span class="perfil-tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></span><span class="perfil-tab-txt">Quiero mejorar mi ciudad</span></button></div>
                 <div class="perfil-panel" role="tabpanel" id="perfPanel0" aria-labelledby="perfTab0">
                     <h3 class="perfil-panel-titulo">Vivo en Salamanca</h3>
                     <p class="perfil-panel-texto">Lo que afecta a tu día a día.</p>
@@ -547,23 +384,42 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
         </div>
     </section>
     <style>
-        .perfiles { background: #fff; border: 1px solid var(--border-color); border-radius: 14px; padding: var(--spacing-lg); }
-        .perfiles-tabs { display: none; flex-wrap: wrap; gap: 0.4rem; margin-bottom: var(--spacing-lg); }
-        .perfiles.js .perfiles-tabs { display: flex; }
-        .perfiles-tabs button { font: inherit; font-size: 0.92rem; padding: 0.45rem 0.9rem; border-radius: 999px; border: 1px solid var(--border-color); background: #fff; color: var(--text-color); cursor: pointer; }
-        .perfiles-tabs button:hover { border-color: var(--primary-color); }
-        .perfiles-tabs button[aria-selected="true"] { background: var(--primary-color); border-color: var(--primary-color); color: #fff; }
+        /* Panel de perfiles: pestañas en columna a la izquierda (fila deslizable en
+           móvil) y, a la derecha, el perfil elegido con sus enlaces. Sin JavaScript
+           se ven todos los perfiles seguidos. */
+        .perfiles { background: #fff; border: 1px solid var(--border-color); border-radius: 16px; box-shadow: var(--shadow-md); overflow: hidden; }
+        .perfiles-tabs { display: none; }
+        .perfiles.js { display: grid; grid-template-columns: 290px minmax(0, 1fr); }
+        .perfiles.js .perfiles-tabs { display: flex; flex-direction: column; gap: 0.25rem; padding: var(--spacing-md); background: #F3F6F1; border-right: 1px solid var(--border-color); }
+        .perfiles-tabs button { display: flex; align-items: center; gap: 0.65rem; width: 100%; text-align: left; font: inherit; font-size: 0.95rem; font-weight: 500; line-height: 1.25; padding: 0.55rem 0.7rem; border: 1px solid transparent; border-radius: 10px; background: transparent; color: var(--text-color); cursor: pointer; }
+        .perfiles-tabs button:hover { background: rgba(255, 255, 255, 0.7); border-color: var(--border-color); }
+        .perfiles-tabs button[aria-selected="true"] { background: #fff; border-color: var(--border-color); color: var(--primary-color); font-weight: 700; box-shadow: var(--shadow-sm); }
         .perfiles-tabs button:focus-visible { outline: 3px solid var(--accent-color); outline-offset: 2px; }
-        .perfil-panel + .perfil-panel { margin-top: var(--spacing-lg); }
-        .perfiles.js .perfil-panel + .perfil-panel { margin-top: 0; }
-        .perfiles.js .perfil-panel-titulo { display: none; }
-        .perfil-panel-titulo { font-size: 1.05rem; margin: 0; color: var(--primary-color); }
-        .perfil-panel-texto { margin: 0 0 var(--spacing-sm); color: #4a4a4a; }
-        .perfil-enlaces { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.5rem; }
+        .perfil-tab-ico { width: 2rem; height: 2rem; flex: none; display: grid; place-items: center; border-radius: 8px; background: #fff; border: 1px solid var(--border-color); }
+        .perfil-tab-ico svg { width: 1.05rem; height: 1.05rem; fill: none; stroke: var(--primary-color); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+        .perfiles-tabs button[aria-selected="true"] .perfil-tab-ico { background: var(--primary-color); border-color: var(--primary-color); }
+        .perfiles-tabs button[aria-selected="true"] .perfil-tab-ico svg { stroke: #fff; }
+        .perfil-panel { padding: var(--spacing-lg) var(--spacing-xl); }
+        .perfil-panel + .perfil-panel { border-top: 1px solid var(--border-color); }
+        .perfiles.js .perfil-panel + .perfil-panel { border-top: none; }
+        .perfil-panel-titulo { font-size: 1.3rem; line-height: 1.25; margin: 0; color: var(--neutral-color); }
+        .perfil-panel-texto { margin: 0.2rem 0 var(--spacing-md); color: #4a4a4a; }
+        .perfil-enlaces { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--spacing-sm); }
         .perfil-enlaces li { margin: 0; padding: 0; }
         .perfil-enlaces li::before { content: none; }
-        .perfil-enlaces a { display: block; padding: 0.65rem 0.9rem; border-radius: 10px; background: var(--heat-0); text-decoration: none; font-weight: 500; }
-        .perfil-enlaces a:hover, .perfil-enlaces a:focus-visible { background: var(--heat-1); color: var(--primary-color); text-decoration: none; }
+        .perfil-enlaces a { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: var(--spacing-sm); padding: 0.8rem 1rem; border: 1px solid var(--border-color); border-radius: 12px; background: #fff; color: var(--neutral-color); font-weight: 600; line-height: 1.3; text-decoration: none; }
+        .perfil-enlaces a::after { content: "→"; flex: none; color: var(--primary-color); font-weight: 700; transition: transform .15s; }
+        .perfil-enlaces a:hover, .perfil-enlaces a:focus-visible { border-color: var(--primary-color); background: #F7F9F6; color: var(--neutral-color); text-decoration: none; }
+        .perfil-enlaces a:hover::after { transform: translateX(3px); }
+        @media (prefers-reduced-motion: reduce) { .perfil-enlaces a::after { transition: none; } }
+        @media (max-width: 900px) {
+            .perfiles.js { grid-template-columns: 1fr; }
+            .perfiles.js .perfiles-tabs { flex-direction: row; overflow-x: auto; gap: 0.4rem; padding: var(--spacing-sm) var(--spacing-md); border-right: none; border-bottom: 1px solid var(--border-color); scrollbar-width: thin; }
+            .perfiles-tabs button { width: auto; flex: none; white-space: nowrap; padding: 0.45rem 0.75rem 0.45rem 0.45rem; }
+            .perfil-tab-ico { width: 1.75rem; height: 1.75rem; }
+            .perfil-panel { padding: var(--spacing-md); }
+            .perfil-enlaces { grid-template-columns: 1fr; }
+        }
     </style>
     <script>
     (function () {
@@ -579,7 +435,7 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
         tabs.forEach((t, i) => {
             t.addEventListener('click', () => activa(i));
             t.addEventListener('keydown', e => {
-                const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+                const d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
                 if (d) { e.preventDefault(); activa((i + d + tabs.length) % tabs.length, true); }
             });
         });
@@ -661,33 +517,6 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
                     <h4 class="category-title"><a href="{{ c.url }}">{% include categoria-nombre.html n=c.category %}</a></h4>
                 </div>
                 {%- endfor %}
-            </div>
-        </div>
-    </section>
-
-    <!-- Índice completo de datasets (HTML estático, rastreable sin JavaScript) -->
-    <section class="home-index" id="indice-datasets">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Todos los datasets de Salamanca</h2>
-                <p class="section-description">Índice de las páginas de datos abiertos, agrupadas por categoría</p>
-            </div>
-            <div class="home-index-grid">
-            {%- for fo in folders %}
-            {%- assign n = 0 %}
-            {%- for d in ds_pages %}{% if d.folder == fo and d.sitemap != false %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
-                <div class="home-index-card{% if n > 10 %} is-collapsed{% endif %}">
-                    <h3 class="home-index-cat"><span>{% include categoria-nombre.html n=fo %}</span><span class="home-index-count">{{ n }}</span></h3>
-                    <ul>
-                        {%- for d in ds_pages %}{% if d.folder == fo and d.sitemap != false %}
-                        <li><a href="{{ d.url }}">{{ d.title }}</a></li>
-                        {%- endif %}{% endfor %}
-                    </ul>
-                    {%- if n > 10 %}
-                    <button type="button" class="home-index-more" aria-expanded="false" data-more="Mostrar {{ n | minus: 10 }} más" data-less="Mostrar menos" onclick="var c=this.parentNode,o=c.classList.toggle('is-collapsed');this.setAttribute('aria-expanded',!o);this.textContent=o?this.dataset.more:this.dataset.less;">Mostrar {{ n | minus: 10 }} más</button>
-                    {%- endif %}
-                </div>
-            {%- endfor %}
             </div>
         </div>
     </section>
