@@ -1,0 +1,267 @@
+---
+layout: default
+title: "Trámites del Ayuntamiento de Salamanca: qué documentación necesitas"
+description: Buscador de los trámites municipales de Salamanca con la documentación que pide cada uno, dónde se presenta, plazos, formularios y si se puede hacer por internet, según la sede electrónica del Ayuntamiento
+date: 10-12-2026
+folder: Hacienda Local
+permalink: tramites-salamanca
+dataset_name: Catálogo de trámites del Ayuntamiento de Salamanca
+dataset_source: Catálogo de servicios de la Sede Electrónica del Ayuntamiento de Salamanca
+dataset_source_url: https://www.aytosalamanca.gob.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=CATALOGO
+dataset_files:
+  - tramites-salamanca.json
+---
+{%- assign T = site.data.tramites -%}
+{%- assign lista = T.tramites -%}
+{%- assign n_online = lista | where: "online", true | size -%}
+{%- assign ambitos = "" | split: "" -%}
+{%- for t in lista -%}{%- for a in t.ambitos -%}{%- assign ambitos = ambitos | push: a -%}{%- endfor -%}{%- endfor -%}
+{%- assign ambitos = ambitos | uniq | sort -%}
+
+    <section class="featured dataset" id="datos">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ page.title }}</h1>
+                <p class="section-description">{{ page.description }}</p>
+            </div>
+
+			<div id="section-content">
+				<p>El Ayuntamiento de Salamanca tiene <b>{{ lista.size }} trámites</b> en el catálogo de su sede electrónica; <b>{{ n_online }}</b> se pueden empezar por internet. Aquí están todos, con lo que pide cada uno: la documentación, quién puede solicitarlo, dónde se presenta, el plazo de resolución y los formularios. Busca por lo que quieres hacer («empadronarme», «vado», «terraza», «multa») y abre la ficha.</p>
+				<p class="tram-aviso">Copiado de la <a href="{{ T.fuente_url }}" rel="noopener">sede electrónica municipal</a> el <b>{{ T.actualizado | date: "%d/%m/%Y" }}</b>. No añadimos ni quitamos requisitos: si un apartado no aparece es porque la sede no lo publica. Antes de presentar nada, comprueba la ficha oficial (enlace al final de cada trámite).</p>
+
+				<div class="tram-buscador" role="search">
+					<label for="tramQ" class="tram-label">¿Qué quieres hacer?</label>
+					<input type="search" id="tramQ" placeholder="Ej.: empadronarme, vado, licencia de obra, perro" autocomplete="off">
+					<div class="tram-filtros">
+						<label for="tramAmbito">Área</label>
+						<select id="tramAmbito">
+							<option value="">Todas</option>
+							{%- for a in ambitos %}
+							<option value="{{ a | escape }}">{{ a }}</option>
+							{%- endfor %}
+						</select>
+						<label class="tram-check"><input type="checkbox" id="tramOnline"> Solo los que se hacen por internet</label>
+					</div>
+					<div class="tram-rapidos" aria-label="Búsquedas frecuentes">
+						{%- assign rapidos = "empadronamiento,volante de empadronamiento,cambio de domicilio,vado,obras,terraza,ORA residentes,multa,bonificaciones,matrimonio,animales peligrosos,bono bus" | split: "," -%}
+						{%- for r in rapidos %}<button type="button" data-q="{{ r }}">{{ r }}</button>{% endfor %}
+					</div>
+					<p class="tram-contador" id="tramContador" aria-live="polite"></p>
+				</div>
+
+				<ol class="tram-lista" id="tramLista">
+				{%- for t in lista %}
+					{%- capture busca -%}{{ t.nombre }} {{ t.codigo }}{%- endcapture %}
+					<li class="tram" id="{{ t.id }}" data-busca="{{ busca | strip_html | escape }}" data-ambitos="{{ t.ambitos | join: '|' | escape }}" data-online="{{ t.online }}">
+						<details>
+							<summary>
+								<span class="tram-nombre">{{ t.nombre }}</span>
+								<span class="tram-meta">
+									{%- for a in t.ambitos %}<span class="tram-chip">{{ a }}</span>{% endfor -%}
+									{%- if t.online %}<span class="tram-chip tram-chip-online">Online</span>{% endif -%}
+								</span>
+							</summary>
+							<div class="tram-cuerpo">
+								{%- if t.descripcion %}
+								<h3>Qué es, requisitos y documentación</h3>
+								<div class="tram-html">{{ t.descripcion }}</div>
+								{%- endif %}
+								{%- comment -%} La lista formal de la sede solo aporta si trae algo más que «Solicitud» y «Otra documentación a aportar» {%- endcomment -%}
+								{%- assign docs_utiles = 0 -%}
+								{%- for g in t.documentos -%}{%- for d in g.documentos -%}{%- unless d == "Solicitud" or d == "Otra documentación a aportar" -%}{%- assign docs_utiles = docs_utiles | plus: 1 -%}{%- endunless -%}{%- endfor -%}{%- endfor -%}
+								{%- if docs_utiles > 0 %}
+								<h3>Documentos que pide la sede al presentarlo</h3>
+								{%- for g in t.documentos %}
+								{%- if t.documentos.size > 1 or g.grupo != "Documentación requerida" %}<p class="tram-grupo">{{ g.grupo }}</p>{% endif %}
+								<ul class="tram-docs">
+									{%- for d in g.documentos %}<li>{{ d }}</li>{% endfor %}
+								</ul>
+								{%- endfor %}
+								{%- endif %}
+								<dl class="tram-datos">
+									{%- if t.destinatario %}<dt>Quién puede pedirlo</dt><dd class="tram-html">{{ t.destinatario }}</dd>{% endif %}
+									{%- if t.plazo_presentacion %}<dt>Plazo para presentarlo</dt><dd class="tram-html">{{ t.plazo_presentacion }}</dd>{% endif %}
+									{%- if t.donde %}<dt>Dónde</dt><dd class="tram-html">{{ t.donde }}</dd>{% endif %}
+									{%- if t.canales.size > 0 %}<dt>Cómo</dt><dd>{{ t.canales | join: ", " | capitalize }}{% if t.online and t.identificacion %} (por internet: {{ t.identificacion | remove: ":" | downcase }}){% endif %}</dd>{% endif %}
+									{%- if t.tasas %}<dt>Tasas</dt><dd class="tram-html">{{ t.tasas }}</dd>{% endif %}
+									{%- if t.plazo_resolucion %}<dt>Plazo de resolución</dt><dd class="tram-html">{{ t.plazo_resolucion }}</dd>{% endif %}
+									{%- if t.silencio and t.silencio != "No procede" %}<dt>Si no contestan</dt><dd class="tram-html">{{ t.silencio }}</dd>{% endif %}
+									{%- if t.organo %}<dt>Órgano gestor</dt><dd class="tram-html">{{ t.organo }}</dd>{% endif %}
+									{%- if t.normativa %}<dt>Normativa</dt><dd class="tram-html">{{ t.normativa }}</dd>{% endif %}
+								</dl>
+								{%- if t.formularios and t.formularios.size > 0 %}
+								<h3>Formularios</h3>
+								<ul class="tram-forms">
+									{%- for f in t.formularios %}<li><a href="{{ f.url }}" rel="noopener">{{ f.nombre }}</a> (PDF)</li>{% endfor %}
+								</ul>
+								{%- endif %}
+								{%- if t.info_adicional %}
+								<h3>Más información</h3>
+								<div class="tram-html">{{ t.info_adicional }}</div>
+								{%- endif %}
+								<p class="tram-pie"><a class="tram-oficial" href="{{ t.url }}" rel="noopener">Ficha oficial{% if t.online %} y tramitación online{% endif %} en la sede</a> · <a href="#{{ t.id }}" class="tram-enlace">Enlace a este trámite</a>{% if t.codigo != "" %} · Código {{ t.codigo }}{% endif %}</p>
+							</div>
+						</details>
+					</li>
+				{%- endfor %}
+				</ol>
+				<button type="button" class="tram-mas" id="tramMas" hidden></button>
+				<p class="tram-vacio" id="tramVacio" hidden>No hay ningún trámite con esa búsqueda. Prueba con otra palabra (por ejemplo, «licencia» en vez de «permiso») o quita el filtro de área. Si no lo encuentras, el Ayuntamiento tiene un <a href="https://www.aytosalamanca.gob.es/sta/CarpetaPublic/?APP_CODE=STA&PAGE_CODE=CATALOGO&DETALLE=6269000900643903307633" rel="noopener">trámite genérico</a> para cualquier solicitud.</p>
+
+				<h2>Antes de ir al Ayuntamiento</h2>
+				<ul>
+					<li><b>Atención presencial</b>: Casa Consistorial, Plaza Mayor 2, de lunes a viernes de 8:30 a 14:00. Teléfono 923 27 91 00 (datos del pie de la sede electrónica).</li>
+					<li><b>Por internet</b>: casi todos los trámites online piden certificado digital o Cl@ve. Los volantes de empadronamiento se descargan desde la Carpeta Ciudadana de la sede.</li>
+					<li><b>Impuestos y recibos</b>: la recaudación la lleva OAGER. Tipos y bonificaciones en <a href="/impuestos-municipales-salamanca">impuestos municipales</a>; fechas de pago en <a href="/plazos-salamanca">plazos de Salamanca</a>.</li>
+					<li><b>Ayudas</b>: las prestaciones del Ayuntamiento, la Diputación y la Junta, con requisitos y cuantías, están en <a href="/ayudas-salamanca">ayudas en Salamanca</a>.</li>
+				</ul>
+
+				<h2>Descarga y actualización</h2>
+				<p>El catálogo completo está en <a href="/tramites-salamanca.json">tramites-salamanca.json</a> (licencia CC BY 4.0, citando al Ayuntamiento de Salamanca como fuente). Se genera con un script que lee la sede electrónica ficha a ficha; si ves un trámite desactualizado, avísanos desde <a href="/contacto">contacto</a>.</p>
+			</div>
+
+			{% include categories.html %}
+        </div>
+    </section>
+
+<style>
+	.tram-aviso { font-size: 0.9rem; color: #4a4a4a; background: var(--heat-0); padding: 0.7rem 1rem; border-radius: 6px; }
+	.tram-buscador { position: sticky; top: 0; z-index: 5; background: var(--background-color); padding: var(--spacing-md) 0 var(--spacing-sm); border-bottom: 1px solid var(--border-color); margin-bottom: var(--spacing-md); }
+	.tram-label { display: block; font-weight: 700; margin-bottom: 0.3rem; }
+	#tramQ { width: 100%; font-size: 1.1rem; padding: 0.7rem 0.9rem; border: 2px solid var(--primary-color); border-radius: 8px; box-sizing: border-box; }
+	.tram-filtros { display: flex; flex-wrap: wrap; gap: 0.4rem 0.8rem; align-items: center; margin-top: 0.6rem; font-size: 0.9rem; }
+	.tram-filtros select { padding: 0.3rem; }
+	.tram-check { display: inline-flex; gap: 0.3rem; align-items: center; }
+	.tram-rapidos { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.6rem; }
+	.tram-rapidos button { border: 1px solid var(--border-color); background: #fff; border-radius: 999px; padding: 0.2rem 0.7rem; font-size: 0.8rem; cursor: pointer; color: var(--neutral-color); }
+	.tram-rapidos button:hover, .tram-rapidos button:focus { border-color: var(--primary-color); color: var(--primary-color); }
+	#section-content p.tram-contador { margin: 0.5rem 0 0; font-size: 0.85rem; color: #4a4a4a; }
+	/* El sitio añade viñetas y márgenes a todos los li: aquí se anulan para la lista */
+	#section-content ol.tram-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+	#section-content .tram-lista > li.tram { margin: 0; padding: 0; position: static; }
+	#section-content .tram-lista > li.tram::before { content: none; }
+	.tram details { border: 1px solid var(--border-color); border-left: 4px solid var(--primary-color); border-radius: 8px; background: #fff; }
+	.tram summary { cursor: pointer; padding: 0.7rem 1rem; list-style: none; display: flex; flex-direction: column; gap: 0.25rem; }
+	.tram summary::-webkit-details-marker { display: none; }
+	.tram summary::after { content: "Ver documentación ▾"; font-size: 0.75rem; color: var(--primary-color); }
+	.tram details[open] summary::after { content: "Cerrar ▴"; }
+	.tram-nombre { font-weight: 600; font-size: 1.02rem; color: var(--neutral-color); }
+	.tram-meta { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+	.tram-chip { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.03em; background: var(--heat-0); color: #3c4a3c; padding: 0.1rem 0.45rem; border-radius: 4px; }
+	.tram-chip-online { background: var(--primary-color); color: #fff; }
+	.tram-cuerpo { padding: 0 1rem 1rem; border-top: 1px solid var(--border-color); font-size: 0.93rem; }
+	#section-content .tram-cuerpo h3 { font-size: 1rem; margin: 1rem 0 0.4rem; }
+	#section-content .tram-cuerpo p, #section-content .tram-cuerpo li { font-size: 0.93rem; line-height: 1.5; }
+	#section-content .tram-cuerpo p { margin: 0.3rem 0; }
+	.tram-docs { background: #f6faf4; border-radius: 6px; padding: 0.5rem 0.5rem 0.5rem 1.6rem; }
+	#section-content p.tram-grupo { font-weight: 600; margin-top: 0.6rem; }
+	.tram-datos { display: grid; grid-template-columns: minmax(9rem, 13rem) 1fr; gap: 0.35rem 1rem; margin: 1rem 0 0; }
+	.tram-datos dt { font-weight: 600; color: #4a4a4a; font-size: 0.85rem; }
+	.tram-datos dd { margin: 0; }
+	#section-content .tram-datos dd p { margin: 0 0 0.2rem; }
+	#section-content p.tram-pie { margin-top: 1rem; font-size: 0.82rem; color: #4a4a4a; }
+	.tram-oficial { font-weight: 600; }
+	.tram-mas { margin-top: 0.6rem; background: #fff; border: 1px dashed var(--primary-color); color: var(--primary-color); border-radius: 6px; padding: 0.5rem 0.9rem; cursor: pointer; font-size: 0.9rem; }
+	.tram-vacio { padding: var(--spacing-md); background: var(--heat-0); border-radius: 6px; }
+	mark.tram-hl { background: #fff1b8; padding: 0; }
+	@media (max-width: 640px) {
+		.tram-buscador { position: static; }
+		.tram-datos { grid-template-columns: 1fr; }
+		.tram-datos dd { margin-bottom: 0.4rem; }
+	}
+</style>
+<script>
+(function () {
+	// Palabras que la gente usa y no salen en el nombre oficial del trámite
+	const SINONIMOS = {
+		empadronar: 'padron', empadronarme: 'padron', empadronamiento: 'padron', censo: 'padron', mudanza: 'domicilio', mudarme: 'domicilio',
+		volante: 'volante', certificado: 'certificado',
+		perro: 'animales', perros: 'animales', gato: 'animales', gatos: 'felinas', mascota: 'animales', mascotas: 'animales', peligroso: 'peligrosos',
+		multa: 'sancion', multas: 'sancion', denuncia: 'denuncia', recurrir: 'alegaciones', recurso: 'alegaciones',
+		boda: 'matrimonio', casarse: 'matrimonio', casarme: 'matrimonio', pareja: 'uniones',
+		aparcar: 'estacionamiento', aparcamiento: 'estacionamiento', ora: 'ora', residente: 'residentes', cochera: 'vado', garaje: 'vado',
+		obra: 'obra', reforma: 'obra', reformar: 'obra', permiso: 'licencia', andamio: 'andamios', grua: 'grua',
+		bar: 'terraza', terrazas: 'terraza', negocio: 'actividad', abrir: 'apertura', local: 'apertura', tienda: 'apertura', empresa: 'empresa', autonomo: 'empresas',
+		basura: 'residuos', muebles: 'voluminosos', trastos: 'voluminosos', escombros: 'demolicion', ropa: 'textil', aceite: 'aceite',
+		ibi: 'tributos', impuesto: 'tributos', impuestos: 'tributos', recibo: 'tributos', descuento: 'bonificaciones', rebaja: 'bonificaciones',
+		autobus: 'autobuses', bus: 'autobuses', taxi: 'taxi', bici: 'bicicletas', salenbici: 'salenbici',
+		queja: 'quejas', reclamar: 'reclamacion', reclamacion: 'reclamacion', ayuda: 'ayuda', subvencion: 'subvencion',
+		piscina: 'piscinas', deporte: 'deport', guarderia: 'escuelas infantiles', mayores: 'mayores', abuelos: 'mayores',
+		trabajo: 'empleo', oposiciones: 'seleccion', huerto: 'huertos', pintadas: 'pintadas', ruido: 'acustica', agua: 'agua'
+	};
+	const norm = s => (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9ñ]+/g, ' ');
+	const STOP = new Set(['de', 'del', 'la', 'el', 'los', 'las', 'un', 'una', 'para', 'por', 'en', 'mi', 'me', 'y', 'a', 'al', 'que', 'quiero', 'como', 'hacer', 'pedir', 'solicitar', 'sacar']);
+	const q = document.getElementById('tramQ'), selA = document.getElementById('tramAmbito'), chkO = document.getElementById('tramOnline');
+	const cont = document.getElementById('tramContador'), vacio = document.getElementById('tramVacio');
+	const items = Array.from(document.querySelectorAll('#tramLista > li.tram')).map(li => ({
+		li, nombre: norm(li.dataset.busca), cuerpo: null, ambitos: li.dataset.ambitos.split('|'), online: li.dataset.online === 'true'
+	}));
+	const total = items.length;
+
+	// Coincidencia al principio de palabra: «vado» no debe encontrar «innovadoras»
+	const tiene = (texto, t) => (' ' + texto).includes(' ' + t);
+
+	function puntua(it, terminos) {
+		if (!terminos.length) return 1;
+		if (it.cuerpo === null) it.cuerpo = norm(it.li.querySelector('.tram-cuerpo').textContent);
+		let p = 0;
+		for (const t of terminos) {
+			const alt = [t, SINONIMOS[t]].filter(Boolean).map(norm);
+			const raiz = t.length > 3 && t.endsWith('s') ? t.slice(0, -1) : t.length > 5 ? t.slice(0, -2) : t; // plural/singular aproximado
+			if (alt.some(a => tiene(it.nombre, a)) || tiene(it.nombre, raiz)) p += 10;
+			else if (alt.some(a => tiene(it.cuerpo, a)) || tiene(it.cuerpo, raiz)) p += 1;
+			else return 0; // todos los términos tienen que aparecer en algún sitio
+		}
+		return p;
+	}
+
+	let verTodos = false;
+	function filtra(actualizaUrl) {
+		const terminos = norm(q.value).split(/\s+/).filter(t => t && !STOP.has(t));
+		const amb = selA.value, soloOnline = chkO.checked;
+		const lista = document.getElementById('tramLista');
+		let res = [];
+		items.forEach(it => {
+			const p = (amb && !it.ambitos.includes(amb)) || (soloOnline && !it.online) ? 0 : puntua(it, terminos);
+			if (p) res.push([p, it]);
+		});
+		// Si algún trámite lo tiene en el nombre, los que solo lo mencionan en el texto quedan detrás de un botón
+		const enNombre = terminos.length ? res.filter(([p]) => p >= 10 * terminos.length) : res;
+		const resto = res.length - enNombre.length;
+		const visibles = (enNombre.length && !verTodos) ? enNombre : res;
+		const set = new Set(visibles.map(([, it]) => it));
+		items.forEach(it => { it.li.hidden = !set.has(it); });
+		if (terminos.length) visibles.slice().sort((a, b) => b[0] - a[0] || a[1].nombre.length - b[1].nombre.length).forEach(([, it]) => lista.appendChild(it.li));
+		else items.forEach(it => lista.appendChild(it.li));
+		cont.textContent = (terminos.length || amb || soloOnline) ? visibles.length + ' de ' + total + ' trámites' : total + ' trámites';
+		mas.hidden = !(enNombre.length && resto > 0 && !verTodos);
+		mas.textContent = 'Ver también ' + resto + (resto === 1 ? ' trámite que lo menciona' : ' trámites que lo mencionan') + ' en sus requisitos';
+		vacio.hidden = visibles.length > 0;
+		if (visibles.length === 1) visibles[0][1].li.querySelector('details').open = true;
+		if (actualizaUrl) {
+			const u = new URL(location.href);
+			q.value.trim() ? u.searchParams.set('q', q.value.trim()) : u.searchParams.delete('q');
+			history.replaceState(null, '', u);
+		}
+	}
+	const mas = document.getElementById('tramMas');
+	mas.addEventListener('click', () => { verTodos = true; filtra(false); });
+
+	let tmr;
+	q.addEventListener('input', () => { verTodos = false; clearTimeout(tmr); tmr = setTimeout(() => filtra(true), 150); });
+	selA.addEventListener('change', () => filtra(false));
+	chkO.addEventListener('change', () => filtra(false));
+	document.querySelectorAll('.tram-rapidos button').forEach(b => b.addEventListener('click', () => { verTodos = false; q.value = b.dataset.q; filtra(true); q.focus(); }));
+
+	// ?q= en la URL y #id para abrir un trámite concreto
+	const inicial = new URL(location.href).searchParams.get('q');
+	if (inicial) q.value = inicial;
+	filtra(false);
+	function abreHash() {
+		const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+		if (el && el.classList.contains('tram')) { el.hidden = false; el.querySelector('details').open = true; el.scrollIntoView(); }
+	}
+	window.addEventListener('hashchange', abreHash);
+	abreHash();
+})();
+</script>

@@ -1,0 +1,5 @@
+---
+permalink: /ayudas-salamanca.json
+sitemap: false
+---
+{{ site.data.ayudas | jsonify }}

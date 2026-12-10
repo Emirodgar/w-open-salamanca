@@ -1,0 +1,284 @@
+---
+layout: default
+title: "Ayudas en Salamanca: Ayuntamiento, Diputación y Junta de Castilla y León"
+description: Todas las ayudas que puede pedir quien vive en Salamanca, de la capital, de la provincia o de la Junta de Castilla y León, con cuantía, requisitos, estado de la convocatoria y enlace oficial, y un filtro para ver a cuáles puedes optar
+date: 10-12-2026
+folder: Economia
+permalink: ayudas-salamanca
+dataset_name: Catálogo de ayudas de Castilla y León y Salamanca
+dataset_source: Junta de Castilla y León, Ayuntamiento de Salamanca y Diputación de Salamanca (webs oficiales de cada ayuda)
+dataset_files:
+  - ayudas-salamanca.json
+---
+{%- assign D = site.data.ayudas -%}
+{%- assign lista = D.ayudas -%}
+{%- assign n_mun = lista | where: "ambito", "municipal" | size -%}
+{%- assign n_prov = lista | where: "ambito", "provincial" | size -%}
+{%- assign n_aut = lista | where: "ambito", "autonomico" | size -%}
+{%- assign n_abiertas = lista | where: "estado", "abierto" | size -%}
+
+    <section class="featured dataset" id="datos">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ page.title }}</h1>
+                <p class="section-description">{{ page.description }}</p>
+            </div>
+
+			<div id="section-content">
+				<p>Este catálogo reúne <b>{{ lista.size }} ayudas</b> para quien vive en Salamanca: <b>{{ n_mun }}</b> del Ayuntamiento (solo para empadronados en la capital), <b>{{ n_prov }}</b> de la Diputación (para los pueblos de la provincia, no la capital) y <b>{{ n_aut }}</b> de la Junta de Castilla y León (para toda la comunidad). Cada ficha dice cuánto da, qué piden, si el plazo está abierto y dónde se solicita en la web oficial. No incluye ayudas estatales como el Ingreso Mínimo Vital (lo tienes en <a href="/ingreso-minimo-vital-salamanca">IMV en Salamanca</a>).</p>
+				<p class="ay-aviso">Estado de las convocatorias revisado el <b>{{ D.verificado | date: "%d/%m/%Y" }}</b> en las webs oficiales de cada ayuda. Cuando una cifra no está publicada en fuente oficial, la ficha lo advierte en «Ojo». Esto es información, no asesoramiento: la última palabra la tiene el organismo que concede la ayuda.</p>
+
+				<h2 id="calculadora">¿A qué ayudas puedo optar?</h2>
+				<p>Rellena lo que sepas y te mostramos las ayudas que podrían encajar. Lo que dejes en blanco no descarta ninguna. Es orientativo: usa umbrales aproximados y no ve todos los requisitos de cada convocatoria. No se envía nada: el cálculo se hace en tu navegador.</p>
+				<form class="ay-calc" id="ayCalc" onsubmit="return false">
+					<label>Dónde vives
+						<select id="pRes">
+							<option value="">Sin indicar</option>
+							<option value="capital">Salamanca capital</option>
+							<option value="provincia">Un pueblo de la provincia de Salamanca</option>
+							<option value="cyl">Otro municipio de Castilla y León</option>
+							<option value="fuera">Fuera de Castilla y León</option>
+						</select>
+					</label>
+					<label>Edad <input type="number" id="pEdad" min="0" max="120" inputmode="numeric"></label>
+					<label>Situación laboral
+						<select id="pSit">
+							<option value="">Sin indicar</option>
+							<option value="cuenta-ajena">Trabajo por cuenta ajena</option>
+							<option value="autonomo">Trabajo por cuenta propia</option>
+							<option value="desempleo">En paro</option>
+							<option value="jubilado">Jubilado/a o pensionista</option>
+							<option value="estudiante">Estudiante</option>
+							<option value="otra">Otra</option>
+						</select>
+					</label>
+					<label>Ingresos netos del hogar (€/mes) <input type="number" id="pIng" min="0" step="50" inputmode="numeric"></label>
+					<label>Personas en el hogar <input type="number" id="pMiem" min="1" max="20" value="1" inputmode="numeric"></label>
+					<label>Hijos o menores a cargo <input type="number" id="pHijos" min="0" max="20" value="0" inputmode="numeric"></label>
+					<label>Discapacidad reconocida
+						<select id="pDisc">
+							<option value="0">Sin reconocer</option>
+							<option value="33">Del 33 al 64 %</option>
+							<option value="65">Del 65 al 74 %</option>
+							<option value="75">75 % o más</option>
+						</select>
+					</label>
+					<fieldset>
+						<legend>Marca lo que se aplique</legend>
+						<label class="ay-check"><input type="checkbox" id="pAlq"> Vivo de alquiler</label>
+						<label class="ay-check"><input type="checkbox" id="pFam"> Familia numerosa o monoparental</label>
+						<label class="ay-check"><input type="checkbox" id="pNac"> Parto, adopción o acogida en el último año</label>
+						<label class="ay-check"><input type="checkbox" id="pVg"> Víctima de violencia de género</label>
+					</fieldset>
+					<div class="ay-calc-botones">
+						<button type="button" id="ayVer" class="ay-btn">Ver mis ayudas</button>
+						<button type="button" id="ayBorrar" class="ay-btn ay-btn-sec">Borrar y ver todas</button>
+					</div>
+					<p class="ay-resultado" id="ayResultado" aria-live="polite"></p>
+				</form>
+
+				<h2 id="catalogo">Todas las ayudas</h2>
+				<div class="ay-filtros">
+					<input type="search" id="ayQ" placeholder="Buscar: alquiler, comedor, nacimiento, dependencia…" aria-label="Buscar ayuda">
+					<select id="ayAmb" aria-label="Quién la da">
+						<option value="">Todas las administraciones</option>
+						<option value="municipal">Ayuntamiento de Salamanca</option>
+						<option value="provincial">Diputación de Salamanca</option>
+						<option value="autonomico">Junta de Castilla y León</option>
+					</select>
+					<select id="ayCat" aria-label="Tema">
+						<option value="">Todos los temas</option>
+						{%- for c in D.categorias %}
+						<option value="{{ c.id }}">{{ c.nombre }}</option>
+						{%- endfor %}
+					</select>
+					<label class="ay-check"><input type="checkbox" id="ayPedibles"> Solo las que se pueden pedir ahora</label>
+					<span id="ayContador" class="ay-contador" aria-live="polite"></span>
+				</div>
+
+				{%- for c in D.categorias %}
+				{%- assign del_tema = lista | where: "categoria", c.id %}
+				{%- if del_tema.size > 0 %}
+				<section class="ay-tema" data-cat="{{ c.id }}">
+					<h3 class="ay-tema-titulo">{{ c.nombre }}</h3>
+					<div class="ay-grid">
+					{%- for a in del_tema %}
+						{%- case a.ambito -%}
+							{%- when "municipal" -%}{%- assign quien = "Ayuntamiento de Salamanca" -%}
+							{%- when "provincial" -%}{%- assign quien = "Diputación de Salamanca" -%}
+							{%- else -%}{%- assign quien = "Junta de Castilla y León" -%}
+						{%- endcase -%}
+						{%- case a.estado -%}
+							{%- when "abierto" -%}{%- assign est = "Plazo abierto" -%}
+							{%- when "cerrado" -%}{%- assign est = "Convocatoria cerrada" -%}
+							{%- when "automatico" -%}{%- assign est = "Se concede de oficio" -%}
+							{%- else -%}{%- assign est = "Se puede pedir todo el año" -%}
+						{%- endcase %}
+						<article class="ay-card ay-{{ a.ambito }}" id="{{ a.id }}" data-id="{{ a.id }}" data-amb="{{ a.ambito }}" data-cat="{{ a.categoria }}" data-estado="{{ a.estado }}" data-busca="{{ a.nombre | append: ' ' | append: a.descripcion | append: ' ' | append: a.organismo | escape }}">
+							<div class="ay-badges">
+								<span class="ay-quien">{{ quien }}</span>
+								<span class="ay-estado ay-estado-{{ a.estado }}">{{ est }}</span>
+							</div>
+							<h4 class="ay-nombre">{{ a.nombre }}</h4>
+							<p class="ay-desc">{{ a.descripcion }}</p>
+							<p class="ay-cuantia"><b>Cuánto:</b> {{ a.cuantia }}</p>
+							<details class="ay-mas">
+								<summary>Requisitos y más detalles</summary>
+								<ul>{% for r in a.requisitos %}<li>{{ r }}</li>{% endfor %}</ul>
+								<p class="ay-org"><b>Lo gestiona:</b> {{ a.organismo }}</p>
+								{%- if a.notas %}<p class="ay-nota"><b>Ojo:</b> {{ a.notas }}</p>{% endif %}
+							</details>
+							<p class="ay-links">
+								<a href="{{ a.enlaceSolicitud }}" rel="noopener">{% if a.estado == "automatico" %}Información oficial{% else %}Cómo se pide{% endif %}</a>
+								{%- if a.enlaceInfo and a.enlaceInfo != a.enlaceSolicitud %} · <a href="{{ a.enlaceInfo }}" rel="noopener">Más información</a>{% endif %}
+								{%- if a.tramite_id %} · <a href="/tramites-salamanca#{{ a.tramite_id }}">Documentación del trámite</a>{% endif %}
+							</p>
+						</article>
+					{%- endfor %}
+					</div>
+				</section>
+				{%- endif %}
+				{%- endfor %}
+				<p class="ay-vacio" id="ayVacio" hidden>Ninguna ayuda encaja con esos filtros. Prueba a quitar alguno o pulsa «Borrar y ver todas».</p>
+
+				<h2>Preguntas frecuentes</h2>
+				<h3>¿Puedo pedir a la vez ayudas del Ayuntamiento y de la Junta?</h3>
+				<p>En general sí: son administraciones distintas y muchas ayudas son compatibles (por ejemplo, la ayuda municipal por nacimiento y el Bono Nacimiento de la Junta). Algunas cuentan como ingreso para calcular otras o tienen incompatibilidades expresas: lo dice cada convocatoria.</p>
+				<h3>Vivo en un pueblo de la provincia. ¿Qué me corresponde?</h3>
+				<p>Las de la Junta (para toda Castilla y León) y las de la Diputación de Salamanca, que presta los servicios sociales en los municipios de menos de 20.000 habitantes a través de los CEAS. Las del Ayuntamiento de Salamanca son solo para empadronados en la capital; algunos ayuntamientos de la provincia tienen ayudas propias que no están aquí.</p>
+				<h3>¿Dónde me informan en persona?</h3>
+				<p>En el CEAS (Centro de Acción Social) que te toca por domicilio. Puedes buscar el tuyo en <a href="/zonas-salud-ceas-salamanca">zonas de salud y CEAS de Salamanca</a>. Para los trámites del Ayuntamiento, consulta qué documentación piden en el <a href="/tramites-salamanca">buscador de trámites</a>.</p>
+				<h3>¿Qué significa «convocatoria cerrada»?</h3>
+				<p>Que la ayuda sale una vez al año y el plazo ya pasó. En «Ojo» indicamos cuándo suele abrirse. Las fechas de plazos confirmados aparecen también en <a href="/plazos-salamanca">fechas importantes en Salamanca</a>.</p>
+
+				<h2>Fuente y descarga</h2>
+				<p>Catálogo elaborado por Emilio Rodríguez a partir de las webs oficiales de la Junta de Castilla y León (serviciossociales.jcyl.es, familia.jcyl.es, educa.jcyl.es, vivienda.jcyl.es, tramitacastillayleon.jcyl.es), del Ayuntamiento de Salamanca (aytosalamanca.es y su sede electrónica) y de la Diputación de Salamanca (lasalina.es). Es la misma base que el <a href="https://emirodgar.es/ayudas-castilla-leon-salamanca/" rel="noopener">panel de ayudas de emirodgar.es</a>. Descarga: <a href="/ayudas-salamanca.json">ayudas-salamanca.json</a> (CC BY 4.0). ¿Falta una ayuda o ha cambiado una cuantía? Escríbenos desde <a href="/contacto">contacto</a> con el enlace oficial.</p>
+			</div>
+
+			{% include categories.html %}
+        </div>
+    </section>
+
+<style>
+	.ay-aviso { font-size: 0.9rem; color: #4a4a4a; background: var(--heat-0); padding: 0.7rem 1rem; border-radius: 6px; }
+	.ay-calc { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 0.7rem 1rem; padding: 1rem; border: 1px solid var(--border-color); border-radius: 8px; background: #fbfdfa; }
+	.ay-calc label { display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.85rem; font-weight: 600; color: #3a3a3a; }
+	.ay-calc input[type=number], .ay-calc select { padding: 0.45rem; font-size: 0.95rem; border: 1px solid #c9d1c9; border-radius: 6px; font-weight: 400; }
+	.ay-calc fieldset { grid-column: 1 / -1; border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; }
+	.ay-calc legend { font-size: 0.85rem; font-weight: 600; margin-bottom: 0.3rem; }
+	.ay-calc label.ay-check, .ay-check { flex-direction: row; align-items: center; gap: 0.35rem; font-weight: 400; font-size: 0.9rem; display: inline-flex; }
+	.ay-calc-botones { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+	.ay-btn { background: var(--primary-color); color: #fff; border: 0; border-radius: 6px; padding: 0.6rem 1.1rem; font-size: 0.95rem; cursor: pointer; }
+	.ay-btn-sec { background: #fff; color: var(--primary-color); border: 1px solid var(--primary-color); }
+	#section-content p.ay-resultado { grid-column: 1 / -1; margin: 0; font-weight: 600; color: var(--primary-color); }
+	.ay-filtros { display: flex; flex-wrap: wrap; gap: 0.5rem 0.8rem; align-items: center; margin-bottom: 1rem; position: sticky; top: 0; z-index: 5; background: var(--background-color); padding: 0.6rem 0; border-bottom: 1px solid var(--border-color); }
+	#ayQ { flex: 1 1 16rem; padding: 0.55rem 0.8rem; font-size: 1rem; border: 2px solid var(--primary-color); border-radius: 8px; }
+	.ay-filtros select { padding: 0.4rem; }
+	.ay-contador { font-size: 0.85rem; color: #4a4a4a; }
+	#section-content h3.ay-tema-titulo { margin-top: 1.5rem; }
+	.ay-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); gap: 0.8rem; }
+	.ay-card { border: 1px solid var(--border-color); border-top: 4px solid var(--neutral-color); border-radius: 8px; padding: 0.8rem 1rem; background: #fff; display: flex; flex-direction: column; }
+	.ay-card.ay-municipal { border-top-color: var(--primary-color); }
+	.ay-card.ay-provincial { border-top-color: var(--accent-color); }
+	.ay-card.ay-autonomico { border-top-color: #3D7DCA; }
+	.ay-card.ay-encaja { box-shadow: 0 0 0 2px var(--secondary-color); }
+	.ay-badges { display: flex; flex-wrap: wrap; gap: 0.3rem; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.03em; }
+	.ay-quien { background: var(--heat-0); padding: 0.1rem 0.45rem; border-radius: 4px; color: #3c4a3c; }
+	.ay-estado { padding: 0.1rem 0.45rem; border-radius: 4px; background: #eef1f4; color: #3d4a57; }
+	.ay-estado-abierto { background: #e3f4e1; color: #1e5b20; font-weight: 700; }
+	.ay-estado-cerrado { background: #f6eeee; color: #7a3030; }
+	#section-content h4.ay-nombre { margin: 0.5rem 0 0.3rem; font-size: 1.02rem; line-height: 1.3; }
+	#section-content .ay-card p { margin: 0.3rem 0; font-size: 0.9rem; line-height: 1.45; }
+	#section-content .ay-card li { font-size: 0.88rem; line-height: 1.45; }
+	.ay-mas summary { cursor: pointer; font-size: 0.85rem; color: var(--primary-color); margin: 0.3rem 0; }
+	#section-content p.ay-nota { background: #fff8e6; padding: 0.4rem 0.6rem; border-radius: 4px; font-size: 0.83rem; }
+	#section-content p.ay-links { margin-top: auto; padding-top: 0.5rem; font-size: 0.85rem; }
+	.ay-vacio { padding: var(--spacing-md); background: var(--heat-0); border-radius: 6px; }
+	@media (max-width: 640px) { .ay-filtros { position: static; } }
+</style>
+<script>
+(function () {
+	const IPREM = 600; // IPREM mensual 2026 (14 pagas: 8.400 €/año)
+	const rgcUmbral = m => Math.min(IPREM * 0.8 + IPREM * 0.10 * Math.max(0, m - 2), IPREM * 1.3);
+	const urgenciaUmbral = m => IPREM * Math.min(1.35 + 0.09 * Math.max(0, m - 1), 1.8);
+	// Un dato que no se rellena (null) no descarta: la regla da «puede».
+	const ok = (v, f) => v === null || f(v);
+	// Reglas orientativas por ayuda, las mismas del panel de emirodgar.es. Sin regla = se muestra siempre.
+	const REGLAS = {
+		'rgc': p => ok(p.edad, e => e >= 25) && ok(p.ing, i => i <= rgcUmbral(p.miem)),
+		'bono-nacimiento-cyl': p => p.nac,
+		'familias-numerosas-cyl': p => p.fam,
+		'urgencia-social-cyl': p => ok(p.ing, i => i <= urgenciaUmbral(p.miem)),
+		'comedor-escolar-cyl': p => p.hijos > 0,
+		'transporte-escolar-cyl': p => p.hijos > 0,
+		'alquiler-joven-cyl': p => p.alq && ok(p.edad, e => e <= 35),
+		'aes-municipal-salamanca': p => ok(p.ing, i => i <= IPREM * 1.3),
+		'desahucio-salamanca': p => ok(p.ing, i => i <= 900),
+		'vivienda-social-salamanca': p => ok(p.ing, i => i <= 900),
+		'bono-bus-salamanca': p => p.sit === null || p.sit === 'jubilado' || p.sit === 'desempleo' || p.disc >= 33,
+		'material-escolar-salamanca': p => p.hijos > 0 && ok(p.ing, i => i * 12 <= 52000),
+		'descuentos-deportes-salamanca': p => p.sit === 'desempleo' || ok(p.ing, i => i <= 1200),
+		'conciliacion-excedencia-cyl': p => p.hijos > 0 && (p.sit === null || p.sit === 'cuenta-ajena'),
+		'bono-concilia-cyl': p => p.hijos > 0 && (p.sit === null || p.sit === 'cuenta-ajena' || p.sit === 'autonomo') && ok(p.ing, i => i * 12 <= 55000),
+		'releo-plus-cyl': p => p.hijos > 0 && (ok(p.ing, i => i * 12 <= 25200) || p.fam || p.disc >= 33 || p.vg),
+		'ayudas-bachillerato-fp-cyl': p => p.hijos > 0 || p.sit === 'estudiante',
+		'dispositivos-digitales-cyl': p => p.hijos > 0 || p.sit === 'estudiante',
+		'nacimiento-salamanca': p => p.nac,
+		'bonotaxi-salamanca': p => p.disc >= 33
+	};
+	const $ = id => document.getElementById(id);
+	const num = id => { const v = $(id).value.trim(); return v === '' ? null : parseFloat(v); };
+	const cards = Array.from(document.querySelectorAll('.ay-card'));
+	const norm = s => (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+	let perfil = null;
+
+	function leePerfil() {
+		return {
+			res: $('pRes').value || null, edad: num('pEdad'), sit: $('pSit').value || null, ing: num('pIng'),
+			miem: num('pMiem') || 1, hijos: num('pHijos') || 0, disc: parseFloat($('pDisc').value) || 0,
+			alq: $('pAlq').checked, fam: $('pFam').checked, nac: $('pNac').checked, vg: $('pVg').checked
+		};
+	}
+	function encaja(card, p) {
+		const amb = card.dataset.amb;
+		if (p.res) {
+			if (amb === 'municipal' && p.res !== 'capital') return false;
+			if (amb === 'provincial' && p.res !== 'provincia') return false;
+			if (amb === 'autonomico' && p.res === 'fuera') return false;
+		}
+		const r = REGLAS[card.dataset.id];
+		try { return r ? !!r(p) : true; } catch (e) { return true; }
+	}
+	function pinta() {
+		const q = norm($('ayQ').value.trim()), amb = $('ayAmb').value, cat = $('ayCat').value, pedibles = $('ayPedibles').checked;
+		let n = 0;
+		cards.forEach(c => {
+			let v = (!amb || c.dataset.amb === amb) && (!cat || c.dataset.cat === cat)
+				&& (!pedibles || c.dataset.estado === 'abierto' || c.dataset.estado === 'permanente')
+				&& (!q || q.split(/\s+/).every(t => norm(c.dataset.busca).includes(t)));
+			const e = perfil ? encaja(c, perfil) : false;
+			if (perfil && !e) v = false;
+			c.classList.toggle('ay-encaja', !!(perfil && e));
+			c.hidden = !v;
+			if (v) n++;
+		});
+		document.querySelectorAll('.ay-tema').forEach(s => { s.hidden = !s.querySelector('.ay-card:not([hidden])'); });
+		$('ayContador').textContent = n + ' de ' + cards.length + ' ayudas';
+		$('ayVacio').hidden = n > 0;
+	}
+	$('ayVer').addEventListener('click', () => {
+		perfil = leePerfil();
+		const n = cards.filter(c => encaja(c, perfil)).length;
+		$('ayResultado').textContent = 'Con tus datos podrías optar a ' + n + ' de ' + cards.length + ' ayudas. Revisa los requisitos de cada una.';
+		pinta();
+		document.getElementById('catalogo').scrollIntoView({ behavior: 'smooth' });
+	});
+	$('ayBorrar').addEventListener('click', () => {
+		$('ayCalc').reset(); perfil = null; $('ayResultado').textContent = '';
+		$('ayQ').value = ''; $('ayAmb').value = ''; $('ayCat').value = ''; $('ayPedibles').checked = false;
+		pinta();
+	});
+	['ayQ', 'ayAmb', 'ayCat', 'ayPedibles'].forEach(id => $(id).addEventListener(id === 'ayQ' ? 'input' : 'change', pinta));
+	pinta();
+})();
+</script>

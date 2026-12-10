@@ -1,0 +1,5 @@
+---
+permalink: /tramites-salamanca.json
+sitemap: false
+---
+{{ site.data.tramites | jsonify }}
