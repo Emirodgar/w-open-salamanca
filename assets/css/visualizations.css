@@ -1274,6 +1274,12 @@
     border-bottom: none;
 }
 
+/* La fila puede llevar fondo (cebra / hover): que el título no quede pegado al borde */
+.eventos-table th:first-child,
+.eventos-table td:first-child {
+    padding-left: 0.75rem;
+}
+
 .eventos-col-titulo {
     color: var(--primary-color);
     font-weight: 600;
