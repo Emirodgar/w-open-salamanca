@@ -28,7 +28,20 @@ layout: default
   .ficha-barrio .vecinos li{margin:0}
   .ficha-barrio .vecinos li::before{content:none}
   .ficha-barrio .vecinos a{display:inline-block;padding:4px 10px;border:1px solid #d9dee6;border-radius:14px;text-decoration:none}
-  @media (max-width:600px){.ficha-barrio dl.rapida{grid-template-columns:1fr}}
+  .ficha-barrio .radio{border:1px solid #d9dee6;border-radius:8px;padding:18px 20px;margin:0 0 1.4em;max-width:720px}
+  .ficha-barrio .radio-cab{display:flex;flex-wrap:wrap;gap:8px 32px;margin:0 0 14px}
+  .ficha-barrio .radio-cab b{display:block;font-size:1.6em;line-height:1.2;color:#1f2937}
+  .ficha-barrio .radio-cab span{font-size:.85em;color:#5b6778}
+  .ficha-barrio .radio ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+  .ficha-barrio .radio li{margin:0;padding:0}
+  .ficha-barrio .radio li::before{content:none}
+  .ficha-barrio .radio-et{display:flex;justify-content:space-between;gap:12px;font-size:.92em;margin-bottom:4px}
+  .ficha-barrio .radio-et a{color:#1f2937}
+  .ficha-barrio .radio-et small{font-size:1em;font-weight:600;color:#1f2937;white-space:nowrap}
+  .ficha-barrio .radio-barra{height:10px;border-radius:5px;background:#eef1f5;overflow:hidden}
+  .ficha-barrio .radio-barra span{display:block;height:100%;border-radius:5px}
+  .ficha-barrio .nivel-alto{background:#2c8a5a}.ficha-barrio .nivel-medio{background:#5b8fb9}.ficha-barrio .nivel-bajo{background:#d9a441}
+  @media (max-width:600px){.ficha-barrio dl.rapida{grid-template-columns:1fr}.ficha-barrio .radio-et{flex-direction:column;gap:0}}
 </style>
 
 <section class="featured dataset ficha-barrio" id="datos">
@@ -40,6 +53,24 @@ layout: default
     <div id="section-content">
       <p class="ans">{{ b.resumen }}</p>
       <p class="fu">Ficha actualizada el {{ b.actualizado_texto }}. Cada dato lleva su fuente y solo se incluyen datos verificados. Forma parte de las <a href="/barrios">fichas de los barrios de Salamanca</a>. Descarga los datos en <a href="/barrios/{{ b.slug }}.json">JSON</a>.</p>
+
+      {%- assign rx = b.radiografia %}
+      {%- if rx and rx.indicadores.size > 0 %}
+      <h2>Radiografía del barrio</h2>
+      <div class="radio">
+        <div class="radio-cab">
+          <div><span>Indicadores por encima de la mitad de los barrios</span><b>{{ rx.sobre_mediana }} de {{ rx.indicadores.size }}</b></div>
+          <div><span>Barrios comparados</span><b>{{ p.de }}</b></div>
+        </div>
+        <ul>
+          {%- for x in rx.indicadores %}
+          {%- if x.percentil >= 67 %}{% assign nv = "alto" %}{% elsif x.percentil >= 34 %}{% assign nv = "medio" %}{% else %}{% assign nv = "bajo" %}{% endif %}
+          <li><div class="radio-et"><a href="{{ x.url }}">{{ x.etiqueta }}</a><small>{{ x.valor }} · {{ x.puesto }}.º de {{ x.de }}</small></div><div class="radio-barra" role="img" aria-label="{{ x.etiqueta }}: por delante del {{ x.percentil }} % de los barrios"><span class="nivel-{{ nv }}" style="width:{% if x.percentil < 2 %}2{% else %}{{ x.percentil }}{% endif %}%"></span></div></li>
+          {%- endfor %}
+        </ul>
+        <p class="fu" style="margin-top:14px">{{ rx.nota }}</p>
+      </div>
+      {%- endif %}
 
       <h2>Ficha rápida</h2>
       <dl class="rapida">

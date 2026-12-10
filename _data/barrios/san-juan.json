@@ -388,5 +388,65 @@
   "Los servicios se cuentan si su punto cae dentro del límite del barrio; uno situado justo al otro lado de la calle cuenta para el barrio vecino.",
   "El centro de salud «más cercano» se mide en línea recta desde el centro aproximado del barrio; no indica qué centro le corresponde por zona básica de salud.",
   "No se incluye el precio de la vivienda: el disponible en el portal no tiene fuente verificada."
- ]
+ ],
+ "radiografia": {
+  "indicadores": [
+   {
+    "clave": "renta",
+    "etiqueta": "Renta por persona",
+    "valor": "26.530 €",
+    "puesto": 2,
+    "de": 44,
+    "percentil": 98,
+    "url": "/renta-barrios"
+   },
+   {
+    "clave": "lineas",
+    "etiqueta": "Autobús urbano",
+    "valor": "4 líneas",
+    "puesto": 20,
+    "de": 44,
+    "percentil": 48,
+    "url": "/transporte-urbano-bus"
+   },
+   {
+    "clave": "colegios",
+    "etiqueta": "Colegios e institutos",
+    "valor": "2 en el barrio",
+    "puesto": 13,
+    "de": 44,
+    "percentil": 70,
+    "url": "/colegios-centros-educativos-salamanca"
+   },
+   {
+    "clave": "salud_m",
+    "etiqueta": "Cercanía a un centro de salud",
+    "valor": "350 m",
+    "puesto": 14,
+    "de": 44,
+    "percentil": 70,
+    "url": "/centros-salud-salamanca"
+   },
+   {
+    "clave": "parques",
+    "etiqueta": "Parques",
+    "valor": "0 en el barrio",
+    "puesto": 25,
+    "de": 44,
+    "percentil": 22,
+    "url": "/zonas-verdes"
+   },
+   {
+    "clave": "pct_0_14",
+    "etiqueta": "Población joven (0-14 años)",
+    "valor": "10,4 %",
+    "puesto": 19,
+    "de": 44,
+    "percentil": 58,
+    "url": "/poblacion-demografia"
+   }
+  ],
+  "sobre_mediana": 4,
+  "nota": "Cada barra indica qué parte de los 44 barrios con ficha queda por detrás en ese indicador (los empates cuentan la mitad). No hay nota global: cada indicador se lee por separado. Los servicios se cuentan dentro del límite del barrio y la distancia al centro de salud se mide en línea recta."
+ }
 }

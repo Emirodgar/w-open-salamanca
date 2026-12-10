@@ -89,6 +89,48 @@ def puesto(valor, valores, mayor_primero=True):
     return orden.index(valor) + 1
 
 
+def percentil(valor, valores, mayor_mejor=True):
+    """Parte (0-100) de los demás barrios que quedan por detrás; los empates cuentan la mitad."""
+    otros = list(valores)
+    otros.remove(valor)
+    peor = sum(1 for v in otros if (v < valor if mayor_mejor else v > valor))
+    igual = sum(1 for v in otros if v == valor)
+    return round(100 * (peor + igual / 2) / len(otros))
+
+
+# Indicadores de la radiografía: (clave, etiqueta, mayor_mejor, texto del valor, enlace)
+RADIOGRAFIA = [
+    ("renta", "Renta por persona", True, lambda v: f"{miles(v)} €", "/renta-barrios"),
+    ("lineas", "Autobús urbano", True, lambda v: f"{v} {'línea' if v == 1 else 'líneas'}", "/transporte-urbano-bus"),
+    ("colegios", "Colegios e institutos", True, lambda v: f"{v} en el barrio", "/colegios-centros-educativos-salamanca"),
+    ("salud_m", "Cercanía a un centro de salud", False, lambda v: f"{miles(v)} m", "/centros-salud-salamanca"),
+    ("parques", "Parques", True, lambda v: f"{v} en el barrio", "/zonas-verdes"),
+    ("pct_0_14", "Población joven (0-14 años)", True, lambda v: f"{dec(v)} %", "/poblacion-demografia"),
+]
+
+
+def radiografia(fichas):
+    n = len(fichas)
+    vals = {k: [f["_r"][k] for f in fichas if f["_r"].get(k) is not None] for k, *_ in RADIOGRAFIA}
+    for f in fichas:
+        filas = []
+        for k, etiqueta, mayor, fmt, url in RADIOGRAFIA:
+            v = f["_r"].get(k)
+            if v is None:
+                continue
+            filas.append({"clave": k, "etiqueta": etiqueta, "valor": fmt(v),
+                          "puesto": puesto(v, vals[k], mayor), "de": len(vals[k]),
+                          "percentil": percentil(v, vals[k], mayor), "url": url})
+        f["radiografia"] = {
+            "indicadores": filas,
+            "sobre_mediana": sum(1 for x in filas if x["percentil"] > 50),
+            "nota": (f"Cada barra indica qué parte de los {n} barrios con ficha queda por detrás en ese indicador "
+                     "(los empates cuentan la mitad). No hay nota global: cada indicador se lee por separado. "
+                     "Los servicios se cuentan dentro del límite del barrio y la distancia al centro de salud se mide en línea recta."),
+        }
+        del f["_r"]
+
+
 def main():
     pob = carga("barrios-poblacion.json")
     geo = dict((n, g) for n, g in pob["geo"])
@@ -139,6 +181,7 @@ def main():
         d.mkdir(parents=True)
 
     indice = []
+    fichas = []
     for nombre, hab, h0, h15, h65, hom, muj, km2 in filas:
         s = slug(nombre)
         multi = geo[nombre]
@@ -249,6 +292,9 @@ def main():
             "vecinos": [{"nombre": v, "slug": slug(v)} for v in sorted(vecinos[nombre])],
             "centro": [round(c[0], 5), round(c[1], 5)],
             "limite": multi,
+            "_r": {"renta": renta_info["valor"] if renta_info else None, "lineas": len(lineas),
+                   "colegios": len(colegios), "salud_m": round(metros(c, (cerc["lat"], cerc["lng"])), -1),
+                   "parques": len(parques), "pct_0_14": p0},
             "fuentes": [
                 {"dato": "Población, edades, sexo, superficie y límites", "fuente": "Capa de indicadores por barrio de la IDE del Ayuntamiento de Salamanca (no indica el año)", "url": "https://ide.aytosalamanca.es", "pagina": "/poblacion-demografia"},
                 {"dato": "Renta neta media por persona", "fuente": renta["metadata"]["fuente"], "url": renta["metadata"]["fuente_url"], "pagina": "/renta-barrios"},
@@ -265,7 +311,7 @@ def main():
                 "No se incluye el precio de la vivienda: el disponible en el portal no tiene fuente verificada.",
             ],
         }
-        (dir_data / f"{s}.json").write_text(json.dumps(ficha, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        fichas.append(ficha)
 
         desc = (f"Ficha del barrio {nombre} de Salamanca: {miles(hab)} habitantes, edad, densidad"
                 + (", renta media" if renta_info else "") + ", colegios, centros de salud, parques y autobús, con la fuente de cada dato")
@@ -301,6 +347,10 @@ dataset_files:
             "puesto_renta": renta_info["puesto"] if renta_info else None,
             "limite": multi,
         })
+
+    radiografia(fichas)
+    for ficha in fichas:
+        (dir_data / f"{ficha['slug']}.json").write_text(json.dumps(ficha, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     indice.sort(key=lambda x: x["nombre"])
     (ROOT / "_data" / "barrios_indice.json").write_text(json.dumps({
