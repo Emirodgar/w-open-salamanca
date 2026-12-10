@@ -168,15 +168,45 @@ async function embalses() {
 	const res = [...bloque.matchAll(/class="Resultado">([-\d.,]+)</g)].map(m => num(m[1]));
 	// Orden en la página: volumen, %, variación volumen, variación %, capacidad...
 	if (res.length < 5 || !(res[1] >= 0 && res[1] <= 100)) throw new Error('Embalses: valores no válidos');
+	let lista = null;
+	try { lista = embalsesLista(html); } catch { /* el total provincial sigue valiendo aunque falle el detalle */ }
 	return {
 		fecha,
 		porcentaje: res[1],
 		volumen_hm3: res[0],
 		capacidad_hm3: res[4],
 		variacion_semana_pp: res[3],
+		lista,
 		fuente: 'embalses.net (boletín hidrológico MITECO)',
 		url: FUENTES.embalses
 	};
+}
+
+// Detalle por embalse. El mapa de la página trae un JSON «extras» con
+// id → [slug, nombre, volumen hm³, capacidad hm³, %]; la tabla añade la
+// variación semanal en hm³. La página llega en Latin-1 aunque declare UTF-8,
+// así que los nombres con tilde se toman de esta tabla por id.
+const NOMBRES_EMBALSE = { 70: 'Aldeadávila', 132: 'Irueña', 2: 'Águeda', 919: 'Navamuño' };
+
+function embalsesLista(html) {
+	const m = html.match(/"extras":(\{[^<]*?\]\})\s*\}\s*<\/script>/);
+	if (!m) throw new Error('Embalses: sin detalle');
+	const extras = JSON.parse(m[1]);
+	const lista = Object.entries(extras).map(([id, e]) => {
+		const [slug, nombre, volumen, capacidad, porcentaje] = e;
+		const fila = html.match(new RegExp(`pantano-${slug}\\.html"[^>]*>[^<]*</a>\\s*</td>\\s*<td[^>]*>[^<]*</td>\\s*<td[^>]*>[^<]*</td>\\s*<td[^>]*>([-\\d.,]+)</td>`));
+		return {
+			id: +id,
+			nombre: NOMBRES_EMBALSE[id] || nombre,
+			volumen_hm3: +volumen,
+			capacidad_hm3: +capacidad,
+			porcentaje: +porcentaje,
+			variacion_semana_hm3: fila ? num(fila[1]) : null,
+			url: `https://www.embalses.net/pantano-${slug}.html`
+		};
+	}).filter(e => e.capacidad_hm3 > 0 && e.porcentaje >= 0 && e.porcentaje <= 100);
+	if (!lista.length) throw new Error('Embalses: detalle vacío');
+	return lista.sort((a, b) => b.capacidad_hm3 - a.capacidad_hm3);
 }
 
 // ---------- Gasolina ----------
@@ -250,4 +280,4 @@ export default {
 };
 
 // Exportadas para pruebas locales.
-export { incidencias, farmacias, embalses, gasolina, direcciones, partesMadrid };
+export { incidencias, farmacias, embalses, embalsesLista, gasolina, direcciones, partesMadrid };

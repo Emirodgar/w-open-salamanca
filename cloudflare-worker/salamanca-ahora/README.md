@@ -7,7 +7,7 @@ las fuentes que el navegador no puede leer directamente (no permiten CORS):
 |---|---|---|
 | `incidencias` | DGT, DATEX II: situaciones activas en la provincia | 5 min |
 | `farmacias` | farmaciasguardia.farmaceuticos.com, zona Salamanca Ciudad | 30 min |
-| `embalses` | embalses.net (boletín semanal del MITECO), provincia | 6 h |
+| `embalses` | embalses.net (boletín semanal del MITECO): total provincial y `lista` con cada embalse (volumen, capacidad, %, variación semanal en hm³) | 6 h |
 | `gasolina` | API de precios de carburantes del Ministerio, municipio Salamanca | 1 h |
 
 Temperatura (Open-Meteo), calidad del aire (Junta de Castilla y León) y
