@@ -143,7 +143,7 @@ async function farmacias() {
 	const fecha = `${+dia.dia}/${+dia.mes}/${dia.anio}`;
 	const html = await texto(`${FUENTES.farmacias}?date=${fecha}&provincia=37&vzona=37000001`, 1800, 'windows-1252');
 	const corte = html.indexOf('GUARDIAS DE NOCHE');
-	if (corte === -1) throw new Error('Farmacias: formato inesperado');
+	if (corte === -1) throw new Error(`Farmacias: formato inesperado (fecha ${fecha}, ${html.length} caracteres, título «${((html.match(/<title>([^<]*)/i) || [])[1] || '').trim()}»)`);
 	const lista = direcciones(turno === 'noche' ? html.slice(corte) : html.slice(0, corte));
 	if (!lista.length) throw new Error('Farmacias: sin direcciones');
 	return {
