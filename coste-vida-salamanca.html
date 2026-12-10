@@ -1,0 +1,441 @@
+---
+layout: default
+title: "¿Cuánto cuesta vivir en Salamanca? Calculadora de gastos del hogar (2026)"
+description: "Calcula cuánto gastas al mes viviendo en Salamanca capital, o cuánto gastarías si te mudas: alquiler, comida, suministros, autobús y ocio, con el alquiler medio declarado a Hacienda, el gasto medio de los hogares de Castilla y León y las tarifas municipales de 2026"
+date: 10-12-2026
+modified: 10-12-2026
+folder: Economia
+permalink: coste-vida-salamanca
+dataset_name: "Parámetros de la calculadora del coste de vida en Salamanca"
+dataset_source: "Agencia Tributaria (alquiler IRPF 2024), INE (Encuesta de Presupuestos Familiares 2024 y Atlas de renta de los hogares) y ordenanzas fiscales 2026 del Ayuntamiento de Salamanca"
+dataset_source_url: https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfvivienda/2024/jrubik646e6303b80e61eaf1990d4fa2ce4e957c5965bb.html
+dataset_files:
+  - coste-vida-salamanca.json
+---
+<style>
+  .cv-bloque{border:1px solid var(--border-color);border-radius:12px;padding:1rem 1.2rem;margin:1rem 0;background:#fff}
+  .cv-bloque h2{margin:0 0 .3rem;font-size:1.2rem}
+  .cv-bloque > p.cv-ayuda{margin:0 0 .8rem;color:#5b6778;font-size:.92rem}
+  .cv-perfil{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.9rem}
+  .cv-campo{display:flex;flex-direction:column;gap:.3rem}
+  .cv-campo label{font-weight:600;font-size:.95rem}
+  .cv-campo small{color:#5b6778;font-size:.82rem}
+  .cv-campo select,.cv-campo input[type=number]{padding:.5rem .6rem;font:inherit;border:1px solid #cfd6dd;border-radius:6px;background:#fff;width:100%;box-sizing:border-box}
+  .cv-fila{display:grid;grid-template-columns:1fr auto;align-items:center;gap:.2rem .8rem;padding:.55rem 0;border-top:1px solid var(--border-color)}
+  .cv-fila:first-of-type{border-top:0}
+  .cv-fila label{font-weight:600}
+  .cv-fila .cv-origen{grid-column:1/-1;color:#5b6778;font-size:.82rem;margin-top:-.1rem}
+  .cv-fila input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--primary-color);height:1.6rem;margin:0}
+  .cv-num{display:flex;align-items:center;gap:.25rem;font-weight:700}
+  .cv-num input{width:6.2rem;text-align:right;padding:.3rem .45rem;font:inherit;font-weight:700;border:1px solid #cfd6dd;border-radius:6px}
+  .cv-fija{display:grid;grid-template-columns:1fr auto;gap:.1rem .8rem;padding:.55rem 0;border-top:1px solid var(--border-color)}
+  .cv-fija b{text-align:right}
+  .cv-fija .cv-origen{grid-column:1/-1;color:#5b6778;font-size:.82rem}
+  .cv-campo:focus-within label,.cv-fila:focus-within label{color:var(--primary-color)}
+  .cv-campo select:focus-visible,.cv-campo input:focus-visible,.cv-num input:focus-visible,.cv-fila input[type=range]:focus-visible{outline:3px solid var(--accent-color);outline-offset:2px}
+  .cv-res{position:sticky;bottom:0;z-index:5;background:#fff;border:1px solid #c9dcf3;border-radius:12px;padding:1rem 1.2rem;margin:1.2rem 0;box-shadow:0 -4px 18px rgba(0,0,0,.06)}
+  .cv-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.6rem 1rem}
+  .cv-kpi span{display:block;font-size:.85rem;color:#5b6778}
+  .cv-kpi b{font-size:1.6rem;line-height:1.2;font-variant-numeric:tabular-nums}
+  .cv-pos{color:#1f7a32}.cv-neg{color:#b3261e}
+  .cv-barra{display:flex;height:16px;border-radius:8px;overflow:hidden;background:#eee;margin:.8rem 0 .5rem}
+  .cv-barra span{display:block;height:100%;min-width:0}
+  .cv-leyenda{display:flex;flex-wrap:wrap;gap:.25rem .9rem;font-size:.82rem;margin:0;padding:0;list-style:none}
+  .cv-leyenda li{display:flex;align-items:center;gap:.3rem}
+  .cv-leyenda i{width:10px;height:10px;border-radius:50%;display:inline-block}
+  .cv-frase{margin:.6rem 0 0;font-size:.95rem}
+  .cv-tabla{width:100%;border-collapse:collapse;font-size:.93rem}
+  .cv-tabla th,.cv-tabla td{padding:.45rem .5rem;border-bottom:1px solid var(--border-color);text-align:right}
+  .cv-tabla th:first-child,.cv-tabla td:first-child{text-align:left}
+  .cv-tabla tfoot td{font-weight:700;border-bottom:0}
+  .cv-acciones{display:flex;flex-wrap:wrap;gap:.6rem;margin:.8rem 0}
+  .cv-btn{font:inherit;padding:.5rem .9rem;border-radius:8px;border:1px solid var(--primary-color);background:#fff;color:var(--primary-color);cursor:pointer}
+  .cv-btn:hover,.cv-btn:focus-visible{background:var(--heat-0)}
+  .cv-aviso{background:#FFF4E5;border:1px solid #F2D3AE;padding:.6rem .9rem;border-radius:8px;font-size:.92rem}
+  [hidden]{display:none!important}
+  @media (max-width:600px){.cv-res{position:static}.cv-kpi b{font-size:1.35rem}}
+</style>
+    <section class="featured dataset" id="datos">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ page.title }}</h1>
+                <p class="section-description">{{ page.description }}</p>
+            </div>
+
+            <div id="section-content">
+
+  <p>Cuenta quién vive en casa y cómo pagas la vivienda, y la calculadora rellena cada gasto con una cifra de partida real: el <b>alquiler medio que se declara a Hacienda en Salamanca capital</b> (557 € al mes en 2024), el <b>gasto medio por persona de los hogares de Castilla y León</b> según el INE y las <b>tarifas municipales de 2026</b> de autobús, agua y basuras. Después, mueve cada barra hasta tus cifras. Nada sale de tu navegador.</p>
+
+  <div class="cv-bloque">
+    <h2>1. Tu hogar</h2>
+    <p class="cv-ayuda">Cambiarlo recalcula las cifras de partida que no hayas tocado.</p>
+    <div class="cv-perfil">
+      <div class="cv-campo">
+        <label for="adultos">Personas de 14 años o más</label>
+        <select id="adultos"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select>
+      </div>
+      <div class="cv-campo">
+        <label for="menores">Menores de 14 años</label>
+        <select id="menores"><option selected>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select>
+      </div>
+      <div class="cv-campo">
+        <label for="regimen">Vivienda</label>
+        <select id="regimen">
+          <option value="alquiler" selected>De alquiler</option>
+          <option value="hipoteca">En propiedad, con hipoteca</option>
+          <option value="propia">En propiedad, ya pagada</option>
+          <option value="compartido">Habitación en piso compartido</option>
+        </select>
+      </div>
+      <div class="cv-campo">
+        <label for="calle">Categoría fiscal de tu calle</label>
+        <select id="calle">
+          <option value="1" selected>De 1.ª a 4.ª (la mayoría)</option>
+          <option value="5">De 5.ª a 7.ª</option>
+        </select>
+        <small>Fija la tasa de basuras. Viene en el recibo.</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="cv-bloque">
+    <h2>2. Ingresos y vivienda</h2>
+    <div id="filasA"></div>
+    <p class="cv-aviso" id="avisoAlquiler">El alquiler medio de Hacienda incluye contratos firmados hace años. Si vas a alquilar ahora, cuenta con más: en septiembre de 2026, la <a href="https://www.ocu.org/fincas-y-casas/analisis-de-precios/salamanca/analisis/2026/09/rentabilidad-salamanca" rel="noopener">OCU</a> situaba un piso tipo en contratos nuevos entre 749 € (La Salle-Vistahermosa) y 1.051 € al mes (Centro).</p>
+  </div>
+
+  <div class="cv-bloque">
+    <h2>3. Suministros y servicios del Ayuntamiento</h2>
+    <p class="cv-ayuda">Agua y basuras se calculan con las ordenanzas fiscales de 2026. La luz y el gas no tienen una media oficial para Salamanca: pon lo de tus facturas.</p>
+    <div id="filasB"></div>
+    <div class="cv-fija"><span>Agua, alcantarillado y depuración</span><b id="aguaTxt"></b><span class="cv-origen" id="aguaOrigen"></span></div>
+    <div class="cv-fija"><span>Tasa de basuras</span><b id="basuraTxt"></b><span class="cv-origen">Ordenanza fiscal 13 de 2026, por vivienda. La paga el propietario, que a menudo la repercute en el alquiler.</span></div>
+  </div>
+
+  <div class="cv-bloque">
+    <h2>4. Autobús urbano</h2>
+    <div class="cv-perfil">
+      <div class="cv-campo">
+        <label for="viajes">Viajes en bus a la semana, por persona</label>
+        <input id="viajes" type="number" min="0" max="40" step="1" value="0" inputmode="numeric">
+        <small>Ida y vuelta al trabajo cinco días son 10 viajes.</small>
+      </div>
+      <div class="cv-campo">
+        <label for="jovenes">De ellas, menores de 30 años</label>
+        <select id="jovenes"></select>
+        <small>Tienen abono joven de 7,34 € al mes si están empadronadas.</small>
+      </div>
+    </div>
+    <div class="cv-fija"><span>Autobús</span><b id="busTxt"></b><span class="cv-origen" id="busOrigen"></span></div>
+  </div>
+
+  <div class="cv-bloque">
+    <h2>5. El resto del mes</h2>
+    <p class="cv-ayuda">Cifra de partida: gasto medio por persona en Castilla y León (INE, 2024) multiplicado por las personas de tu hogar.</p>
+    <div id="filasC"></div>
+  </div>
+
+  <div class="cv-res" aria-live="polite">
+    <div class="cv-kpis">
+      <div class="cv-kpi"><span>Gasto al mes</span><b id="kGasto">–</b></div>
+      <div class="cv-kpi"><span id="kAhorroLbl">Te queda para ahorrar</span><b id="kAhorro">–</b></div>
+      <div class="cv-kpi"><span>Vivienda sobre ingresos</span><b id="kEsfuerzo">–</b></div>
+    </div>
+    <div class="cv-barra" id="barra" role="img" aria-label=""></div>
+    <ul class="cv-leyenda" id="leyenda"></ul>
+    <p class="cv-frase" id="frase"></p>
+  </div>
+
+  <h2>Tus gastos frente al hogar medio de Castilla y León</h2>
+  <p>La columna de la media aplica el gasto medio por persona de la región (INE, Encuesta de Presupuestos Familiares 2024) a un hogar del mismo tamaño que el tuyo. En vivienda se compara con el alquiler medio de Salamanca.</p>
+  <div style="overflow-x:auto">
+  <table class="cv-tabla">
+    <thead><tr><th scope="col">Partida</th><th scope="col">Tú, al mes</th><th scope="col">Media, al mes</th><th scope="col">Diferencia</th></tr></thead>
+    <tbody id="tablaCuerpo"></tbody>
+    <tfoot><tr><td>Total</td><td id="tTu"></td><td id="tMedia"></td><td id="tDif"></td></tr></tfoot>
+  </table>
+  </div>
+  <div class="cv-acciones">
+    <button type="button" class="cv-btn" id="copiar">Copiar enlace con mis cifras</button>
+    <button type="button" class="cv-btn" id="reiniciar">Volver a las cifras de partida</button>
+    <span id="copiado" role="status" style="align-self:center;color:#1f7a32"></span>
+  </div>
+
+  <h2>De dónde sale cada cifra</h2>
+  <ul>
+    <li><b>Alquiler:</b> 557 € al mes de media, 6,8 €/m² y 86 m², en las 13.947 viviendas alquiladas como vivienda habitual que los caseros declararon en el IRPF de 2024 en Salamanca capital (<a href="https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfvivienda/2024/jrubik646e6303b80e61eaf1990d4fa2ce4e957c5965bb.html" rel="noopener">Agencia Tributaria</a>). Es una media de contratos en vigor, no el precio de los anuncios. Para una habitación en piso compartido la calculadora parte de la parte proporcional de ese alquiler entre tres.</li>
+    <li><b>Ingresos:</b> renta neta media por unidad de consumo en Salamanca capital, 22.608 € al año (<a href="/renta-per-capita">INE, Atlas de distribución de renta de los hogares</a>), multiplicada por las unidades de consumo de tu hogar: 1 por el primer adulto, 0,5 por cada persona más de 14 años o más y 0,3 por cada menor.</li>
+    <li><b>Comida, transporte, ocio y el resto:</b> gasto medio por persona en Castilla y León en 2024, 13.974 € al año en total, según la <a href="https://ine.es/dyngs/Prensa/EPF2024.htm" rel="noopener">Encuesta de Presupuestos Familiares del INE</a>. El desglose por grupos lo publicó <a href="https://www.diariodecastillayleon.es/negocios-cyl/250626/99897/el-gasto-medio-por-persona-en-castilla-y-leon-se-dispara-tres-veces-mas-que-en-espana.html" rel="noopener">Diario de Castilla y León</a> con las tablas del INE, y sus grupos suman exactamente el total oficial. El grupo de vivienda de la encuesta no se usa porque incluye el alquiler que se imputa a los propietarios.</li>
+    <li><b>Autobús:</b> billete de 1,20 €, bonobús de 0,37 € por viaje, abono mensual de 13,88 € y abono joven de 7,34 €, con las rebajas vigentes durante 2026 (<a href="https://www.oager.com/verDoc.aspx?doc=1061&amp;tipo=6" rel="noopener">ordenanza fiscal 55</a>). Los menores de 14 años viajan gratis. La calculadora elige, para cada persona, lo más barato entre bonobús y abono.</li>
+    <li><b>Agua:</b> cuota fija y tramos por metro cúbico de agua y alcantarillado (<a href="https://www.oager.com/verDoc.aspx?doc=1059&amp;tipo=6" rel="noopener">ordenanza fiscal 53</a>), depuración a 0,3621 €/m³ (<a href="https://www.oager.com/verDoc.aspx?doc=1068&amp;tipo=6" rel="noopener">ordenanza fiscal 65</a>), lectura remota del contador y un 10 % de IVA. El consumo de partida es la media española de 128 litros por persona y día (<a href="https://www.ine.es/dyngs/Prensa/ESSA2024.htm" rel="noopener">INE, 2024</a>).</li>
+    <li><b>Basuras:</b> 34,74 € al trimestre en calles de 1.ª a 4.ª categoría y 29,41 € en las de 5.ª a 7.ª (<a href="https://www.oager.com/verDoc.aspx?doc=1033&amp;tipo=6" rel="noopener">ordenanza fiscal 13</a>).</li>
+    <li><b>IBI:</b> si tienes la vivienda en propiedad, calcúlalo con la <a href="/calculadora-ibi-vehiculos-salamanca">calculadora del IBI</a> y suma el resultado, dividido entre 12, en «IBI y comunidad».</li>
+  </ul>
+  <p>Todas las cifras de partida, con su fuente, están en <a href="/coste-vida-salamanca.json">coste-vida-salamanca.json</a>. Son medias: un hogar concreto puede gastar mucho más o mucho menos. Si tienes rentas bajas, hay <a href="/ayudas-salamanca">ayudas</a> y bonificaciones en el bus (bonobús reducido y especial), el agua (25 %) y las basuras (50 %).</p>
+  <p>Si te estás mudando, sigue con <a href="/barrio-ideal">qué barrio te encaja</a>, el <a href="/comparar-barrios">comparador de barrios</a> y <a href="/llegar-a-salamanca">tus primeras dos semanas en Salamanca</a>.</p>
+
+            </div>
+            {% include categories.html %}
+        </div>
+    </section>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var f0 = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 0, useGrouping: 'always' });
+  var f2 = new Intl.NumberFormat('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2, useGrouping: 'always' });
+  var eur = function (v) { return f0.format(Math.round(v)) + ' €'; };
+  var signo = function (d) { return Math.round(d) > 0 ? '+' : Math.round(d) < 0 ? '−' : ''; };
+  var D = null;
+  var tocados = {};
+
+  // Partidas con barra deslizante. grupo: bloque donde se pintan; cat: partida del resumen.
+  var SLIDERS = [
+    { id: 'ingresos', grupo: 'filasA', label: 'Ingresos netos al mes del hogar', max: 10000, paso: 50, cat: null },
+    { id: 'vivienda', grupo: 'filasA', label: 'Alquiler o hipoteca', max: 2500, paso: 5, cat: 'vivienda' },
+    { id: 'ibi', grupo: 'filasA', label: 'IBI y comunidad', max: 400, paso: 5, cat: 'vivienda' },
+    { id: 'energia', grupo: 'filasB', label: 'Luz, gas y calefacción', max: 500, paso: 5, cat: 'suministros' },
+    { id: 'telecom', grupo: 'filasB', label: 'Internet y móvil', max: 300, paso: 1, cat: 'suministros' },
+    { id: 'comida', grupo: 'filasC', label: 'Alimentación', max: 2000, paso: 5, cat: 'comida' },
+    { id: 'coche', grupo: 'filasC', label: 'Coche y otros desplazamientos', max: 1500, paso: 5, cat: 'transporte' },
+    { id: 'ocio', grupo: 'filasC', label: 'Bares, restaurantes, ocio y cultura', max: 2000, paso: 5, cat: 'ocio' },
+    { id: 'ropa', grupo: 'filasC', label: 'Ropa, muebles y cosas de casa', max: 1000, paso: 5, cat: 'ropa' },
+    { id: 'salud', grupo: 'filasC', label: 'Salud y seguros', max: 1000, paso: 5, cat: 'salud' },
+    { id: 'educacion', grupo: 'filasC', label: 'Educación', max: 1500, paso: 5, cat: 'educacion' },
+    { id: 'otros', grupo: 'filasC', label: 'Cuidado personal, tabaco y otros', max: 800, paso: 5, cat: 'otros' }
+  ];
+  var CATS = [
+    { id: 'vivienda', nombre: 'Vivienda', color: '#2C5F2D' },
+    { id: 'suministros', nombre: 'Suministros', color: '#3D7DCA' },
+    { id: 'comida', nombre: 'Alimentación', color: '#97BC62' },
+    { id: 'transporte', nombre: 'Transporte', color: '#8E6FA8' },
+    { id: 'ocio', nombre: 'Ocio y restaurantes', color: '#F4A261' },
+    { id: 'ropa', nombre: 'Ropa y hogar', color: '#C98A2B' },
+    { id: 'salud', nombre: 'Salud y seguros', color: '#C1443A' },
+    { id: 'educacion', nombre: 'Educación', color: '#264653' },
+    { id: 'otros', nombre: 'Otros', color: '#7C6A58' }
+  ];
+
+  function pintarFilas() {
+    SLIDERS.forEach(function (s) {
+      var fila = document.createElement('div');
+      fila.className = 'cv-fila';
+      fila.id = 'fila_' + s.id;
+      fila.innerHTML = '<label for="r_' + s.id + '">' + s.label + '</label>' +
+        '<span class="cv-num"><input id="n_' + s.id + '" type="number" min="0" step="' + s.paso + '" inputmode="numeric" aria-label="' + s.label + ', en euros al mes"> €</span>' +
+        '<input id="r_' + s.id + '" type="range" min="0" max="' + s.max + '" step="' + s.paso + '">' +
+        '<span class="cv-origen" id="o_' + s.id + '"></span>';
+      $(s.grupo).appendChild(fila);
+      var r = $('r_' + s.id), n = $('n_' + s.id);
+      r.addEventListener('input', function () { n.value = r.value; tocados[s.id] = true; calcular(); });
+      n.addEventListener('input', function () {
+        var v = Math.max(0, parseFloat(n.value) || 0);
+        if (v > +r.max) r.max = Math.ceil(v / 100) * 100;
+        r.value = v; tocados[s.id] = true; calcular();
+      });
+    });
+  }
+  function val(id) { return Math.max(0, parseFloat($('n_' + id).value) || 0); }
+  function poner(id, v, origen) {
+    var r = $('r_' + id), n = $('n_' + id);
+    v = Math.round(v);
+    if (v > +r.max) r.max = Math.ceil(v / 100) * 100;
+    r.value = v; n.value = v;
+    if (origen != null) $('o_' + id).textContent = origen;
+  }
+
+  function hogar() {
+    var a = +$('adultos').value, m = +$('menores').value;
+    return { a: a, m: m, n: a + m, uc: 1 + 0.5 * (a - 1) + 0.3 * m };
+  }
+  // Gasto medio de referencia (€/mes) por partida para un hogar de n personas.
+  function media(n) {
+    var p = D.gasto_epf_cyl.por_persona, k = n / 12;
+    return {
+      comida: p['01_alimentos_bebidas_no_alcoholicas'] * k,
+      coche: p['07_transporte'] * k,
+      telecom: p['08_informacion_comunicaciones'] * k,
+      ocio: (p['09_ocio_deporte_cultura'] + p['11_restaurantes_alojamiento']) * k,
+      ropa: (p['03_vestido_calzado'] + p['05_mobiliario_equipamiento_hogar']) * k,
+      salud: (p['06_sanidad'] + p['12_seguros_servicios_financieros']) * k,
+      educacion: p['10_educacion'] * k,
+      otros: (p['02_bebidas_alcoholicas_tabaco'] + p['13_cuidado_personal_otros']) * k
+    };
+  }
+  function alquilerBase(reg) {
+    var al = D.alquiler.renta_media_mensual_eur;
+    return reg === 'compartido' ? al / 3 : (reg === 'propia' ? 0 : al);
+  }
+
+  function partida(forzar) {
+    var h = hogar(), reg = $('regimen').value, med = media(h.n);
+    var t = function (id) { return forzar || !tocados[id]; };
+    var ref = 'Media por persona en Castilla y León (INE, EPF 2024) × ' + h.n + (h.n === 1 ? ' persona' : ' personas') + '.';
+    if (t('ingresos')) poner('ingresos', D.renta_adrh.renta_media_por_unidad_de_consumo * h.uc / 12,
+      'Renta neta media en Salamanca para un hogar como el tuyo (' + String(h.uc.toFixed(1)).replace('.', ',') + ' unidades de consumo; INE, Atlas de renta 2024).');
+    if (t('vivienda')) poner('vivienda', alquilerBase(reg),
+      reg === 'alquiler' ? 'Alquiler medio declarado en Salamanca capital: 557 € al mes, 86 m² (Agencia Tributaria, IRPF 2024).'
+      : reg === 'compartido' ? 'Un tercio del alquiler medio de un piso en Salamanca capital (Agencia Tributaria, IRPF 2024). Pon lo que pagas por tu habitación.'
+      : reg === 'hipoteca' ? 'Pon tu cuota mensual. De partida se usa el alquiler medio de la ciudad (557 €), como referencia.'
+      : 'Sin alquiler ni hipoteca.');
+    if (t('ibi')) poner('ibi', 0, 'Solo si tienes la vivienda en propiedad. Calcula el IBI con la calculadora del IBI y súmale la cuota de comunidad.');
+    if (t('energia')) poner('energia', 0, 'Sin dato oficial para Salamanca. Suma tus últimas facturas de luz y gas y divide entre los meses que cubren.');
+    var nombres = { telecom: 'telecom', comida: 'comida', coche: 'coche', ocio: 'ocio', ropa: 'ropa', salud: 'salud', educacion: 'educacion', otros: 'otros' };
+    Object.keys(nombres).forEach(function (k) { if (t(k)) poner(k, med[k], ref + (k === 'coche' ? ' Incluye compra, combustible y mantenimiento del coche, taxis y viajes; el bus urbano va aparte.' : '')); });
+    $('fila_ibi').hidden = !(reg === 'hipoteca' || reg === 'propia');
+    $('avisoAlquiler').hidden = !(reg === 'alquiler' || reg === 'compartido');
+    // Jóvenes
+    var sel = $('jovenes'), prev = +sel.value || 0;
+    sel.innerHTML = '';
+    for (var i = 0; i <= h.a; i++) { var o = document.createElement('option'); o.value = i; o.textContent = i; sel.appendChild(o); }
+    sel.value = Math.min(prev, h.a);
+  }
+
+  function tramos(m3, cuota, tr) {
+    var total = cuota, desde = 0;
+    tr.forEach(function (x) {
+      var hasta = x[0] == null ? Infinity : x[0];
+      if (m3 > desde) total += (Math.min(m3, hasta) - desde) * x[1];
+      desde = hasta;
+    });
+    return total;
+  }
+  function agua(n) {
+    var A = D.agua_2026, m3 = D.consumo_agua.litros_por_habitante_dia * n * 365 / 4 / 1000;
+    var trim = tramos(m3, A.agua_cuota_abono_trimestre, A.agua_tramos_m3_trimestre) +
+      tramos(m3, A.alcantarillado_cuota_abono_trimestre, A.alcantarillado_tramos_m3_trimestre) +
+      A.telelectura_contador_15mm_trimestre + m3 * A.depuracion_m3;
+    return { mes: trim * (1 + A.iva_pct / 100) / 3, m3: m3 };
+  }
+  function bus(h) {
+    var B = D.autobus_2026, viajesMes = Math.max(0, +$('viajes').value || 0) * 52 / 12;
+    var jov = Math.min(+$('jovenes').value || 0, h.a), resto = h.a - jov;
+    var porViaje = viajesMes * B.bonobus_ordinario_viaje;
+    var cJ = Math.min(porViaje, B.abono_mensual_joven), cA = Math.min(porViaje, B.abono_mensual);
+    var tot = jov * cJ + resto * cA, notas = [];
+    if (viajesMes === 0) notas.push('Sin viajes en bus.');
+    else {
+      if (resto) notas.push(resto + (resto === 1 ? ' persona' : ' personas') + ': ' + (cA < porViaje ? 'abono mensual (13,88 €)' : 'bonobús (0,37 € por viaje)'));
+      if (jov) notas.push(jov + (jov === 1 ? ' joven' : ' jóvenes') + ': ' + (cJ < porViaje ? 'abono joven (7,34 €)' : 'bonobús (0,37 € por viaje)'));
+      notas.push('Con billete suelto (1,20 €) pagaríais ' + eur(viajesMes * B.billete_ordinario * h.a) + ' al mes.');
+    }
+    if (h.m) notas.push('Los menores de 14 años viajan gratis.');
+    return { mes: tot, nota: notas.join(' · ') };
+  }
+
+  function calcular() {
+    if (!D) return;
+    var h = hogar(), reg = $('regimen').value;
+    var w = agua(h.n);
+    var basura = (($('calle').value === '5') ? D.basuras_2026.vivienda_calle_5a_7a_trimestre : D.basuras_2026.vivienda_calle_1a_4a_trimestre) / 3;
+    if (reg === 'compartido') { w.mes = w.mes / 3; basura = basura / 3; }
+    var b = bus(h);
+    $('aguaTxt').textContent = f2.format(w.mes) + ' €/mes';
+    $('aguaOrigen').textContent = 'Unos ' + f0.format(w.m3) + ' m³ al trimestre para ' + h.n + (h.n === 1 ? ' persona' : ' personas') + ', con las tarifas de 2026 e IVA' + (reg === 'compartido' ? '; tu parte, si sois tres en el piso.' : '.');
+    $('basuraTxt').textContent = f2.format(basura) + ' €/mes';
+    $('busTxt').textContent = f2.format(b.mes) + ' €/mes';
+    $('busOrigen').textContent = b.nota;
+
+    var tu = {
+      vivienda: val('vivienda') + ($('fila_ibi').hidden ? 0 : val('ibi')),
+      suministros: val('energia') + val('telecom') + w.mes + basura,
+      comida: val('comida'), transporte: val('coche') + b.mes, ocio: val('ocio'),
+      ropa: val('ropa'), salud: val('salud'), educacion: val('educacion'), otros: val('otros')
+    };
+    var med = media(h.n);
+    var ref = {
+      vivienda: alquilerBase(reg), suministros: med.telecom + w.mes + basura, comida: med.comida,
+      transporte: med.coche, ocio: med.ocio, ropa: med.ropa, salud: med.salud, educacion: med.educacion, otros: med.otros
+    };
+    var ingresos = val('ingresos'), gasto = 0, gastoRef = 0;
+    CATS.forEach(function (c) { gasto += tu[c.id]; gastoRef += ref[c.id]; });
+    var ahorro = ingresos - gasto;
+
+    $('kGasto').textContent = eur(gasto);
+    $('kAhorroLbl').textContent = ahorro >= 0 ? 'Te queda para ahorrar' : 'Te falta cada mes';
+    $('kAhorro').textContent = eur(Math.abs(ahorro));
+    $('kAhorro').className = ahorro >= 0 ? 'cv-pos' : 'cv-neg';
+    var esf = ingresos > 0 ? tu.vivienda / ingresos * 100 : 0;
+    $('kEsfuerzo').textContent = ingresos > 0 ? String(esf.toFixed(1)).replace('.', ',') + ' %' : '–';
+
+    // Barra y leyenda
+    var base = Math.max(ingresos, gasto) || 1, barra = $('barra'), ley = $('leyenda'), desc = [];
+    barra.innerHTML = ''; ley.innerHTML = '';
+    CATS.forEach(function (c) {
+      if (tu[c.id] <= 0) return;
+      var s = document.createElement('span'); s.style.width = (tu[c.id] / base * 100) + '%'; s.style.background = c.color; s.title = c.nombre + ': ' + eur(tu[c.id]);
+      barra.appendChild(s);
+      var li = document.createElement('li'); li.innerHTML = '<i style="background:' + c.color + '"></i>' + c.nombre + ' ' + eur(tu[c.id]);
+      ley.appendChild(li);
+      desc.push(c.nombre + ' ' + eur(tu[c.id]));
+    });
+    if (ahorro > 0) {
+      var s2 = document.createElement('span'); s2.style.width = (ahorro / base * 100) + '%'; s2.style.background = '#DADADA'; s2.title = 'Ahorro: ' + eur(ahorro);
+      barra.appendChild(s2);
+      var li2 = document.createElement('li'); li2.innerHTML = '<i style="background:#B5B5B5"></i>Ahorro ' + eur(ahorro);
+      ley.appendChild(li2);
+    }
+    barra.setAttribute('aria-label', 'Reparto del gasto mensual: ' + desc.join(', ') + (ahorro > 0 ? ', ahorro ' + eur(ahorro) : ''));
+
+    var frases = [];
+    if (ingresos > 0) {
+      frases.push('La vivienda se lleva el <b>' + String(esf.toFixed(1)).replace('.', ',') + ' %</b> de tus ingresos' +
+        (esf + (tu.suministros / ingresos * 100) > 40 ? '; con los suministros pasa del 40 %, el umbral a partir del cual Eurostat habla de sobrecarga por el coste de la vivienda.' : '.'));
+    }
+    var dif = gasto - gastoRef;
+    frases.push('Gastas ' + (Math.abs(dif) < 5 ? 'lo mismo que' : eur(Math.abs(dif)) + ' al mes ' + (dif > 0 ? 'más que' : 'menos que')) + ' un hogar medio de Castilla y León de tu tamaño que pagase el alquiler medio de Salamanca.');
+    if (val('energia') === 0) frases.push('<span class="cv-neg">Falta la luz y el gas:</span> añádelos en el apartado 3.');
+    $('frase').innerHTML = frases.join(' ');
+
+    // Tabla
+    var tb = $('tablaCuerpo'); tb.innerHTML = '';
+    CATS.forEach(function (c) {
+      var d = tu[c.id] - ref[c.id];
+      var tr = document.createElement('tr');
+      tr.innerHTML = '<td>' + c.nombre + '</td><td>' + eur(tu[c.id]) + '</td><td>' + eur(ref[c.id]) + '</td><td class="' + (d > 5 ? 'cv-neg' : d < -5 ? 'cv-pos' : '') + '">' + signo(d) + eur(Math.abs(d)) + '</td>';
+      tb.appendChild(tr);
+    });
+    $('tTu').textContent = eur(gasto); $('tMedia').textContent = eur(gastoRef);
+    $('tDif').textContent = signo(dif) + eur(Math.abs(dif));
+  }
+
+  // Enlace con las cifras (en el fragmento #, no viaja al servidor)
+  var PERFIL = ['adultos', 'menores', 'regimen', 'calle', 'viajes', 'jovenes'];
+  function enlace() {
+    var q = PERFIL.map(function (id) { return id + '=' + encodeURIComponent($(id).value); });
+    SLIDERS.forEach(function (s) { q.push(s.id + '=' + val(s.id)); });
+    return location.origin + location.pathname + '#' + q.join('&');
+  }
+  function leerEnlace() {
+    if (!location.hash) return false;
+    var p = {};
+    location.hash.slice(1).split('&').forEach(function (x) { var kv = x.split('='); p[kv[0]] = decodeURIComponent(kv[1] || ''); });
+    ['adultos', 'menores', 'regimen', 'calle'].forEach(function (id) { if (p[id] != null && [].some.call($(id).options, function (o) { return o.value === p[id]; })) $(id).value = p[id]; });
+    partida(true);
+    if (p.viajes != null) $('viajes').value = Math.max(0, Math.min(40, +p.viajes || 0));
+    if (p.jovenes != null) $('jovenes').value = Math.min(+p.jovenes || 0, hogar().a);
+    SLIDERS.forEach(function (s) { if (p[s.id] != null && isFinite(+p[s.id])) { poner(s.id, Math.max(0, +p[s.id])); tocados[s.id] = true; } });
+    return true;
+  }
+
+  pintarFilas();
+  ['adultos', 'menores', 'regimen'].forEach(function (id) { $(id).addEventListener('change', function () { partida(false); calcular(); }); });
+  ['calle', 'jovenes'].forEach(function (id) { $(id).addEventListener('change', calcular); });
+  $('viajes').addEventListener('input', calcular);
+  $('copiar').addEventListener('click', function () {
+    var u = enlace();
+    history.replaceState(null, '', u);
+    (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(function () { $('copiado').textContent = 'Enlace copiado.'; },
+      function () { $('copiado').textContent = 'Copia la dirección de la barra del navegador.'; });
+  });
+  $('reiniciar').addEventListener('click', function () { tocados = {}; $('viajes').value = 0; partida(true); calcular(); history.replaceState(null, '', location.pathname); $('copiado').textContent = ''; });
+
+  fetch('/coste-vida-salamanca.json').then(function (r) { return r.json(); }).then(function (d) {
+    D = d;
+    if (!leerEnlace()) partida(true);
+    calcular();
+  }).catch(function () {
+    $('frase').textContent = 'No se han podido cargar las cifras de partida. Inténtalo de nuevo más tarde.';
+  });
+})();
+</script>

@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "titulo": "Parámetros de la calculadora del coste de vida en Salamanca capital",
+    "descripcion": "Cifras de partida de la calculadora /coste-vida-salamanca: alquiler medio (AEAT), gasto medio por persona en Castilla y León (INE, EPF), renta por unidad de consumo (INE, ADRH), tarifas municipales de autobús, basuras y agua (ordenanzas fiscales 2026) y consumo medio de agua (INE).",
+    "generado": "2026-12-10",
+    "licencia": "CC BY 4.0, citando Open Salamanca"
+  },
+  "alquiler": {
+    "renta_media_mensual_eur": 557,
+    "renta_media_eur_m2_mes": 6.8,
+    "superficie_media_m2": 86,
+    "viviendas_alquiladas": 13947,
+    "rentabilidad_bruta_pct": 5.8,
+    "anio": 2024,
+    "nota": "Media de los alquileres de vivienda habitual declarados en el IRPF por los arrendadores (todos los contratos en vigor, no solo los nuevos). No es una mediana.",
+    "fuente": "Agencia Tributaria, Estadística de viviendas declaradas en IRPF 2024: rentabilidad y precios de alquiler como vivienda habitual, municipio Salamanca-37274",
+    "fuente_url": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfvivienda/2024/jrubik646e6303b80e61eaf1990d4fa2ce4e957c5965bb.html",
+    "referencia_mercado": {
+      "texto": "Alquiler de un piso tipo en contratos nuevos, por barrio: de 749 €/mes (La Salle-Vistahermosa) a 1.051 €/mes (Centro)",
+      "fecha": "2026-09-16",
+      "fuente": "OCU, Precios de la vivienda en Salamanca por barrios",
+      "fuente_url": "https://www.ocu.org/fincas-y-casas/analisis-de-precios/salamanca/analisis/2026/09/rentabilidad-salamanca"
+    }
+  },
+  "gasto_epf_cyl": {
+    "anio": 2024,
+    "unidad": "euros al año",
+    "gasto_total_por_hogar": 31433.43,
+    "gasto_total_por_persona": 13974.41,
+    "por_persona": {
+      "01_alimentos_bebidas_no_alcoholicas": 2335.85,
+      "02_bebidas_alcoholicas_tabaco": 177.75,
+      "03_vestido_calzado": 560.61,
+      "04_vivienda_agua_electricidad_gas": 4546.61,
+      "05_mobiliario_equipamiento_hogar": 477.41,
+      "06_sanidad": 538.50,
+      "07_transporte": 1560.06,
+      "08_informacion_comunicaciones": 434.22,
+      "09_ocio_deporte_cultura": 739.33,
+      "10_educacion": 143.40,
+      "11_restaurantes_alojamiento": 1469.14,
+      "12_seguros_servicios_financieros": 492.33,
+      "13_cuidado_personal_otros": 499.20
+    },
+    "nota": "El grupo 04 incluye el alquiler imputado a los propietarios (lo que pagarían si alquilaran su vivienda), por eso la calculadora no lo usa para la vivienda.",
+    "fuente": "INE, Encuesta de Presupuestos Familiares 2024 (COICOP 2018), Castilla y León. Totales en la nota de prensa del INE y en la tabla autonómica reproducida por la Comunidad de Madrid; desglose por grupos publicado por Diario de Castilla y León con las tablas del INE (los grupos suman exactamente el total oficial)",
+    "fuente_url": "https://ine.es/dyngs/Prensa/EPF2024.htm",
+    "fuentes_complementarias": [
+      "https://www.madrid.org/iestadis/fijas/efemerides/descarga/epf24not.pdf",
+      "https://www.diariodecastillayleon.es/negocios-cyl/250626/99897/el-gasto-medio-por-persona-en-castilla-y-leon-se-dispara-tres-veces-mas-que-en-espana.html"
+    ]
+  },
+  "renta_adrh": {
+    "renta_neta_media_por_hogar": 35126,
+    "renta_media_por_unidad_de_consumo": 22608,
+    "anio": 2024,
+    "nota": "Unidad de consumo según la escala de la OCDE modificada: 1 para el primer adulto, 0,5 para cada adulto más y 0,3 para cada menor de 14 años.",
+    "fuente": "INE, Atlas de distribución de renta de los hogares (ADRH), municipio de Salamanca",
+    "fuente_url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177088&menu=ultiDatos&idp=1254735976608",
+    "dataset_local": "/renta-salamanca-ine.json"
+  },
+  "autobus_2026": {
+    "billete_ordinario": 1.20,
+    "bonobus_ordinario_viaje": 0.37,
+    "abono_mensual": 13.88,
+    "abono_mensual_joven": 7.34,
+    "tarjeta": 2.00,
+    "nota": "Precios con IVA y con las reducciones del Real Decreto-ley 17/2025 y del acuerdo municipal de 30-12-2025, vigentes del 1-1-2026 al 31-12-2026. El abono joven es para menores de 30 años empadronados en Salamanca; hasta los 14 años el viaje es gratuito. Existen bonobús reducido (0,19 €) y especial (0,01 €) según renta.",
+    "fuente": "Ayuntamiento de Salamanca, Ordenanza fiscal núm. 55 (transporte urbano), 2026",
+    "fuente_url": "https://www.oager.com/verDoc.aspx?doc=1061&tipo=6"
+  },
+  "basuras_2026": {
+    "vivienda_calle_1a_4a_trimestre": 34.74,
+    "vivienda_calle_5a_7a_trimestre": 29.41,
+    "nota": "Tasa por vivienda. Las viviendas unifamiliares tienen recargo y los hogares empadronados con rentas bajas pueden pedir un 50 % de bonificación.",
+    "fuente": "Ayuntamiento de Salamanca, Ordenanza fiscal núm. 13 (recogida de residuos), 2026",
+    "fuente_url": "https://www.oager.com/verDoc.aspx?doc=1033&tipo=6"
+  },
+  "agua_2026": {
+    "agua_cuota_abono_trimestre": 9.9323,
+    "agua_tramos_m3_trimestre": [[15, 0.1200], [60, 0.8401], [100, 0.9307], [null, 0.9864]],
+    "alcantarillado_cuota_abono_trimestre": 4.3766,
+    "alcantarillado_tramos_m3_trimestre": [[15, 0.0978], [60, 0.3729], [100, 0.4220], [null, 0.4807]],
+    "telelectura_contador_15mm_trimestre": 3.1483,
+    "depuracion_m3": 0.3621,
+    "iva_pct": 10,
+    "nota": "Uso doméstico. La ordenanza indica que a los precios se aplica el IVA vigente; la calculadora suma un 10 %. Los hogares empadronados con rentas bajas pueden pedir un 25 % de reducción.",
+    "fuente": "Ayuntamiento de Salamanca, Ordenanzas fiscales núm. 53 (agua y alcantarillado) y núm. 65 (depuración), 2026",
+    "fuente_url": "https://www.oager.com/verDoc.aspx?doc=1059&tipo=6",
+    "fuente_url_depuracion": "https://www.oager.com/verDoc.aspx?doc=1068&tipo=6"
+  },
+  "consumo_agua": {
+    "litros_por_habitante_dia": 128,
+    "ambito": "España",
+    "anio": 2024,
+    "fuente": "INE, Estadística sobre el suministro y saneamiento del agua 2024",
+    "fuente_url": "https://www.ine.es/dyngs/Prensa/ESSA2024.htm"
+  }
+}
