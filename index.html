@@ -155,7 +155,7 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
         const AHORA_WORKER = 'https://salamanca-ahora.emirodgar.workers.dev';
         const LAT = 40.9650, LON = -5.6640; // Plaza Mayor
         const seccion = document.getElementById('ahoraSection');
-        const nf = (n, d) => n.toLocaleString('es-ES', { minimumFractionDigits: d, maximumFractionDigits: d });
+        const nf = (n, d) => (Math.abs(n) < 0.5 * Math.pow(10, -d) ? 0 : n).toLocaleString('es-ES', { minimumFractionDigits: d, maximumFractionDigits: d }); // sin «-0»
         const horaDe = iso => new Date(iso).toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Madrid' });
         const hoyMadrid = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' }); // AAAA-MM-DD
 
