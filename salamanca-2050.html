@@ -1,0 +1,837 @@
+---
+layout: default
+title: "Salamanca en 2030, 2040 y 2050: simulador de población"
+description: Proyección de la población de la ciudad y la provincia de Salamanca hasta 2050 con hipótesis que puedes cambiar (fecundidad, migración y esperanza de vida), los barrios que más envejecerían, las plazas de residencia que harían falta, los niños en edad escolar por barrio y por pueblo, el efecto de una empresa con 1.000 empleos, el calor que viene y los municipios con más riesgo de despoblación
+date: 11-12-2026
+folder: Demografia
+permalink: salamanca-2050
+dataset_files:
+  - salamanca-2050.json
+  - barrios-poblacion.json
+  - salamanca-2050-municipios.json
+  - salamanca-2050-clima.json
+dataset_name: "Insumos del modelo de proyección de población de Salamanca"
+dataset_temporal: "2015/2050"
+dataset_source: "INE: Padrón municipal, Censo anual de población, Estadística Continua de Población, Tablas de mortalidad, Indicadores Demográficos Básicos y Proyecciones de población; Junta de Castilla y León (plazas de residencia); IDE del Ayuntamiento (población por barrios); Copernicus ERA5 y CMIP6 HighResMIP vía Open-Meteo (clima)"
+dataset_source_url: https://www.ine.es/jaxiT3/Tabla.htm?t=68543
+---
+
+    <section class="featured dataset" id="datos">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ page.title }}</h1>
+                <p class="section-description">{{ page.description }}</p>
+            </div>
+
+            <div id="section-content">
+
+<p>¿Cuánta gente vivirá en Salamanca dentro de 25 años? Nadie lo sabe. Lo que sí se puede calcular es <b>qué pasaría si</b> se mantienen unas condiciones concretas: cuántos hijos tienen las mujeres, cuánta gente llega y se va cada año y cuánto vivimos. Esta herramienta parte de la población real de 2026 y la hace avanzar año a año con las hipótesis que elijas. Todo se calcula en tu navegador.</p>
+
+<div class="sf-aviso"><b>Esto es un escenario, no una predicción.</b> Las cifras dependen por completo de las hipótesis. La banda gris de los gráficos va del escenario bajo al alto: lo razonable es leer el rango, no un número exacto.</div>
+
+<div class="sf-controles" id="sfControles">
+  <fieldset class="sf-radio">
+    <legend>Territorio</legend>
+    <label><input type="radio" name="sfAmb" value="ciudad" checked> Ciudad</label>
+    <label><input type="radio" name="sfAmb" value="provincia"> Provincia</label>
+  </fieldset>
+  <fieldset class="sf-radio">
+    <legend>Escenario</legend>
+    <button type="button" class="sf-btn sf-btn-sec" data-preset="bajo">Bajo</button>
+    <button type="button" class="sf-btn sf-btn-sec" data-preset="central">Central</button>
+    <button type="button" class="sf-btn sf-btn-sec" data-preset="alto">Alto</button>
+  </fieldset>
+  <div class="sf-deslizadores">
+    <div class="sf-campo">
+      <label for="sfIcf">Hijos por mujer <output id="sfIcfV" for="sfIcf"></output></label>
+      <input type="range" id="sfIcf" min="0.6" max="1.8" step="0.05">
+      <small id="sfIcfAyuda"></small>
+    </div>
+    <div class="sf-campo">
+      <label for="sfMig">Saldo migratorio al año <output id="sfMigV" for="sfMig"></output></label>
+      <input type="range" id="sfMig" step="50">
+      <small id="sfMigAyuda"></small>
+    </div>
+    <div class="sf-campo">
+      <label for="sfEv">Años de vida ganados hasta 2050 <output id="sfEvV" for="sfEv"></output></label>
+      <input type="range" id="sfEv" min="0" max="5" step="0.25">
+      <small id="sfEvAyuda"></small>
+    </div>
+  </div>
+  <div class="sf-acciones">
+    <button type="button" class="sf-btn sf-btn-sec" id="sfCopiar">Copiar enlace a este escenario</button>
+    <span id="sfCopiado" class="sf-copiado" role="status"></span>
+  </div>
+</div>
+
+<div class="sf-tarjetas" id="sfTarjetas" aria-live="polite">Cargando datos…</div>
+
+<h2>¿Cuántos habitantes tendrá Salamanca?</h2>
+<p class="sf-nota" id="sfNotaEvol"></p>
+<div class="sf-graf"><canvas id="sfEvol" role="img" aria-label="Población observada y proyectada hasta 2050"></canvas></div>
+
+<h2>Cómo cambia la pirámide de edad</h2>
+<fieldset class="sf-radio sf-anios">
+  <legend>Comparar 2026 con</legend>
+  <label><input type="radio" name="sfAnio" value="2030"> 2030</label>
+  <label><input type="radio" name="sfAnio" value="2040"> 2040</label>
+  <label><input type="radio" name="sfAnio" value="2050" checked> 2050</label>
+</fieldset>
+<div class="sf-graf sf-graf-alto"><canvas id="sfPiramide" role="img" aria-label="Pirámide de población de 2026 comparada con el año elegido"></canvas></div>
+
+<h3>Por etapas de la vida</h3>
+<p class="sf-nota">Personas de cada grupo de edad a 1 de enero. Las edades escolares son aproximadas: la edad a 1 de enero no coincide exactamente con el curso.</p>
+<div class="sf-tabla-wrap" id="sfEtapas"></div>
+
+<h2 id="barrios">¿Qué barrios serán los más envejecidos?</h2>
+<p>Para los barrios solo hay tres grupos de edad (menos de 15, de 15 a 64 y 65 o más) y un único año. Con tan poco detalle no se puede proyectar cada barrio por separado. La estimación supone que <b>cada grupo de edad de cada barrio cambia al mismo ritmo que en el conjunto de la ciudad</b> según el escenario elegido arriba. Sirve para ver qué barrios partirían de una situación más difícil, no para saber cuántos vecinos tendrán.</p>
+<div class="sf-tabla-wrap" id="sfBarrios"></div>
+<details class="sf-det"><summary>Ver todos los barrios</summary><div class="sf-tabla-wrap" id="sfBarriosTodos"></div></details>
+
+<h2 id="residencias">¿Cuántas plazas de residencia necesitaremos?</h2>
+<p id="sfResIntro"></p>
+<div class="sf-campo sf-campo-corto">
+  <label for="sfResBase">Qué cobertura mantener</label>
+  <select id="sfResBase">
+    <option value="actual80">La de hoy, respecto a los mayores de 80 años</option>
+    <option value="actual65">La de hoy, respecto a los mayores de 65 años</option>
+    <option value="ref5">5 plazas por cada 100 mayores de 65 (referencia habitual)</option>
+  </select>
+</div>
+<div class="sf-tabla-wrap" id="sfRes"></div>
+<p class="sf-nota">Las residencias de la capital también acogen a mayores del resto de la provincia, y no todos los mayores de la ciudad que necesitan plaza la buscan en la ciudad. La cifra indica cómo crece la presión sobre la oferta actual, no la lista de espera real. El cálculo usa siempre el escenario de la ciudad.</p>
+
+<h2 id="despoblacion">¿Qué municipios tienen mayor riesgo de despoblación?</h2>
+<p>La provincia tiene 361 municipios además de la capital. Esta sección los ordena según varias señales de riesgo, todas con datos oficiales del INE: cuánta población han perdido, cuántos mayores y cuántos niños tienen, su tamaño, el desequilibrio entre hombres y mujeres jóvenes y cuánta población perderían si no llegase nadie. <b>Tú decides cuánto pesa cada señal.</b></p>
+<div class="sf-tarjetas" id="sfMuniResumen"></div>
+<div class="sf-controles">
+  <div class="sf-deslizadores" id="sfPesos"></div>
+  <div class="sf-deslizadores">
+    <div class="sf-campo">
+      <label for="sfMuniDesde">Pérdida de población y tendencia desde</label>
+      <select id="sfMuniDesde">
+        <option value="1996">1996 (30 años)</option>
+        <option value="2006">2006 (20 años)</option>
+        <option value="2016" selected>2016 (10 años)</option>
+      </select>
+      <small>La tendencia a 2050 prolonga el ritmo anual de ese periodo.</small>
+    </div>
+    <div class="sf-campo">
+      <label for="sfMuniBusca">Busca tu municipio</label>
+      <input type="search" id="sfMuniBusca" list="sfMuniLista" autocomplete="off" placeholder="Escribe un nombre">
+      <datalist id="sfMuniLista"></datalist>
+      <small id="sfMuniFicha" aria-live="polite"></small>
+    </div>
+  </div>
+  <div class="sf-acciones"><button type="button" class="sf-btn sf-btn-sec" id="sfPesosReset">Todas las señales con el mismo peso</button></div>
+</div>
+<div id="sfMuniMapa" class="sf-mapa" role="img" aria-label="Mapa de la provincia de Salamanca con el índice de riesgo de despoblación de cada municipio"></div>
+<div class="sf-leyenda" id="sfMuniLeyenda"></div>
+<h3>Los 25 municipios con más riesgo</h3>
+<p class="sf-nota">El índice va de 0 a 100 y es relativo: indica la posición de cada municipio frente a los demás de la provincia, no la probabilidad de que se quede vacío. Pulsa en un círculo del mapa para ver los datos de cada municipio.</p>
+<div class="sf-tabla-wrap" id="sfMuniTabla"></div>
+<details class="sf-det"><summary>Ver los 361 municipios</summary><div class="sf-tabla-wrap" id="sfMuniTodos"></div></details>
+
+<h2 id="colegios">¿Cuántos colegios podrían perder alumnado?</h2>
+<p>La Junta no publica en abierto cuántos alumnos tiene cada colegio, así que no se puede decir qué centro concreto perderá alumnos. Lo que sí se sabe con bastante seguridad es cuántos niños tendrán edad de primaria en los próximos años: <b>los que llegarán a primaria hasta 2032 ya han nacido</b> y están contados en el Censo anual de 2026. Solo las mudanzas pueden cambiar esa cifra.</p>
+<div class="sf-tarjetas" id="sfEscResumen"></div>
+<div class="sf-campo sf-campo-corto">
+  <label for="sfRatio">Alumnos por aula para traducirlo a aulas <output id="sfRatioV" for="sfRatio"></output></label>
+  <input type="range" id="sfRatio" min="15" max="28" step="1" value="25">
+</div>
+<h3>Niños que cumplen 6 años, curso a curso</h3>
+<p class="sf-nota" id="sfEscNota"></p>
+<div class="sf-graf"><canvas id="sfEscGraf" role="img" aria-label="Niños que cumplen 6 años cada año hasta 2032"></canvas></div>
+<h3>Barrios de la capital: niños por colegio</h3>
+<p class="sf-nota">Colegios con primaria (públicos y concertados) situados dentro de cada barrio y menores de 15 años del barrio según la capa de la IDE municipal. Muchos alumnos, sobre todo de la concertada, estudian fuera de su barrio. Por eso la tabla indica qué colegios dependen de un entorno con pocos niños, no cuántos alumnos tienen. Los barrios con menos niños por colegio salen primero.</p>
+<div class="sf-tabla-wrap" id="sfEscBarrios"></div>
+<h3>Pueblos con colegio propio</h3>
+<p class="sf-nota" id="sfEscPueblosNota"></p>
+<div class="sf-tabla-wrap" id="sfEscPueblos"></div>
+<details class="sf-det"><summary>Ver todos los pueblos con colegio</summary><div class="sf-tabla-wrap" id="sfEscPueblosTodos"></div></details>
+
+<h2 id="empresa">¿Qué pasaría si llegase una empresa con 1.000 empleos?</h2>
+<p>Una fábrica, un centro logístico o una empresa tecnológica que contrata a 1.000 personas no solo cambia el paro. Si parte de la plantilla viene de fuera, llegan familias que necesitan vivienda, plazas escolares y servicios, y la ciudad tiene más población durante décadas. Aquí puedes probar cuánto. <b>Casi todo son hipótesis que tú eliges</b>: no hay un dato oficial de cuántos empleos indirectos genera cada empresa ni de dónde saldrá su plantilla.</p>
+<div class="sf-controles">
+  <div class="sf-deslizadores">
+    <div class="sf-campo"><label for="sfEmDir">Empleos directos <output id="sfEmDirV" for="sfEmDir"></output></label><input type="range" id="sfEmDir" min="100" max="5000" step="100" value="1000"><small>Los que crea la propia empresa.</small></div>
+    <div class="sf-campo"><label for="sfEmMul">Empleos indirectos e inducidos por cada directo <output id="sfEmMulV" for="sfEmMul"></output></label><input type="range" id="sfEmMul" min="0" max="1.5" step="0.1" value="0.5"><small>Proveedores, comercio y servicios que crecen alrededor. Depende mucho del sector: hipótesis.</small></div>
+    <div class="sf-campo"><label for="sfEmLoc">Puestos cubiertos por gente que ya vive en la provincia <output id="sfEmLocV" for="sfEmLoc"></output></label><input type="range" id="sfEmLoc" min="0" max="100" step="5" value="50"><small id="sfEmLocAyuda"></small></div>
+    <div class="sf-campo"><label for="sfEmCap">De los que llegan, viven en la capital <output id="sfEmCapV" for="sfEmCap"></output></label><input type="range" id="sfEmCap" min="0" max="100" step="5" value="60"><small>El resto se instala en el alfoz o en otros pueblos.</small></div>
+    <div class="sf-campo"><label for="sfEmHog">Personas por hogar que llega <output id="sfEmHogV" for="sfEmHog"></output></label><input type="range" id="sfEmHog" min="1" max="4" step="0.1"><small id="sfEmHogAyuda"></small></div>
+    <div class="sf-campo"><label for="sfEmAnio">Año en que empieza a contratar <output id="sfEmAnioV" for="sfEmAnio"></output></label><input type="range" id="sfEmAnio" min="2027" max="2035" step="1" value="2028"><small>Las llegadas se reparten en tres años.</small></div>
+  </div>
+</div>
+<div class="sf-tarjetas" id="sfEmResumen"></div>
+<div class="sf-graf"><canvas id="sfEmGraf" role="img" aria-label="Población de la capital con y sin la nueva empresa"></canvas></div>
+<p class="sf-nota" id="sfEmNota"></p>
+
+<h2 id="clima">¿Cómo afectará el cambio climático a la ciudad?</h2>
+<p>Aquí no hay hipótesis que mover: el clima de 2050 depende sobre todo de las emisiones de todo el planeta, no de decisiones locales. Lo que sí se puede ver es lo que ya ha cambiado en Salamanca desde 1950 y lo que calculan siete modelos climáticos de alta resolución para 2021-2035 y 2036-2050. Elige qué consideras un día de mucho calor y una noche que no deja dormir.</p>
+<div class="sf-aviso">Los modelos usan un <b>escenario de emisiones altas</b> (SSP5-8.5), el único disponible con esta resolución hasta 2050. Hasta mediados de siglo los escenarios se separan poco: la diferencia grande llega después. Cada cifra se da como la mediana de los modelos y, entre paréntesis, el rango del más suave al más extremo.</div>
+<div class="sf-controles">
+  <div class="sf-deslizadores">
+    <div class="sf-campo"><label for="sfClMax">Día de mucho calor: máxima de al menos <output id="sfClMaxV" for="sfClMax"></output></label><input type="range" id="sfClMax" min="30" max="42" step="1" value="35"></div>
+    <div class="sf-campo"><label for="sfClMin">Noche cálida: mínima de al menos <output id="sfClMinV" for="sfClMin"></output></label><input type="range" id="sfClMin" min="16" max="24" step="1" value="20"><small>Con 20 °C o más se habla de noche tropical.</small></div>
+  </div>
+</div>
+<div class="sf-tabla-wrap" id="sfClTabla"></div>
+<h3 id="sfClTitGraf"></h3>
+<div class="sf-graf"><canvas id="sfClGraf" role="img" aria-label="Días de mucho calor al año: observados desde 1950 y proyectados hasta 2050"></canvas></div>
+<p class="sf-nota" id="sfClNota"></p>
+<p>¿Quién lo sufrirá más? La investigación sobre <a href="/investigaciones/olas-calor-salamanca">vulnerabilidad a las olas de calor</a> cruza temperatura, edad, soledad, renta y antigüedad de los edificios en cada sección censal de la ciudad. El número de mayores de 80 años que calcula el simulador de arriba es la otra mitad del problema.</p>
+
+<h2>Cómo se calcula y qué no dice</h2>
+<ul>
+<li><b>Modelo por componentes.</b> Cada año, cada generación cumple un año más y pierde a los que mueren, según la probabilidad de morir a cada edad. Nacen niños según la fecundidad de las mujeres de 15 a 49 años y se suma el saldo migratorio, repartido por edades. Es el método que usan el INE y los institutos de estadística, aquí simplificado.</li>
+<li><b>Punto de partida.</b> Población por sexo y edad simple a 1 de enero de 2026: el Censo anual del INE para la ciudad y la Estadística Continua de Población para la provincia.</li>
+<li><b>Mortalidad.</b> Tasas de mortalidad por grupos de cinco años de la tabla de mortalidad de la provincia (media de 2023 a 2025), aplicadas también a la ciudad. La mejora futura se aplica reduciendo todas las tasas en la misma proporción hasta ganar los años de vida elegidos en 2050. El valor central sigue la proyección del INE para España.</li>
+<li><b>Fecundidad.</b> Tasas por edad de la madre de los tres últimos años publicados (2023-2025), escaladas para que sumen los hijos por mujer elegidos.</li>
+<li><b>Migración.</b> El INE no publica el saldo migratorio por edad de la ciudad. Aquí se estima como lo que queda sin explicar por nacimientos y defunciones entre dos 1 de enero seguidos. Ese residuo incluye también los errores de medida de las fuentes. El reparto por edades del saldo observado (llegan jóvenes de 18 a 25 años, sobre todo estudiantes, y salen mayores) se mantiene. Al mover el deslizador, la diferencia se reparte con el perfil de edad de los que llegan.</li>
+<li><b>Escenarios bajo, central y alto.</b> El central usa la fecundidad reciente, el saldo migratorio medio de 2022 a 2026 (los cinco últimos años con datos, de inmigración alta) y la ganancia de esperanza de vida que proyecta el INE para España. El bajo y el alto combinan el peor y el mejor saldo anual observado desde el primer año con datos con 0,85 o 1,25 hijos por mujer y 1 o 4 años de vida ganados.</li>
+<li><b>Lo que no recoge.</b> Grandes cambios de vivienda, empleo o universidad, crisis como la de 2020 o cambios en la política migratoria. Un escenario de 25 años con un saldo migratorio fijo es una simplificación fuerte: en las últimas décadas ha oscilado mucho de un año a otro.</li>
+<li><b>Municipios.</b> Población oficial del padrón a 1 de enero de 1996 a 2026 (no hay dato de 1997) y estructura por edad del Censo anual de 2026, que es otra fuente del INE: sus totales pueden diferir en unas pocas personas. Cada señal se convierte en un percentil (0 = el municipio con menos riesgo en esa señal, 100 = el que más) y el índice es la media ponderada con los pesos elegidos. «Sin llegadas» aplica a la pirámide de cada pueblo la mortalidad y la fecundidad de la provincia, sin migración. «Tendencia» prolonga hasta 2050 el ritmo medio anual del periodo elegido. En los pueblos muy pequeños unas pocas personas cambian mucho los porcentajes, sobre todo el de hombres y mujeres de 20 a 39 años.</li>
+<li><b>Colegios.</b> Los niños de 6 a 11 años de 2030 son los que en 2026 tienen de 2 a 7 años, y los de 2032 son los que hoy tienen de 0 a 5. La cifra «ya nacidos» no cuenta mudanzas ni fallecimientos (muy pocos a esas edades). La cifra «con tu escenario» añade el saldo migratorio del simulador. Los colegios con primaria de la capital salen del directorio de la Junta recogido en <a href="/colegios-centros-educativos-salamanca">centros educativos</a>, y los de la provincia del <a href="https://analisis.datosabiertos.jcyl.es/explore/dataset/directorio-de-centros-docentes/" rel="noopener">directorio de centros docentes</a> de la Junta. Un colegio rural agrupado (CRA) tiene su sede en un pueblo y aulas en otros: sus alumnos vienen de varios municipios.</li>
+<li><b>Nueva empresa.</b> Empleos totales = directos × (1 + indirectos por directo). Los puestos que no cubre gente de la provincia los ocupan personas que se mudan, cada una con un hogar del tamaño elegido. El valor de partida, 2,2, es el tamaño medio del hogar de la capital en el <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=31186" rel="noopener">Atlas de renta del INE</a>. En cada hogar que llega se supone un trabajador de 25 a 49 años. El resto del hogar se reparte a partes iguales entre otro adulto de 25 a 49 años y niños de 0 a 14 años. Cada hogar ocupa una vivienda. Las llegadas se suman al saldo migratorio del escenario de la ciudad y luego envejecen y tienen hijos con las mismas tasas que el resto. Se supone que se quedan: si una parte se marcha al cabo de unos años, el efecto a largo plazo es menor. No se calcula el impacto en el paro de quienes ya viven aquí, que depende de si los puestos encajan con su perfil.</li>
+<li><b>Clima.</b> El clima observado es el reanálisis ERA5 (Copernicus) para la celda de unos 25 km que contiene la ciudad. Es una reconstrucción coherente desde 1950, pero suaviza los extremos: una estación como la de Matacán registra máximas algo más altas. Las proyecciones son los modelos CMIP6 HighResMIP que sirve <a href="https://open-meteo.com/en/docs/climate-api" rel="noopener">Open-Meteo</a>. Como los modelos no reproducen bien el clima local, no se usan sus valores directos. Se calcula cuánto cambia cada mes la temperatura y la lluvia de cada modelo respecto a 1991-2020, ese cambio se aplica a los días reales de ERA5 de 1991-2020 y se cuentan los días que superan cada umbral (método «delta change»). Los veranos de los últimos años ya han sido más calurosos de lo que muchos modelos daban para estas fechas.</li>
+<li><b>Contraste.</b> Para la provincia, el gráfico muestra también la proyección oficial del INE hasta 2041, calculada con su propio modelo y sus propias hipótesis.</li>
+</ul>
+
+<p class="sf-nota" id="sfFuentes">Fuentes: INE (<a href="https://www.ine.es/jaxiT3/Tabla.htm?t=68543" rel="noopener">Censo anual</a>, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=56945" rel="noopener">Estadística Continua de Población</a>, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=67235" rel="noopener">tablas de mortalidad</a>, fecundidad por edad de la <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=30666" rel="noopener">ciudad</a> y de la <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=29295" rel="noopener">provincia</a>, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=36775" rel="noopener">esperanza de vida proyectada</a> y <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=36726" rel="noopener">proyección provincial</a>), Junta de Castilla y León (<a href="/residencias-mayores-salamanca">plazas de residencia</a>) y capa de indicadores por barrio de la IDE del Ayuntamiento (<a href="/poblacion-demografia">población por barrios</a>). Datos: <a href="/salamanca-2050.json">insumos del modelo</a>, <a href="/salamanca-2050-municipios.json">municipios</a> y <a href="/barrios-poblacion.json">barrios</a>. Clima: <a href="/salamanca-2050-clima.json">indicadores</a> a partir de ERA5 y CMIP6 HighResMIP vía Open-Meteo (CC BY 4.0), generados con <code>scripts/futuro/generar_clima_2050.py</code>. Padrón de los municipios: <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=2891" rel="noopener">INE, tabla 2891</a>; edades por municipio: <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=68542" rel="noopener">INE, tabla 68542</a>. Se generan con <code>scripts/futuro/generar_salamanca_2050.py</code>. Relacionado: <a href="/municipios-salamanca">municipios de la provincia</a>, <a href="/evolucion-demografica">evolución demográfica</a>, <a href="/poblacion">población de Salamanca</a> y <a href="/residencias-mayores-salamanca">residencias de mayores</a>.</p>
+
+            </div>
+
+            {% include categories.html %}
+
+        </div>
+    </section>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>L.Map.addInitHook(function(){var m=this;if(!m.scrollWheelZoom)return;m.scrollWheelZoom.disable();m.on("click",function(){m.scrollWheelZoom.enable()});m.on("mouseout",function(){m.scrollWheelZoom.disable()})});</script>
+
+<style>
+.sf-aviso{padding:.8rem 1rem;border:1px solid #e3d3a0;background:#fbf6e6;border-radius:8px;margin:1rem 0}
+.sf-controles{border:1px solid var(--border-color);border-radius:8px;padding:1rem;margin:1rem 0;display:flex;flex-direction:column;gap:1rem}
+.sf-radio{border:1px solid var(--border-color);border-radius:6px;padding:.4rem .9rem;display:inline-flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;margin-right:1rem}
+.sf-radio legend{font-weight:600;padding:0 .3rem;font-size:.9em}
+.sf-radio label{cursor:pointer}
+.sf-deslizadores{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem 1.5rem}
+.sf-campo{display:flex;flex-direction:column;gap:.3rem}
+.sf-campo label{font-weight:600;font-size:.95em}
+.sf-campo output{font-weight:700;color:#2C5F2D;margin-left:.3rem}
+.sf-campo small{color:#555;font-size:.85em}
+.sf-campo input[type=range]{width:100%;accent-color:#2C5F2D}
+.sf-campo select{padding:.5rem .6rem;font:inherit;border:1px solid var(--border-color);border-radius:6px;max-width:100%}
+.sf-campo-corto{max-width:480px;margin:.5rem 0 1rem}
+.sf-acciones{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.sf-btn{padding:.45rem .8rem;font:inherit;font-weight:600;border:2px solid #2C5F2D;border-radius:6px;background:#2C5F2D;color:#fff;cursor:pointer}
+.sf-btn-sec{background:#fff;color:#2C5F2D}
+.sf-btn[aria-pressed=true]{background:#2C5F2D;color:#fff}
+.sf-btn:focus-visible,.sf-campo input:focus-visible,.sf-campo select:focus-visible,.sf-radio input:focus-visible{outline:3px solid var(--accent-color);outline-offset:2px}
+.sf-copiado{font-size:.9em;color:#2C5F2D}
+.sf-tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.7rem;margin:1rem 0}
+.sf-tarjeta{border:1px solid var(--border-color);border-radius:8px;padding:.7rem .9rem}
+.sf-tarjeta .sf-anio{font-size:.85em;color:#555;font-weight:600}
+.sf-tarjeta b{display:block;font-size:1.5em;font-variant-numeric:tabular-nums}
+.sf-tarjeta small{display:block;color:#444;font-variant-numeric:tabular-nums}
+.sf-sube{color:#1e6b2f}.sf-baja{color:#a3361f}
+.sf-graf{position:relative;height:360px;margin:.5rem 0 1rem}
+.sf-graf-alto{height:520px}
+.sf-anios{margin:.3rem 0 .6rem}
+.sf-nota{font-size:.9em;color:#555}
+.sf-det{margin:1rem 0}
+.sf-det summary{cursor:pointer;font-weight:600}
+.sf-tabla-wrap{overflow-x:auto}
+.sf-tabla-wrap table{width:100%;border-collapse:collapse;margin:.5rem 0;min-width:520px}
+.sf-tabla-wrap th,.sf-tabla-wrap td{padding:.4rem .6rem;border-bottom:1px solid var(--border-color);text-align:right;font-variant-numeric:tabular-nums}
+.sf-tabla-wrap th:first-child,.sf-tabla-wrap td:first-child{text-align:left}
+.sf-barra{display:inline-block;height:.7em;background:#b5651d;border-radius:2px;vertical-align:middle;margin-left:.4rem}
+.sf-mapa{height:600px;border-radius:6px;border:1px solid var(--border-color);margin-top:.5rem}
+.sf-leyenda{display:flex;flex-wrap:wrap;gap:.3rem .9rem;font-size:.85em;margin:.5rem 0 1rem;align-items:center}
+.sf-sw{display:inline-block;width:.9em;height:.9em;border-radius:50%;border:1px solid #666;vertical-align:middle;margin-right:.25rem}
+.sf-campo input[type=search]{padding:.5rem .6rem;font:inherit;border:1px solid var(--border-color);border-radius:6px}
+.sf-fila-sel td{background:#fbf6e6;font-weight:600}
+.sf-cra{font-size:.8em;color:#555}
+@media (max-width:640px){.sf-graf{height:300px}.sf-graf-alto{height:460px}.sf-mapa{height:460px}}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var A0 = 2026, AF = 2050, N = 101;
+  var fE = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 0, useGrouping: 'always' });
+  var f1 = new Intl.NumberFormat('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  var f2 = new Intl.NumberFormat('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function signo(x, f) { return (x > 0 ? '+' : x < 0 ? '−' : '') + (f || fE).format(Math.abs(x)); }
+
+  var D, BARRIOS, MUNI, ratio = 25, gEsc, amb = 'ciudad', anioPir = 2050, resBase = 'actual80';
+  var H = {}; // hipótesis actuales {icf, mig, ev}
+  var gEvol, gPir;
+
+  // ---------- modelo ----------
+  function e0(q) {
+    var l = 1, e = 0;
+    for (var a = 0; a < N - 1; a++) { e += l * (1 - q[a] / 2); l *= 1 - q[a]; }
+    return e + l / Math.max(q[N - 1], 1e-6);
+  }
+  function factorMortalidad(q, ganancia) {
+    // factor f tal que e0(q*f) = e0(q) + ganancia (bisección)
+    var obj = e0(q) + ganancia, lo = 0.2, hi = 1.0;
+    if (ganancia <= 0) return 1;
+    for (var i = 0; i < 40; i++) {
+      var m = (lo + hi) / 2, qq = q.map(function (x) { return Math.min(x * m, 1); });
+      if (e0(qq) > obj) lo = m; else hi = m;
+    }
+    return (lo + hi) / 2;
+  }
+  function sumar(v, a0, a1) { var s = 0; for (var a = a0; a <= Math.min(a1, N - 1); a++) s += v[a]; return s; }
+  function total(p) { return sumar(p.H, 0, 100) + sumar(p.M, 0, 100); }
+
+  function proyecta(clave, h, extra) {
+    var A = D.ambitos[clave], q0 = D.qx, out = {};
+    var f = { H: factorMortalidad(q0.H, h.ev), M: factorMortalidad(q0.M, h.ev) };
+    var shape = A.fecundidad_por_edad, ssum = shape.reduce(function (s, x) { return s + x; }, 0);
+    var asfr = shape.map(function (x) { return x / ssum * h.icf / 5; });
+    // saldo migratorio: perfil observado + diferencia repartida con el perfil de los que llegan
+    var pos = 0; ['H', 'M'].forEach(function (s) { A.mig[s].forEach(function (x) { if (x > 0) pos += x; }); });
+    var difMig = h.mig - A.mig_total, mig = {};
+    ['H', 'M'].forEach(function (s) { mig[s] = A.mig[s].map(function (x) { return x + difMig * Math.max(x, 0) / pos; }); });
+    var p = { H: A.base.H.slice(), M: A.base.M.slice() };
+    out[A0] = p;
+    for (var t = A0; t < AF; t++) {
+      var k = Math.min((t - A0 + 0.5) / (AF - A0), 1), q = {};
+      ['H', 'M'].forEach(function (s) { q[s] = q0[s].map(function (x) { return Math.min(x * Math.pow(f[s], k), 1); }); });
+      var b = 0;
+      for (var g = 0; g < 7; g++) b += asfr[g] * sumar(p.M, 15 + 5 * g, 19 + 5 * g);
+      var n = {};
+      ['H', 'M'].forEach(function (s) {
+        var v = new Array(N), frac = s === 'H' ? 0.5122 : 0.4878;
+        v[0] = b * frac * (1 - q[s][0] / 2);
+        for (var a = 1; a < N; a++) v[a] = p[s][a - 1] * (1 - q[s][a - 1]);
+        v[N - 1] += p[s][N - 1] * (1 - q[s][N - 1]);
+        var ex = extra && extra[t + 1] ? extra[t + 1][s] : null;
+        for (a = 0; a < N; a++) v[a] = Math.max(v[a] + mig[s][a] + (ex ? ex[a] : 0), 0);
+        n[s] = v;
+      });
+      n.nac = b;
+      p = n; out[t + 1] = p;
+    }
+    return out;
+  }
+  function indic(p) {
+    var t = total(p), m65 = sumar(p.H, 65, 100) + sumar(p.M, 65, 100), m80 = sumar(p.H, 80, 100) + sumar(p.M, 80, 100);
+    var j15 = sumar(p.H, 0, 14) + sumar(p.M, 0, 14), act = sumar(p.H, 15, 64) + sumar(p.M, 15, 64);
+    var acum = 0, med = 0;
+    for (var a = 0; a < N; a++) { var x = p.H[a] + p.M[a]; if (acum + x >= t / 2) { med = a + (t / 2 - acum) / x; break; } acum += x; }
+    return { t: t, m65: m65, m80: m80, j15: j15, act: act, p65: 100 * m65 / t, p80: 100 * m80 / t, med: med };
+  }
+
+  // ---------- escenarios ----------
+  function presets(clave) {
+    var A = D.ambitos[clave], sal = Object.values(A.mig_por_anio);
+    var en = D.e0_nacional_proyectada, ganINE = ((en['2050'].H - en['2026'].H) + (en['2050'].M - en['2026'].M)) / 2;
+    var r50 = function (x) { return Math.round(x / 50) * 50; };
+    return {
+      bajo: { icf: 0.85, mig: r50(Math.min.apply(null, sal)), ev: 1 },
+      central: { icf: Math.round(A.icf_base * 20) / 20, mig: r50(A.mig_total), ev: Math.round(ganINE * 4) / 4 },
+      alto: { icf: 1.25, mig: r50(Math.max.apply(null, sal)), ev: 4 },
+      ganINE: ganINE
+    };
+  }
+
+  // ---------- interfaz ----------
+  var el = function (id) { return document.getElementById(id); };
+  function rangoMig(clave) {
+    var s = el('sfMig');
+    if (clave === 'ciudad') { s.min = -2000; s.max = 4000; } else { s.min = -6000; s.max = 6000; }
+  }
+  function leeURL() {
+    var u = new URLSearchParams(location.search);
+    if (u.get('amb') === 'provincia') amb = 'provincia';
+    var P = presets(amb).central;
+    H = {
+      icf: parseFloat(u.get('icf')) || P.icf,
+      mig: u.has('mig') && !isNaN(parseFloat(u.get('mig'))) ? parseFloat(u.get('mig')) : P.mig,
+      ev: u.has('ev') && !isNaN(parseFloat(u.get('ev'))) ? parseFloat(u.get('ev')) : P.ev
+    };
+    var y = parseInt(u.get('y'), 10); if ([2030, 2040, 2050].indexOf(y) >= 0) anioPir = y;
+    if (['actual80', 'actual65', 'ref5'].indexOf(u.get('res')) >= 0) resBase = u.get('res');
+  }
+  function escribeURL() {
+    var u = new URLSearchParams(location.search);
+    u.set('amb', amb); u.set('icf', H.icf); u.set('mig', H.mig); u.set('ev', H.ev); u.set('y', anioPir);
+    if (resBase !== 'actual80') u.set('res', resBase); else u.delete('res');
+    history.replaceState(null, '', location.pathname + '?' + u.toString() + location.hash);
+  }
+  function sincronizaControles() {
+    document.querySelector('input[name=sfAmb][value=' + amb + ']').checked = true;
+    document.querySelector('input[name=sfAnio][value="' + anioPir + '"]').checked = true;
+    el('sfResBase').value = resBase;
+    rangoMig(amb);
+    el('sfIcf').value = H.icf; el('sfMig').value = H.mig; el('sfEv').value = H.ev;
+    var A = D.ambitos[amb], P = presets(amb);
+    el('sfIcfV').textContent = f2.format(H.icf);
+    el('sfMigV').textContent = signo(H.mig) + ' personas';
+    el('sfEvV').textContent = '+' + f2.format(H.ev);
+    el('sfIcfAyuda').textContent = 'Últimos tres años (' + A.fecundidad_anios.join('-') + '): ' + f2.format(A.icf_base) + '.';
+    var anios = Object.keys(A.mig_por_anio);
+    el('sfMigAyuda').textContent = 'Personas que llegan menos las que se van. Media ' + A.mig_ventana.join('-') + ': ' + signo(A.mig_total) + ' al año. Desde ' + anios[0] + ' ha ido de ' + signo(Math.min.apply(null, Object.values(A.mig_por_anio))) + ' a ' + signo(Math.max.apply(null, Object.values(A.mig_por_anio))) + '.';
+    el('sfEvAyuda').textContent = 'El INE proyecta para España unos ' + f1.format(P.ganINE) + ' años más entre 2026 y 2050.';
+    ['bajo', 'central', 'alto'].forEach(function (k) {
+      var p = P[k], b = document.querySelector('[data-preset=' + k + ']');
+      b.setAttribute('aria-pressed', String(Math.abs(p.icf - H.icf) < 1e-6 && p.mig === H.mig && Math.abs(p.ev - H.ev) < 1e-6));
+    });
+  }
+
+  function pinta() {
+    sincronizaControles();
+    escribeURL();
+    var A = D.ambitos[amb], P = presets(amb);
+    var esc0 = proyecta(amb, H), bajo = proyecta(amb, P.bajo), alto = proyecta(amb, P.alto);
+    var i0 = indic(esc0[A0]);
+
+    // tarjetas
+    var html = '<div class="sf-tarjeta"><span class="sf-anio">2026 (dato real)</span><b>' + fE.format(i0.t) + '</b><small>' + f1.format(i0.p65) + ' % con 65 o más</small><small>Edad mediana: ' + f1.format(i0.med) + '</small></div>';
+    [2030, 2040, 2050].forEach(function (y) {
+      var i = indic(esc0[y]), d = i.t - i0.t, lo = total(bajo[y]), hi = total(alto[y]);
+      html += '<div class="sf-tarjeta"><span class="sf-anio">' + y + '</span><b>' + fE.format(Math.round(i.t / 100) * 100) + '</b>' +
+        '<small class="' + (d >= 0 ? 'sf-sube' : 'sf-baja') + '">' + signo(Math.round(d / 100) * 100) + ' (' + signo(100 * d / i0.t, f1) + ' %)</small>' +
+        '<small>' + f1.format(i.p65) + ' % con 65 o más</small><small>Rango: ' + fE.format(Math.round(lo / 1000) * 1000) + ' a ' + fE.format(Math.round(hi / 1000) * 1000) + '</small></div>';
+    });
+    el('sfTarjetas').innerHTML = html;
+
+    // evolución
+    var obs = A.serie, anios = [];
+    var a1 = Math.min.apply(null, Object.keys(obs).map(Number));
+    for (var y = a1; y <= AF; y++) anios.push(y);
+    var dObs = anios.map(function (y) { return obs[y] !== undefined ? obs[y] : null; });
+    var dEsc = anios.map(function (y) { return y >= A0 ? Math.round(total(esc0[y])) : null; });
+    var dLo = anios.map(function (y) { return y >= A0 ? Math.round(total(bajo[y])) : null; });
+    var dHi = anios.map(function (y) { return y >= A0 ? Math.round(total(alto[y])) : null; });
+    var sets = [
+      { label: 'Escenario bajo', data: dLo, borderColor: 'rgba(0,0,0,0)', pointRadius: 0, fill: false },
+      { label: 'Rango entre escenario bajo y alto', data: dHi, borderColor: 'rgba(0,0,0,0)', backgroundColor: 'rgba(120,120,120,0.18)', pointRadius: 0, fill: '-1' },
+      { label: 'Observado', data: dObs, borderColor: '#222', backgroundColor: '#222', pointRadius: 2.5, borderWidth: 2 },
+      { label: 'Tu escenario', data: dEsc, borderColor: '#2C5F2D', backgroundColor: '#2C5F2D', pointRadius: 0, borderWidth: 3 }
+    ];
+    if (A.proyeccion_ine) {
+      sets.push({ label: 'Proyección oficial del INE', data: anios.map(function (y) { return A.proyeccion_ine[y] !== undefined ? A.proyeccion_ine[y] : null; }), borderColor: '#b5651d', borderDash: [6, 4], pointRadius: 0, borderWidth: 2 });
+    }
+    var cfg = {
+      type: 'line', data: { labels: anios, datasets: sets },
+      options: {
+        responsive: true, maintainAspectRatio: false, animation: false, spanGaps: false,
+        interaction: { mode: 'index', intersect: false },
+        plugins: {
+          legend: { labels: { filter: function (it) { return it.text !== 'Escenario bajo'; } } },
+          tooltip: { callbacks: { label: function (c) { return c.parsed.y == null ? null : c.dataset.label.replace('Rango entre escenario bajo y alto', 'Escenario alto') + ': ' + fE.format(c.parsed.y); } } }
+        },
+        scales: { y: { ticks: { callback: function (v) { return fE.format(v); } } } }
+      }
+    };
+    if (gEvol) { gEvol.data = cfg.data; gEvol.update(); } else gEvol = new Chart(el('sfEvol'), cfg);
+    el('sfNotaEvol').textContent = (amb === 'ciudad' ? 'Municipio de Salamanca. Observado: Censo anual del INE a 1 de enero (2021-2026).' : 'Provincia de Salamanca. Observado: Estadística Continua de Población del INE a 1 de enero.') +
+      ' Desde 2026, tu escenario y el rango entre el bajo y el alto.' + (A.proyeccion_ine ? ' En línea discontinua, la proyección oficial del INE hasta 2041.' : '');
+
+    // pirámide (grupos de 5 años)
+    var grupos = [], pH0 = [], pM0 = [], pH1 = [], pM1 = [], p1 = esc0[anioPir], p0 = esc0[A0];
+    for (var g = 0; g <= 90; g += 5) {
+      var hasta = g === 90 ? 100 : g + 4;
+      grupos.push(g === 90 ? '90 o más' : g + '-' + hasta);
+      pH0.push(-Math.round(sumar(p0.H, g, hasta))); pM0.push(Math.round(sumar(p0.M, g, hasta)));
+      pH1.push(-Math.round(sumar(p1.H, g, hasta))); pM1.push(Math.round(sumar(p1.M, g, hasta)));
+    }
+    grupos.reverse(); [pH0, pM0, pH1, pM1].forEach(function (v) { v.reverse(); });
+    var cfgP = {
+      type: 'bar',
+      data: {
+        labels: grupos, datasets: [
+          { label: 'Hombres ' + anioPir, data: pH1, backgroundColor: 'rgba(36,113,163,0.75)', grouped: false, order: 2 },
+          { label: 'Mujeres ' + anioPir, data: pM1, backgroundColor: 'rgba(181,101,29,0.75)', grouped: false, order: 2 },
+          { label: 'Hombres 2026', data: pH0, backgroundColor: 'rgba(0,0,0,0)', borderColor: '#123', borderWidth: 1.5, grouped: false, order: 1 },
+          { label: 'Mujeres 2026', data: pM0, backgroundColor: 'rgba(0,0,0,0)', borderColor: '#321', borderWidth: 1.5, grouped: false, order: 1 }
+        ]
+      },
+      options: {
+        indexAxis: 'y', responsive: true, maintainAspectRatio: false, animation: false,
+        plugins: { tooltip: { callbacks: { label: function (c) { return c.dataset.label + ': ' + fE.format(Math.abs(c.parsed.x)); } } } },
+        scales: { x: { ticks: { callback: function (v) { return fE.format(Math.abs(v)); } } }, y: { stacked: true } }
+      }
+    };
+    if (gPir) { gPir.data = cfgP.data; gPir.update(); } else gPir = new Chart(el('sfPiramide'), cfgP);
+
+    // etapas
+    var ET = [['0 a 2 años (escuela infantil)', 0, 2], ['3 a 5 años (infantil)', 3, 5], ['6 a 11 años (primaria)', 6, 11], ['12 a 17 años (secundaria)', 12, 17], ['18 a 24 años', 18, 24], ['25 a 64 años', 25, 64], ['65 a 79 años', 65, 79], ['80 años o más', 80, 100]];
+    var t = '<table><thead><tr><th>Edad</th><th>2026</th><th>2030</th><th>2040</th><th>2050</th><th>Cambio 2026-2050</th></tr></thead><tbody>';
+    ET.forEach(function (e) {
+      var v = [2026, 2030, 2040, 2050].map(function (y) { var p = esc0[y]; return sumar(p.H, e[1], e[2]) + sumar(p.M, e[1], e[2]); });
+      var d = 100 * (v[3] - v[0]) / v[0];
+      t += '<tr><td>' + e[0] + '</td>' + v.map(function (x) { return '<td>' + fE.format(Math.round(x / 10) * 10) + '</td>'; }).join('') + '<td class="' + (d >= 0 ? 'sf-sube' : 'sf-baja') + '">' + signo(d, f1) + ' %</td></tr>';
+    });
+    el('sfEtapas').innerHTML = t + '</tbody></table>';
+
+    pintaBarrios();
+    pintaResidencias();
+    pintaEscuelas(esc0);
+    pintaEmpresa();
+  }
+
+  function pintaBarrios() {
+    var c = proyecta('ciudad', amb === 'ciudad' ? H : presets('ciudad').central);
+    var p0 = c[A0], p1 = c[anioPir];
+    var g = function (p, a0, a1) { return sumar(p.H, a0, a1) + sumar(p.M, a0, a1); };
+    var f0 = g(p1, 0, 14) / g(p0, 0, 14), f15 = g(p1, 15, 64) / g(p0, 15, 64), f65 = g(p1, 65, 100) / g(p0, 65, 100);
+    var filas = BARRIOS.filter(function (b) { return b[1] >= 500; }).map(function (b) {
+      var hoy = 100 * b[4] / b[1], n0 = b[2] * f0, n15 = b[3] * f15, n65 = b[4] * f65;
+      return { n: b[0], hab: b[1], hoy: hoy, fut: 100 * n65 / (n0 + n15 + n65), rel: b[3] / b[4] };
+    }).sort(function (a, b) { return b.fut - a.fut; });
+    function tabla(lista) {
+      var t = '<table><thead><tr><th>Barrio</th><th>Habitantes (capa IDE)</th><th>65 o más hoy</th><th>65 o más en ' + anioPir + ' (estimado)</th><th>Adultos de 15-64 por cada mayor</th></tr></thead><tbody>';
+      lista.forEach(function (r) {
+        t += '<tr><td>' + esc(r.n) + '</td><td>' + fE.format(r.hab) + '</td><td>' + f1.format(r.hoy) + ' %</td><td>' + f1.format(r.fut) + ' %<span class="sf-barra" style="width:' + (r.fut * 1.2).toFixed(0) + 'px" aria-hidden="true"></span></td><td>' + f1.format(r.rel) + '</td></tr>';
+      });
+      return t + '</tbody></table>';
+    }
+    el('sfBarrios').innerHTML = '<p class="sf-nota">Los 10 barrios con más peso de mayores en ' + anioPir + ' según ' + (amb === 'ciudad' ? 'tu escenario' : 'el escenario central de la ciudad') + '. Solo barrios con 500 habitantes o más.</p>' + tabla(filas.slice(0, 10));
+    el('sfBarriosTodos').innerHTML = tabla(filas);
+  }
+
+
+  function pintaEscuelas(esc0) {
+    if (!MUNI) return;
+    var A = D.ambitos[amb], b = A.base, edadT = function (a) { return b.H[a] + b.M[a]; };
+    var sumE = function (a0, a1) { var s = 0; for (var a = a0; a <= a1; a++) s += edadT(a); return s; };
+    var hoy = sumE(6, 11), y30 = sumE(2, 7), y32 = sumE(0, 5);
+    var e32 = sumar(esc0[2032].H, 6, 11) + sumar(esc0[2032].M, 6, 11);
+    var aulas = function (n) { return Math.round(n / ratio); };
+    el('sfRatioV').textContent = ratio;
+    var tj = function (tit, v, sub, cls) { return '<div class="sf-tarjeta"><span class="sf-anio">' + tit + '</span><b>' + v + '</b><small' + (cls ? ' class="' + cls + '"' : '') + '>' + sub + '</small></div>'; };
+    el('sfEscResumen').innerHTML =
+      tj('Niños de 6 a 11 años hoy', fE.format(Math.round(hoy)), (amb === 'ciudad' ? 'en la capital' : 'en la provincia') + ', edad de primaria') +
+      tj('En 2030, ya nacidos', fE.format(Math.round(y30)), signo(Math.round(y30 - hoy)) + ' (' + signo(100 * (y30 - hoy) / hoy, f1) + ' %)', y30 >= hoy ? 'sf-sube' : 'sf-baja') +
+      tj('En 2032, ya nacidos', fE.format(Math.round(y32)), signo(Math.round(y32 - hoy)) + ' (' + signo(100 * (y32 - hoy) / hoy, f1) + ' %)', y32 >= hoy ? 'sf-sube' : 'sf-baja') +
+      tj('En 2032 con tu escenario', fE.format(Math.round(e32 / 10) * 10), 'con el saldo migratorio de ' + signo(H.mig) + ' al año') +
+      tj('Aulas de primaria en 2032', signo(aulas(y32 - hoy)), 'equivalentes, a ' + ratio + ' alumnos por aula (ya nacidos)', y32 >= hoy ? 'sf-sube' : 'sf-baja');
+    // gráfico: niños que cumplen 6 años cada año (edad 6-k hoy -> 6 años en 2026+k)
+    var lab = [], val = [];
+    for (var k = 0; k <= 6; k++) { lab.push(String(A0 + k)); val.push(Math.round(edadT(6 - k))); }
+    el('sfEscNota').textContent = (amb === 'ciudad' ? 'Capital.' : 'Provincia.') + ' Niños que tienen 6 años en cada año (edad de empezar primero de primaria), según cuántos hay hoy de cada edad. No incluye mudanzas.';
+    var cfg = { type: 'bar', data: { labels: lab, datasets: [{ label: 'Niños de 6 años', data: val, backgroundColor: '#2C5F2D' }] },
+      options: { responsive: true, maintainAspectRatio: false, animation: false, plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (c) { return fE.format(c.parsed.y) + ' niños'; } } } },
+        scales: { y: { beginAtZero: true, ticks: { callback: function (v) { return fE.format(v); } } } } } };
+    if (gEsc) { gEsc.data = cfg.data; gEsc.update(); } else gEsc = new Chart(el('sfEscGraf'), cfg);
+
+    // barrios
+    var porB = {};
+    D.escuelas_ciudad.forEach(function (c) { if (!c[2]) return; (porB[c[2]] = porB[c[2]] || []).push(c); });
+    var filas = BARRIOS.filter(function (x) { return porB[x[0]]; }).map(function (x) {
+      var cs = porB[x[0]], pub = cs.filter(function (c) { return c[1] === 'Público'; }).length;
+      return { n: x[0], ninos: x[2], cs: cs, pub: pub, por: x[2] / cs.length };
+    }).sort(function (a, b) { return a.por - b.por; });
+    var sinCol = BARRIOS.filter(function (x) { return !porB[x[0]] && x[2] >= 300; }).map(function (x) { return x[0] + ' (' + fE.format(x[2]) + ')'; });
+    var t = '<table><thead><tr><th>Barrio</th><th>Colegios con primaria</th><th>Públicos</th><th>Menores de 15</th><th>Menores de 15 por colegio</th></tr></thead><tbody>';
+    filas.forEach(function (r) {
+      t += '<tr><td>' + esc(r.n) + '<br><span class="sf-cra">' + esc(r.cs.map(function (c) { return c[0]; }).join(' · ')) + '</span></td><td>' + r.cs.length + '</td><td>' + r.pub + '</td><td>' + fE.format(r.ninos) + '</td><td>' + fE.format(Math.round(r.por)) + '</td></tr>';
+    });
+    el('sfEscBarrios').innerHTML = t + '</tbody></table>' + (sinCol.length ? '<p class="sf-nota">Barrios con 300 o más menores de 15 años y ningún colegio con primaria dentro de sus límites: ' + esc(sinCol.join(', ')) + '.</p>' : '');
+
+    // pueblos
+    var P = MUNI.municipios.filter(function (m) { return m.col.length; }).map(function (m) {
+      var s = function (a0, a1) { var v = 0; for (var a = a0; a <= a1; a++) v += m.e[a]; return v; };
+      return { m: m, hoy: s(6, 11), y30: s(2, 7), y32: s(0, 5) };
+    }).sort(function (a, b) { return a.y32 - b.y32 || a.hoy - b.hoy; });
+    el('sfEscPueblosNota').textContent = 'Los ' + P.length + ' municipios de la provincia, sin contar la capital, donde tiene su sede algún colegio con primaria según el directorio de la Junta (curso ' + (MUNI.curso_directorio || '') + '). Ordenados de menos a más niños de 6 a 11 años en 2032. Solo cuenta los niños empadronados en el propio municipio. En los CRA, marcados así, los alumnos vienen también de pueblos vecinos.';
+    function tablaP(lista) {
+      var t = '<table><thead><tr><th>Municipio y colegio</th><th>6 a 11 años hoy</th><th>En 2030</th><th>En 2032</th><th>Cambio a 2032</th></tr></thead><tbody>';
+      lista.forEach(function (r) {
+        var nom = r.m.f ? '<a href="/municipios/' + esc(r.m.f) + '">' + esc(r.m.n) + '</a>' : esc(r.m.n);
+        var cols = r.m.col.map(function (c) { return esc(c.n) + (c.cra ? ' (CRA)' : '') + (c.pub ? '' : ' (privado o concertado)'); }).join(' · ');
+        var d = r.y32 - r.hoy;
+        t += '<tr><td>' + nom + '<br><span class="sf-cra">' + cols + '</span></td><td>' + fE.format(r.hoy) + '</td><td>' + fE.format(r.y30) + '</td><td>' + fE.format(r.y32) + '</td><td class="' + (d >= 0 ? 'sf-sube' : 'sf-baja') + '">' + signo(d) + '</td></tr>';
+      });
+      return t + '</tbody></table>';
+    }
+    el('sfEscPueblos').innerHTML = tablaP(P.slice(0, 15));
+    el('sfEscPueblosTodos').innerHTML = tablaP(P);
+  }
+
+
+  // ---------- nueva empresa ----------
+  var EM = { dir: 1000, mul: 0.5, loc: 50, cap: 60, hog: null, anio: 2028 }, gEm;
+  function extraEmpresa(hogaresCap, hogSize, anio) {
+    // hogares que llegan a la capital repartidos en tres años; estructura por edad simple
+    var ex = {}, adultosExtra = (hogSize - 1) / 2, ninos = (hogSize - 1) / 2;
+    for (var k = 0; k < 3; k++) {
+      var hh = hogaresCap / 3, y = anio + k + 1, v = { H: new Array(N).fill(0), M: new Array(N).fill(0) };
+      for (var a = 25; a <= 49; a++) { var adultos = hh * (1 + adultosExtra) / 25; v.H[a] += adultos / 2; v.M[a] += adultos / 2; }
+      for (a = 0; a <= 14; a++) { var c = hh * ninos / 15; v.H[a] += c / 2; v.M[a] += c / 2; }
+      ex[y] = v;
+    }
+    return ex;
+  }
+  function pintaEmpresa() {
+    if (EM.hog === null) EM.hog = D.hogar_ciudad.valor;
+    var hC = amb === 'ciudad' ? H : presets('ciudad').central;
+    var empleos = EM.dir * (1 + EM.mul), foraneos = empleos * (1 - EM.loc / 100), hogCap = foraneos * EM.cap / 100;
+    var personas = foraneos * EM.hog, personasCap = hogCap * EM.hog, ninosLlegan = foraneos * (EM.hog - 1) / 2;
+    el('sfEmDirV').textContent = fE.format(EM.dir); el('sfEmMulV').textContent = f1.format(EM.mul); el('sfEmLocV').textContent = EM.loc + ' %';
+    el('sfEmCapV').textContent = EM.cap + ' %'; el('sfEmHogV').textContent = f1.format(EM.hog); el('sfEmAnioV').textContent = EM.anio;
+    el('sfEmHog').value = EM.hog;
+    var P = D.paro;
+    el('sfEmLocAyuda').innerHTML = 'Hay ' + fE.format(P.provincia) + ' parados en la provincia y ' + fE.format(P.capital) + ' en la capital (' + esc(P.fuente) + ', ' + esc(P.mes) + ', ver <a href="' + P.pagina + '">desempleo</a>). Que estén parados no significa que encajen en los puestos.';
+    el('sfEmHogAyuda').textContent = 'Tamaño medio del hogar en la capital: ' + f1.format(D.hogar_ciudad.valor) + ' personas (INE, ' + D.hogar_ciudad.anio + ').';
+    var base = proyecta('ciudad', hC), con = proyecta('ciudad', hC, extraEmpresa(hogCap, EM.hog, EM.anio));
+    var d50 = total(con[2050]) - total(base[2050]);
+    var n50 = (sumar(con[2050].H, 0, 14) + sumar(con[2050].M, 0, 14)) - (sumar(base[2050].H, 0, 14) + sumar(base[2050].M, 0, 14));
+    var tj = function (tit, v, sub) { return '<div class="sf-tarjeta"><span class="sf-anio">' + tit + '</span><b>' + v + '</b><small>' + sub + '</small></div>'; };
+    var r10 = function (x) { return fE.format(Math.round(x / 10) * 10); };
+    el('sfEmResumen').innerHTML =
+      tj('Empleos en total', r10(empleos), fE.format(EM.dir) + ' directos y ' + r10(empleos - EM.dir) + ' indirectos e inducidos') +
+      tj('Personas que se mudan a la provincia', r10(personas), r10(foraneos) + ' hogares; ' + r10(personasCap) + ' personas en la capital') +
+      tj('Viviendas que harían falta', r10(foraneos), r10(hogCap) + ' en la capital y ' + r10(foraneos - hogCap) + ' fuera') +
+      tj('Niños de 0 a 14 años que llegan', r10(ninosLlegan), 'unos ' + r10(ninosLlegan * 6 / 15) + ' en edad de primaria') +
+      tj('Puestos para gente de aquí', r10(empleos * EM.loc / 100), 'como máximo, si se cubren con residentes') +
+      tj('Capital en 2050', signo(Math.round(d50 / 10) * 10), 'habitantes más que sin la empresa; ' + signo(Math.round(n50 / 10) * 10) + ' menores de 15');
+    var anios = [], sb = [], sc = [];
+    for (var y = A0; y <= AF; y++) { anios.push(y); sb.push(Math.round(total(base[y]))); sc.push(Math.round(total(con[y]))); }
+    var cfg = { type: 'line', data: { labels: anios, datasets: [
+      { label: 'Sin la empresa', data: sb, borderColor: '#888', borderDash: [6, 4], pointRadius: 0, borderWidth: 2 },
+      { label: 'Con la empresa', data: sc, borderColor: '#2C5F2D', pointRadius: 0, borderWidth: 3 }] },
+      options: { responsive: true, maintainAspectRatio: false, animation: false, interaction: { mode: 'index', intersect: false },
+        plugins: { tooltip: { callbacks: { label: function (c) { return c.dataset.label + ': ' + fE.format(c.parsed.y); } } } },
+        scales: { y: { ticks: { callback: function (v) { return fE.format(v); } } } } } };
+    if (gEm) { gEm.data = cfg.data; gEm.update(); } else gEm = new Chart(el('sfEmGraf'), cfg);
+    el('sfEmNota').textContent = 'Población de la capital con ' + (amb === 'ciudad' ? 'tu escenario' : 'el escenario central de la ciudad') + ', con y sin las llegadas de la empresa. Las familias que llegan tienen hijos con la fecundidad del escenario: por eso la diferencia sigue creciendo un poco después de las llegadas.';
+  }
+
+
+  // ---------- clima ----------
+  function iniciaClima(C) {
+    var uMax = 35, uMin = 20, gCl;
+    var PER = Object.keys(C.proyecciones), MOD = C.modelos;
+    var obsA = C.observado_anual, anios = Object.keys(obsA).map(Number).sort(function (a, b) { return a - b; });
+    var ultimos = anios.slice(-10);
+    function mediaObs(f) { return ultimos.reduce(function (a, y) { return a + f(obsA[y]); }, 0) / ultimos.length; }
+    function med(v) { var s = v.slice().sort(function (a, b) { return a - b; }), n = s.length; return n % 2 ? s[(n - 1) / 2] : (s[n / 2 - 1] + s[n / 2]) / 2; }
+    function proy(per, f) { var v = MOD.map(function (m) { return f(C.proyecciones[per][m]); }); return { m: med(v), lo: Math.min.apply(null, v), hi: Math.max.apply(null, v) }; }
+    function celda(r, fmt) { return '<td>' + fmt(r.m) + (MOD.length > 1 ? ' <span class="sf-cra">(' + fmt(r.lo) + ' a ' + fmt(r.hi) + ')</span>' : '') + '</td>'; }
+    function pintaC() {
+      var iM = C.umbrales_max.indexOf(uMax), iN = C.umbrales_min.indexOf(uMin);
+      el('sfClMaxV').textContent = uMax + ' °C'; el('sfClMinV').textContent = uMin + ' °C';
+      var fD = function (x) { return fE.format(Math.round(x)); }, fT = function (x) { return f1.format(x) + ' °C'; }, fL = function (x) { return fE.format(Math.round(x)) + ' mm'; };
+      var filas = [
+        ['Temperatura media anual', function (o) { return o.tmedia; }, fT],
+        ['Máxima media en verano (junio-agosto)', function (o) { return o.tmax_media_verano; }, fT],
+        ['Días con máxima de ' + uMax + ' °C o más', function (o) { return o.dias_max[iM]; }, fD],
+        ['Noches con mínima de ' + uMin + ' °C o más', function (o) { return o.noches_min[iN]; }, fD],
+        ['Días de helada (mínima bajo 0 °C)', function (o) { return o.heladas[0]; }, fD],
+        ['Lluvia al año', function (o) { return o.lluvia; }, fL]
+      ];
+      var t = '<table><thead><tr><th>Al año, de media</th><th>' + C.base + ' (observado)</th><th>' + ultimos[0] + '-' + ultimos[ultimos.length - 1] + ' (observado)</th>' + PER.map(function (p) { return '<th>' + p + ' (modelos)</th>'; }).join('') + '</tr></thead><tbody>';
+      filas.forEach(function (f) {
+        t += '<tr><td>' + f[0] + '</td><td>' + f[2](f[1](C.observado_base)) + '</td><td>' + f[2](mediaObs(f[1])) + '</td>' + PER.map(function (p) { return celda(proy(p, f[1]), f[2]); }).join('') + '</tr>';
+      });
+      el('sfClTabla').innerHTML = t + '</tbody></table><p class="sf-nota">Observado: reanálisis ERA5. Modelos: mediana de ' + MOD.length + ' modelo' + (MOD.length > 1 ? 's' : '') + ' CMIP6 HighResMIP' + (MOD.length > 1 ? ' y, entre paréntesis, el más bajo y el más alto' : '') + '.</p>';
+      el('sfClTitGraf').textContent = 'Días con máxima de ' + uMax + ' °C o más, año a año';
+      // gráfico
+      var lab = [], obs = [], banda = [], mediana = [];
+      for (var y = anios[0]; y <= 2050; y++) {
+        lab.push(y);
+        obs.push(obsA[y] ? obsA[y].dias_max[iM] : null);
+        var per = PER.filter(function (p) { var a = p.split('-'); return y >= +a[0] && y <= +a[1]; })[0];
+        if (per) { var r = proy(per, function (o) { return o.dias_max[iM]; }); banda.push([r.lo, r.hi]); mediana.push(r.m); }
+        else { banda.push(null); mediana.push(null); }
+      }
+      var cfg = { data: { labels: lab, datasets: [
+        { type: 'bar', label: 'Observado (ERA5)', data: obs, backgroundColor: '#b5651d', order: 2 },
+        { type: 'bar', label: 'Rango de los modelos', data: banda, backgroundColor: 'rgba(120,120,120,0.25)', barPercentage: 1, categoryPercentage: 1, order: 3 },
+        { type: 'line', label: 'Mediana de los modelos', data: mediana, borderColor: '#2C5F2D', borderWidth: 3, pointRadius: 0, order: 1 }
+      ] }, options: { responsive: true, maintainAspectRatio: false, animation: false, interaction: { mode: 'index', intersect: false },
+        plugins: { tooltip: { callbacks: { label: function (c) { var v = c.raw; if (v == null) return null; return c.dataset.label + ': ' + (Array.isArray(v) ? fE.format(Math.round(v[0])) + ' a ' + fE.format(Math.round(v[1])) : fE.format(Math.round(v))); } } } },
+        scales: { x: { stacked: true, ticks: { maxTicksLimit: 12 } }, y: { beginAtZero: true, title: { display: true, text: 'días al año' } } } } };
+      if (gCl) { gCl.data = cfg.data; gCl.update(); } else gCl = new Chart(el('sfClGraf'), cfg);
+      var max = anios.reduce(function (a, y) { return obsA[y].dias_max[iM] > obsA[a].dias_max[iM] ? y : a; }, anios[0]);
+      el('sfClNota').textContent = 'Barras marrones: días observados cada año (ERA5, ' + anios[0] + '-' + anios[anios.length - 1] + '). El año con más días fue ' + max + ', con ' + fE.format(obsA[max].dias_max[iM]) + '. Banda gris y línea verde: lo que dan los modelos para un año típico de cada periodo. Un año concreto puede quedar muy por encima o por debajo.';
+    }
+    el('sfClMax').addEventListener('input', function () { uMax = parseInt(this.value, 10); pintaC(); });
+    el('sfClMin').addEventListener('input', function () { uMin = parseInt(this.value, 10); pintaC(); });
+    pintaC();
+  }
+
+  function pintaResidencias() {
+    var R = D.residencias, c = proyecta('ciudad', amb === 'ciudad' ? H : presets('ciudad').central);
+    var i0 = indic(c[A0]);
+    var cob80 = R.plazas / i0.m80, cob65 = R.plazas / i0.m65;
+    el('sfResIntro').innerHTML = 'Hoy hay <b>' + fE.format(R.plazas) + ' plazas</b> en las ' + R.centros + ' residencias de mayores de la capital: ' + f1.format(100 * cob65) + ' por cada 100 mayores de 65 años y ' + f1.format(100 * cob80) + ' por cada 100 mayores de 80. La necesidad de plaza se concentra sobre todo a partir de los 80. La tabla calcula cuántas plazas harían falta para mantener la cobertura elegida' + (amb === 'ciudad' ? ' en tu escenario.' : ' en el escenario central de la ciudad.');
+    var t = '<table><thead><tr><th>Año</th><th>Mayores de 65</th><th>Mayores de 80</th><th>Plazas necesarias</th><th>Frente a las ' + fE.format(R.plazas) + ' de hoy</th></tr></thead><tbody>';
+    [2026, 2030, 2040, 2050].forEach(function (y) {
+      var i = indic(c[y]);
+      var nec = resBase === 'actual80' ? i.m80 * cob80 : resBase === 'actual65' ? i.m65 * cob65 : i.m65 * 0.05;
+      nec = Math.round(nec / 10) * 10;
+      var d = nec - R.plazas;
+      t += '<tr><td>' + y + '</td><td>' + fE.format(Math.round(i.m65 / 10) * 10) + '</td><td>' + fE.format(Math.round(i.m80 / 10) * 10) + '</td><td>' + fE.format(nec) + '</td><td class="' + (d > 0 ? 'sf-baja' : 'sf-sube') + '">' + (y === 2026 || Math.abs(d) < 20 ? '≈ como hoy' : d > 0 ? 'faltarían ' + fE.format(d) : 'sobrarían ' + fE.format(-d)) + '</td></tr>';
+    });
+    el('sfRes').innerHTML = t + '</tbody></table>';
+  }
+
+
+  // ---------- municipios ----------
+  function iniciaMunicipios(MD) {
+    var MU = MD.municipios, desde0 = MD.serie_desde;
+    var SEN = [
+      { id: 'perdida', nombre: 'Pérdida de población', ayuda: 'Variación desde el año elegido' },
+      { id: 'mayores', nombre: 'Envejecimiento', ayuda: 'Porcentaje con 65 años o más' },
+      { id: 'ninos', nombre: 'Falta de niños', ayuda: 'Porcentaje de menores de 15 años (menos, más riesgo)' },
+      { id: 'tamano', nombre: 'Tamaño pequeño', ayuda: 'Habitantes en 2026 (menos, más riesgo)' },
+      { id: 'mujeres', nombre: 'Falta de mujeres jóvenes', ayuda: 'Hombres por cada mujer de 20 a 39 años' },
+      { id: 'inercia', nombre: 'Pérdida sin llegadas', ayuda: 'Cambio hasta 2050 si nadie llegase ni se fuese' }
+    ];
+    var COL = ['#1a9850', '#91cf60', '#fee08b', '#fc8d59', '#d73027'];
+    var NIV = ['Muy bajo', 'Bajo', 'Medio', 'Alto', 'Muy alto'];
+    var pesos = {}, desde = 2016, sel = null, mapa, capa, circulos = {};
+    var u = new URLSearchParams(location.search);
+    SEN.forEach(function (s) { var v = parseFloat(u.get('p_' + s.id)); pesos[s.id] = isNaN(v) ? 1 : Math.max(0, Math.min(3, v)); });
+    if (['1996', '2006', '2016'].indexOf(u.get('desde')) >= 0) desde = parseInt(u.get('desde'), 10);
+
+    var hp = '';
+    SEN.forEach(function (s) {
+      hp += '<div class="sf-campo"><label for="sfP_' + s.id + '">' + s.nombre + ' <output id="sfPV_' + s.id + '"></output></label>' +
+        '<input type="range" id="sfP_' + s.id + '" min="0" max="3" step="0.5" value="' + pesos[s.id] + '"><small>' + s.ayuda + '</small></div>';
+    });
+    el('sfPesos').innerHTML = hp;
+    el('sfMuniDesde').value = String(desde);
+    el('sfMuniLista').innerHTML = MU.map(function (m) { return '<option value="' + esc(m.n) + '">'; }).join('');
+
+    function pob(m, y) { var v = m.s[y - desde0]; if (v == null) v = m.s[y - desde0 + 1]; return v; }
+    function datos(m) {
+      var p = m.s[m.s.length - 1], p0 = pob(m, desde), tot = m.g.reduce(function (a, b) { return a + b; }, 0) || 1;
+      var anios = 2026 - desde, r = p0 > 0 && p > 0 ? Math.pow(p / p0, 1 / anios) - 1 : -1;
+      return {
+        pob: p, cambio: p0 ? 100 * (p - p0) / p0 : 0, p65: 100 * (m.g[5] + m.g[6]) / tot, p15: 100 * (m.g[0] + m.g[1]) / tot,
+        n04: m.g[0], ratio: m.m2039 > 0 ? m.h2039 / m.m2039 : (m.h2039 > 0 ? 5 : 1),
+        inercia: p ? 100 * (m.i50 - p) / p : 0, tend: Math.round(p * Math.pow(1 + r, 24))
+      };
+    }
+    MU.forEach(function (m) { m.d = datos(m); });
+    function percentil(valores) {
+      // percentil medio con empates; mayor valor = más riesgo
+      var orden = valores.map(function (v, i) { return [v, i]; }).sort(function (a, b) { return a[0] - b[0]; }), out = new Array(valores.length), n = valores.length;
+      for (var i = 0; i < n;) { var j = i; while (j + 1 < n && orden[j + 1][0] === orden[i][0]) j++; var pr = 100 * ((i + j) / 2) / (n - 1); for (var k = i; k <= j; k++) out[orden[k][1]] = pr; i = j + 1; }
+      return out;
+    }
+    function calcula() {
+      MU.forEach(function (m) { m.d = datos(m); });
+      var R = {
+        perdida: percentil(MU.map(function (m) { return -m.d.cambio; })),
+        mayores: percentil(MU.map(function (m) { return m.d.p65; })),
+        ninos: percentil(MU.map(function (m) { return -m.d.p15; })),
+        tamano: percentil(MU.map(function (m) { return -m.d.pob; })),
+        mujeres: percentil(MU.map(function (m) { return m.d.ratio; })),
+        inercia: percentil(MU.map(function (m) { return -m.d.inercia; }))
+      };
+      var sp = SEN.reduce(function (a, s) { return a + pesos[s.id]; }, 0) || 1;
+      MU.forEach(function (m, i) {
+        var v = 0; SEN.forEach(function (s) { v += pesos[s.id] * R[s.id][i]; });
+        m.idx = sp ? v / sp : 0;
+      });
+      var ord = MU.slice().sort(function (a, b) { return b.idx - a.idx; });
+      ord.forEach(function (m, i) { m.rank = i + 1; m.niv = Math.min(4, Math.floor(5 * (MU.length - 1 - i) / MU.length)); });
+      return ord;
+    }
+    function fila(m) {
+      var nom = m.f ? '<a href="/municipios/' + esc(m.f) + '">' + esc(m.n) + '</a>' : esc(m.n);
+      return '<tr' + (sel === m.c ? ' class="sf-fila-sel"' : '') + '><td>' + m.rank + '. ' + nom + '</td><td>' + f1.format(m.idx) + '</td><td>' + fE.format(m.d.pob) + '</td><td>' + signo(m.d.cambio, f1) + ' %</td><td>' + f1.format(m.d.p65) + ' %</td><td>' + fE.format(m.d.n04) + '</td><td>' + fE.format(m.d.tend) + '</td><td>' + fE.format(m.i50) + '</td></tr>';
+    }
+    function cab() { return '<table><thead><tr><th>Municipio</th><th>Índice</th><th>Habitantes 2026</th><th>Cambio desde ' + desde + '</th><th>65 o más</th><th>Niños de 0 a 4</th><th>2050 si sigue la tendencia</th><th>2050 sin llegadas</th></tr></thead><tbody>'; }
+    function popup(m) {
+      var t = '<b>' + esc(m.n) + '</b><br>Índice ' + f1.format(m.idx) + ' (' + m.rank + '.º de ' + MU.length + ', ' + NIV[m.niv].toLowerCase() + ')<br>' +
+        fE.format(m.d.pob) + ' habitantes; ' + signo(m.d.cambio, f1) + ' % desde ' + desde + '<br>' + f1.format(m.d.p65) + ' % con 65 o más; ' + fE.format(m.d.n04) + ' niños de 0 a 4<br>2050: ' + fE.format(m.d.tend) + ' si sigue la tendencia, ' + fE.format(m.i50) + ' sin llegadas';
+      return t + (m.f ? '<br><a href="/municipios/' + esc(m.f) + '">Ver la ficha</a>' : '');
+    }
+    function pintaM() {
+      SEN.forEach(function (s) { el('sfPV_' + s.id).textContent = '×' + f1.format(pesos[s.id]).replace(',0', ''); });
+      var q = new URLSearchParams(location.search);
+      SEN.forEach(function (s) { if (pesos[s.id] !== 1) q.set('p_' + s.id, pesos[s.id]); else q.delete('p_' + s.id); });
+      if (desde !== 2016) q.set('desde', desde); else q.delete('desde');
+      history.replaceState(null, '', location.pathname + '?' + q.toString() + location.hash);
+      var ord = calcula();
+      // resumen
+      var tot = MU.reduce(function (a, m) { return a + m.d.pob; }, 0), tot0 = MU.reduce(function (a, m) { return a + (pob(m, desde) || 0); }, 0);
+      var c = function (f) { return MU.filter(f).length; };
+      el('sfMuniResumen').innerHTML =
+        '<div class="sf-tarjeta"><span class="sf-anio">Pueblos de menos de 100 habitantes</span><b>' + c(function (m) { return m.d.pob < 100; }) + '</b><small>en 2026; serían ' + c(function (m) { return m.d.tend < 100; }) + ' en 2050 si sigue la tendencia</small></div>' +
+        '<div class="sf-tarjeta"><span class="sf-anio">Sin ningún niño de 0 a 4 años</span><b>' + c(function (m) { return m.d.n04 === 0; }) + '</b><small>municipios, según el Censo anual de 2026</small></div>' +
+        '<div class="sf-tarjeta"><span class="sf-anio">Perderían la mitad sin llegadas</span><b>' + c(function (m) { return m.i50 < m.d.pob / 2; }) + '</b><small>municipios hasta 2050, solo por nacimientos y defunciones</small></div>' +
+        '<div class="sf-tarjeta"><span class="sf-anio">Provincia sin la capital</span><b>' + fE.format(tot) + '</b><small class="' + (tot >= tot0 ? 'sf-sube' : 'sf-baja') + '">' + signo(tot - tot0) + ' habitantes desde ' + desde + '</small></div>';
+      el('sfMuniTabla').innerHTML = cab() + ord.slice(0, 25).map(fila).join('') + '</tbody></table>';
+      el('sfMuniTodos').innerHTML = cab() + ord.map(fila).join('') + '</tbody></table>';
+      // mapa
+      if (!mapa) {
+        mapa = L.map('sfMuniMapa', { preferCanvas: true }).setView([40.8, -5.95], 9);
+        L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}{r}.png?key=cb1_2izw_1_55d93b51ded1dcecfa044181', { attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; CARTO', maxZoom: 14 }).addTo(mapa);
+        capa = L.layerGroup().addTo(mapa);
+        el('sfMuniLeyenda').innerHTML = 'Riesgo relativo: ' + NIV.map(function (n, i) { return '<span><i class="sf-sw" style="background:' + COL[i] + '"></i>' + n + '</span>'; }).join('') + '<span>El tamaño del círculo indica los habitantes.</span>';
+      }
+      capa.clearLayers(); circulos = {};
+      ord.slice().reverse().forEach(function (m) {
+        var cc = L.circleMarker([m.lat, m.lng], { radius: Math.max(3, Math.min(16, 1.6 * Math.sqrt(m.d.pob) / 3)), color: sel === m.c ? '#000' : '#555', weight: sel === m.c ? 3 : 0.6, fillColor: COL[m.niv], fillOpacity: 0.85 });
+        cc.bindPopup(popup(m)); cc.addTo(capa); circulos[m.c] = cc;
+      });
+      if (sel && circulos[sel]) {
+        var m = MU.filter(function (x) { return x.c === sel; })[0];
+        el('sfMuniFicha').textContent = m.n + ': ' + m.rank + '.º de ' + MU.length + ' (índice ' + f1.format(m.idx) + ', riesgo ' + NIV[m.niv].toLowerCase() + ').';
+      }
+    }
+    SEN.forEach(function (s) {
+      el('sfP_' + s.id).addEventListener('input', function () { pesos[s.id] = parseFloat(this.value); pintaM(); });
+    });
+    el('sfPesosReset').addEventListener('click', function () { SEN.forEach(function (s) { pesos[s.id] = 1; el('sfP_' + s.id).value = 1; }); pintaM(); });
+    el('sfMuniDesde').addEventListener('change', function () { desde = parseInt(this.value, 10); pintaM(); });
+    el('sfMuniBusca').addEventListener('change', function () {
+      var v = this.value.trim().toLowerCase(), m = MU.filter(function (x) { return x.n.toLowerCase() === v; })[0];
+      if (!m) { el('sfMuniFicha').textContent = v ? 'No encuentro ese municipio.' : ''; sel = null; pintaM(); return; }
+      sel = m.c; pintaM(); mapa.setView([m.lat, m.lng], 11); circulos[m.c].openPopup();
+    });
+    pintaM();
+  }
+
+  Promise.all([
+    fetch('/salamanca-2050.json').then(function (r) { return r.json(); }),
+    fetch('/barrios-poblacion.json?v=1').then(function (r) { return r.json(); }),
+    fetch('/salamanca-2050-municipios.json').then(function (r) { return r.json(); }),
+    fetch('/salamanca-2050-clima.json').then(function (r) { return r.json(); })
+  ]).then(function (res) {
+    D = res[0]; BARRIOS = res[1].barrios; MUNI = res[2];
+    leeURL();
+    pinta();
+    iniciaMunicipios(res[2]);
+    iniciaClima(res[3]);
+    document.querySelectorAll('input[name=sfAmb]').forEach(function (r) {
+      r.addEventListener('change', function () { amb = this.value; H = Object.assign({}, presets(amb).central); pinta(); });
+    });
+    document.querySelectorAll('input[name=sfAnio]').forEach(function (r) {
+      r.addEventListener('change', function () { anioPir = parseInt(this.value, 10); pinta(); });
+    });
+    document.querySelectorAll('[data-preset]').forEach(function (b) {
+      b.addEventListener('click', function () { var p = presets(amb)[this.dataset.preset]; H = { icf: p.icf, mig: p.mig, ev: p.ev }; pinta(); });
+    });
+    [['sfIcf', 'icf'], ['sfMig', 'mig'], ['sfEv', 'ev']].forEach(function (x) {
+      el(x[0]).addEventListener('input', function () { H[x[1]] = parseFloat(this.value); pinta(); });
+    });
+    el('sfResBase').addEventListener('change', function () { resBase = this.value; pinta(); });
+    [['sfEmDir', 'dir'], ['sfEmMul', 'mul'], ['sfEmLoc', 'loc'], ['sfEmCap', 'cap'], ['sfEmHog', 'hog'], ['sfEmAnio', 'anio']].forEach(function (x) {
+      el(x[0]).addEventListener('input', function () { EM[x[1]] = parseFloat(this.value); pinta(); });
+    });
+    el('sfRatio').addEventListener('input', function () { ratio = parseInt(this.value, 10); pinta(); });
+    el('sfCopiar').addEventListener('click', function () {
+      var out = el('sfCopiado');
+      function ok() { out.textContent = 'Enlace copiado'; setTimeout(function () { out.textContent = ''; }, 2500); }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(location.href).then(ok, function () { window.prompt('Copia este enlace:', location.href); });
+      else window.prompt('Copia este enlace:', location.href);
+    });
+  }).catch(function (e) {
+    el('sfTarjetas').textContent = 'No se han podido cargar los datos. Inténtalo de nuevo más tarde.';
+    if (window.console) console.error(e);
+  });
+});
+</script>
