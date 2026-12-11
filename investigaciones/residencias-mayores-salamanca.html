@@ -1,0 +1,159 @@
+---
+layout: default
+title: "¿Dónde faltan plazas de residencia para mayores en Salamanca?"
+description: "Cruzamos las 122 residencias del registro de la Junta con los mayores de 65 años de cada municipio y barrio. La capital tiene 4,3 plazas por cada 100 mayores, frente a 18,5 en su alfoz y 9,9 en el resto de la provincia, y casi toda la oferta pública está en los pueblos."
+date: 11-12-2026
+modified: 11-12-2026
+folder: Salud
+parent_url: /investigaciones/
+parent_title: Investigaciones
+permalink: investigaciones/residencias-mayores-salamanca
+dataset_name: "Plazas de residencia de mayores por municipio y sección censal de Salamanca (2026)"
+dataset_temporal: "2024/2026"
+dataset_source: "Junta de Castilla y León, registro de Centros de Carácter Social; INE, Atlas de distribución de renta de los hogares 2024"
+dataset_source_url: https://analisis.datosabiertos.jcyl.es/explore/dataset/centros-de-caracter-social/
+dataset_files:
+  - investigaciones/residencias-mayores-salamanca.json
+  - investigaciones/residencias-mayores-salamanca.csv
+---
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <section class="featured dataset" id="datos">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ page.title }}</h1>
+                <p class="section-description">Plazas, mayores y distancia, municipio a municipio y barrio a barrio</p>
+            </div>
+
+            <div id="section-content">
+
+<p class="inv-firma">Una <a href="/investigaciones/">investigación de Open Salamanca</a> · Edición 2026 · Por <a href="/autor">Emilio Rodríguez García</a></p>
+
+<div class="inv-respuesta">
+<h2>La respuesta corta</h2>
+<p><b>Faltan sobre todo en la capital.</b> La ciudad tiene 1.785 plazas para unos 41.900 mayores de 65 años: <b>4,3 plazas por cada 100 mayores</b>, la mitad que la media de la provincia (8,3) y por debajo de la referencia de 5 que se usa a menudo en España. Las residencias que le faltan a la ciudad están en su alfoz: los municipios a menos de 15 km suman 1.851 plazas, más que la capital, para 10.000 mayores (18,5 por cada 100). Juntos, ciudad y alfoz se quedan en 7.</p>
+<p>La segunda diferencia es quién las ofrece. <b>El 84 % de las plazas públicas de la provincia está fuera del área de Salamanca</b>, en residencias municipales de los pueblos. En la capital y su alfoz hay 0,6 plazas públicas por cada 100 mayores; en el resto de la provincia, 4,2.</p>
+</div>
+
+<div class="inv-cifras">
+  <div class="inv-cifra"><b>4,3</b><span>plazas por cada 100 mayores en la capital, frente a 8,3 en la provincia</span></div>
+  <div class="inv-cifra"><b>18,5</b><span>plazas por cada 100 mayores en el alfoz, que tiene más plazas que la ciudad</span></div>
+  <div class="inv-cifra"><b>0,6 frente a 4,2</b><span>plazas públicas por cada 100 mayores: área de Salamanca frente al resto de la provincia</span></div>
+  <div class="inv-cifra"><b>99,8 %</b><span>de los mayores de la provincia vive a menos de 20 km de una residencia</span></div>
+</div>
+
+<h2>La pregunta</h2>
+<p>La provincia de Salamanca es una de las más envejecidas de España. La pregunta no es solo cuántas plazas de residencia hay, sino <b>dónde están en relación con dónde viven los mayores</b>. Para responderla hemos cruzado el <a href="https://analisis.datosabiertos.jcyl.es/explore/dataset/centros-de-caracter-social/" rel="noopener">registro de Centros de Carácter Social de la Junta de Castilla y León</a>, con las 122 residencias de mayores de la provincia y sus 7.558 plazas, con la población de 65 y más años de cada municipio y de cada sección censal de la capital (INE, 2024).</p>
+
+<h2>El mapa: plazas por cada 100 mayores en cada municipio</h2>
+<p>Cada círculo es un municipio, con un tamaño según su número de mayores y un color según sus plazas por cada 100 mayores. Los rojos no tienen ninguna residencia. Los puntos negros son las residencias.</p>
+<div id="mapaRes" style="height:520px;border-radius:8px;margin:1rem 0"></div>
+
+<h2>La capital, por debajo; su alfoz, muy por encima</h2>
+<div class="inv-grafico" style="height:320px"><canvas id="rsGrupos" aria-label="Plazas de residencia por cada 100 mayores por zona, públicas y privadas"></canvas></div>
+<p>La capital concentra el 46 % de los mayores de la provincia, pero solo el 24 % de las plazas. Una parte de esa diferencia la cubren las residencias del alfoz: Villares de la Reina, Villamayor, Santa Marta, Castellanos de Moriscos, Mozárbez, Miranda de Azán… Casi todas son privadas (solo 18 de sus 1.851 plazas son públicas), están a pocos minutos en coche de la ciudad, y es razonable pensar que muchas de sus plazas las ocupan mayores de la capital, aunque no hay datos de procedencia. Incluso sumando ciudad y alfoz, la ratio (7 por cada 100) sigue por debajo de la del resto de la provincia (9,9).</p>
+<p>En el resto de la provincia el modelo es otro: muchas residencias pequeñas, a menudo municipales, repartidas por cabeceras de comarca y pueblos. De las 122 residencias, 58 son públicas, y 57 de ellas son de ayuntamientos o de la Diputación.</p>
+
+<h2>¿Hay mayores lejos de una residencia?</h2>
+<p>Pocos. 83 de los 362 municipios tienen residencia, pero en ellos vive el 78 % de los mayores. Del resto, casi todos tienen una a menos de 10 km:</p>
+<div class="inv-grafico" style="height:260px"><canvas id="rsDistancia" aria-label="Mayores de la provincia según la distancia a la residencia más cercana"></canvas></div>
+<p>Los municipios con más mayores y sin residencia propia están casi todos en el alfoz, a 2 o 3 km de una: Carbajosa de la Sagrada (714 mayores), Terradillos (577), Aldeatejada (278). Los casos más alejados son Fuentes de Oñoro (290 mayores, a 15 km de la residencia más cercana) y Sancti-Spíritus (244, a 11 km).</p>
+<div class="inv-tabla-wrap" id="rsTablaMun"></div>
+
+<h2>Dentro de la ciudad: la periferia sur y oeste</h2>
+<p>En la capital, el 94 % de los mayores vive a menos de 1 km de una residencia: la mayoría de las residencias están en el centro y en los barrios del norte y el este. Las 10 secciones censales a más de 1 km suman unos 2.500 mayores, y están en la periferia sur y oeste: Tejares, Vistahermosa, Huerta Otea, Zurguén, San José, Pizarrales, Prosperidad, Los Alambres y Arrabal.</p>
+<div class="inv-tabla-wrap" id="rsTablaSec"></div>
+<p>Una distancia de 1 o 2 km dentro de una ciudad no es una barrera grande. Lo que sí importa es que, contando las plazas de las residencias cercanas entre los mayores que viven a su alrededor, <b>no hay relación entre lo envejecido que está un barrio y las plazas que tiene cerca</b> (correlación de Spearman ρ = 0,15, no significativa). Los barrios más envejecidos no tienen más plazas cerca que los demás.</p>
+
+<div class="inv-nodice">
+<h2>Qué no dice este estudio</h2>
+<ul>
+<li><b>No mide listas de espera ni precios.</b> Una plaza puede existir y estar ocupada, o costar más de lo que una familia puede pagar. El registro no dice cuántas plazas están libres ni cuánto cuestan.</li>
+<li><b>No distingue las plazas concertadas.</b> Muchas residencias privadas tienen plazas concertadas o con prestación vinculada de la Junta. El registro solo da la titularidad del centro, así que «pública» significa aquí «de una administración», no «financiada con dinero público».</li>
+<li><b>No sabemos de dónde vienen los residentes.</b> Suponemos que el alfoz atiende a mayores de la capital, pero no hay datos de procedencia.</li>
+<li><b>La referencia de 5 plazas por cada 100 mayores es orientativa.</b> Se cita a menudo en España, pero no es una norma, y la necesidad real depende de la dependencia, de la ayuda a domicilio y de los centros de día (hay 51 en la provincia).</li>
+<li><b>Distancias en línea recta.</b> Medimos desde el centro de cada municipio o sección hasta la residencia más cercana, no por carretera. 26 residencias de la provincia no tienen coordenadas en el registro y se han situado en el centro de su municipio.</li>
+<li><b>Fechas distintas.</b> La población es de 2024 y el registro se consultó en diciembre de 2026. Algunas fichas del registro no se actualizan desde 2022.</li>
+</ul>
+</div>
+
+<h2 id="metodo">Método y fuentes</h2>
+<ul>
+<li><b>Residencias y plazas.</b> Registro de Centros de Carácter Social de la Junta de Castilla y León, en su <a href="https://analisis.datosabiertos.jcyl.es/explore/dataset/centros-de-caracter-social/" rel="noopener">portal de datos abiertos</a>: centros del sector «personas mayores» y tipo «residencia» en la provincia. Las plazas son la suma de las autorizadas para válidos, asistidos o dependientes.</li>
+<li><b>Mayores.</b> Población × porcentaje de 65 y más años del <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=31186" rel="noopener">Atlas de distribución de renta de los hogares</a> del INE (2024), por municipio y por sección censal.</li>
+<li><b>Alfoz.</b> Municipios cuyo centro está a menos de 15 km del centro de la capital (32 municipios).</li>
+<li><b>Plazas cercanas en la ciudad.</b> Método de áreas de influencia en dos pasos (2SFCA) con un radio de 1,5 km: cada residencia reparte sus plazas entre los mayores que viven a menos de 1,5 km, y cada sección suma la parte que le corresponde de cada residencia cercana.</li>
+<li><b>Reproducible.</b> El cálculo está en <code>scripts/investigaciones/residencias.py</code>.</li>
+</ul>
+
+<div class="inv-kit">
+<h2>Para medios</h2>
+<p>Puedes usar las cifras y los gráficos citando a Open Salamanca y enlazando esta página (licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>
+<ul>
+<li>Salamanca capital tiene 4,3 plazas de residencia por cada 100 mayores de 65 años, la mitad que la media de la provincia (8,3).</li>
+<li>Los municipios del alfoz suman más plazas que la propia capital (1.851 frente a 1.785) para una cuarta parte de mayores.</li>
+<li>El 84 % de las plazas públicas de la provincia está fuera de la capital y su alfoz.</li>
+<li>El 99,8 % de los mayores de la provincia vive a menos de 20 km de una residencia.</li>
+</ul>
+<p>Cómo citar:</p>
+<code class="inv-cita">Open Salamanca (2026). ¿Dónde faltan plazas de residencia para mayores en Salamanca? Plazas, envejecimiento y distancia. https://opensalamanca.es/investigaciones/residencias-mayores-salamanca</code>
+<p>Datos: <a href="/investigaciones/residencias-mayores-salamanca.csv">CSV por municipio</a> · <a href="/investigaciones/residencias-mayores-salamanca.json">JSON completo</a> (residencias, municipios y secciones). ¿Has visto un error? <a href="/contacto">Escríbenos</a>.</p>
+</div>
+
+<p>Relacionado: <a href="/residencias-mayores-salamanca">las 16 residencias de la capital</a> · <a href="/investigaciones/olas-calor-salamanca">olas de calor y mayores</a> · <a href="/salamanca-2050">Salamanca en 2050</a> · <a href="/investigaciones/">todas las investigaciones</a>.</p>
+
+<script>
+L.Map.addInitHook(function(){var m=this;if(!m.scrollWheelZoom)return;m.scrollWheelZoom.disable();m.on("click",function(){m.scrollWheelZoom.enable()});m.on("mouseout",function(){m.scrollWheelZoom.disable()})});
+(function () {
+  var fmt = function (n, d) { return n == null ? '–' : Number(n).toLocaleString('es-ES', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 }); };
+  var color = function (v) { return !v ? '#c8402c' : v < 5 ? '#f59a5b' : v < 10 ? '#8fbf7f' : '#2C5F2D'; };
+  document.addEventListener('DOMContentLoaded', function () {
+    fetch('/investigaciones/residencias-mayores-salamanca.json?v=1').then(function (r) { return r.json(); }).then(function (d) {
+      var map = L.map('mapaRes').setView([40.85, -5.95], 9);
+      L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}{r}.png?key=cb1_2izw_1_55d93b51ded1dcecfa044181', { attribution: '&copy; OpenStreetMap &copy; CARTO', subdomains: 'abcd', maxZoom: 18 }).addTo(map);
+      d.municipios.forEach(function (m) {
+        L.circleMarker([m.lat, m.lng], { radius: 3 + Math.sqrt(m.mayores) / 6, color: '#fff', weight: 1, fillColor: color(m.plazas_100_mayores), fillOpacity: .85 })
+          .bindPopup('<b>' + m.municipio + '</b><br>' + fmt(m.mayores) + ' mayores de 65<br>' + (m.residencias ? fmt(m.plazas) + ' plazas en ' + m.residencias + ' residencia(s): ' + fmt(m.plazas_100_mayores, 1) + ' por cada 100 mayores' : 'Sin residencia. La más cercana, a ' + fmt(m.km_residencia_mas_cercana, 1) + ' km')).addTo(map);
+      });
+      d.residencias.forEach(function (r) {
+        if (r.lat) L.circleMarker([r.lat, r.lng], { radius: 2, color: '#222', weight: 0, fillColor: '#222', fillOpacity: .9 }).bindPopup('<b>' + r.nombre + '</b><br>' + r.localidad + ' · ' + r.titularidad + '<br>' + fmt(r.plazas) + ' plazas').addTo(map);
+      });
+      var lg = L.control({ position: 'bottomright' });
+      lg.onAdd = function () { var div = L.DomUtil.create('div'); div.style.cssText = 'background:#fff;padding:6px 9px;border-radius:6px;font-size:.78em;line-height:1.6;box-shadow:0 1px 4px rgba(0,0,0,.3)';
+        div.innerHTML = '<b>Plazas por cada 100 mayores</b><br>' + [['#c8402c', 'Sin residencia'], ['#f59a5b', 'Menos de 5'], ['#8fbf7f', '5 a 10'], ['#2C5F2D', '10 o más']].map(function (x) { return '<span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:' + x[0] + ';margin-right:5px"></span>' + x[1]; }).join('<br>'); return div; };
+      lg.addTo(map);
+
+      var g = d.comparativa;
+      new Chart(document.getElementById('rsGrupos'), {
+        type: 'bar',
+        data: { labels: g.map(function (x) { return x.grupo; }), datasets: [
+          { label: 'Plazas públicas', data: g.map(function (x) { return x.publicas_100; }), backgroundColor: '#1E56A0' },
+          { label: 'Plazas privadas', data: g.map(function (x) { return +(x.plazas_100 - x.publicas_100).toFixed(2); }), backgroundColor: '#8fbf7f' }] },
+        options: { indexAxis: 'y', responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'top' }, tooltip: { callbacks: { footer: function (c) { var x = g[c[0].dataIndex]; return fmt(x.plazas) + ' plazas · ' + fmt(x.mayores) + ' mayores'; } } } },
+          scales: { x: { stacked: true, title: { display: true, text: 'Plazas por cada 100 mayores de 65 años' } }, y: { stacked: true } } }
+      });
+      var b = d.provincia.mayores_por_distancia;
+      new Chart(document.getElementById('rsDistancia'), {
+        type: 'bar',
+        data: { labels: ['En su municipio', 'A menos de 10 km', 'De 10 a 20 km', 'A más de 20 km'], datasets: [{ data: [b.en_su_municipio, b.hasta_10_km, b['10_a_20_km'], b.mas_de_20_km], backgroundColor: ['#2C5F2D', '#8fbf7f', '#f59a5b', '#c8402c'] }] },
+        options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { y: { title: { display: true, text: 'Mayores de 65 años' } } } }
+      });
+      var sin = d.municipios.filter(function (m) { return !m.residencias; }).sort(function (a, b) { return b.mayores - a.mayores; }).slice(0, 10);
+      var h = '<table class="inv-tabla"><caption>Los 10 municipios con más mayores y sin residencia</caption><thead><tr><th scope="col">Municipio</th><th scope="col">Mayores de 65</th><th scope="col">% de 65 y más</th><th scope="col">Residencia más cercana</th></tr></thead><tbody>';
+      sin.forEach(function (m) { h += '<tr><td>' + m.municipio + '</td><td>' + fmt(m.mayores) + '</td><td>' + fmt(m.pct_65, 1) + ' %</td><td>' + fmt(m.km_residencia_mas_cercana, 1) + ' km</td></tr>'; });
+      document.getElementById('rsTablaMun').innerHTML = h + '</tbody></table>';
+      var lej = d.secciones.filter(function (s) { return s.km_residencia > 1; }).sort(function (a, b) { return b.km_residencia - a.km_residencia; });
+      h = '<table class="inv-tabla"><caption>Secciones censales de la capital a más de 1 km de una residencia</caption><thead><tr><th scope="col">Sección</th><th scope="col">Barrio</th><th scope="col">Mayores de 65</th><th scope="col">% de 65 y más</th><th scope="col">Distancia</th></tr></thead><tbody>';
+      lej.forEach(function (s) { h += '<tr><td>' + s.seccion + '</td><td>' + (s.barrio || '') + '</td><td>' + fmt(s.mayores) + '</td><td>' + fmt(s.pct_65, 1) + ' %</td><td>' + fmt(s.km_residencia, 1) + ' km</td></tr>'; });
+      document.getElementById('rsTablaSec').innerHTML = h + '</tbody></table>';
+    });
+  });
+})();
+</script>
+
+			{% include categories.html %}
+            </div>
+        </div>
+    </section>
