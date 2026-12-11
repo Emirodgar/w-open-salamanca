@@ -1,0 +1,5 @@
+---
+permalink: /observatorio-compromisos-salamanca.json
+sitemap: false
+---
+{{ site.data.compromisos | jsonify }}

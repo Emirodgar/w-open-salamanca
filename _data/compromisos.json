@@ -1,0 +1,1472 @@
+{
+  "actualizado": "2026-12-11",
+  "mandato": "2023-2027",
+  "gobierno": {
+    "partido": "Partido Popular (PP)",
+    "candidato": "Carlos García Carbayo",
+    "resultado": "mayoría absoluta",
+    "siglas": "PP"
+  },
+  "licencia": "CC BY 4.0 (citar «Open Salamanca»)",
+  "estados": {
+    "cumplido": "Hecho y en servicio",
+    "en_ejecucion": "Con pasos comprobables (contrato, obra, servicio parcial)",
+    "pendiente": "Sin pasos visibles, plazo aún abierto",
+    "incumplido": "Descartado o plazo vencido sin hacerse, con prueba",
+    "no_verificable": "Sin información pública suficiente"
+  },
+  "fuente_programa": {
+    "titulo": "Programa de Gobierno para el Ayuntamiento de Salamanca. Elecciones municipales mayo 2023. Carlos García Carbayo (#LaCiudadQueNosUne)",
+    "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf",
+    "nota": "El programa (PDF de 20 páginas y 30 ejes, publicado por el PP de Salamanca en mayo de 2023) se completa con noticias de campaña de Salamanca Diario, SALAMANCArtv AL DÍA y la web del PP de Salamanca que añaden cifras y plazos que el PDF no trae."
+  },
+  "partidos": [
+    {
+      "siglas": "PP",
+      "nombre": "Partido Popular",
+      "candidato": "Carlos García Carbayo",
+      "rol": "gobierno",
+      "concejales_2023": 14,
+      "fuente_resultado": "https://www.lagacetadesalamanca.es/especiales/elecciones-municipales-salamanca-2023/directo-elecciones-municipales-salamanca-resultados-28m-20230528084953-di.html",
+      "fuente_programa": {
+        "titulo": "Programa de Gobierno para el Ayuntamiento de Salamanca. Elecciones municipales mayo 2023. Carlos García Carbayo (#LaCiudadQueNosUne)",
+        "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf",
+        "nota": "El programa (PDF de 20 páginas y 30 ejes, publicado por el PP de Salamanca en mayo de 2023) se completa con noticias de campaña de Salamanca Diario, SALAMANCArtv AL DÍA y la web del PP de Salamanca que añaden cifras y plazos que el PDF no trae."
+      }
+    },
+    {
+      "siglas": "PSOE",
+      "nombre": "Partido Socialista Obrero Español",
+      "candidato": "José Luis Mateos",
+      "rol": "oposicion",
+      "concejales_2023": 10,
+      "fuente_resultado": "https://www.lagacetadesalamanca.es/especiales/elecciones-municipales-salamanca-2023/directo-elecciones-municipales-salamanca-resultados-28m-20230528084953-di.html",
+      "fuente_programa": {
+        "titulo": "noticias de campaña",
+        "url": "https://salamancartvaldia.es/noticia/2023-05-26-mateos-psoe-a-salamanca-le-puede-ir-mucho-mejor-322974",
+        "nota": "No se ha encontrado el programa municipal en PDF; los compromisos salen de noticias de campaña."
+      }
+    },
+    {
+      "siglas": "Vox",
+      "nombre": "Vox",
+      "candidato": "Ignacio Rivas Serrano",
+      "rol": "oposicion",
+      "concejales_2023": 3,
+      "fuente_resultado": "https://www.lagacetadesalamanca.es/especiales/elecciones-municipales-salamanca-2023/directo-elecciones-municipales-salamanca-resultados-28m-20230528084953-di.html",
+      "fuente_programa": {
+        "titulo": "noticias de campaña",
+        "url": "https://www.lagacetadesalamanca.es/especiales/elecciones-municipales-salamanca-2023/primero-ayuntamiento-revision-gasto-publico-20230520164344-nt.html",
+        "nota": "No se ha encontrado el programa municipal en PDF; los compromisos salen de entrevistas y noticias de campaña."
+      }
+    }
+  ],
+  "compromisos": [
+    {
+      "id": "pp23-001",
+      "titulo": "Finalizar la Plataforma Intermodal (Puerto Seco)",
+      "texto_original": "Finalizaremos la construcción de la Plataforma Intermodal para el transporte de mercancías (Puerto Seco)",
+      "area": "Empleo y economía",
+      "fecha_compromiso": "2023-05-09",
+      "fuente": {
+        "nombre": "Programa electoral PP Salamanca 2023 (PDF)",
+        "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "en_ejecucion",
+      "justificacion": "En junio de 2025 la infraestructura ferroviaria y las obras para contenedores figuraban al 100%. En agosto de 2026 empezaron las obras de la terminal de graneles (unos 5 M€), con operador designado para 25 años. La plataforma aún no está completa.",
+      "evidencias": [
+        {
+          "fecha": "2025-06-16",
+          "texto": "Infraestructura ferroviaria y obras para operar con contenedores al 100% (12.526.862 €); el segundo protocolo añade 5.016.000 €.",
+          "url": "https://www.salamancahoy.es/salamanca/ciudad/van-destinar-468-millones-euros-proyecto-futuro-20250616123144-nt.html"
+        },
+        {
+          "fecha": "2026-08-01",
+          "texto": "Comienzan las obras para descarga y almacenamiento de graneles (unos 5 M€ de la Junta); operador Tracción Rail durante 25 años.",
+          "url": "https://www.aytosalamanca.es/en/w/comienzan-las-obras-que-permitir%C3%A1n-la-descarga-trasiego-y-almacenamiento-de-graneles-en-el-puerto-seco"
+        }
+      ],
+      "barrio": null,
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "en_ejecucion",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-002",
+      "titulo": "Centro de Alto Rendimiento de Producción Digital",
+      "texto_original": "Pondremos en marcha un proyecto que combine la formación a jóvenes en supercomputación para la creación de gemelos virtuales",
+      "area": "Empleo y economía",
+      "fecha_compromiso": "2023-05-15",
+      "fuente": {
+        "nombre": "Programa electoral PP Salamanca 2023; ampliado en Salamanca Diario",
+        "url": "https://salamancadiario.com/20230515/garcia-carbayo-anuncia-un-centro-de-alto-rendimiento-de-robotica-realidad-virtual-e-impresion-3d/"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "en_ejecucion",
+      "justificacion": "En junio de 2025 el centro figuraba en el protocolo Junta-Ayuntamiento, con más de 1,25 M€ estimados y en fase de puesta en marcha. En abril de 2025 abrió el Espacio de Innovación Tecnológica Tormes+ con cursos de gemelo digital. No consta que el centro, con ese nombre, esté abierto.",
+      "evidencias": [
+        {
+          "fecha": "2023-11-20",
+          "texto": "El Ayuntamiento anuncia que el Centro de Alto Rendimiento de Producción Digital tendrá su sede en el Centro Tormes+, con la ampliación del edificio que ya se construye.",
+          "url": "https://www.aytosalamanca.es/en/w/el-ayuntamiento-de-salamanca-ampl%C3%ADa-su-oferta-formativa-con-la-incorporaci%C3%B3n-de-nuevo-material-tecnol%C3%B3gico-de-%C3%BAltima-generaci%C3%B3n-en-el-centro-tormes-"
+        },
+        {
+          "fecha": "2025-04-25",
+          "texto": "El Ayuntamiento pone en marcha el Espacio de Innovación Tecnológica Tormes+ con cursos gratuitos de robótica colaborativa y gemelo digital. La nota no nombra el Centro de Alto Rendimiento.",
+          "url": "https://www.aytosalamanca.es/en/w/el-ayuntamiento-pone-en-marcha-el-nuevo-espacio-de-innovaci%C3%B3n-tecnol%C3%B3gica-tormes-con-cursos-gratuitos-de-rob%C3%B3tica-colaborativa-y-gemelo-digital"
+        },
+        {
+          "fecha": "2025-06-16",
+          "texto": "Centro de Alto Rendimiento de Producción Digital: coste inicial estimado de más de 1.250.000 €, financiado por la Junta y el Ayuntamiento, en fase de puesta en marcha.",
+          "url": "https://www.salamancahoy.es/salamanca/ciudad/van-destinar-468-millones-euros-proyecto-futuro-20250616123144-nt.html"
+        }
+      ],
+      "barrio": null,
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "en_ejecucion",
+          "nota": "Alta en el observatorio"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "en_ejecucion",
+          "nota": "Revisión: se mantiene. Tiene sede prevista y financiación (más de 1,25 M€), pero no consta que haya abierto con ese nombre."
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-003",
+      "titulo": "Área de estacionamiento de autocaravanas",
+      "texto_original": "Crearemos un área de estacionamiento de autocaravanas y furgonetas cámper",
+      "area": "Empleo y economía",
+      "fecha_compromiso": "2023-05-09",
+      "fuente": {
+        "nombre": "Programa electoral PP Salamanca 2023 (PDF)",
+        "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "en_ejecucion",
+      "justificacion": "En octubre de 2025 se propuso adjudicarla como concesión demanial (unos 4.000 m² y casi 50 plazas en La Aldehuela). A 31-08-2026 las obras no habían empezado; se esperaban en el último trimestre de 2026 y la apertura en primavera de 2027.",
+      "evidencias": [
+        {
+          "fecha": "2025-10-09",
+          "texto": "Nota municipal titulada «Adjudicada» que en el texto habla de propuesta de adjudicación; área prevista para 2026.",
+          "url": "https://www.aytosalamanca.es/w/adjudicada-la-creaci%C3%B3n-de-un-%C3%A1rea-de-estacionamiento-de-autocaravanas-y-furgonetas-c%C3%A1mper-de-4.000-m2-junto-al-recinto-ferial-de-la-aldehuela"
+        },
+        {
+          "fecha": "2026-08-31",
+          "texto": "Salamanca afronta otro año sin el parking; la empresa prevé empezar en el último trimestre y abrir en primavera de 2027.",
+          "url": "https://www.lagacetadesalamanca.es/salamanca/salamanca-afronta-ano-parking-autocaravanas-prometido-20260831194605-nt.html"
+        }
+      ],
+      "barrio": "La Aldehuela",
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "en_ejecucion",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-004",
+      "titulo": "Plan Director del Arbolado Urbano y Plan Director de Zonas Verdes",
+      "texto_original": "Elaboraremos un Plan Director del Arbolado Urbano y un Plan Director de Zonas Verdes",
+      "area": "Medio ambiente",
+      "fecha_compromiso": "2023-05-09",
+      "fuente": {
+        "nombre": "Programa electoral PP Salamanca 2023 (PDF)",
+        "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "no_verificable",
+      "justificacion": "No consta la aprobación de ninguno de los dos planes. En noviembre de 2026 un experto citado por la prensa dice que hace falta un plan director, pero eso no prueba que no exista.",
+      "evidencias": [
+        {
+          "fecha": "2026-11-07",
+          "texto": "Un experto consultado sobre la tala de árboles afirma que hace falta un plan director; el artículo no dice si existe uno aprobado.",
+          "url": "https://www.salamancahoy.es/salamanca/ciudad/tala-arboles-salamanca-muestra-cara-ciudad-presume-20261107192039-nt.html"
+        }
+      ],
+      "barrio": null,
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "no_verificable",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-005",
+      "titulo": "Cordel de Miranda de Azán (N-630) como corredor verde",
+      "texto_original": "Adecuaremos el «Cordel de Miranda de Azán-N-630» como corredor verde, posibilitando su cruce peatonal transversal",
+      "area": "Medio ambiente",
+      "fecha_compromiso": "2023-05-09",
+      "fuente": {
+        "nombre": "Programa electoral PP Salamanca 2023 (PDF)",
+        "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "no_verificable",
+      "justificacion": "No se ha localizado ningún proyecto, licitación u obra específica para este tramo entre 2023 y 2026.",
+      "evidencias": [],
+      "barrio": null,
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "no_verificable",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-006",
+      "titulo": "Vía verde en la antigua línea Vía de la Plata y parque forestal del Volcán de Garrido",
+      "texto_original": "acondicionamiento como senda verde [...] y la recuperación de la escombrera «Volcán de Garrido» como parque forestal con mirador",
+      "area": "Medio ambiente",
+      "fecha_compromiso": "2023-05-09",
+      "fuente": {
+        "nombre": "Programa electoral PP Salamanca 2023 (PDF)",
+        "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "pendiente",
+      "justificacion": "El proyecto «Raíles Verdes» (2,8 M€, 60% FEDER) lo incluye todo. En marzo de 2026 aún faltaba licitarlo y en agosto de 2026 la obra del Volcán de Garrido seguía sin empezar.",
+      "evidencias": [
+        {
+          "fecha": "2026-03-25",
+          "texto": "Raíles Verdes: vía verde, mirador y parque forestal en el Volcán de Garrido y dos bosques urbanos. Se licitarán cinco proyectos para empezar las obras a finales de 2026.",
+          "url": "https://www.lagacetadesalamanca.es/salamanca/millones-euros-proyecto-railes-verdes-transformara-gran-20260325123009-nt.html"
+        },
+        {
+          "fecha": "2026-08-13",
+          "texto": "La actuación en el Volcán de Garrido sigue pendiente; el acceso está en mal estado.",
+          "url": "https://www.lagacetadesalamanca.es/salamanca/eclipse-desvela-peligroso-estado-actual-volcan-garrido-20260813064500-nt.html"
+        }
+      ],
+      "barrio": "Garrido",
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "pendiente",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-007",
+      "titulo": "Huertos y bosques urbanos en solares degradados",
+      "texto_original": "la creación de huertos y bosques urbanos en solares degradados o abandonados",
+      "area": "Medio ambiente",
+      "fecha_compromiso": "2023-05-09",
+      "fuente": {
+        "nombre": "Programa electoral PP Salamanca 2023 (PDF)",
+        "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "en_ejecucion",
+      "justificacion": "En agosto de 2026 se adjudicó un parque con 128 huertos en un solar degradado junto a la estación (1.116.225 €, 6 meses). Los dos bosques urbanos de Raíles Verdes siguen pendientes.",
+      "evidencias": [
+        {
+          "fecha": "2026-08-31",
+          "texto": "Adjudicada la transformación de un solar junto a la estación (calle de la Prensa) en un parque con 128 huertos y un carril bici de 420 m, por 1.116.225 €.",
+          "url": "https://salamancartvaldia.es/noticia/2026-08-31-de-solar-degradado-a-pulmon-verde-asi-sera-el-nuevo-parque-con-128-huertos-junto-a-la-via-del-tren-396670"
+        }
+      ],
+      "barrio": "Garrido / Estación",
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "en_ejecucion",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-008",
+      "titulo": "Ampliar la red de carril bici",
+      "texto_original": "Ampliaremos la red de carril bici de la ciudad para fomentar una movilidad sostenible",
+      "area": "Movilidad",
+      "fecha_compromiso": "2023-05-09",
+      "fuente": {
+        "nombre": "Programa electoral PP Salamanca 2023 (PDF)",
+        "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "en_ejecucion",
+      "justificacion": "Hay tramos nuevos adjudicados o en licitación: 420 m junto a la estación (adjudicado en agosto de 2026) y 267 m en La Aldehuela (en licitación). No consta cuántos kilómetros nuevos se han terminado en el mandato.",
+      "evidencias": [
+        {
+          "fecha": "2026-06-20",
+          "texto": "La red supera los 130 km; el corredor de La Aldehuela (267 m) está en licitación y el tramo de la estación (420 m) en proyecto.",
+          "url": "https://salamancartvaldia.es/noticia/2026-06-20-salamanca-supera-los-130-kilometros-de-carril-bici-que-se-aumentaran-con-dos-nuevos-proyectos-391314"
+        },
+        {
+          "fecha": "2026-08-31",
+          "texto": "Adjudicado el parque de huertos, que incluye un carril bici de 420 m entre la estación y el Túnel de la Televisión.",
+          "url": "https://salamancartvaldia.es/noticia/2026-08-31-de-solar-degradado-a-pulmon-verde-asi-sera-el-nuevo-parque-con-128-huertos-junto-a-la-via-del-tren-396670"
+        }
+      ],
+      "barrio": null,
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "en_ejecucion",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-009",
+      "titulo": "Regeneración urbana: Chinchibarra fase 2, Nícar y Gladiolos",
+      "texto_original": "Ejecutaremos las actuaciones previstas en las zonas ya declaradas (Fase 2 de la Chinchibarra; bloques de Nicar [...] y Gladiolos en Garrido Norte)",
+      "area": "Vivienda",
+      "fecha_compromiso": "2023-05-09",
+      "fuente": {
+        "nombre": "Programa electoral PP Salamanca 2023 (PDF)",
+        "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf"
+      },
+      "presupuesto_previsto": "Chinchibarra fase 2: 2,3 M€ para 81 viviendas, según la campaña",
+      "plazo": null,
+      "estado": "en_ejecucion",
+      "justificacion": "A 5-12-2026 hay obras en los tres entornos: 240 viviendas y 8,6 M€ (4,8 M€ de la Junta). Gladiolos está en fase final y Chinchibarra II terminaría a mediados de 2027. Las cifras de Chinchibarra II no cuadran entre fuentes: 2,3 M€ y 81 viviendas en campaña; 1.297.306 € y 81 viviendas al empezar la obra (octubre de 2025); 1,8 M€ y 60 viviendas en diciembre de 2026. No cambia el estado, pero se deja constancia.",
+      "evidencias": [
+        {
+          "fecha": "2023-05-14",
+          "texto": "En campaña se anuncian 2,3 M€ para 81 viviendas en la fase 2 de Chinchibarra.",
+          "url": "https://salamancadiario.com/20230514/la-modernizacion-de-los-barrios-una-prioridad-para-garcia-carbayo/"
+        },
+        {
+          "fecha": "2025-10-22",
+          "texto": "Empieza la obra de los ascensores de Chinchibarra II: 81 viviendas y 1.297.306 €, con fondos de la Junta y Next Generation.",
+          "url": "https://www.lagacetadesalamanca.es/salamanca/rehabilitacion-chinchibarra-despega-obra-ascensores-20251021134644-nt.html"
+        },
+        {
+          "fecha": "2026-12-04",
+          "texto": "Gladiolos (96 viviendas) en fase final; Chinchibarra fase 2 (60 viviendas) en marcha hasta mediados de 2027; Nícar (84 viviendas) en obras.",
+          "url": "https://www.lagacetadesalamanca.es/salamanca/junta-impulsa-rehabilitacion-240-viviendas-traves-inversion-20261204050000-nt.html"
+        }
+      ],
+      "barrio": "Chinchibarra, El Carmen-Pizarrales, Garrido Norte",
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "en_ejecucion",
+          "nota": "Alta en el observatorio"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "en_ejecucion",
+          "nota": "Revisión: se mantiene. Se añade la cifra de octubre de 2025 y se anota la discrepancia de viviendas e importes."
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-010",
+      "titulo": "Culminar el Parque Arqueológico del Cerro de San Vicente",
+      "texto_original": "Culminaremos las actuaciones previstas en el Parque Arqueológico del Cerro de San Vicente",
+      "area": "Cultura",
+      "fecha_compromiso": "2023-05-09",
+      "fuente": {
+        "nombre": "Programa electoral PP Salamanca 2023 (PDF)",
+        "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "en_ejecucion",
+      "justificacion": "En agosto de 2026 se dieron por concluidos el Portillo de San Vicente y la plataforma superior (unos 1,6 M€). Quedan la reposición del muro de la noria, la iluminación artística y la petición de BIC. La rampa accesible prevista se sustituyó por una escalera.",
+      "evidencias": [
+        {
+          "fecha": "2026-08-04",
+          "texto": "Concluidos el Portillo (587.294 €) y la plataforma superior (algo más de 1 M€); el Ayuntamiento pedirá la declaración de Bien de Interés Cultural.",
+          "url": "https://www.elespanol.com/castilla-y-leon/region/salamanca/20260804/salamanca-pide-sello-bien-interes-cultural-cerro-san-vicente-millones-euros-inversion/1003744343714_0.html"
+        }
+      ],
+      "barrio": "San Vicente",
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "en_ejecucion",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-011",
+      "titulo": "Jardín público y espacio museístico en el solar de las Adoratrices",
+      "texto_original": "Convertiremos el solar del antiguo Convento de las Adoratrices [...] en un jardín público y un espacio para uso museístico",
+      "area": "Urbanismo",
+      "fecha_compromiso": "2023-05-09",
+      "fuente": {
+        "nombre": "Programa electoral PP Salamanca 2023 (PDF)",
+        "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "pendiente",
+      "justificacion": "En abril de 2026 había un anteproyecto pendiente de Patrimonio, Ministerio, UNESCO e ICOMOS, antes del proyecto final y la licitación. En diciembre de 2026 solo había un primer boceto.",
+      "evidencias": [
+        {
+          "fecha": "2026-04-11",
+          "texto": "Anteproyecto terminado (jardín con centro cultural); falta la revisión patrimonial antes de licitar.",
+          "url": "https://www.lagacetadesalamanca.es/salamanca/adoratrices-pieza-pendiente-urbanismo-20260411174225-nt.html"
+        },
+        {
+          "fecha": "2026-12-02",
+          "texto": "Existe un primer boceto; queda el aval de ICOMOS y UNESCO; se mantienen 250.000 € previstos para este año.",
+          "url": "https://www.salamancahoy.es/salamanca/ciudad/ultimo-retraso-proyecto-arreglar-historia-plaza-salamanca-20261202122557-nt.html"
+        }
+      ],
+      "barrio": "Centro (Campo de San Francisco)",
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "pendiente",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-012",
+      "titulo": "Escaleras mecánicas y ascensores urbanos",
+      "texto_original": "incorporaremos elementos como escaleras mecánicas y ascensores",
+      "area": "Urbanismo",
+      "fecha_compromiso": "2023-05-09",
+      "fuente": {
+        "nombre": "Programa electoral PP Salamanca 2023 (PDF)",
+        "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "en_ejecucion",
+      "justificacion": "El primer ascensor urbano (escaleras de La Riojana, Gran Vía) entró en servicio el 16-01-2026. No constan escaleras mecánicas ni otros ascensores. El programa no fija cuántos ni dónde, así que se cuenta como avance parcial.",
+      "evidencias": [
+        {
+          "fecha": "2026-01-13",
+          "texto": "Puesta en marcha inminente del ascensor urbano de Gran Vía, pendiente de la inspección OCA.",
+          "url": "https://www.lagacetadesalamanca.es/salamanca/inminente-puesta-marcha-ascensor-urbano-20260113063000-nt.html"
+        },
+        {
+          "fecha": "2026-01-16",
+          "texto": "El ascensor de Gran Vía empieza a funcionar; ese mismo día cinco personas quedan atrapadas unos 30 minutos.",
+          "url": "https://www.lagacetadesalamanca.es/salamanca/operativo-ascensor-gran-via-20260116140109-nt.html"
+        }
+      ],
+      "barrio": "Centro",
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "en_ejecucion",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-013",
+      "titulo": "Plan plurianual para renovar las redes de agua de fibrocemento",
+      "texto_original": "Elaboraremos un Plan Plurianual para renovar las redes de abastecimiento de agua construidas en su momento con fibrocemento",
+      "area": "Urbanismo",
+      "fecha_compromiso": "2023-05-09",
+      "fuente": {
+        "nombre": "Programa electoral PP Salamanca 2023 (PDF)",
+        "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "no_verificable",
+      "justificacion": "Hay renovaciones anuales de tuberías (casi 20 km previstos en el mandato y 680.000 € del superávit de 2025 para fibrocemento), pero no consta que se haya aprobado un plan plurianual como documento, que es lo que se prometió.",
+      "evidencias": [
+        {
+          "fecha": "2026-04-14",
+          "texto": "Se prevén casi 20 km renovados en más de 100 calles; 680.000 € del superávit para fibrocemento. No menciona ningún plan plurianual.",
+          "url": "https://www.lagacetadesalamanca.es/salamanca/salamanca-pisa-acelerador-renovacion-redes-alcanzar-cifras-20260414131500-nt.html"
+        }
+      ],
+      "barrio": null,
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "no_verificable",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-014",
+      "titulo": "Flota ecológica de autobuses urbanos y de limpieza",
+      "texto_original": "Renovaremos los vehículos de los servicios municipales de transporte urbano y de limpieza viaria [...] para que sean ecológicos",
+      "area": "Movilidad",
+      "fecha_compromiso": "2023-05-09",
+      "fuente": {
+        "nombre": "Programa electoral PP Salamanca 2023 (PDF)",
+        "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "en_ejecucion",
+      "justificacion": "Autobuses: en 2024 se incorporaron 25 eléctricos que, con 45 de gas, forman una flota de 70 (13,3 M€). Limpieza: en junio de 2025 el 93% de los vehículos tenía etiqueta 0 o ECO, no el 100%; esa renovación viene de un contrato anterior al mandato.",
+      "evidencias": [
+        {
+          "fecha": "2024-04-15",
+          "texto": "Salamanca estrena autobuses eléctricos: 25 eléctricos y 45 de gas, 70 vehículos y 13,3 M€.",
+          "url": "https://salamancartvaldia.es/noticia/2024-04-15-salamanca-estrena-buses-urbanos-electricos-344889"
+        },
+        {
+          "fecha": "2025-06-09",
+          "texto": "Flota de limpieza: 88 vehículos de gas natural y varios eléctricos; el 93% con etiqueta 0 o ECO.",
+          "url": "https://www.lagacetadesalamanca.es/salamanca/innovacion-sostenibilidad-reforzar-impulsar-servicios-20250609053000-nt.html"
+        }
+      ],
+      "barrio": null,
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "en_ejecucion",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-015",
+      "titulo": "Red de calor para el Hospital Universitario y el campus Unamuno",
+      "texto_original": "Pondremos en marcha un proyecto piloto de «red de calor» para [...] el Hospital Universitario y de los edificios del campus Miguel de Unamuno",
+      "area": "Medio ambiente",
+      "fecha_compromiso": "2023-05-09",
+      "fuente": {
+        "nombre": "Programa electoral PP Salamanca 2023 (PDF)",
+        "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "pendiente",
+      "justificacion": "La promueve la Junta a través de Somacyl (unos 35 M€). El proyecto básico se aprobó en 2025 y el informe ambiental es favorable. A noviembre de 2026 las obras no habían empezado y se prevén para 2027.",
+      "evidencias": [
+        {
+          "fecha": "2025-07-16",
+          "texto": "Luz verde al proyecto básico; el Hospital y el Campus serán los primeros en beneficiarse; 35 M€; funcionamiento entre finales de 2027 y principios de 2028.",
+          "url": "https://www.lagacetadesalamanca.es/salamanca/luz-verde-proyecto-basico-red-calor-estrenara-20250716201537-nt.html"
+        },
+        {
+          "fecha": "2026-11-09",
+          "texto": "Informe ambiental favorable en el BOCYL; proyectos retrasados; obras en 2027.",
+          "url": "https://www.lagacetadesalamanca.es/salamanca/via-libre-central-termica-eliminara-200-salas-20261109061500-nt.html"
+        }
+      ],
+      "barrio": null,
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "pendiente",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-016",
+      "titulo": "Nuevo pabellón deportivo en Pizarrales",
+      "texto_original": "contará con un nuevo pabellón deportivo en el barrio de Pizarrales",
+      "area": "Deporte",
+      "fecha_compromiso": "2023-05-24",
+      "fuente": {
+        "nombre": "PP de Salamanca (nota de campaña)",
+        "url": "https://ppsalamanca.es/carbayo-anuncia-que-salamanca-contara-con-un-nuevo-pabellon-deportivo-en-pizarrales/"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "en_ejecucion",
+      "justificacion": "El proyecto se presentó en enero de 2026 (11,5 M€ con equipamiento, 24 meses de obra) y se licitó en mayo. El 21-11-2026 se anunció la propuesta de adjudicación por 9.667.887,86 €, pendiente de la Comisión de Bienes y Contratación. Algunos titulares dicen «adjudica», pero el texto habla de propuesta: no consta la adjudicación formal ni el inicio de obras.",
+      "evidencias": [
+        {
+          "fecha": "2026-05-07",
+          "texto": "El Ayuntamiento inicia la licitación de las obras; presupuesto base 10.440.491,61 €; 24 meses.",
+          "url": "https://salamancartvaldia.es/noticia/2026-05-07-salamanca-licita-el-nuevo-pabellon-de-pizarrales-que-acogera-a-2-000-usuarios-semanales-390256"
+        },
+        {
+          "fecha": "2026-11-21",
+          "texto": "La Comisión de Bienes y Contratación trata la propuesta de adjudicación por 9.667.887,86 €.",
+          "url": "https://www.aytosalamanca.es/w/el-ayuntamiento-de-salamanca-adjudica-las-obras-del-nuevo-pabell%C3%B3n-polideportivo-de-pizarrales"
+        },
+        {
+          "fecha": "2026-11-21",
+          "texto": "La propuesta de adjudicación por 9.667.887,86 € se abordará el martes siguiente en la Comisión de Bienes y Contratación. No se nombra la empresa ni la fecha de inicio.",
+          "url": "https://www.tribunasalamanca.com/noticias/467495/nuevo-paso-en-la-cuenta-atras-para-el-gran-pabellon-deportivo-de-pizarrales"
+        }
+      ],
+      "barrio": "Pizarrales",
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "en_ejecucion",
+          "nota": "Alta en el observatorio"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "en_ejecucion",
+          "nota": "Revisión: se mantiene. Solo consta la propuesta de adjudicación; falta la adjudicación formal y el inicio de obras."
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-017",
+      "titulo": "Reforma de la piscina de La Alamedilla",
+      "texto_original": "se reformará su piscina con una inversión de casi 3,5 millones de euros",
+      "area": "Deporte",
+      "fecha_compromiso": "2023-05-24",
+      "fuente": {
+        "nombre": "Salamanca Diario",
+        "url": "https://salamancadiario.com/20230524/garcia-carbayo-anuncia-la-construccion-de-un-pabellon-en-el-barrio-de-pizarrales/"
+      },
+      "presupuesto_previsto": "Casi 3,5 M€ (licitación: 3.488.962,94 €)",
+      "plazo": null,
+      "estado": "cumplido",
+      "justificacion": "Reabrió el 31-03-2025 tras una reforma integral (cubiertas, fachada, climatización, ascensor, fotovoltaica). La obra ya estaba licitada en noviembre de 2022, antes de la campaña, y duró más que los 12 meses previstos.",
+      "evidencias": [
+        {
+          "fecha": "2022-11-27",
+          "texto": "Licitación por 3.488.962,94 € con 12 meses de plazo; 44% de fondos europeos PIREP.",
+          "url": "https://www.aytosalamanca.es/w/el-ayuntamiento-sacar%C3%A1-a-licitaci%C3%B3n-la-pr%C3%B3xima-semana-la-obra-de-reforma-de-la-piscina-de-la-alamedilla-por-un-importe-de-3.488.962-94-euros"
+        },
+        {
+          "fecha": "2025-03-31",
+          "texto": "La piscina municipal de La Alamedilla abre tras la reforma integral, con horario ampliado.",
+          "url": "https://salamancartvaldia.es/noticia/2025-03-31-la-piscina-municipal-de-la-alamedilla-ha-abierto-hoy-sus-puertas-ampliando-el-horario-de-funcionamiento-366236"
+        }
+      ],
+      "barrio": "La Alamedilla",
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "cumplido",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-018",
+      "titulo": "Reclamar los centros de salud de Prosperidad y Zurguén",
+      "texto_original": "Reivindicaremos la construcción y puesta en marcha de los centros de salud del Zurguén y Prosperidad",
+      "area": "Servicios sociales",
+      "fecha_compromiso": "2023-05-09",
+      "fuente": {
+        "nombre": "Programa electoral PP Salamanca 2023 (PDF)",
+        "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "en_ejecucion",
+      "justificacion": "Es competencia de la Junta; el Ayuntamiento se comprometía a reclamarlo. Prosperidad se inauguró el 14-09-2026 (9,5 M€). San José-Zurguén estaba en fase de proyecto en enero de 2026.",
+      "evidencias": [
+        {
+          "fecha": "2026-01-09",
+          "texto": "Presentado el proyecto del centro de salud San José-Zurguén; la nota no habla de licitación ni de obras.",
+          "url": "https://www.aytosalamanca.es/w/carbayo-destaca-que-el-centro-de-salud-san-jos%C3%A9-zurgu%C3%A9n-va-a-ser-una-realidad-que-nace-fruto-de-una-petici%C3%B3n-vecinal"
+        },
+        {
+          "fecha": "2026-09-14",
+          "texto": "Se inaugura el centro de salud de Prosperidad (9,5 M€); abre a pacientes al día siguiente.",
+          "url": "https://www.elespanol.com/castilla-y-leon/region/salamanca/20260914/manueco-inaugura-nuevo-centro-salud-salamanca-inversion-millones-euros/1003744382509_0.html"
+        }
+      ],
+      "barrio": "Prosperidad; San José-Zurguén",
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "en_ejecucion",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-019",
+      "titulo": "Servicio de lavandería a domicilio para mayores",
+      "texto_original": "Crearemos un servicio de lavandería a domicilio aprovechando la próxima puesta en marcha del Centro de Actividades Económicas en el Barrio de Buenos Aires",
+      "area": "Servicios sociales",
+      "fecha_compromiso": "2023-05-17",
+      "fuente": {
+        "nombre": "SALAMANCArtv AL DÍA",
+        "url": "https://salamancartvaldia.es/noticia/2023-05-17-propuestas-de-carbayo-para-mayores-de-salamanca-322348"
+      },
+      "presupuesto_previsto": null,
+      "plazo": "«A partir del próximo año» (2024)",
+      "estado": "no_verificable",
+      "justificacion": "En febrero y abril de 2025 el servicio se anunciaba como inminente, con la maquinaria en montaje. Desde entonces no hay información pública de que funcione ni de que se haya descartado. El plazo anunciado (2024) ya pasó.",
+      "evidencias": [
+        {
+          "fecha": "2025-02-27",
+          "texto": "El Ayuntamiento anuncia que «próximamente» pondrá en marcha el servicio mediante una concesión a una empresa de economía social en el Centro de Actividades Económicas de Buenos Aires, con fondos EDUSI Tormes+.",
+          "url": "https://salamancartvaldia.es/noticia/2025-02-27-salamanca-refuerza-los-servicios-de-atencion-a-la-dependencia-364197"
+        },
+        {
+          "fecha": "2025-04-08",
+          "texto": "El servicio de lavandería a domicilio, a punto de completarse; arrancará en un plazo corto.",
+          "url": "https://www.lagacetadesalamanca.es/salamanca/novedoso-servicio-lavanderia-domicilio-punto-completarse-20250408135328-nt.html"
+        }
+      ],
+      "barrio": "Buenos Aires",
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "no_verificable",
+          "nota": "Alta en el observatorio"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "no_verificable",
+          "nota": "Revisión: se mantiene. No hay noticias posteriores a abril de 2025 que confirmen que el servicio funciona."
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-020",
+      "titulo": "48 viviendas en alquiler para mayores en Capuchinos",
+      "texto_original": "Nuevo edificio en Capuchinos con 48 viviendas protegidas en alquiler, con una inversión cercana a 5 M€ y obras desde junio (paráfrasis de la noticia)",
+      "area": "Vivienda",
+      "fecha_compromiso": "2023-05-17",
+      "fuente": {
+        "nombre": "SALAMANCArtv AL DÍA",
+        "url": "https://salamancartvaldia.es/noticia/2023-05-17-propuestas-de-carbayo-para-mayores-de-salamanca-322348"
+      },
+      "presupuesto_previsto": "Cerca de 5 M€",
+      "plazo": "Comienzo de obras en junio de 2023",
+      "estado": "cumplido",
+      "justificacion": "Las obras empezaron en julio de 2023, un mes después de lo anunciado. Las llaves de las 48 viviendas se entregaron el 25-11-2025, con una inversión de 5.130.869,81 €.",
+      "evidencias": [
+        {
+          "fecha": "2023-07-07",
+          "texto": "Comienzan las obras de 48 viviendas en Capuchinos; adjudicación por 4.996.986,49 €.",
+          "url": "https://salamancadiario.com/20230707/comienzan-las-obras-de-48-viviendas-en-el-barrio-capuchinos-destinadas-a-personas-mayores-o-con-movilidad-reducida/"
+        },
+        {
+          "fecha": "2025-11-25",
+          "texto": "Entrega de llaves de las 48 viviendas; 5.130.869,81 €, de ellos 1.923.600 € de fondos NextGenerationEU.",
+          "url": "https://salamancartvaldia.es/noticia/2025-11-25-fotos-emocionante-entrega-de-las-llaves-de-48-viviendas-para-mayores-y-personas-con-movilidad-reducida-en-capuchinos-380896"
+        }
+      ],
+      "barrio": "Capuchinos",
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "cumplido",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-021",
+      "titulo": "Aprobar el V Plan Municipal de Personas Mayores",
+      "texto_original": "Aprobaremos el quinto Plan Municipal para las personas mayores",
+      "area": "Servicios sociales",
+      "fecha_compromiso": "2023-05-09",
+      "fuente": {
+        "nombre": "Programa electoral PP Salamanca 2023 (PDF)",
+        "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "cumplido",
+      "justificacion": "Lo aprobó el Pleno el 25-07-2025.",
+      "evidencias": [
+        {
+          "fecha": "2025-07-25",
+          "texto": "El Pleno aprueba el V Plan Municipal de las Personas Mayores, tras el visto bueno del Consejo Sectorial el 10 de julio.",
+          "url": "https://www.aytosalamanca.es/w/el-pleno-del-ayuntamiento-aprueba-el-v-plan-municipal-de-las-personas-mayores-que-refuerza-el-compromiso-estrat%C3%A9gico-con-el-envejecimiento-activo"
+        }
+      ],
+      "barrio": null,
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "cumplido",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-022",
+      "titulo": "Más aseos públicos",
+      "texto_original": "Incrementaremos el número de aseos públicos que existen en la ciudad",
+      "area": "Servicios sociales",
+      "fecha_compromiso": "2023-05-09",
+      "fuente": {
+        "nombre": "Programa electoral PP Salamanca 2023 (PDF)",
+        "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "cumplido",
+      "justificacion": "En octubre de 2023 se añadieron dos aseos gratuitos (parque de Picasso y paseo Fluvial) a los cinco que había. El compromiso no fijaba una cifra.",
+      "evidencias": [
+        {
+          "fecha": "2023-10-27",
+          "texto": "Dos nuevos aseos públicos gratuitos en Picasso y el paseo Fluvial, y renovación de los cinco existentes.",
+          "url": "https://www.aytosalamanca.es/en/w/el-ayuntamiento-incorpora-dos-nuevos-aseos-p%C3%BAblicos-gratuitos-en-el-parque-de-picasso-y-el-paseo-fluvial-y-renovar%C3%A1-los-cinco-ya-existentes-en-la-ciudad"
+        }
+      ],
+      "barrio": null,
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "cumplido",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-023",
+      "titulo": "Perros asistenciales para niños con discapacidad o TEA",
+      "texto_original": "Implantaremos un programa de perros asistenciales para niños con discapacidad y con trastorno del espectro autista",
+      "area": "Servicios sociales",
+      "fecha_compromiso": "2023-05-09",
+      "fuente": {
+        "nombre": "Programa electoral PP Salamanca 2023 (PDF)",
+        "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "no_verificable",
+      "justificacion": "No hay noticias de este programa. La Unidad Canina de la Policía Local aparece en otros programas (prevención en colegios, víctimas de violencia de género), pero no en uno para niños con discapacidad o TEA.",
+      "evidencias": [],
+      "barrio": null,
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "no_verificable",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-024",
+      "titulo": "Parque de Navidad",
+      "texto_original": "Promoveremos la creación de un Parque de Navidad con una amplia oferta de actividades para toda la familia",
+      "area": "Cultura",
+      "fecha_compromiso": "2023-05-09",
+      "fuente": {
+        "nombre": "Programa electoral PP Salamanca 2023 (PDF)",
+        "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "cumplido",
+      "justificacion": "En la Navidad 2023-2024 se estrenó un parque navideño en tres espacios: Huerto de Calixto y Melibea, Patio Chico y plaza de Anaya.",
+      "evidencias": [
+        {
+          "fecha": "2023-11-27",
+          "texto": "La Navidad en Salamanca estrena un parque navideño que se inaugura el 5 de diciembre.",
+          "url": "https://www.aytosalamanca.es/en/w/la-navidad-en-salamanca-estrena-un-parque-navide%C3%B1o-con-un-espect%C3%A1culo-de-luz-en-el-huerto-de-calixto-y-melibea-videomapping-en-el-patio-chico-y-un-mercado-navide%C3%B1o-en-la-plaza-de-anaya"
+        }
+      ],
+      "barrio": "Casco histórico",
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "cumplido",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-025",
+      "titulo": "Festival «Salamanca Río»",
+      "texto_original": "Impulsaremos el Festival «Salamanca Río», con actividades dirigidas a toda la familia, con el río como protagonista",
+      "area": "Cultura",
+      "fecha_compromiso": "2023-05-09",
+      "fuente": {
+        "nombre": "Programa electoral PP Salamanca 2023 (PDF)",
+        "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "no_verificable",
+      "justificacion": "No consta ninguna edición ni anuncio de un festival con ese nombre.",
+      "evidencias": [],
+      "barrio": null,
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "no_verificable",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-026",
+      "titulo": "Nuevas líneas de autobús urbano desde el verano de 2023",
+      "texto_original": "Nuevas líneas de autobús «a partir de este verano» con el Plan Director del Autobús Urbano (paráfrasis de la noticia)",
+      "area": "Movilidad",
+      "fecha_compromiso": "2023-05-14",
+      "fuente": {
+        "nombre": "Salamanca Diario",
+        "url": "https://salamancadiario.com/20230514/la-modernizacion-de-los-barrios-una-prioridad-para-garcia-carbayo/"
+      },
+      "presupuesto_previsto": null,
+      "plazo": "A partir del verano de 2023",
+      "estado": "cumplido",
+      "justificacion": "Las líneas 14 (Zurguén-Huerta Otea) y 15 (Capuchinos-Hospital) empezaron el 1-06-2023 y en mayo de 2024 cambiaron las rutas 1, 7, 8 y 12. Las nuevas líneas ya estaban decididas en el Plan Director de 2022, antes de la campaña.",
+      "evidencias": [
+        {
+          "fecha": "2023-05-31",
+          "texto": "Las líneas nuevas 14 (Zurguén-Huerta Otea) y 15 (Hospital-Capuchinos) arrancan el jueves 1 de junio.",
+          "url": "https://www.lagacetadesalamanca.es/salamanca/nuevas-lineas-bus-salamanca-arrancan-jueves-junio-20230531113505-nt.html"
+        },
+        {
+          "fecha": "2024-04-30",
+          "texto": "Desde el 1 de mayo de 2024 cambian las rutas 1, 7, 8 y 12 para acercar el Hospital y los centros de salud.",
+          "url": "https://salamancartvaldia.es/noticia/2024-04-30-modificacion-en-las-rutas-del-bus-de-salamanca-345899"
+        }
+      ],
+      "barrio": null,
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "cumplido",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-027",
+      "titulo": "Nueva plaza en Vistahermosa",
+      "texto_original": "Nueva plaza en Vistahermosa (paráfrasis de las medidas de barrio anunciadas)",
+      "area": "Urbanismo",
+      "fecha_compromiso": "2023-05-14",
+      "fuente": {
+        "nombre": "Salamanca Diario",
+        "url": "https://salamancadiario.com/20230514/la-modernizacion-de-los-barrios-una-prioridad-para-garcia-carbayo/"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "en_ejecucion",
+      "justificacion": "Plaza de 7.500 m² y un presupuesto base de 693.936,58 €. En julio de 2026 estaba en fase de remate y el alcalde preveía inaugurarla antes de las fiestas del 15 de julio. Solo una columna de opinión y un contenido patrocinado hablan después de su apertura; falta una fuente oficial o informativa que lo confirme, así que no la damos por cumplida.",
+      "evidencias": [
+        {
+          "fecha": "2026-07-08",
+          "texto": "El alcalde anuncia el estreno antes del 15 de julio; inversión cercana a 700.000 €.",
+          "url": "https://www.salamancahoy.es/salamanca/ciudad/alcalde-salamanca-anuncia-estreno-nueva-plaza-vistahermosa-20260708131530-nt.html"
+        },
+        {
+          "fecha": "2026-07-08",
+          "texto": "Las obras están «en fase de remate»; la previsión es que el espacio esté operativo a mediados de julio (presupuesto base 693.936,58 €).",
+          "url": "https://salamancartvaldia.es/noticia/2026-07-08-fotos-cuenta-atras-para-la-nueva-plaza-de-vistahermosa-393869"
+        }
+      ],
+      "barrio": "Vistahermosa",
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "en_ejecucion",
+          "nota": "Alta en el observatorio"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "en_ejecucion",
+          "nota": "Revisión: se mantiene. Sigue sin aparecer la noticia ni la nota municipal de la inauguración."
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "pp23-028",
+      "titulo": "Asesoramiento en bienestar emocional y salud mental para jóvenes",
+      "texto_original": "Crearemos un servicio de asesoramiento y buenos hábitos sobre bienestar emocional y salud mental",
+      "area": "Servicios sociales",
+      "fecha_compromiso": "2023-05-09",
+      "fuente": {
+        "nombre": "Programa electoral PP Salamanca 2023 (PDF)",
+        "url": "https://ppsalamanca.es/wp-content/uploads/2023/05/programa-electoral-pp-salamanca.pdf"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "estado": "en_ejecucion",
+      "justificacion": "En septiembre de 2026 se estrenó la «Sala SOS»: orientación psicológica gratuita para jóvenes de 14 a 30 años dentro de «Salamanca a Tope». Funciona en sesiones concretas, no como servicio permanente, así que se cuenta como avance parcial.",
+      "evidencias": [
+        {
+          "fecha": "2026-09-17",
+          "texto": "Salamanca a Tope estrena la Sala SOS: escucha y orientación psicológica gratuita para jóvenes, atendida por una psicóloga.",
+          "url": "https://salamancartvaldia.es/noticia/2026-09-17-regresa-salamanca-a-top-con-una-sala-sos-para-dar-asistencia-psicologica-gratuita-a-jovenes-397599"
+        }
+      ],
+      "barrio": null,
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "en_ejecucion",
+          "nota": "Alta en el observatorio"
+        }
+      ],
+      "partido": "PP"
+    },
+    {
+      "id": "psoe23-001",
+      "partido": "PSOE",
+      "titulo": "Hasta 400 viviendas públicas en cuatro años",
+      "texto_original": "Promover hasta 400 viviendas en los cuatro años de mandato, mediante promoción y aval públicos. En marzo la cifra era de entre 300 y 400 (paráfrasis)",
+      "area": "Vivienda",
+      "fecha_compromiso": "2023-05-26",
+      "fuente": {
+        "nombre": "SALAMANCArtv AL DÍA",
+        "url": "https://salamancartvaldia.es/noticia/2023-05-26-mateos-psoe-a-salamanca-le-puede-ir-mucho-mejor-322974"
+      },
+      "presupuesto_previsto": null,
+      "plazo": "Mandato 2023-2027",
+      "barrio": null,
+      "nota_seguimiento": null
+    },
+    {
+      "id": "psoe23-002",
+      "partido": "PSOE",
+      "titulo": "Máximo un mes de espera para el trabajador social del CEAS",
+      "texto_original": "Que no pase más de un mes hasta que atienda el trabajador social del CEAS del barrio (paráfrasis)",
+      "area": "Servicios sociales",
+      "fecha_compromiso": "2023-03-26",
+      "fuente": {
+        "nombre": "El Español Castilla y León",
+        "url": "https://www.elespanol.com/castilla-y-leon/region/salamanca/20230326/jose-luis-mateos-psoe-alcaldia-salamanca-elecciones/751424939_0.html"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "barrio": null,
+      "nota_seguimiento": null
+    },
+    {
+      "id": "psoe23-003",
+      "partido": "PSOE",
+      "titulo": "Mesa Local por el Empleo como primera medida",
+      "texto_original": "Convocar como primera actuación de gobierno una Mesa Local por el Empleo con instituciones y agentes sociales, para facilitar suelo industrial y atraer empresas (paráfrasis)",
+      "area": "Empleo y economía",
+      "fecha_compromiso": "2023-05-26",
+      "fuente": {
+        "nombre": "SALAMANCArtv AL DÍA",
+        "url": "https://salamancartvaldia.es/noticia/2023-05-26-mateos-psoe-a-salamanca-le-puede-ir-mucho-mejor-322974"
+      },
+      "presupuesto_previsto": null,
+      "plazo": "Inicio del mandato",
+      "barrio": null,
+      "nota_seguimiento": null
+    },
+    {
+      "id": "psoe23-004",
+      "partido": "PSOE",
+      "titulo": "1.000 empleos directos en el mandato",
+      "texto_original": "Crear 1.000 empleos directos durante el mandato, con medidas de acceso al empleo para mayores de 50 años (paráfrasis)",
+      "area": "Empleo y economía",
+      "fecha_compromiso": "2023-05-12",
+      "fuente": {
+        "nombre": "SALAMANCArtv AL DÍA",
+        "url": "https://salamancartvaldia.es/noticia/2023-05-12-salamanca-propuestas-empleo-de-mateos-321997"
+      },
+      "presupuesto_previsto": null,
+      "plazo": "Mandato 2023-2027",
+      "barrio": null,
+      "nota_seguimiento": null
+    },
+    {
+      "id": "psoe23-005",
+      "partido": "PSOE",
+      "titulo": "Mantener todo 2023 la rebaja del 50% en el bus urbano",
+      "texto_original": "Mantener durante todo 2023 la rebaja del 50% del autobús urbano, vigente entonces hasta el 30 de junio (paráfrasis)",
+      "area": "Movilidad",
+      "fecha_compromiso": "2023-05-02",
+      "fuente": {
+        "nombre": "SALAMANCArtv AL DÍA",
+        "url": "https://salamancartvaldia.es/noticia/2023-05-02-bus-gratuito-en-salamanca-321260"
+      },
+      "presupuesto_previsto": null,
+      "plazo": "31-12-2023",
+      "barrio": null,
+      "nota_seguimiento": {
+        "texto": "El gobierno municipal prorrogó la rebaja del 50% hasta el 31-12-2023 (anuncio del 28-06-2023), con las ayudas estatales al transporte. No consta que respondiera a una iniciativa del PSOE.",
+        "url": "https://www.aytosalamanca.es/en/w/el-ayuntamiento-de-salamanca-prorrogar%C3%A1-hasta-el-31-de-diciembre-de-2023-la-reducci%C3%B3n-del-50-en-las-tarifas-del-bus-urbano-%C2%A0"
+      }
+    },
+    {
+      "id": "psoe23-006",
+      "partido": "PSOE",
+      "titulo": "Bus urbano gratis para menores de 14 años",
+      "texto_original": "Autobús urbano gratuito para menores de 14 años a partir de 2024, dentro de una revisión de tarifas (paráfrasis)",
+      "area": "Movilidad",
+      "fecha_compromiso": "2023-05-02",
+      "fuente": {
+        "nombre": "SALAMANCArtv AL DÍA",
+        "url": "https://salamancartvaldia.es/noticia/2023-05-02-bus-gratuito-en-salamanca-321260"
+      },
+      "presupuesto_previsto": null,
+      "plazo": "A partir de 2024",
+      "barrio": null,
+      "nota_seguimiento": {
+        "texto": "Desde el 1-07-2025 los abonos joven mensual, trimestral y semestral cuestan 0 € para menores de hasta 14 años, al amparo de un real decreto-ley estatal. Llegó más tarde de lo propuesto y no incluye el abono anual.",
+        "url": "https://aytosalamanca.es/en/w/el-ayuntamiento-de-salamanca-establecer%C3%A1-a-partir-del-1-de-julio-la-gratuidad-en-las-tarifas-del-autob%C3%BAs-urbano-para-la-poblaci%C3%B3n-infantil-hasta-14-a%C3%B1os-y-la-reducci%C3%B3n-del-50-en-los-abonos-dirigidos-a-j%C3%B3venes"
+      }
+    },
+    {
+      "id": "psoe23-007",
+      "partido": "PSOE",
+      "titulo": "Bonos de bus según la renta familiar",
+      "texto_original": "Nuevos bonos de autobús para familias en función de su renta (paráfrasis)",
+      "area": "Movilidad",
+      "fecha_compromiso": "2023-05-02",
+      "fuente": {
+        "nombre": "SALAMANCArtv AL DÍA",
+        "url": "https://salamancartvaldia.es/noticia/2023-05-02-bus-gratuito-en-salamanca-321260"
+      },
+      "presupuesto_previsto": null,
+      "plazo": "A partir de 2024",
+      "barrio": null,
+      "nota_seguimiento": null
+    },
+    {
+      "id": "psoe23-008",
+      "partido": "PSOE",
+      "titulo": "Más bases de SALenBici en la zona trastormesina y los polígonos",
+      "texto_original": "Ampliar las bases de SALenBici a la zona trastormesina y a los polígonos industriales (paráfrasis)",
+      "area": "Movilidad",
+      "fecha_compromiso": "2023-05-02",
+      "fuente": {
+        "nombre": "SALAMANCArtv AL DÍA",
+        "url": "https://salamancartvaldia.es/noticia/2023-05-02-bus-gratuito-en-salamanca-321260"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "barrio": "Zona trastormesina; polígonos industriales",
+      "nota_seguimiento": null
+    },
+    {
+      "id": "psoe23-009",
+      "partido": "PSOE",
+      "titulo": "Duplicar las ayudas a la rehabilitación de viviendas",
+      "texto_original": "Duplicar la línea de ayudas a la rehabilitación de viviendas (accesibilidad y eficiencia energética) hasta 2 millones de euros al año (paráfrasis)",
+      "area": "Vivienda",
+      "fecha_compromiso": "2023-05-16",
+      "fuente": {
+        "nombre": "SALAMANCArtv AL DÍA",
+        "url": "https://salamancartvaldia.es/noticia/2023-05-16-propuestas-urbanismo-psoe-salamanca-322287"
+      },
+      "presupuesto_previsto": "2 M€ al año",
+      "plazo": null,
+      "barrio": null,
+      "nota_seguimiento": null
+    },
+    {
+      "id": "psoe23-010",
+      "partido": "PSOE",
+      "titulo": "Ayudas a comunidades para retirar amianto",
+      "texto_original": "Ayudas a comunidades de propietarios para retirar elementos con amianto (paráfrasis)",
+      "area": "Medio ambiente",
+      "fecha_compromiso": "2023-05-16",
+      "fuente": {
+        "nombre": "SALAMANCArtv AL DÍA",
+        "url": "https://salamancartvaldia.es/noticia/2023-05-16-propuestas-urbanismo-psoe-salamanca-322287"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "barrio": null,
+      "nota_seguimiento": null
+    },
+    {
+      "id": "psoe23-011",
+      "partido": "PSOE",
+      "titulo": "Residencia municipal de mayores en Vistahermosa",
+      "texto_original": "Residencia municipal de gestión pública directa para unas 100 personas en la calle Manuel García Blanco, con el proyecto encargado al inicio del mandato (paráfrasis)",
+      "area": "Servicios sociales",
+      "fecha_compromiso": "2023-05-25",
+      "fuente": {
+        "nombre": "Salamancahoy (directo de campaña)",
+        "url": "https://www.salamancahoy.es/elecciones/autonomicas-municipales/partidos-apuran-campana-electoral-salamanca-20230525115922-di.html"
+      },
+      "presupuesto_previsto": null,
+      "plazo": "Proyecto al inicio del mandato",
+      "barrio": "Vistahermosa",
+      "nota_seguimiento": null
+    },
+    {
+      "id": "psoe23-012",
+      "partido": "PSOE",
+      "titulo": "Centro Municipal Integrado en El Zurguén",
+      "texto_original": "Centro Municipal Integrado con auditorio y polideportivo en el solar de Paseo Convención de Schengen con avenida de la Virgen del Cueto (paráfrasis)",
+      "area": "Urbanismo",
+      "fecha_compromiso": "2023-05-25",
+      "fuente": {
+        "nombre": "Salamancahoy (directo de campaña)",
+        "url": "https://www.salamancahoy.es/elecciones/autonomicas-municipales/partidos-apuran-campana-electoral-salamanca-20230525115922-di.html"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "barrio": "El Zurguén",
+      "nota_seguimiento": null
+    },
+    {
+      "id": "psoe23-013",
+      "partido": "PSOE",
+      "titulo": "Piscina cubierta en la zona oeste",
+      "texto_original": "Piscina municipal cubierta para Huerta Otea, Pizarrales, Blanco, El Carmen y San Bernardo (paráfrasis)",
+      "area": "Deporte",
+      "fecha_compromiso": "2023-05-25",
+      "fuente": {
+        "nombre": "Salamancahoy (directo de campaña)",
+        "url": "https://www.salamancahoy.es/elecciones/autonomicas-municipales/partidos-apuran-campana-electoral-salamanca-20230525115922-di.html"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "barrio": "Zona oeste",
+      "nota_seguimiento": null
+    },
+    {
+      "id": "psoe23-014",
+      "partido": "PSOE",
+      "titulo": "Reforma integral del pabellón de La Alamedilla",
+      "texto_original": "Reforma integral del pabellón deportivo de La Alamedilla (paráfrasis)",
+      "area": "Deporte",
+      "fecha_compromiso": "2023-05-24",
+      "fuente": {
+        "nombre": "Salamancahoy (directo de campaña)",
+        "url": "https://www.salamancahoy.es/elecciones/autonomicas-municipales/campana-electoral-entra-recta-final-salamanca-20230524115134-di.html"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "barrio": "La Alamedilla",
+      "nota_seguimiento": null
+    },
+    {
+      "id": "psoe23-015",
+      "partido": "PSOE",
+      "titulo": "Urgencias sociales 24 horas",
+      "texto_original": "Servicio municipal de urgencias sociales las 24 horas, con más plantilla y vuelta a la atención presencial en los CEAS (paráfrasis)",
+      "area": "Servicios sociales",
+      "fecha_compromiso": "2023-05-24",
+      "fuente": {
+        "nombre": "Salamancahoy (directo de campaña)",
+        "url": "https://www.salamancahoy.es/elecciones/autonomicas-municipales/campana-electoral-entra-recta-final-salamanca-20230524115134-di.html"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "barrio": null,
+      "nota_seguimiento": null
+    },
+    {
+      "id": "psoe23-016",
+      "partido": "PSOE",
+      "titulo": "Dos museos nuevos y marca «Salamanca literaria»",
+      "texto_original": "Ampliar la oferta turística con dos museos nuevos y crear la marca «Salamanca literaria» (paráfrasis)",
+      "area": "Cultura",
+      "fecha_compromiso": "2023-05-24",
+      "fuente": {
+        "nombre": "Salamancahoy (directo de campaña)",
+        "url": "https://www.salamancahoy.es/elecciones/autonomicas-municipales/campana-electoral-entra-recta-final-salamanca-20230524115134-di.html"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "barrio": null,
+      "nota_seguimiento": null
+    },
+    {
+      "id": "vox23-001",
+      "partido": "Vox",
+      "titulo": "Revisar todo el gasto municipal como primera medida",
+      "texto_original": "Lo primero al llegar al Ayuntamiento sería revisar todo el gasto público y reducir el gasto político innecesario (paráfrasis)",
+      "area": "Hacienda",
+      "fecha_compromiso": "2023-05-20",
+      "fuente": {
+        "nombre": "La Gaceta de Salamanca",
+        "url": "https://www.lagacetadesalamanca.es/especiales/elecciones-municipales-salamanca-2023/primero-ayuntamiento-revision-gasto-publico-20230520164344-nt.html"
+      },
+      "presupuesto_previsto": null,
+      "plazo": "Inicio del mandato",
+      "barrio": null,
+      "nota_seguimiento": null
+    },
+    {
+      "id": "vox23-002",
+      "partido": "Vox",
+      "titulo": "Recortar salarios de empresas públicas, eventuales y asesores",
+      "texto_original": "Reducir el gasto en salarios de empresas públicas municipales, personal eventual y asesores, sin cuantificar el recorte (paráfrasis)",
+      "area": "Hacienda",
+      "fecha_compromiso": "2023-04-20",
+      "fuente": {
+        "nombre": "Salamancahoy",
+        "url": "https://www.salamancahoy.es/salamanca/ciudad/vox-presenta-sacar-uvi-salamanca-muerta-20230420192716-nt.html"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "barrio": null,
+      "nota_seguimiento": null
+    },
+    {
+      "id": "vox23-003",
+      "partido": "Vox",
+      "titulo": "Multas de la ORA escalonadas",
+      "texto_original": "Primera infracción de la ORA sin multa, la segunda al 25% y desde la tercera, la tarifa normal (paráfrasis)",
+      "area": "Movilidad",
+      "fecha_compromiso": "2023-05-20",
+      "fuente": {
+        "nombre": "La Gaceta de Salamanca",
+        "url": "https://www.lagacetadesalamanca.es/especiales/elecciones-municipales-salamanca-2023/primero-ayuntamiento-revision-gasto-publico-20230520164344-nt.html"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "barrio": null,
+      "nota_seguimiento": null
+    },
+    {
+      "id": "vox23-004",
+      "partido": "Vox",
+      "titulo": "Liberalizar suelo para abaratar la vivienda",
+      "texto_original": "Liberalizar el suelo sin protección cultural o paisajística especial para aumentar la oferta y bajar el precio de la vivienda (paráfrasis)",
+      "area": "Vivienda",
+      "fecha_compromiso": "2023-05-20",
+      "fuente": {
+        "nombre": "La Gaceta de Salamanca",
+        "url": "https://www.lagacetadesalamanca.es/especiales/elecciones-municipales-salamanca-2023/primero-ayuntamiento-revision-gasto-publico-20230520164344-nt.html"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "barrio": null,
+      "nota_seguimiento": null
+    },
+    {
+      "id": "vox23-005",
+      "partido": "Vox",
+      "titulo": "Suelo industrial para atraer empresas",
+      "texto_original": "Crear suelo industrial para atraer empresas y frenar la pérdida de población (paráfrasis)",
+      "area": "Empleo y economía",
+      "fecha_compromiso": "2023-04-20",
+      "fuente": {
+        "nombre": "Tribuna de Salamanca",
+        "url": "https://www.tribunasalamanca.com/noticias/328485/vox-concurre-a-las-elecciones-para-reanimar-a-una-salamanca-que-esta-en-la-uvi"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "barrio": null,
+      "nota_seguimiento": null
+    },
+    {
+      "id": "vox23-006",
+      "partido": "Vox",
+      "titulo": "Polígono tecnológico",
+      "texto_original": "Generar suelo industrial e impulsar un polígono tecnológico (paráfrasis)",
+      "area": "Empleo y economía",
+      "fecha_compromiso": "2023-05-11",
+      "fuente": {
+        "nombre": "SALAMANCArtv AL DÍA",
+        "url": "https://salamancartvaldia.es/noticia/2023-05-11-entrevista-ignacio-rivas-candidato-vox-salamanca-321950"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "barrio": null,
+      "nota_seguimiento": null
+    },
+    {
+      "id": "vox23-007",
+      "partido": "Vox",
+      "titulo": "Impulsar los centros de salud de El Zurguén y Prosperidad",
+      "texto_original": "Dar impulso a los centros de salud pendientes de El Zurguén y Prosperidad (paráfrasis)",
+      "area": "Servicios sociales",
+      "fecha_compromiso": "2023-04-20",
+      "fuente": {
+        "nombre": "Tribuna de Salamanca",
+        "url": "https://www.tribunasalamanca.com/noticias/328485/vox-concurre-a-las-elecciones-para-reanimar-a-una-salamanca-que-esta-en-la-uvi"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "barrio": "El Zurguén; Prosperidad",
+      "nota_seguimiento": {
+        "texto": "El centro de salud de Prosperidad, de la Junta, se inauguró el 14-09-2026; el de San José-Zurguén estaba en proyecto en enero de 2026. Coincide con el compromiso pp23-018 del gobierno.",
+        "url": "https://www.elespanol.com/castilla-y-leon/region/salamanca/20260914/manueco-inaugura-nuevo-centro-salud-salamanca-inversion-millones-euros/1003744382509_0.html"
+      }
+    },
+    {
+      "id": "vox23-008",
+      "partido": "Vox",
+      "titulo": "Sacar adelante el Puerto Seco",
+      "texto_original": "Desbloquear el Puerto Seco, parado durante dos décadas (paráfrasis)",
+      "area": "Empleo y economía",
+      "fecha_compromiso": "2023-05-12",
+      "fuente": {
+        "nombre": "Tribuna de Salamanca",
+        "url": "https://www.tribunasalamanca.com/noticias/330766/ignacio-rivas-por-primera-vez-en-la-historia-vamos-a-llevar-a-vox-al-ayuntamiento-de-salamanca"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "barrio": null,
+      "nota_seguimiento": {
+        "texto": "La plataforma avanza por el gobierno municipal y la Junta: obras de contenedores terminadas en 2025 y terminal de graneles en obras desde agosto de 2026 (ver pp23-001).",
+        "url": "https://www.aytosalamanca.es/en/w/comienzan-las-obras-que-permitir%C3%A1n-la-descarga-trasiego-y-almacenamiento-de-graneles-en-el-puerto-seco"
+      }
+    },
+    {
+      "id": "vox23-009",
+      "partido": "Vox",
+      "titulo": "Dar uso al solar de Mercasalamanca",
+      "texto_original": "Desbloquear el solar de Mercasalamanca, uno de los proyectos parados de la ciudad (paráfrasis)",
+      "area": "Urbanismo",
+      "fecha_compromiso": "2023-05-12",
+      "fuente": {
+        "nombre": "Tribuna de Salamanca",
+        "url": "https://www.tribunasalamanca.com/noticias/330766/ignacio-rivas-por-primera-vez-en-la-historia-vamos-a-llevar-a-vox-al-ayuntamiento-de-salamanca"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "barrio": null,
+      "nota_seguimiento": null
+    },
+    {
+      "id": "vox23-010",
+      "partido": "Vox",
+      "titulo": "Fonda Veracruz para visitantes",
+      "texto_original": "Destinar la Fonda Veracruz a los visitantes de la ciudad (paráfrasis)",
+      "area": "Cultura",
+      "fecha_compromiso": "2023-05-12",
+      "fuente": {
+        "nombre": "Tribuna de Salamanca",
+        "url": "https://www.tribunasalamanca.com/noticias/330766/ignacio-rivas-por-primera-vez-en-la-historia-vamos-a-llevar-a-vox-al-ayuntamiento-de-salamanca"
+      },
+      "presupuesto_previsto": null,
+      "plazo": null,
+      "barrio": "Centro",
+      "nota_seguimiento": {
+        "texto": "Según El Debate (22-02-2026), el gobierno municipal la convirtió hacia 2025 en Centro de Recepción de Visitantes. No da fecha exacta.",
+        "url": "https://www.eldebate.com/espana/castilla-y-leon/20260222/seis-desconocidos-tesoros-salamanca-turistas-suelen-pasar-alto_387762.html"
+      }
+    }
+  ]
+}

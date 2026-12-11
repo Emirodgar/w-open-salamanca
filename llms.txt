@@ -14,6 +14,7 @@ Notas para citar este sitio:
 - [Hemeroteca](https://opensalamanca.es/hemeroteca): archivo de noticias locales
 - [Opina](https://opensalamanca.es/opina): pregunta ciudadana de la semana
 - [Elecciones en Salamanca](https://opensalamanca.es/elecciones/): histórico de resultados, mapa por municipio y encuestas
+- [Investigaciones](https://opensalamanca.es/investigaciones/): estudios originales que cruzan varias fuentes de datos (imágenes de satélite, INE…) para responder preguntas sobre Salamanca, con método, limitaciones y datos descargables
 - [Autor](https://opensalamanca.es/autor): quién está detrás del proyecto
 - [Acerca de Open Salamanca](https://opensalamanca.es/acerca-de): qué es, quién lo mantiene, contacto, licencia y cómo citar
 - [Metodología](https://opensalamanca.es/metodologia): fuentes de datos, tratamiento, actualización y limitaciones
@@ -150,6 +151,7 @@ Notas para citar este sitio:
 
 ## Medio Ambiente
 
+- [¿Existe una brecha verde en Salamanca?](https://opensalamanca.es/investigaciones/brecha-verde-salamanca): Investigación que cruza vegetación (Sentinel-2) y temperatura del suelo (Landsat) del verano de 2025 con la renta del INE en 117 secciones censales. No hay brecha verde por renta (4,6 % frente a 4,7 % de vegetación densa entre el quintil de menos y el de más renta); la brecha es de densidad (8,4 % frente a 1,7 %) y el 48 % de los vecinos vive donde la vegetación densa no llega al 2 % ([CSV](https://opensalamanca.es/investigaciones/brecha-verde-salamanca.csv))
 - [Árboles y vegetación en las zonas verdes de Salamanca](https://opensalamanca.es/arbolado-zonas-verdes-salamanca): Cantidad y tipos de árboles y arbustos que forman el bosque urbano de la ciudad
 - [Calidad del aire y contaminación en Salamanca](https://opensalamanca.es/calidad-aire): Registro histórico de NO2, PM10 y PM2.5 en las estaciones de medición de Salamanca
 - [Temperaturas mínimas en Salamanca: los puntos más fríos de la provincia](https://opensalamanca.es/clima-temperaturas-salamanca): Navasfrías y el aeropuerto de Matacán, entre las diez estaciones más frías de España el 26 de octubre de 2026 según Aemet
@@ -194,6 +196,7 @@ Notas para citar este sitio:
 - [Alcaldes de Salamanca: historia y gobernabilidad municipal](https://opensalamanca.es/alcaldes-salamanca): Análisis histórico y político de los regidores de Salamanca, continuidad institucional, alternancia y homenajes en el nomenclátor
 - [Asociaciones vecinales de Salamanca](https://opensalamanca.es/asociaciones-vecinales-salamanca): Directorio de las 18 asociaciones de vecinos de Salamanca federadas en FEVESA - barrio, dirección, contacto y número de socios - y cuáles tienen un espacio municipal de participación
 - [Concejales del Ayuntamiento de Salamanca (2015-2026)](https://opensalamanca.es/concejales-ayuntamiento-salamanca): Todos los concejales de los tres últimos mandatos municipales, con su partido, su cargo y los años exactos en el puesto
+- [Observatorio de compromisos municipales de Salamanca](https://opensalamanca.es/observatorio-compromisos-salamanca): Compromisos concretos del programa con el que gobierna el PP desde 2023 (y, como hemeroteca sin seguimiento, los de PSOE y Vox), cada uno con su fuente, presupuesto y plazo prometidos, evidencias de ejecución, histórico de cambios y estado (cumplido, en ejecución, pendiente, incumplido o no verificable). Descarga en JSON: https://opensalamanca.es/observatorio-compromisos-salamanca.json
 - [Resultados electorales por municipio de Salamanca](https://opensalamanca.es/elecciones-municipios-salamanca): Mapa interactivo del partido más votado en cada uno de los 362 municipios salmantinos, con datos oficiales del Ministerio del Interior y comparativa entre convocatorias
 - [Elecciones en Salamanca: histórico, mapa y encuestas](https://opensalamanca.es/elecciones/): Panel de control con el histórico de todas las elecciones en la provincia de Salamanca: mapa por municipio, quién se presenta, comparador entre convocatorias y sondeos
 - [Espacios de participación ciudadana de Salamanca](https://opensalamanca.es/espacios-participacion-ciudadana-salamanca): Mapa y datos de los 19 espacios de participación ciudadana de los barrios de Salamanca según la IDE municipal - dónde están, cómo contactar y a qué distancia quedan de la Plaza Mayor
