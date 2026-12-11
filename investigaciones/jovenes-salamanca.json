@@ -1,0 +1,1306 @@
+{
+ "metadata": {
+  "titulo": "¿Es Salamanca una ciudad que expulsa a sus jóvenes? Migraciones por edad, empleo y alquiler",
+  "generado": "2026-12-11",
+  "anios_migraciones": [
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "fuentes": {
+   "migraciones_capital": "INE, Estadística de Migraciones y Cambios de Residencia, tablas 69747 y 69750 (intermunicipales por capital y edad) y 69697 y 69712 (exterior por capital)",
+   "migraciones_provincia": "INE, Estadística de Migraciones y Cambios de Residencia, tabla 69764 (saldos por provincia, edad, nacionalidad y tipo)",
+   "poblacion": "INE, Cifras oficiales de población del padrón, tablas 2911 (capitales) y 2852 (provincias), 2021 (última disponible en esas tablas)",
+   "empleo": "INE, Encuesta de Población Activa, tabla 65349 (medias anuales de las tasas trimestrales)",
+   "alquiler": "INE, Índice de Precios de Vivienda en Alquiler, tabla 59060 (base 2015)"
+  },
+  "notas": [
+   "Saldo intermunicipal de la capital = altas por llegada desde otro municipio español menos bajas por marcha a otro municipio español. Incluye los cambios al alfoz.",
+   "Saldo interior de la provincia = intercambio con el resto de provincias españolas; los cambios dentro de la provincia (por ejemplo, de la capital al alfoz) se compensan.",
+   "Las tasas por 1.000 habitantes usan la población total, no la del grupo de edad, porque el INE no publica en la API la población por edad de cada capital."
+  ]
+ },
+ "capital": {
+  "por_edad": [
+   {
+    "edad": "0-4",
+    "entradas": 1206.0,
+    "salidas": 1332.0,
+    "saldo": -126.0,
+    "saldo_anual": -25
+   },
+   {
+    "edad": "5-9",
+    "entradas": 837.0,
+    "salidas": 1090.0,
+    "saldo": -253.0,
+    "saldo_anual": -51
+   },
+   {
+    "edad": "10-14",
+    "entradas": 930.0,
+    "salidas": 967.0,
+    "saldo": -37.0,
+    "saldo_anual": -7
+   },
+   {
+    "edad": "15-19",
+    "entradas": 1273.0,
+    "salidas": 1049.0,
+    "saldo": 224.0,
+    "saldo_anual": 45
+   },
+   {
+    "edad": "20-24",
+    "entradas": 2808.0,
+    "salidas": 2566.0,
+    "saldo": 242.0,
+    "saldo_anual": 48
+   },
+   {
+    "edad": "25-29",
+    "entradas": 3764.0,
+    "salidas": 4107.0,
+    "saldo": -343.0,
+    "saldo_anual": -69
+   },
+   {
+    "edad": "30-34",
+    "entradas": 3037.0,
+    "salidas": 3485.0,
+    "saldo": -448.0,
+    "saldo_anual": -90
+   },
+   {
+    "edad": "35-39",
+    "entradas": 2314.0,
+    "salidas": 2696.0,
+    "saldo": -382.0,
+    "saldo_anual": -76
+   },
+   {
+    "edad": "40-44",
+    "entradas": 2034.0,
+    "salidas": 2225.0,
+    "saldo": -191.0,
+    "saldo_anual": -38
+   },
+   {
+    "edad": "45-49",
+    "entradas": 1644.0,
+    "salidas": 1699.0,
+    "saldo": -55.0,
+    "saldo_anual": -11
+   },
+   {
+    "edad": "50-54",
+    "entradas": 1322.0,
+    "salidas": 1368.0,
+    "saldo": -46.0,
+    "saldo_anual": -9
+   },
+   {
+    "edad": "55-59",
+    "entradas": 1134.0,
+    "salidas": 1186.0,
+    "saldo": -52.0,
+    "saldo_anual": -10
+   },
+   {
+    "edad": "60-64",
+    "entradas": 940.0,
+    "salidas": 905.0,
+    "saldo": 35.0,
+    "saldo_anual": 7
+   },
+   {
+    "edad": "65-69",
+    "entradas": 932.0,
+    "salidas": 730.0,
+    "saldo": 202.0,
+    "saldo_anual": 40
+   },
+   {
+    "edad": "70-74",
+    "entradas": 601.0,
+    "salidas": 464.0,
+    "saldo": 137.0,
+    "saldo_anual": 27
+   },
+   {
+    "edad": "75-79",
+    "entradas": 556.0,
+    "salidas": 398.0,
+    "saldo": 158.0,
+    "saldo_anual": 32
+   },
+   {
+    "edad": "80-84",
+    "entradas": 484.0,
+    "salidas": 338.0,
+    "saldo": 146.0,
+    "saldo_anual": 29
+   },
+   {
+    "edad": "85-89",
+    "entradas": 370.0,
+    "salidas": 325.0,
+    "saldo": 45.0,
+    "saldo_anual": 9
+   }
+  ],
+  "por_anio": [
+   {
+    "anio": 2021,
+    "saldo_15_24": -73.0,
+    "saldo_25_34": -386.0
+   },
+   {
+    "anio": 2022,
+    "saldo_15_24": 199.0,
+    "saldo_25_34": 136.0
+   },
+   {
+    "anio": 2023,
+    "saldo_15_24": -10.0,
+    "saldo_25_34": -254.0
+   },
+   {
+    "anio": 2024,
+    "saldo_15_24": 163.0,
+    "saldo_25_34": -205.0
+   },
+   {
+    "anio": 2025,
+    "saldo_15_24": 187.0,
+    "saldo_25_34": -82.0
+   }
+  ]
+ },
+ "exterior_capital": [
+  {
+   "edad": "De 16 a 24 años",
+   "entradas": 3931.0,
+   "salidas": 1561.0,
+   "saldo": 2370.0
+  },
+  {
+   "edad": "De 25 a 34 años",
+   "entradas": 4798.0,
+   "salidas": 2492.0,
+   "saldo": 2306.0
+  }
+ ],
+ "ranking_capitales": [
+  {
+   "capital": "Segovia",
+   "poblacion": 51258.0,
+   "saldo_25_34_anual": -139,
+   "saldo_15_24_anual": -85,
+   "tasa_25_34": -2.71,
+   "tasa_15_24": -1.65,
+   "puesto": 1
+  },
+  {
+   "capital": "Cuenca",
+   "poblacion": 53988.0,
+   "saldo_25_34_anual": -131,
+   "saldo_15_24_anual": -57,
+   "tasa_25_34": -2.43,
+   "tasa_15_24": -1.05,
+   "puesto": 2
+  },
+  {
+   "capital": "Cádiz",
+   "poblacion": 114244.0,
+   "saldo_25_34_anual": -275,
+   "saldo_15_24_anual": -45,
+   "tasa_25_34": -2.41,
+   "tasa_15_24": -0.4,
+   "puesto": 3
+  },
+  {
+   "capital": "Ávila",
+   "poblacion": 57949.0,
+   "saldo_25_34_anual": -113,
+   "saldo_15_24_anual": -42,
+   "tasa_25_34": -1.95,
+   "tasa_15_24": -0.73,
+   "puesto": 4
+  },
+  {
+   "capital": "Zamora",
+   "poblacion": 60297.0,
+   "saldo_25_34_anual": -102,
+   "saldo_15_24_anual": -49,
+   "tasa_25_34": -1.7,
+   "tasa_15_24": -0.81,
+   "puesto": 5
+  },
+  {
+   "capital": "Jaén",
+   "poblacion": 111932.0,
+   "saldo_25_34_anual": -178,
+   "saldo_15_24_anual": -48,
+   "tasa_25_34": -1.59,
+   "tasa_15_24": -0.43,
+   "puesto": 6
+  },
+  {
+   "capital": "Tarragona",
+   "poblacion": 135436.0,
+   "saldo_25_34_anual": -196,
+   "saldo_15_24_anual": -18,
+   "tasa_25_34": -1.45,
+   "tasa_15_24": -0.13,
+   "puesto": 7
+  },
+  {
+   "capital": "Palencia",
+   "poblacion": 77090.0,
+   "saldo_25_34_anual": -108,
+   "saldo_15_24_anual": -51,
+   "tasa_25_34": -1.4,
+   "tasa_15_24": -0.66,
+   "puesto": 8
+  },
+  {
+   "capital": "Ciudad Real",
+   "poblacion": 75104.0,
+   "saldo_25_34_anual": -101,
+   "saldo_15_24_anual": -29,
+   "tasa_25_34": -1.34,
+   "tasa_15_24": -0.39,
+   "puesto": 9
+  },
+  {
+   "capital": "Soria",
+   "poblacion": 39695.0,
+   "saldo_25_34_anual": -51,
+   "saldo_15_24_anual": -54,
+   "tasa_25_34": -1.28,
+   "tasa_15_24": -1.36,
+   "puesto": 10
+  },
+  {
+   "capital": "Albacete",
+   "poblacion": 172722.0,
+   "saldo_25_34_anual": -194,
+   "saldo_15_24_anual": -75,
+   "tasa_25_34": -1.12,
+   "tasa_15_24": -0.43,
+   "puesto": 11
+  },
+  {
+   "capital": "Salamanca",
+   "poblacion": 143269.0,
+   "saldo_25_34_anual": -158,
+   "saldo_15_24_anual": 93,
+   "tasa_25_34": -1.1,
+   "tasa_15_24": 0.65,
+   "puesto": 12
+  },
+  {
+   "capital": "Donostia/San Sebastián",
+   "poblacion": 188102.0,
+   "saldo_25_34_anual": -191,
+   "saldo_15_24_anual": 32,
+   "tasa_25_34": -1.01,
+   "tasa_15_24": 0.17,
+   "puesto": 13
+  },
+  {
+   "capital": "Lleida",
+   "poblacion": 140080.0,
+   "saldo_25_34_anual": -134,
+   "saldo_15_24_anual": 74,
+   "tasa_25_34": -0.95,
+   "tasa_15_24": 0.53,
+   "puesto": 14
+  },
+  {
+   "capital": "Almería",
+   "poblacion": 200753.0,
+   "saldo_25_34_anual": -184,
+   "saldo_15_24_anual": -125,
+   "tasa_25_34": -0.91,
+   "tasa_15_24": -0.62,
+   "puesto": 15
+  },
+  {
+   "capital": "Pamplona/Iruña",
+   "poblacion": 203081.0,
+   "saldo_25_34_anual": -183,
+   "saldo_15_24_anual": 71,
+   "tasa_25_34": -0.9,
+   "tasa_15_24": 0.35,
+   "puesto": 16
+  },
+  {
+   "capital": "Santander",
+   "poblacion": 172221.0,
+   "saldo_25_34_anual": -140,
+   "saldo_15_24_anual": -28,
+   "tasa_25_34": -0.81,
+   "tasa_15_24": -0.16,
+   "puesto": 17
+  },
+  {
+   "capital": "Ourense",
+   "poblacion": 104596.0,
+   "saldo_25_34_anual": -84,
+   "saldo_15_24_anual": -29,
+   "tasa_25_34": -0.81,
+   "tasa_15_24": -0.27,
+   "puesto": 18
+  },
+  {
+   "capital": "Barcelona",
+   "poblacion": 1636732.0,
+   "saldo_25_34_anual": -1311,
+   "saldo_15_24_anual": 745,
+   "tasa_25_34": -0.8,
+   "tasa_15_24": 0.45,
+   "puesto": 19
+  },
+  {
+   "capital": "Córdoba",
+   "poblacion": 322071.0,
+   "saldo_25_34_anual": -233,
+   "saldo_15_24_anual": -100,
+   "tasa_25_34": -0.72,
+   "tasa_15_24": -0.31,
+   "puesto": 20
+  },
+  {
+   "capital": "Toledo",
+   "poblacion": 85449.0,
+   "saldo_25_34_anual": -59,
+   "saldo_15_24_anual": -67,
+   "tasa_25_34": -0.69,
+   "tasa_15_24": -0.79,
+   "puesto": 21
+  },
+  {
+   "capital": "Alacant/Alicante",
+   "poblacion": 337304.0,
+   "saldo_25_34_anual": -228,
+   "saldo_15_24_anual": -95,
+   "tasa_25_34": -0.68,
+   "tasa_15_24": -0.28,
+   "puesto": 22
+  },
+  {
+   "capital": "Burgos",
+   "poblacion": 174051.0,
+   "saldo_25_34_anual": -110,
+   "saldo_15_24_anual": -100,
+   "tasa_25_34": -0.63,
+   "tasa_15_24": -0.57,
+   "puesto": 23
+  },
+  {
+   "capital": "Huelva",
+   "poblacion": 142538.0,
+   "saldo_25_34_anual": -90,
+   "saldo_15_24_anual": -121,
+   "tasa_25_34": -0.63,
+   "tasa_15_24": -0.85,
+   "puesto": 24
+  },
+  {
+   "capital": "Teruel",
+   "poblacion": 35994.0,
+   "saldo_25_34_anual": -20,
+   "saldo_15_24_anual": -30,
+   "tasa_25_34": -0.57,
+   "tasa_15_24": -0.83,
+   "puesto": 25
+  },
+  {
+   "capital": "Granada",
+   "poblacion": 231775.0,
+   "saldo_25_34_anual": -109,
+   "saldo_15_24_anual": 97,
+   "tasa_25_34": -0.47,
+   "tasa_15_24": 0.42,
+   "puesto": 26
+  },
+  {
+   "capital": "Badajoz",
+   "poblacion": 150610.0,
+   "saldo_25_34_anual": -66,
+   "saldo_15_24_anual": -85,
+   "tasa_25_34": -0.44,
+   "tasa_15_24": -0.56,
+   "puesto": 27
+  },
+  {
+   "capital": "Huesca",
+   "poblacion": 53429.0,
+   "saldo_25_34_anual": -22,
+   "saldo_15_24_anual": -36,
+   "tasa_25_34": -0.41,
+   "tasa_15_24": -0.67,
+   "puesto": 28
+  },
+  {
+   "capital": "Pontevedra",
+   "poblacion": 83114.0,
+   "saldo_25_34_anual": -33,
+   "saldo_15_24_anual": -24,
+   "tasa_25_34": -0.39,
+   "tasa_15_24": -0.28,
+   "puesto": 29
+  },
+  {
+   "capital": "Palmas de Gran Canaria, Las",
+   "poblacion": 419366.0,
+   "saldo_25_34_anual": -135,
+   "saldo_15_24_anual": 271,
+   "tasa_25_34": -0.32,
+   "tasa_15_24": 0.65,
+   "puesto": 30
+  },
+  {
+   "capital": "Valladolid",
+   "poblacion": 297775.0,
+   "saldo_25_34_anual": -93,
+   "saldo_15_24_anual": 67,
+   "tasa_25_34": -0.31,
+   "tasa_15_24": 0.23,
+   "puesto": 31
+  },
+  {
+   "capital": "València",
+   "poblacion": 789744.0,
+   "saldo_25_34_anual": -195,
+   "saldo_15_24_anual": -85,
+   "tasa_25_34": -0.25,
+   "tasa_15_24": -0.11,
+   "puesto": 32
+  },
+  {
+   "capital": "Lugo",
+   "poblacion": 97613.0,
+   "saldo_25_34_anual": -21,
+   "saldo_15_24_anual": -29,
+   "tasa_25_34": -0.21,
+   "tasa_15_24": -0.3,
+   "puesto": 33
+  },
+  {
+   "capital": "Murcia",
+   "poblacion": 460349.0,
+   "saldo_25_34_anual": -71,
+   "saldo_15_24_anual": -16,
+   "tasa_25_34": -0.15,
+   "tasa_15_24": -0.04,
+   "puesto": 34
+  },
+  {
+   "capital": "Guadalajara",
+   "poblacion": 87064.0,
+   "saldo_25_34_anual": -9,
+   "saldo_15_24_anual": 2,
+   "tasa_25_34": -0.1,
+   "tasa_15_24": 0.03,
+   "puesto": 35
+  },
+  {
+   "capital": "Málaga",
+   "poblacion": 577405.0,
+   "saldo_25_34_anual": -41,
+   "saldo_15_24_anual": -24,
+   "tasa_25_34": -0.07,
+   "tasa_15_24": -0.04,
+   "puesto": 36
+  },
+  {
+   "capital": "Sevilla",
+   "poblacion": 684234.0,
+   "saldo_25_34_anual": 22,
+   "saldo_15_24_anual": 200,
+   "tasa_25_34": 0.03,
+   "tasa_15_24": 0.29,
+   "puesto": 37
+  },
+  {
+   "capital": "Zaragoza",
+   "poblacion": 675301.0,
+   "saldo_25_34_anual": 86,
+   "saldo_15_24_anual": 120,
+   "tasa_25_34": 0.13,
+   "tasa_15_24": 0.18,
+   "puesto": 38
+  },
+  {
+   "capital": "Girona",
+   "poblacion": 101932.0,
+   "saldo_25_34_anual": 23,
+   "saldo_15_24_anual": 129,
+   "tasa_25_34": 0.22,
+   "tasa_15_24": 1.27,
+   "puesto": 39
+  },
+  {
+   "capital": "León",
+   "poblacion": 122051.0,
+   "saldo_25_34_anual": 28,
+   "saldo_15_24_anual": 3,
+   "tasa_25_34": 0.23,
+   "tasa_15_24": 0.03,
+   "puesto": 40
+  },
+  {
+   "capital": "Vitoria-Gasteiz",
+   "poblacion": 253093.0,
+   "saldo_25_34_anual": 78,
+   "saldo_15_24_anual": 77,
+   "tasa_25_34": 0.31,
+   "tasa_15_24": 0.31,
+   "puesto": 41
+  },
+  {
+   "capital": "Castelló de la Plana/Castellón de la Plana",
+   "poblacion": 172589.0,
+   "saldo_25_34_anual": 56,
+   "saldo_15_24_anual": 15,
+   "tasa_25_34": 0.32,
+   "tasa_15_24": 0.09,
+   "puesto": 42
+  },
+  {
+   "capital": "Bilbao",
+   "poblacion": 346405.0,
+   "saldo_25_34_anual": 121,
+   "saldo_15_24_anual": 405,
+   "tasa_25_34": 0.35,
+   "tasa_15_24": 1.17,
+   "puesto": 43
+  },
+  {
+   "capital": "Logroño",
+   "poblacion": 150808.0,
+   "saldo_25_34_anual": 55,
+   "saldo_15_24_anual": -75,
+   "tasa_25_34": 0.36,
+   "tasa_15_24": -0.5,
+   "puesto": 44
+  },
+  {
+   "capital": "Cáceres",
+   "poblacion": 95418.0,
+   "saldo_25_34_anual": 37,
+   "saldo_15_24_anual": -19,
+   "tasa_25_34": 0.39,
+   "tasa_15_24": -0.2,
+   "puesto": 45
+  },
+  {
+   "capital": "Madrid",
+   "poblacion": 3305408.0,
+   "saldo_25_34_anual": 1583,
+   "saldo_15_24_anual": 2064,
+   "tasa_25_34": 0.48,
+   "tasa_15_24": 0.62,
+   "puesto": 46
+  },
+  {
+   "capital": "Oviedo",
+   "poblacion": 217552.0,
+   "saldo_25_34_anual": 130,
+   "saldo_15_24_anual": 45,
+   "tasa_25_34": 0.6,
+   "tasa_15_24": 0.21,
+   "puesto": 47
+  },
+  {
+   "capital": "Palma",
+   "poblacion": 419366.0,
+   "saldo_25_34_anual": 263,
+   "saldo_15_24_anual": 523,
+   "tasa_25_34": 0.63,
+   "tasa_15_24": 1.25,
+   "puesto": 48
+  },
+  {
+   "capital": "Santa Cruz de Tenerife",
+   "poblacion": 208563.0,
+   "saldo_25_34_anual": 193,
+   "saldo_15_24_anual": 268,
+   "tasa_25_34": 0.92,
+   "tasa_15_24": 1.28,
+   "puesto": 49
+  },
+  {
+   "capital": "Coruña, A",
+   "poblacion": 245468.0,
+   "saldo_25_34_anual": 327,
+   "saldo_15_24_anual": 118,
+   "tasa_25_34": 1.33,
+   "tasa_15_24": 0.48,
+   "puesto": 50
+  }
+ ],
+ "provincia": [
+  {
+   "edad": "0-4",
+   "interior_espanoles": 200.0,
+   "interior_total": 182.0,
+   "exterior_total": 864.0,
+   "total": 1046.0
+  },
+  {
+   "edad": "5-9",
+   "interior_espanoles": 132.0,
+   "interior_total": 158.0,
+   "exterior_total": 884.0,
+   "total": 1042.0
+  },
+  {
+   "edad": "10-14",
+   "interior_espanoles": 129.0,
+   "interior_total": 126.0,
+   "exterior_total": 929.0,
+   "total": 1055.0
+  },
+  {
+   "edad": "15-19",
+   "interior_espanoles": 252.0,
+   "interior_total": 286.0,
+   "exterior_total": 1521.0,
+   "total": 1807.0
+  },
+  {
+   "edad": "20-24",
+   "interior_espanoles": -92.0,
+   "interior_total": -176.0,
+   "exterior_total": 2130.0,
+   "total": 1954.0
+  },
+  {
+   "edad": "25-29",
+   "interior_espanoles": -834.0,
+   "interior_total": -1054.0,
+   "exterior_total": 1875.0,
+   "total": 821.0
+  },
+  {
+   "edad": "30-34",
+   "interior_espanoles": -460.0,
+   "interior_total": -656.0,
+   "exterior_total": 1450.0,
+   "total": 794.0
+  },
+  {
+   "edad": "35-39",
+   "interior_espanoles": -87.0,
+   "interior_total": -142.0,
+   "exterior_total": 1122.0,
+   "total": 980.0
+  },
+  {
+   "edad": "40-44",
+   "interior_espanoles": 112.0,
+   "interior_total": 144.0,
+   "exterior_total": 901.0,
+   "total": 1045.0
+  },
+  {
+   "edad": "45-49",
+   "interior_espanoles": 158.0,
+   "interior_total": 197.0,
+   "exterior_total": 704.0,
+   "total": 901.0
+  },
+  {
+   "edad": "50-54",
+   "interior_espanoles": 223.0,
+   "interior_total": 224.0,
+   "exterior_total": 474.0,
+   "total": 698.0
+  },
+  {
+   "edad": "55-59",
+   "interior_espanoles": 213.0,
+   "interior_total": 209.0,
+   "exterior_total": 380.0,
+   "total": 589.0
+  },
+  {
+   "edad": "60-64",
+   "interior_espanoles": 334.0,
+   "interior_total": 347.0,
+   "exterior_total": 242.0,
+   "total": 589.0
+  },
+  {
+   "edad": "65-69",
+   "interior_espanoles": 369.0,
+   "interior_total": 397.0,
+   "exterior_total": 192.0,
+   "total": 589.0
+  },
+  {
+   "edad": "70-74",
+   "interior_espanoles": 201.0,
+   "interior_total": 206.0,
+   "exterior_total": 133.0,
+   "total": 339.0
+  },
+  {
+   "edad": "75-79",
+   "interior_espanoles": 109.0,
+   "interior_total": 102.0,
+   "exterior_total": 33.0,
+   "total": 135.0
+  },
+  {
+   "edad": "80-84",
+   "interior_espanoles": 98.0,
+   "interior_total": 101.0,
+   "exterior_total": 27.0,
+   "total": 128.0
+  },
+  {
+   "edad": "85-89",
+   "interior_espanoles": 70.0,
+   "interior_total": 74.0,
+   "exterior_total": -5.0,
+   "total": 69.0
+  }
+ ],
+ "ranking_provincias": [
+  {
+   "provincia": "Jaén",
+   "poblacion": 627190.0,
+   "saldo_interior_esp_25_34_anual": -1386,
+   "tasa": -2.21,
+   "puesto": 1
+  },
+  {
+   "provincia": "Ávila",
+   "poblacion": 158421.0,
+   "saldo_interior_esp_25_34_anual": -250,
+   "tasa": -1.58,
+   "puesto": 2
+  },
+  {
+   "provincia": "Ceuta",
+   "poblacion": 83517.0,
+   "saldo_interior_esp_25_34_anual": -129,
+   "tasa": -1.55,
+   "puesto": 3
+  },
+  {
+   "provincia": "Zamora",
+   "poblacion": 168725.0,
+   "saldo_interior_esp_25_34_anual": -257,
+   "tasa": -1.52,
+   "puesto": 4
+  },
+  {
+   "provincia": "Melilla",
+   "poblacion": 86261.0,
+   "saldo_interior_esp_25_34_anual": -122,
+   "tasa": -1.41,
+   "puesto": 5
+  },
+  {
+   "provincia": "Albacete",
+   "poblacion": 386464.0,
+   "saldo_interior_esp_25_34_anual": -540,
+   "tasa": -1.4,
+   "puesto": 6
+  },
+  {
+   "provincia": "Cuenca",
+   "poblacion": 195516.0,
+   "saldo_interior_esp_25_34_anual": -274,
+   "tasa": -1.4,
+   "puesto": 7
+  },
+  {
+   "provincia": "Ciudad Real",
+   "poblacion": 492591.0,
+   "saldo_interior_esp_25_34_anual": -686,
+   "tasa": -1.39,
+   "puesto": 8
+  },
+  {
+   "provincia": "Córdoba",
+   "poblacion": 776789.0,
+   "saldo_interior_esp_25_34_anual": -1032,
+   "tasa": -1.33,
+   "puesto": 9
+  },
+  {
+   "provincia": "Badajoz",
+   "poblacion": 669943.0,
+   "saldo_interior_esp_25_34_anual": -858,
+   "tasa": -1.28,
+   "puesto": 10
+  },
+  {
+   "provincia": "Cáceres",
+   "poblacion": 389558.0,
+   "saldo_interior_esp_25_34_anual": -484,
+   "tasa": -1.24,
+   "puesto": 11
+  },
+  {
+   "provincia": "Palencia",
+   "poblacion": 159123.0,
+   "saldo_interior_esp_25_34_anual": -175,
+   "tasa": -1.1,
+   "puesto": 12
+  },
+  {
+   "provincia": "Teruel",
+   "poblacion": 134545.0,
+   "saldo_interior_esp_25_34_anual": -120,
+   "tasa": -0.89,
+   "puesto": 13
+  },
+  {
+   "provincia": "Soria",
+   "poblacion": 88747.0,
+   "saldo_interior_esp_25_34_anual": -76,
+   "tasa": -0.85,
+   "puesto": 14
+  },
+  {
+   "provincia": "Ourense",
+   "poblacion": 305223.0,
+   "saldo_interior_esp_25_34_anual": -249,
+   "tasa": -0.82,
+   "puesto": 15
+  },
+  {
+   "provincia": "Salamanca",
+   "poblacion": 327338.0,
+   "saldo_interior_esp_25_34_anual": -259,
+   "tasa": -0.79,
+   "puesto": 16
+  },
+  {
+   "provincia": "Segovia",
+   "poblacion": 153663.0,
+   "saldo_interior_esp_25_34_anual": -107,
+   "tasa": -0.7,
+   "puesto": 17
+  },
+  {
+   "provincia": "Huelva",
+   "poblacion": 525835.0,
+   "saldo_interior_esp_25_34_anual": -358,
+   "tasa": -0.68,
+   "puesto": 18
+  },
+  {
+   "provincia": "Lugo",
+   "poblacion": 326013.0,
+   "saldo_interior_esp_25_34_anual": -218,
+   "tasa": -0.67,
+   "puesto": 19
+  },
+  {
+   "provincia": "Cádiz",
+   "poblacion": 1245960.0,
+   "saldo_interior_esp_25_34_anual": -708,
+   "tasa": -0.57,
+   "puesto": 20
+  },
+  {
+   "provincia": "León",
+   "poblacion": 451706.0,
+   "saldo_interior_esp_25_34_anual": -241,
+   "tasa": -0.53,
+   "puesto": 21
+  },
+  {
+   "provincia": "Burgos",
+   "poblacion": 356055.0,
+   "saldo_interior_esp_25_34_anual": -133,
+   "tasa": -0.37,
+   "puesto": 22
+  },
+  {
+   "provincia": "Gipuzkoa",
+   "poblacion": 726033.0,
+   "saldo_interior_esp_25_34_anual": -209,
+   "tasa": -0.29,
+   "puesto": 23
+  },
+  {
+   "provincia": "Huesca",
+   "poblacion": 224264.0,
+   "saldo_interior_esp_25_34_anual": -62,
+   "tasa": -0.28,
+   "puesto": 24
+  },
+  {
+   "provincia": "Lleida",
+   "poblacion": 439727.0,
+   "saldo_interior_esp_25_34_anual": -124,
+   "tasa": -0.28,
+   "puesto": 25
+  },
+  {
+   "provincia": "Pontevedra",
+   "poblacion": 944275.0,
+   "saldo_interior_esp_25_34_anual": -266,
+   "tasa": -0.28,
+   "puesto": 26
+  },
+  {
+   "provincia": "Granada",
+   "poblacion": 921338.0,
+   "saldo_interior_esp_25_34_anual": -248,
+   "tasa": -0.27,
+   "puesto": 27
+  },
+  {
+   "provincia": "Navarra",
+   "poblacion": 661537.0,
+   "saldo_interior_esp_25_34_anual": -165,
+   "tasa": -0.25,
+   "puesto": 28
+  },
+  {
+   "provincia": "Murcia",
+   "poblacion": 1518486.0,
+   "saldo_interior_esp_25_34_anual": -347,
+   "tasa": -0.23,
+   "puesto": 29
+  },
+  {
+   "provincia": "Alicante/Alacant",
+   "poblacion": 1881762.0,
+   "saldo_interior_esp_25_34_anual": -399,
+   "tasa": -0.21,
+   "puesto": 30
+  },
+  {
+   "provincia": "Almería",
+   "poblacion": 731792.0,
+   "saldo_interior_esp_25_34_anual": -85,
+   "tasa": -0.12,
+   "puesto": 31
+  },
+  {
+   "provincia": "Asturias",
+   "poblacion": 1011792.0,
+   "saldo_interior_esp_25_34_anual": -105,
+   "tasa": -0.1,
+   "puesto": 32
+  },
+  {
+   "provincia": "Cantabria",
+   "poblacion": 584507.0,
+   "saldo_interior_esp_25_34_anual": -36,
+   "tasa": -0.06,
+   "puesto": 33
+  },
+  {
+   "provincia": "Rioja, La",
+   "poblacion": 319796.0,
+   "saldo_interior_esp_25_34_anual": 0,
+   "tasa": 0.0,
+   "puesto": 34
+  },
+  {
+   "provincia": "Valladolid",
+   "poblacion": 519361.0,
+   "saldo_interior_esp_25_34_anual": 30,
+   "tasa": 0.06,
+   "puesto": 35
+  },
+  {
+   "provincia": "Araba/Álava",
+   "poblacion": 333626.0,
+   "saldo_interior_esp_25_34_anual": 23,
+   "tasa": 0.07,
+   "puesto": 36
+  },
+  {
+   "provincia": "Bizkaia",
+   "poblacion": 1154334.0,
+   "saldo_interior_esp_25_34_anual": 105,
+   "tasa": 0.09,
+   "puesto": 37
+  },
+  {
+   "provincia": "Zaragoza",
+   "poblacion": 967452.0,
+   "saldo_interior_esp_25_34_anual": 91,
+   "tasa": 0.09,
+   "puesto": 38
+  },
+  {
+   "provincia": "Barcelona",
+   "poblacion": 5714730.0,
+   "saldo_interior_esp_25_34_anual": 558,
+   "tasa": 0.1,
+   "puesto": 39
+  },
+  {
+   "provincia": "Sevilla",
+   "poblacion": 1947852.0,
+   "saldo_interior_esp_25_34_anual": 279,
+   "tasa": 0.14,
+   "puesto": 40
+  },
+  {
+   "provincia": "Toledo",
+   "poblacion": 709403.0,
+   "saldo_interior_esp_25_34_anual": 101,
+   "tasa": 0.14,
+   "puesto": 41
+  },
+  {
+   "provincia": "Málaga",
+   "poblacion": 1695651.0,
+   "saldo_interior_esp_25_34_anual": 324,
+   "tasa": 0.19,
+   "puesto": 42
+  },
+  {
+   "provincia": "Castellón/Castelló",
+   "poblacion": 587064.0,
+   "saldo_interior_esp_25_34_anual": 142,
+   "tasa": 0.24,
+   "puesto": 43
+  },
+  {
+   "provincia": "Coruña, A",
+   "poblacion": 1120134.0,
+   "saldo_interior_esp_25_34_anual": 292,
+   "tasa": 0.26,
+   "puesto": 44
+  },
+  {
+   "provincia": "Valencia/València",
+   "poblacion": 2589312.0,
+   "saldo_interior_esp_25_34_anual": 696,
+   "tasa": 0.27,
+   "puesto": 45
+  },
+  {
+   "provincia": "Girona",
+   "poblacion": 786596.0,
+   "saldo_interior_esp_25_34_anual": 218,
+   "tasa": 0.28,
+   "puesto": 46
+  },
+  {
+   "provincia": "Tarragona",
+   "poblacion": 822309.0,
+   "saldo_interior_esp_25_34_anual": 282,
+   "tasa": 0.34,
+   "puesto": 47
+  },
+  {
+   "provincia": "Palmas, Las",
+   "poblacion": 1128539.0,
+   "saldo_interior_esp_25_34_anual": 424,
+   "tasa": 0.38,
+   "puesto": 48
+  },
+  {
+   "provincia": "Santa Cruz de Tenerife",
+   "poblacion": 1044405.0,
+   "saldo_interior_esp_25_34_anual": 446,
+   "tasa": 0.43,
+   "puesto": 49
+  },
+  {
+   "provincia": "Balears, Illes",
+   "poblacion": 1173008.0,
+   "saldo_interior_esp_25_34_anual": 876,
+   "tasa": 0.75,
+   "puesto": 50
+  },
+  {
+   "provincia": "Madrid",
+   "poblacion": 6751251.0,
+   "saldo_interior_esp_25_34_anual": 5499,
+   "tasa": 0.81,
+   "puesto": 51
+  },
+  {
+   "provincia": "Guadalajara",
+   "poblacion": 265588.0,
+   "saldo_interior_esp_25_34_anual": 320,
+   "tasa": 1.2,
+   "puesto": 52
+  }
+ ],
+ "epa": {
+  "Total Nacional": {
+   "actividad": {
+    "2025": 58.96,
+    "2024": 58.77,
+    "2023": 58.85,
+    "2022": 58.53
+   },
+   "paro": {
+    "2025": 10.51,
+    "2024": 11.35,
+    "2023": 12.19,
+    "2022": 13.04
+   },
+   "empleo": {
+    "2025": 52.77,
+    "2024": 52.09,
+    "2023": 51.69,
+    "2022": 50.9
+   }
+  },
+  "León": {
+   "actividad": {
+    "2025": 49.98,
+    "2024": 48.62,
+    "2023": 50.1,
+    "2022": 51.71
+   },
+   "paro": {
+    "2025": 10.15,
+    "2024": 9.61,
+    "2023": 10.13,
+    "2022": 10.63
+   },
+   "empleo": {
+    "2025": 44.91,
+    "2024": 43.94,
+    "2023": 45.02,
+    "2022": 46.21
+   }
+  },
+  "Salamanca": {
+   "actividad": {
+    "2025": 54.09,
+    "2024": 52.82,
+    "2023": 53.48,
+    "2022": 54.23
+   },
+   "paro": {
+    "2025": 7.98,
+    "2024": 11.85,
+    "2023": 10.82,
+    "2022": 11.22
+   },
+   "empleo": {
+    "2025": 49.77,
+    "2024": 46.56,
+    "2023": 47.69,
+    "2022": 48.15
+   }
+  },
+  "Valladolid": {
+   "actividad": {
+    "2025": 58.36,
+    "2024": 57.56,
+    "2023": 55.11,
+    "2022": 53.88
+   },
+   "paro": {
+    "2025": 8.79,
+    "2024": 10.01,
+    "2023": 9.37,
+    "2022": 8.54
+   },
+   "empleo": {
+    "2025": 53.23,
+    "2024": 51.81,
+    "2023": 49.95,
+    "2022": 49.28
+   }
+  }
+ },
+ "alquiler": {
+  "Total Nacional": {
+   "2011": 104.761,
+   "2012": 103.193,
+   "2013": 100.493,
+   "2014": 99.741,
+   "2015": 100.0,
+   "2016": 101.681,
+   "2017": 103.528,
+   "2018": 106.247,
+   "2019": 109.999,
+   "2020": 110.942,
+   "2021": 112.694,
+   "2022": 115.684,
+   "2023": 118.727,
+   "2024": 122.92
+  },
+  "Burgos": {
+   "2011": 105.458,
+   "2012": 103.979,
+   "2013": 101.006,
+   "2014": 100.133,
+   "2015": 100.0,
+   "2016": 101.023,
+   "2017": 102.481,
+   "2018": 104.072,
+   "2019": 106.72,
+   "2020": 107.655,
+   "2021": 109.429,
+   "2022": 111.478,
+   "2023": 114.026,
+   "2024": 117.451
+  },
+  "León": {
+   "2011": 101.206,
+   "2012": 101.792,
+   "2013": 100.508,
+   "2014": 100.653,
+   "2015": 100.0,
+   "2016": 101.01,
+   "2017": 101.676,
+   "2018": 102.6,
+   "2019": 104.439,
+   "2020": 105.105,
+   "2021": 106.783,
+   "2022": 109.173,
+   "2023": 111.289,
+   "2024": 114.541
+  },
+  "Salamanca": {
+   "2011": 102.74,
+   "2012": 102.078,
+   "2013": 100.444,
+   "2014": 100.352,
+   "2015": 100.0,
+   "2016": 101.39,
+   "2017": 102.708,
+   "2018": 104.337,
+   "2019": 105.918,
+   "2020": 105.974,
+   "2021": 108.692,
+   "2022": 110.777,
+   "2023": 112.972,
+   "2024": 116.636
+  },
+  "Valladolid": {
+   "2011": 104.365,
+   "2012": 103.159,
+   "2013": 101.017,
+   "2014": 100.64,
+   "2015": 100.0,
+   "2016": 102.009,
+   "2017": 103.143,
+   "2018": 104.523,
+   "2019": 107.755,
+   "2020": 108.458,
+   "2021": 109.953,
+   "2022": 112.366,
+   "2023": 114.596,
+   "2024": 118.054
+  }
+ }
+}

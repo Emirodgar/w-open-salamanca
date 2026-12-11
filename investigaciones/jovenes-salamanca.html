@@ -1,0 +1,168 @@
+---
+layout: default
+title: "¿Es Salamanca una ciudad que expulsa a sus jóvenes?"
+description: "Cruzamos las migraciones por edad del INE (2021-2025) con el empleo y el alquiler. Salamanca pierde cada año unos 260 jóvenes españoles de 25 a 34 años hacia otras provincias, pero no está entre las que más pierden, y la llegada de jóvenes del extranjero lo compensa con creces."
+date: 11-12-2026
+modified: 11-12-2026
+folder: Demografia
+parent_url: /investigaciones/
+parent_title: Investigaciones
+permalink: investigaciones/jovenes-salamanca
+dataset_name: "Saldos migratorios por edad de Salamanca y comparativa de capitales y provincias (2021-2025)"
+dataset_temporal: "2021/2025"
+dataset_source: "INE, Estadística de Migraciones y Cambios de Residencia; padrón; Encuesta de Población Activa; Índice de Precios de Vivienda en Alquiler"
+dataset_source_url: https://www.ine.es/jaxiT3/Tabla.htm?t=69764
+dataset_files:
+  - investigaciones/jovenes-salamanca.json
+  - investigaciones/jovenes-salamanca.csv
+---
+
+    <section class="featured dataset" id="datos">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ page.title }}</h1>
+                <p class="section-description">Quién llega, quién se va y a qué edad, con datos del INE de 2021 a 2025</p>
+            </div>
+
+            <div id="section-content">
+
+<p class="inv-firma">Una <a href="/investigaciones/">investigación de Open Salamanca</a> · Edición 2026 (migraciones de 2021 a 2025) · Por <a href="/autor">Emilio Rodríguez García</a></p>
+
+<div class="inv-respuesta">
+<h2>La respuesta corta</h2>
+<p><b>Sí, Salamanca pierde jóvenes hacia el resto de España, pero no es de las provincias que más pierden, y la llegada de jóvenes desde el extranjero lo compensa con creces.</b> Entre 2021 y 2025, la provincia perdió de media <b>unos 260 españoles de 25 a 34 años al año</b> en su intercambio con otras provincias. En proporción a su población es la 16.ª provincia que más pierde de 52. Segovia, Ávila y Zamora pierden más.</p>
+<p>La pérdida se concentra justo después de la edad de estudiar: la ciudad gana gente de 15 a 24 años y empieza a perderla a partir de los 25. En cambio, el saldo con el extranjero en esas edades es muy positivo. Si se suman todas las llegadas y salidas, <b>la provincia ganó unos 1.600 residentes de 25 a 34 años en cinco años</b>. Más que una expulsión, es un relevo.</p>
+</div>
+
+<div class="inv-cifras">
+  <div class="inv-cifra"><b>−260</b><span>jóvenes españoles de 25 a 34 años al año en el saldo de la provincia con el resto de España</span></div>
+  <div class="inv-cifra"><b>16.ª de 52</b><span>provincias que más jóvenes españoles de 25 a 34 años pierden en proporción a su población</span></div>
+  <div class="inv-cifra"><b>12.ª de 50</b><span>capitales con más pérdida de vecinos de 25 a 34 años hacia otros municipios</span></div>
+  <div class="inv-cifra"><b>+1.600</b><span>saldo total de la provincia entre 25 y 34 años en 2021-2025, sumando el extranjero</span></div>
+</div>
+
+<h2>La pregunta</h2>
+<p>Que Salamanca «expulsa» a sus jóvenes es una idea muy repetida. Para comprobarla hay que mirar los movimientos por edad: quién se empadrona y quién se da de baja, a qué edad lo hace y si va o viene de otro municipio, de otra provincia o del extranjero. El INE lo publica en su <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=69764" rel="noopener">Estadística de Migraciones y Cambios de Residencia</a>, con datos de 2021 a 2025.</p>
+<p>Hemos medido el saldo de dos maneras, porque cuentan cosas distintas:</p>
+<ul>
+<li><b>La ciudad</b> frente a cualquier otro municipio de España. Incluye a quien se muda de la capital al alfoz: Santa Marta, Villamayor, Carbajosa…</li>
+<li><b>La provincia</b> frente al resto de provincias. Aquí la mudanza de la capital al alfoz no cuenta, porque sigue dentro de la provincia. Es la medida más cercana a «irse de Salamanca».</li>
+</ul>
+
+<h2>La ciudad gana estudiantes y pierde treintañeros</h2>
+<p>Este es el saldo de la capital con el resto de municipios españoles por edad, sumando 2021 a 2025. Por encima de cero, llegan más de los que se van.</p>
+<div class="inv-grafico"><canvas id="jvEdad" aria-label="Saldo intermunicipal de la ciudad de Salamanca por edad, 2021-2025"></canvas></div>
+<p>El dibujo es claro. Entre los 15 y los 24 años, la ciudad gana 466 vecinos en cinco años: la edad de empezar la universidad. A partir de los 25 el saldo se vuelve negativo y lo sigue siendo hasta los 59. Las mayores pérdidas están entre los 25 y los 39 años, con unas 1.170 personas en cinco años. A partir de los 60 la ciudad vuelve a ganar población, y desde los 65 la ganancia es clara: jubilados que vuelven o que se acercan a los servicios de la capital.</p>
+<p>La pérdida de 25 a 34 años varía mucho de un año a otro. Fue de 386 personas en 2021 y de solo 82 en 2025, y en 2022 el saldo fue positivo. Con cinco años de datos no se puede hablar todavía de una tendencia.</p>
+<div class="inv-grafico" style="height:300px"><canvas id="jvAnio" aria-label="Saldo intermunicipal de la ciudad por año"></canvas></div>
+
+<h2>La provincia: se van españoles y llegan extranjeros</h2>
+<p>A escala provincial se puede separar el saldo con el resto de España del saldo con el extranjero, y ver la nacionalidad de quien se mueve:</p>
+<div class="inv-grafico"><canvas id="jvProvincia" aria-label="Saldos migratorios de la provincia de Salamanca por edad y tipo, 2021-2025"></canvas></div>
+<p>Con el resto de España, la provincia pierde sobre todo entre los 20 y los 34 años: 1.386 españoles en cinco años, y 1.294 de ellos tienen entre 25 y 34. Con el extranjero gana en todas las edades jóvenes: 3.325 personas de 25 a 34 años. El extranjero incluye tanto a personas de otros países como a españoles que vuelven. Por eso el saldo total de la provincia en esa franja es positivo, con unas 1.600 personas.</p>
+<p>Visto así, Salamanca funciona como una estación de paso. Forma universitarios que luego buscan trabajo en otra provincia y recibe población joven del extranjero que ocupa ese hueco. El número de jóvenes residentes no baja por las migraciones, pero cambia quiénes son.</p>
+
+<h2>Comparada con otras capitales</h2>
+<p>Este es el saldo de las 50 capitales de provincia con el resto de municipios españoles en la franja de 25 a 34 años, por cada 1.000 habitantes (media anual de 2021 a 2025). Salamanca, en verde oscuro.</p>
+<div class="inv-grafico" style="height:900px"><canvas id="jvRanking" aria-label="Saldo de 25 a 34 años por 1.000 habitantes en las capitales de provincia"></canvas></div>
+<p>Salamanca pierde 1,1 vecinos de 25 a 34 años por cada 1.000 habitantes al año. Es la 12.ª capital con más pérdida. En Castilla y León, Segovia (−2,7), Ávila (−1,9), Zamora (−1,7), Palencia (−1,4) y Soria (−1,3) pierden más. Burgos (−0,6) y Valladolid (−0,3) pierden menos, y León es la única que gana. Además, Salamanca es la capital de la comunidad que más población de 15 a 24 años gana (0,65 por 1.000 habitantes), por delante de Valladolid y León, las otras dos que ganan en esa franja: es el efecto de la universidad.</p>
+<div class="inv-tabla-wrap" id="jvTablaCyl"></div>
+
+<h2>¿Por qué se van? Lo que dicen (y no dicen) el empleo y el alquiler</h2>
+<p>Las estadísticas de migraciones no preguntan el motivo de la mudanza. Lo que se puede hacer es mirar los dos factores que más se citan, el trabajo y la vivienda, y comparar Salamanca con su entorno:</p>
+<ul>
+<li><b>Empleo.</b> Según la EPA, en 2025 la tasa de empleo de la provincia fue del 49,8 %, frente al 53,2 % de Valladolid y el 52,8 % de España. Su tasa de paro media (8,0 %) fue más baja que la española (10,5 %). Una provincia muy envejecida tiene una tasa de empleo baja aunque su paro sea bajo. Además, el dato provincial de la EPA oscila mucho de un año a otro: en 2024 el paro fue del 11,9 %.</li>
+<li><b>Alquiler.</b> Según el índice de precios de vivienda en alquiler del INE (base 2015), el alquiler en la ciudad subió un 16,6 % entre 2015 y 2024, menos que en el conjunto de España (22,9 %) y que en Valladolid (18,1 %) o Burgos (17,5 %). El índice mide cuánto sube el precio, no cuánto cuesta: no dice si alquilar en Salamanca es caro en relación con lo que se cobra.</li>
+<li><b>Salarios.</b> No hay un dato oficial y comparable de salarios de jóvenes por provincia o por ciudad, así que no podemos cruzarlo.</li>
+</ul>
+<p>Con estos datos, el alquiler no parece explicar por qué Salamanca pierde más jóvenes que Valladolid o Burgos: allí ha subido más. La diferencia en la tasa de empleo es compatible con la idea de que faltan oportunidades laborales para titulados, pero estos datos no lo demuestran.</p>
+
+<div class="inv-nodice">
+<h2>Qué no dice este estudio</h2>
+<ul>
+<li><b>Muchos estudiantes no se empadronan.</b> Las migraciones se miden con el padrón. Un estudiante que vive en Salamanca sin empadronarse no aparece al llegar ni al irse. Por eso la ganancia de 15 a 24 años parece pequeña, y parte de la marcha de los titulados no se ve.</li>
+<li><b>No sabemos quién se va.</b> Los datos no dicen si los jóvenes que se van nacieron en Salamanca o vinieron a estudiar. La salida de un estudiante de Zamora que vuelve a casa cuenta igual que la de un salmantino que emigra a Madrid.</li>
+<li><b>No mide motivos.</b> Ni el empleo ni el alquiler se han relacionado con las mudanzas persona a persona. Las comparaciones entre provincias son correlaciones, no causas.</li>
+<li><b>La tasa es sobre la población total.</b> El INE no publica en su API la población de cada capital por edad, así que las tasas se calculan por cada 1.000 habitantes de todas las edades. Una ciudad con menos jóvenes sale favorecida.</li>
+<li><b>Cinco años es poco.</b> 2021 todavía estuvo marcado por la pandemia, y el saldo cambia mucho de un año a otro.</li>
+<li><b>Qué cambiaría la conclusión:</b> datos de destino de los titulados de la Universidad de Salamanca (inserción laboral por lugar de trabajo), salarios por provincia y edad, o una serie más larga con la misma metodología.</li>
+</ul>
+</div>
+
+<h2 id="metodo">Método y fuentes</h2>
+<ul>
+<li><b>Ciudad.</b> Inmigraciones y emigraciones intermunicipales de la capital por edad en grupos de cinco años (INE, Estadística de Migraciones y Cambios de Residencia, tablas <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=69747" rel="noopener">69747</a> y <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=69750" rel="noopener">69750</a>), de 2021 a 2025. Saldo = llegadas desde otros municipios españoles menos salidas hacia ellos.</li>
+<li><b>Provincia.</b> Saldos por provincia, edad, nacionalidad y tipo (interior = con otras provincias; exterior = con el extranjero), tabla <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=69764" rel="noopener">69764</a>.</li>
+<li><b>Comparativas.</b> Saldo medio anual de 25 a 34 años dividido entre la población oficial del padrón de cada capital (tabla 2911) o provincia (tabla 2852), por 1.000 habitantes. Se usa la de 2021, la última que publican esas tablas.</li>
+<li><b>Empleo.</b> Encuesta de Población Activa, tasas de actividad, paro y empleo por provincia (tabla 65349), como media de los cuatro trimestres de cada año. Son tasas sobre la población de 16 y más años.</li>
+<li><b>Alquiler.</b> Índice de Precios de Vivienda en Alquiler por municipio (tabla 59060), base 2015 = 100.</li>
+<li><b>Reproducible.</b> El cálculo está en <code>scripts/investigaciones/jovenes.py</code>.</li>
+</ul>
+
+<div class="inv-kit">
+<h2>Para medios</h2>
+<p>Puedes usar las cifras y los gráficos citando a Open Salamanca y enlazando esta página (licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>
+<ul>
+<li>La provincia de Salamanca perdió de media unos 260 jóvenes españoles de 25 a 34 años al año entre 2021 y 2025 en su intercambio con el resto de España.</li>
+<li>En proporción a su población es la 16.ª provincia de 52 que más jóvenes pierde. Segovia, Ávila y Zamora pierden más.</li>
+<li>La llegada desde el extranjero lo compensa: sumando todos los movimientos, la provincia ganó unos 1.600 residentes de 25 a 34 años en esos cinco años.</li>
+<li>La ciudad gana población de 15 a 24 años y la pierde de los 25 a los 59. A partir de los 60 vuelve a ganar.</li>
+</ul>
+<p>Cómo citar:</p>
+<code class="inv-cita">Open Salamanca (2026). ¿Es Salamanca una ciudad que expulsa a sus jóvenes? Migraciones por edad, empleo y alquiler. https://opensalamanca.es/investigaciones/jovenes-salamanca</code>
+<p>Datos: <a href="/investigaciones/jovenes-salamanca.csv">CSV de la comparativa de capitales</a> · <a href="/investigaciones/jovenes-salamanca.json">JSON completo</a>. ¿Has visto un error? <a href="/contacto">Escríbenos</a>.</p>
+</div>
+
+<p>Relacionado: <a href="/evolucion-demografica">evolución demográfica</a> · <a href="/poblacion-universitaria">población universitaria</a> · <a href="/empleo-afiliacion-paro">empleo, afiliación y paro</a> · <a href="/precio-vivienda-alquiler">precio del alquiler</a> · <a href="/investigaciones/">todas las investigaciones</a>.</p>
+
+<script>
+(function () {
+  var fmt = function (n, d) { return n == null ? '–' : Number(n).toLocaleString('es-ES', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 }); };
+  var VERDE = '#2C5F2D', ROJO = '#c8402c', GRIS = '#b9b9b9';
+  document.addEventListener('DOMContentLoaded', function () {
+    fetch('/investigaciones/jovenes-salamanca.json?v=1').then(function (r) { return r.json(); }).then(function (d) {
+      var e = d.capital.por_edad;
+      new Chart(document.getElementById('jvEdad'), {
+        type: 'bar',
+        data: { labels: e.map(function (x) { return x.edad; }), datasets: [{ label: 'Saldo 2021-2025 (personas)', data: e.map(function (x) { return x.saldo; }), backgroundColor: e.map(function (x) { return x.saldo >= 0 ? VERDE : ROJO; }), borderRadius: 3 }] },
+        options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: { callbacks: { afterLabel: function (c) { var x = e[c.dataIndex]; return 'Llegadas: ' + fmt(x.entradas) + ' · salidas: ' + fmt(x.salidas); } } } },
+          scales: { x: { title: { display: true, text: 'Edad' } }, y: { title: { display: true, text: 'Saldo con otros municipios (personas)' } } } }
+      });
+      var a = d.capital.por_anio;
+      new Chart(document.getElementById('jvAnio'), {
+        type: 'line',
+        data: { labels: a.map(function (x) { return x.anio; }), datasets: [
+          { label: '15 a 24 años', data: a.map(function (x) { return x.saldo_15_24; }), borderColor: VERDE, backgroundColor: VERDE, tension: .2 },
+          { label: '25 a 34 años', data: a.map(function (x) { return x.saldo_25_34; }), borderColor: ROJO, backgroundColor: ROJO, tension: .2 }] },
+        options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'top' } }, scales: { y: { title: { display: true, text: 'Saldo anual de la ciudad (personas)' } } } }
+      });
+      var p = d.provincia.filter(function (x) { var i = parseInt(x.edad, 10); return i >= 10 && i <= 49; });
+      new Chart(document.getElementById('jvProvincia'), {
+        type: 'bar',
+        data: { labels: p.map(function (x) { return x.edad; }), datasets: [
+          { label: 'Con el resto de España: españoles', data: p.map(function (x) { return x.interior_espanoles; }), backgroundColor: ROJO },
+          { label: 'Con el resto de España: extranjeros', data: p.map(function (x) { return x.interior_total - x.interior_espanoles; }), backgroundColor: '#f59a5b' },
+          { label: 'Con el extranjero', data: p.map(function (x) { return x.exterior_total; }), backgroundColor: '#3d7dca' }] },
+        options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'top' } }, scales: { x: { stacked: true, title: { display: true, text: 'Edad' } }, y: { stacked: true, title: { display: true, text: 'Saldo de la provincia 2021-2025 (personas)' } } } }
+      });
+      var r = d.ranking_capitales;
+      new Chart(document.getElementById('jvRanking'), {
+        type: 'bar',
+        data: { labels: r.map(function (x) { return x.capital.split('/')[0]; }), datasets: [{ label: 'Saldo de 25 a 34 años por 1.000 habitantes (media anual)', data: r.map(function (x) { return x.tasa_25_34; }), backgroundColor: r.map(function (x) { return x.capital === 'Salamanca' ? VERDE : GRIS; }) }] },
+        options: { indexAxis: 'y', responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { x: { title: { display: true, text: 'Saldo por 1.000 habitantes y año' } }, y: { ticks: { autoSkip: false, font: { size: 11 } } } } }
+      });
+      var cyl = ['Ávila', 'Burgos', 'León', 'Palencia', 'Salamanca', 'Segovia', 'Soria', 'Valladolid', 'Zamora'];
+      var h = '<table class="inv-tabla"><thead><tr><th scope="col">Capital</th><th scope="col">Puesto (de 50)</th><th scope="col">Saldo 25-34 al año</th><th scope="col">Por 1.000 hab.</th><th scope="col">Saldo 15-24 al año</th><th scope="col">Por 1.000 hab.</th></tr></thead><tbody>';
+      r.filter(function (x) { return cyl.indexOf(x.capital) >= 0; }).forEach(function (x) {
+        h += '<tr' + (x.capital === 'Salamanca' ? ' style="font-weight:600"' : '') + '><td>' + x.capital + '</td><td>' + x.puesto + '</td><td>' + fmt(x.saldo_25_34_anual) + '</td><td>' + fmt(x.tasa_25_34, 2) + '</td><td>' + fmt(x.saldo_15_24_anual) + '</td><td>' + fmt(x.tasa_15_24, 2) + '</td></tr>';
+      });
+      document.getElementById('jvTablaCyl').innerHTML = h + '</tbody></table>';
+    });
+  });
+})();
+</script>
+
+			{% include categories.html %}
+            </div>
+        </div>
+    </section>
