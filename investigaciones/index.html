@@ -1,0 +1,50 @@
+---
+layout: default
+title: "Investigaciones de Open Salamanca: estudios originales con datos de la ciudad"
+description: "Estudios propios que cruzan datos abiertos de distintas fuentes para responder preguntas sobre Salamanca, con método, limitaciones y datos descargables. Qué dicen los datos y qué no."
+date: 11-12-2026
+modified: 11-12-2026
+permalink: investigaciones/
+---
+{%- assign estudios = site.data.investigaciones | sort: "fecha" | reverse -%}
+
+    <section class="featured dataset" id="datos">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">Investigaciones</h1>
+                <p class="section-description">Estudios originales que cruzan datos de varias fuentes para responder una pregunta sobre Salamanca.</p>
+            </div>
+
+            <div id="section-content">
+
+<p>Cada página de Open Salamanca recoge un conjunto de datos. Las investigaciones van un paso más allá: <b>juntan fuentes que normalmente se publican por separado</b> (renta, población, imágenes de satélite, presupuestos…) para ver qué relación hay entre ellas.</p>
+
+<p>Todas siguen el mismo esquema:</p>
+<ul>
+<li><b>Una pregunta</b> y una respuesta corta, con cifras, al principio.</li>
+<li><b>Las fuentes y el método</b>, explicados para que cualquiera pueda repetir el cálculo. El código está publicado y los datos se pueden descargar.</li>
+<li><b>Qué no dice el estudio.</b> Que dos cosas vayan juntas no significa que una cause la otra. Cada investigación explica sus límites y qué podría cambiar la conclusión.</li>
+<li><b>Edición anual.</b> Cada estudio se actualiza con datos nuevos en la misma dirección e indica la fecha de su edición.</li>
+</ul>
+
+<h2>Estudios publicados</h2>
+<ul class="inv-lista">
+{%- for e in estudios %}
+  <li class="inv-item">
+    <div class="inv-meta">{{ e.tema }} · Edición {{ e.edicion }} · Publicado el {{ e.fecha | date: "%d/%m/%Y" }}</div>
+    <h3><a href="{{ e.url }}">{{ e.titulo }}</a></h3>
+    <p class="inv-hallazgo">{{ e.hallazgo }}</p>
+    <div class="inv-meta">Cruza: {{ e.cruza }}</div>
+  </li>
+{%- endfor %}
+</ul>
+
+<h2>Cómo citar y reutilizar</h2>
+<p>Los datos y gráficos de las investigaciones se publican con licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Puedes reutilizarlos citando «Open Salamanca» y enlazando la página del estudio. Cada investigación incluye un apartado para medios con las cifras clave y un texto de cita.</p>
+<p>Si encuentras un error o crees que una conclusión no se sostiene, <a href="/contacto">escríbenos</a>. Las correcciones se anotan en la propia página.</p>
+
+<p><small>Más contexto: <a href="/metodologia">metodología general del portal</a> y <a href="/calidad">auditoría de calidad de los datos</a>.</small></p>
+
+            </div>
+        </div>
+    </section>

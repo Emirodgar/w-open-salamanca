@@ -1,0 +1,20 @@
+[
+ {
+  "titulo": "¿Existe una brecha verde en Salamanca?",
+  "url": "/investigaciones/brecha-verde-salamanca",
+  "fecha": "2026-12-11",
+  "edicion": "2026",
+  "tema": "Medio ambiente",
+  "hallazgo": "No hay brecha verde por renta: los vecinos con menos y con más renta tienen la misma vegetación (4,6 % y 4,7 % del suelo en verano). La brecha es de densidad: 8,4 % en las zonas menos densas frente a 1,7 % en las más densas. El 48 % de los vecinos vive donde el verde no llega al 2 %.",
+  "cruza": "imágenes de satélite Sentinel-2 y Landsat, renta y población del INE por sección censal"
+ },
+ {
+  "titulo": "¿Qué zonas de Salamanca son más vulnerables a las olas de calor?",
+  "url": "/investigaciones/olas-calor-salamanca",
+  "fecha": "2026-12-11",
+  "edicion": "2026",
+  "tema": "Medio ambiente y salud",
+  "hallazgo": "Los barrios densos anteriores a 1980 (Oeste, Garrido Sur, Vidal, Salesas) son los más vulnerables: más calor en el suelo, más mayores y casi sin vegetación. En la quinta parte más vulnerable viven 10.150 personas de 65 o más años. No es un mapa de la pobreza: la renta apenas cambia.",
+  "cruza": "temperatura de superficie (Landsat), vegetación (Sentinel-2), edad, hogares y renta del INE, y año de construcción de las viviendas (Catastro)"
+ }
+]

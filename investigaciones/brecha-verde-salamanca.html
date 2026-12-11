@@ -1,0 +1,249 @@
+---
+layout: default
+title: "¿Existe una brecha verde en Salamanca?"
+description: "Cruzamos imágenes de satélite con la renta del INE en las 117 secciones censales de Salamanca. No hay brecha verde por renta: la diferencia la marca la densidad. Casi la mitad de los vecinos vive donde la vegetación densa no llega al 2 % del suelo."
+date: 11-12-2026
+modified: 11-12-2026
+folder: Medio Ambiente
+parent_url: /investigaciones/
+parent_title: Investigaciones
+permalink: investigaciones/brecha-verde-salamanca
+dataset_name: "Vegetación, temperatura de superficie y renta por sección censal de Salamanca (verano de 2025)"
+dataset_temporal: "2024/2025"
+dataset_source: "Copernicus Sentinel-2 (ESA), Landsat 8 y 9 (USGS/NASA) e INE, Atlas de distribución de renta de los hogares"
+dataset_source_url: https://www.ine.es/jaxiT3/Tabla.htm?t=31178
+dataset_files:
+  - investigaciones/brecha-verde-salamanca.json
+  - investigaciones/brecha-verde-salamanca.csv
+---
+
+    <section class="featured dataset" id="datos">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ page.title }}</h1>
+                <p class="section-description">Vegetación, calor y renta, sección censal a sección censal</p>
+            </div>
+
+            <div id="section-content">
+
+<p class="inv-firma">Una <a href="/investigaciones/">investigación de Open Salamanca</a> · Edición 2026 (datos del verano de 2025 y renta de 2024) · Por <a href="/autor">Emilio Rodríguez García</a></p>
+
+<div class="inv-respuesta">
+<h2>La respuesta corta</h2>
+<p><b>En Salamanca no hay una brecha verde entre barrios ricos y pobres. Hay una brecha por densidad.</b> En verano, las secciones censales con menos renta tienen prácticamente la misma vegetación densa que las de más renta: 4,6 % de su superficie frente a 4,7 %. Lo que marca la diferencia es cuánta gente vive por hectárea. En la quinta parte de la ciudad con menor densidad, la vegetación cubre el 8,4 % del suelo. En las dos quintas partes más densas, el 1,6 % y el 1,7 %.</p>
+<p>El resultado es que <b>el 48 % de los vecinos (unas 69.000 personas) vive en secciones donde la vegetación densa no llega al 2 % del suelo</b>. Y donde hay más verde, el suelo está más fresco. En calor sí aparece una ventaja de la zona de más renta, de 0,8 °C, pero los datos no permiten afirmarla con seguridad.</p>
+</div>
+
+<div class="inv-cifras">
+  <div class="inv-cifra"><b>7 %</b><span>del suelo urbano tiene vegetación densa en pleno verano</span></div>
+  <div class="inv-cifra"><b>48 %</b><span>de los vecinos vive en secciones con menos de un 2 % de vegetación densa</span></div>
+  <div class="inv-cifra"><b>4,6 % y 4,7 %</b><span>vegetación del 20 % de vecinos con menos renta y del 20 % con más: prácticamente igual</span></div>
+  <div class="inv-cifra"><b>8,4 % y 1,7 %</b><span>vegetación en las zonas menos densas y en las más densas</span></div>
+</div>
+
+<h2>La pregunta</h2>
+<p>En muchas ciudades, los barrios con más renta tienen más árboles y parques, y en verano están más frescos. Es lo que se llama «brecha verde». Queríamos saber si pasa lo mismo en Salamanca, pero <a href="/arbolado-zonas-verdes-salamanca">no hay datos públicos de arbolado por barrio</a>, y la capa municipal de espacios libres <a href="/zonas-verdes">no se puede repartir por barrios de forma fiable</a>.</p>
+<p>Por eso hemos medido la vegetación y la temperatura <b>desde el satélite</b>, píxel a píxel, y las hemos cruzado con la renta y la población que publica el INE para cada una de las 117 secciones censales con datos de la ciudad. La sección censal es la unidad más pequeña con datos oficiales de renta: unas 1.200 personas de media.</p>
+
+<h2>El mapa</h2>
+<p>Cada polígono es la parte urbana de una sección censal. Cambia lo que se colorea y activa la capa de vegetación para ver los píxeles verdes de 10 metros. Pulsa una sección para ver sus datos.</p>
+<div class="inv-mapa-ctl" role="group" aria-label="Qué colorear en el mapa">
+  <label><input type="radio" name="invMetrica" value="pct_vegetacion" checked> Vegetación densa</label>
+  <label><input type="radio" name="invMetrica" value="anomalia_temp"> Temperatura del suelo</label>
+  <label><input type="radio" name="invMetrica" value="renta"> Renta</label>
+  <label><input type="checkbox" id="invNdvi"> Ver píxeles de vegetación</label>
+</div>
+<div id="invMapa" class="inv-mapa" role="img" aria-label="Mapa de las secciones censales de Salamanca coloreadas por vegetación, temperatura o renta"></div>
+<div class="inv-leyenda" id="invLeyenda"></div>
+<p>La vegetación se concentra en las riberas del Tormes y en los barrios con parques grandes o con más espacio sin construir. El casco histórico y los ensanches del siglo XX (Centro, Oeste, Garrido Sur, Labradores, Delicias, San Juan) casi no tienen vegetación que se vea desde el satélite en verano, sea cual sea su renta.</p>
+
+<h2>Por renta: no hay escalera</h2>
+<p>Hemos dividido a los vecinos en cinco grupos del mismo tamaño (quintiles), de menos a más renta por persona. Si hubiera brecha verde, la vegetación subiría de un grupo al siguiente. No lo hace: 4,6 %, 3,0 %, 5,2 %, 3,2 % y 4,7 %.</p>
+<div class="inv-grafico"><canvas id="invQuintiles" aria-label="Vegetación densa y temperatura del suelo por quintil de renta"></canvas></div>
+<p>La correlación entre renta y vegetación sección a sección es débil y, además, ligeramente negativa: las secciones con más renta tienen, si acaso, un poco menos de verde (ρ de Spearman = −0,15). Con 117 secciones, un valor así puede deberse al azar (p = 0,10). Cambiar el umbral que usamos para considerar que un píxel es vegetación no cambia la conclusión (ver <a href="#metodo">método</a>).</p>
+<div class="inv-grafico"><canvas id="invDispersion" aria-label="Renta y vegetación densa de cada sección censal"></canvas></div>
+<p><small>Cada burbuja es una sección censal, con un tamaño proporcional a su población.</small></p>
+
+<h2>Por densidad: aquí está la brecha</h2>
+<p>Si en lugar de la renta se mira cuánta gente vive en cada sección, aparece una escalera clara. Es la relación más fuerte de todo el estudio (ρ = −0,59).</p>
+<div class="inv-grafico"><canvas id="invDensidad" aria-label="Vegetación densa y temperatura del suelo por quintil de densidad de población"></canvas></div>
+<p>En la quinta parte menos densa de la ciudad (hasta unos 3.400 habitantes por km²) la vegetación densa cubre el 8,4 % del suelo. En las dos quintas partes más densas (por encima de 26.000 habitantes por km²) se queda en el 1,6 % y el 1,7 %. Son los barrios donde vive más gente, así que la mitad de los vecinos se reparte el verde más escaso.</p>
+
+<h2>Verde y calor</h2>
+<p>El satélite Landsat mide la temperatura de la superficie: suelo, asfalto, tejados y copas de los árboles. Las secciones con más vegetación están más frescas (ρ = −0,38). Los extremos son los barrios de ribera: en Tenerías y el Arrabal el suelo está entre 5 y 6 °C por debajo de la media urbana a las 13:00 de un día de verano.</p>
+<p>Por renta, el grupo de más renta tiene el suelo 0,8 °C más fresco que la media, mientras que el de menos renta está en la media (+0,1 °C). Entre medias no hay una escalera clara. Al comparar barrios, la relación entre renta y calor sí es significativa (ρ = −0,39, p = 0,01). Sección a sección, no lo es (ρ = −0,15, p = 0,11). Lo tomamos como un indicio que merece seguimiento, no como un hallazgo.</p>
+<p>Un detalle que sorprende: las secciones más densas no son las más calientes. A esa hora, los solares, las zonas industriales y la tierra seca de la periferia se calientan más que las calles estrechas del centro, que tienen sombra.</p>
+
+<h2>Los barrios, uno a uno</h2>
+<p>Para leerlo por barrios, hemos repetido la medición con los límites de barrio que usa este portal, que son aproximados. Solo se incluyen los barrios con 300 o más habitantes. Pulsa una columna para ordenar la tabla.</p>
+<div class="inv-tabla-wrap" id="invTabla"></div>
+<p><small>La temperatura es la diferencia con la media urbana. La renta del barrio es la media, ponderada por superficie, de las secciones que lo cubren (<a href="/renta-barrios">renta por barrios</a>). El porcentaje de 65 y más años procede del padrón por barrios.</small></p>
+
+<div class="inv-nodice">
+<h2>Qué no dice este estudio</h2>
+<ul>
+<li><b>Correlación no es causalidad.</b> Que las zonas densas tengan menos verde no demuestra que la densidad lo quite. Una explicación posible, que este estudio no comprueba, es la época en que se construyó cada zona: el casco y los ensanches crecieron con poco espacio libre, y los desarrollos más recientes suelen incluir parques en su planeamiento.</li>
+<li><b>No mide los árboles de calle uno a uno.</b> Un píxel de Sentinel-2 mide 10 × 10 metros. Un árbol de alineación aislado se mezcla con el asfalto que lo rodea y puede quedar por debajo del umbral. Las filas de árboles grandes, como los plátanos de las avenidas, sí suelen verse. Por eso el estudio mide sobre todo la masa verde (parques, riberas, jardines y patios arbolados), no la cantidad de árboles.</li>
+<li><b>Ve todo el verde, público o privado.</b> El satélite no distingue un parque municipal de un jardín privado o un patio de colegio.</li>
+<li><b>Es una foto de verano.</b> Usamos imágenes de junio a agosto porque es cuando el verde importa para el calor y cuando el césped sin riego está seco. En primavera los porcentajes serían más altos en toda la ciudad.</li>
+<li><b>La temperatura es la del suelo, no la del aire.</b> Las dos están relacionadas, pero la sensación térmica en la calle depende también del viento, la humedad y la sombra de los edificios. Son cinco días despejados hacia las 13:00, no la noche, que es cuando el calor acumulado más afecta a la salud.</li>
+<li><b>Medias de zona, no de personas.</b> Que una sección tenga más renta no significa que cada vecino la tenga. Las conclusiones valen para zonas, no para individuos.</li>
+<li><b>Los ribereños tiran de la media.</b> Buena parte del verde de Tenerías, el Arrabal o Santo Tomás es ribera del Tormes, que gestiona la Confederación Hidrográfica del Duero. No es una zona verde de barrio en sentido estricto.</li>
+<li><b>Qué cambiaría la conclusión:</b> un inventario de arbolado georreferenciado del Ayuntamiento (que no es público), datos de varios veranos o una medición de la temperatura del aire calle a calle.</li>
+</ul>
+</div>
+
+<h2 id="metodo">Método y fuentes</h2>
+<ul>
+<li><b>Vegetación.</b> Índice de vegetación NDVI calculado con las bandas roja e infrarroja cercana de <b>Copernicus Sentinel-2 L2A</b> (ESA). Usamos la mediana, píxel a píxel, de siete escenas sin nubes tomadas entre el 27 de junio y el 28 de agosto de 2025. Un píxel cuenta como «vegetación densa» si su NDVI de verano es de 0,4 o más. Con otros umbrales la relación con la renta sigue siendo débil: ρ = −0,18 con 0,3 y −0,06 con 0,5. Las láminas de agua (NDVI negativo) se excluyen.</li>
+<li><b>Temperatura.</b> Temperatura de superficie de <b>Landsat 8 y 9 Collection 2 Level-2</b> (USGS/NASA), banda térmica ST_B10, en cinco escenas despejadas entre el 8 de julio y el 10 de agosto de 2025. Para cada escena se calcula la diferencia de cada sección con la media urbana de ese día, y luego se promedian las cinco. La media urbana de esos días osciló entre 37 y 49 °C.</li>
+<li><b>Renta y población.</b> INE, Atlas de distribución de renta de los hogares, 2024: renta neta media por persona (<a href="https://www.ine.es/jaxiT3/Tabla.htm?t=31178" rel="noopener">tabla 31178</a>), y población y porcentaje de 65 y más años (<a href="https://www.ine.es/jaxiT3/Tabla.htm?t=31186" rel="noopener">tabla 31186</a>). Hay 126 secciones en la ciudad, 117 con datos.</li>
+<li><b>Área urbana.</b> Solo se mide la parte de cada sección que cae dentro de los barrios de la ciudad. Así no cuentan las tierras de cultivo de las secciones de borde. La densidad es la población dividida entre la superficie total de la sección.</li>
+<li><b>Estadística.</b> Correlación de rangos de Spearman con p-valor por permutación (20.000 permutaciones). Los quintiles están ponderados por población: cada uno reúne a unos 28.000 vecinos.</li>
+<li><b>Reproducible.</b> El cálculo completo está en <code>scripts/investigaciones/brecha_verde.py</code>. Las imágenes se descargan de la API pública de Microsoft Planetary Computer.</li>
+</ul>
+
+<div class="inv-kit">
+<h2>Para medios</h2>
+<p>Puedes usar las cifras, el mapa y los gráficos citando a Open Salamanca y enlazando esta página (licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>
+<ul>
+<li>En Salamanca no hay brecha verde por renta: el 20 % de vecinos con menos renta y el 20 % con más tienen un 4,6 % y un 4,7 % de su suelo con vegetación densa en verano.</li>
+<li>La brecha es de densidad: la vegetación cubre el 8,4 % del suelo en las zonas menos densas y el 1,7 % en las más densas.</li>
+<li>El 48 % de los vecinos, unas 69.000 personas, vive en secciones censales donde la vegetación densa no llega al 2 % del suelo.</li>
+</ul>
+<p>Cómo citar:</p>
+<code class="inv-cita">Open Salamanca (2026). ¿Existe una brecha verde en Salamanca? Vegetación, calor y renta por sección censal. https://opensalamanca.es/investigaciones/brecha-verde-salamanca</code>
+<p>Datos: <a href="/investigaciones/brecha-verde-salamanca.csv">CSV por sección censal</a> · <a href="/investigaciones/brecha-verde-salamanca.json">JSON completo con polígonos y estadísticos</a>. ¿Has visto un error? <a href="/contacto">Escríbenos</a>.</p>
+</div>
+
+<p>Relacionado: <a href="/investigaciones/olas-calor-salamanca">¿qué zonas son más vulnerables a las olas de calor?</a> · <a href="/arbolado-zonas-verdes-salamanca">arbolado y vegetación</a> · <a href="/zonas-verdes">parques y jardines</a> · <a href="/renta-barrios">renta por barrios</a> · <a href="/clima-temperaturas-salamanca">clima y temperaturas</a> · <a href="/ciudad-15-minutos-salamanca">ciudad de 15 minutos</a> · <a href="/investigaciones/">todas las investigaciones</a>.</p>
+
+	<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+	<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>L.Map.addInitHook(function(){var m=this;if(!m.scrollWheelZoom)return;m.scrollWheelZoom.disable();m.on("click",function(){m.scrollWheelZoom.enable()});m.on("mouseout",function(){m.scrollWheelZoom.disable()})});</script>
+<script>
+(function () {
+  var D, mapa, capa, capaNdvi, metrica = 'pct_vegetacion';
+  var fmt = function (n, d) { return n == null ? '–' : Number(n).toLocaleString('es-ES', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 }); };
+  var METRICAS = {
+    pct_vegetacion: { nombre: '% de superficie con vegetación densa', cortes: [5, 10, 15, 20, 30], colores: ['#f1eedf', '#d4e4b8', '#a9cc86', '#73ab5a', '#3f8040', '#1f5a2a'], fmt: function (v) { return fmt(v, 1) + ' %'; } },
+    anomalia_temp: { nombre: 'Temperatura del suelo frente a la media urbana', cortes: [-2, -1, 0, 1, 2], colores: ['#2c7bb6', '#8fc1dd', '#e0ecf2', '#fde0c5', '#f59a5b', '#c8402c'], fmt: function (v) { return (v > 0 ? '+' : '') + fmt(v, 1) + ' °C'; } },
+    renta: { nombre: 'Renta neta media por persona (2024)', cortes: [12000, 14000, 16000, 18000, 21000], colores: ['#f2f0f7', '#d4d0e6', '#aaa3cf', '#8579b8', '#62519f', '#3f2a83'], fmt: function (v) { return fmt(v) + ' €'; } }
+  };
+  function color(m, v) {
+    if (v == null) return '#ddd';
+    var c = METRICAS[m].cortes, i = 0;
+    while (i < c.length && v >= c[i]) i++;
+    return METRICAS[m].colores[i];
+  }
+  function leyenda() {
+    var m = METRICAS[metrica], h = '<span>' + m.nombre + ':</span>';
+    for (var i = 0; i < m.colores.length; i++) {
+      var t = i === 0 ? '< ' + m.fmt(m.cortes[0]) : (i === m.cortes.length ? '≥ ' + m.fmt(m.cortes[i - 1]) : m.fmt(m.cortes[i - 1]) + ' – ' + m.fmt(m.cortes[i]));
+      h += '<i style="background:' + m.colores[i] + '"></i><span>' + t + '</span>';
+    }
+    document.getElementById('invLeyenda').innerHTML = h + '<i style="background:#ddd"></i><span>sin dato</span>';
+  }
+  function pintar() {
+    if (capa) capa.remove();
+    capa = L.layerGroup();
+    D.secciones.forEach(function (s) {
+      var v = s[metrica];
+      var pol = L.polygon(s.geo, { color: '#555', weight: .6, fillColor: color(metrica, v), fillOpacity: capaNdvi && mapa.hasLayer(capaNdvi) ? .25 : .75 });
+      pol.bindPopup('<b>Sección ' + s.seccion.slice(0, 2) + '-' + s.seccion.slice(2) + '</b><br>' +
+        'Vegetación densa: ' + fmt(s.pct_vegetacion, 1) + ' %<br>' +
+        'Temperatura del suelo: ' + METRICAS.anomalia_temp.fmt(s.anomalia_temp) + ' respecto a la media<br>' +
+        'Renta por persona: ' + (s.renta ? fmt(s.renta) + ' €' : 'sin dato') + '<br>' +
+        'Población: ' + fmt(s.poblacion) + (s.pct_65 != null ? ' (' + fmt(s.pct_65, 1) + ' % con 65 o más)' : ''));
+      capa.addLayer(pol);
+    });
+    capa.addTo(mapa);
+    leyenda();
+  }
+  function grafQuintiles() {
+    var q = D.quintiles;
+    new Chart(document.getElementById('invQuintiles'), {
+      type: 'bar',
+      data: {
+        labels: q.map(function (x) { return ['Q' + x.quintil + (x.quintil === 1 ? ' (menos renta)' : x.quintil === 5 ? ' (más renta)' : ''), fmt(x.renta_min) + '–' + fmt(x.renta_max) + ' €']; }),
+        datasets: [
+          { label: '% de superficie con vegetación densa', data: q.map(function (x) { return x.pct_vegetacion; }), backgroundColor: '#3f8040', borderRadius: 4, yAxisID: 'y' },
+          { label: 'Temperatura del suelo frente a la media urbana (°C)', data: q.map(function (x) { return x.anomalia_temp; }), backgroundColor: '#f59a5b', borderRadius: 4, yAxisID: 'y2' }
+        ]
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: { legend: { position: 'top' }, tooltip: { callbacks: { footer: function (it) { var x = q[it[0].dataIndex]; return fmt(x.poblacion) + ' habitantes en ' + x.secciones + ' secciones'; } } } },
+        scales: {
+          y: { beginAtZero: true, title: { display: true, text: '% vegetación densa' } },
+          y2: { position: 'right', grid: { drawOnChartArea: false }, title: { display: true, text: '°C frente a la media' } }
+        }
+      }
+    });
+  }
+  function grafDensidad() {
+    var q = D.quintiles_densidad;
+    new Chart(document.getElementById('invDensidad'), {
+      type: 'bar',
+      data: {
+        labels: q.map(function (x) { return ['Q' + x.quintil + (x.quintil === 1 ? ' (menos densa)' : x.quintil === 5 ? ' (más densa)' : ''), fmt(x.densidad_min) + '–' + fmt(x.densidad_max) + ' hab/km²']; }),
+        datasets: [
+          { label: '% de superficie con vegetación densa', data: q.map(function (x) { return x.pct_vegetacion; }), backgroundColor: '#3f8040', borderRadius: 4, yAxisID: 'y' },
+          { label: 'Temperatura del suelo frente a la media urbana (°C)', data: q.map(function (x) { return x.anomalia_temp; }), backgroundColor: '#f59a5b', borderRadius: 4, yAxisID: 'y2' }
+        ]
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: { legend: { position: 'top' }, tooltip: { callbacks: { footer: function (it) { var x = q[it[0].dataIndex]; return fmt(x.poblacion) + ' habitantes en ' + x.secciones + ' secciones · renta media ' + fmt(x.renta) + ' €'; } } } },
+        scales: {
+          y: { beginAtZero: true, title: { display: true, text: '% vegetación densa' } },
+          y2: { position: 'right', grid: { drawOnChartArea: false }, title: { display: true, text: '°C frente a la media' } }
+        }
+      }
+    });
+  }
+  function grafDispersion() {
+    var pts = D.secciones.filter(function (s) { return s.renta && s.poblacion; });
+    new Chart(document.getElementById('invDispersion'), {
+      type: 'bubble',
+      data: { datasets: [{ label: 'Secciones censales', data: pts.map(function (s) { return { x: s.renta, y: s.pct_vegetacion, r: Math.max(3, Math.sqrt(s.poblacion) / 6), s: s }; }), backgroundColor: 'rgba(63,128,64,.45)', borderColor: '#2C5F2D', borderWidth: 1 }] },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (c) { var s = c.raw.s; return 'Sección ' + s.seccion + ': ' + fmt(s.renta) + ' €, ' + fmt(s.pct_vegetacion, 1) + ' % vegetación, ' + fmt(s.poblacion) + ' hab.'; } } } },
+        scales: { x: { title: { display: true, text: 'Renta neta media por persona (€, 2024)' } }, y: { beginAtZero: true, title: { display: true, text: '% de superficie con vegetación densa' } } }
+      }
+    });
+  }
+  var orden = { k: 'pct_vegetacion', asc: false };
+  function tabla() {
+    var cols = [['barrio', 'Barrio'], ['poblacion', 'Habitantes'], ['renta', 'Renta €/persona'], ['pct_vegetacion', '% vegetación densa'], ['ndvi_medio', 'NDVI medio'], ['anomalia_temp', 'Temp. suelo vs media'], ['pct_65', '% 65 y más']];
+    var b = D.barrios.slice().sort(function (a, c) { var x = a[orden.k], y = c[orden.k]; if (typeof x === 'string') return orden.asc ? x.localeCompare(y) : y.localeCompare(x); x = x == null ? -1e9 : x; y = y == null ? -1e9 : y; return orden.asc ? x - y : y - x; });
+    var h = '<table class="inv-tabla"><thead><tr>' + cols.map(function (c) { return '<th data-k="' + c[0] + '" scope="col">' + c[1] + (orden.k === c[0] ? (orden.asc ? ' ▲' : ' ▼') : '') + '</th>'; }).join('') + '</tr></thead><tbody>';
+    b.forEach(function (r) {
+      h += '<tr><td>' + r.barrio + '</td><td>' + fmt(r.poblacion) + '</td><td>' + fmt(r.renta) + '</td><td>' + fmt(r.pct_vegetacion, 1) + '</td><td>' + fmt(r.ndvi_medio, 2) + '</td><td>' + METRICAS.anomalia_temp.fmt(r.anomalia_temp) + '</td><td>' + fmt(r.pct_65, 1) + '</td></tr>';
+    });
+    var w = document.getElementById('invTabla');
+    w.innerHTML = h + '</tbody></table>';
+    w.querySelectorAll('th').forEach(function (th) { th.addEventListener('click', function () { var k = th.dataset.k; orden = { k: k, asc: orden.k === k ? !orden.asc : k === 'barrio' }; tabla(); }); });
+  }
+  document.addEventListener('DOMContentLoaded', function () {
+    fetch('/investigaciones/brecha-verde-salamanca.json?v=1').then(function (r) { return r.json(); }).then(function (d) {
+      D = d;
+      mapa = L.map('invMapa').setView([40.9650, -5.6630], 13);
+      L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}{r}.png?key=cb1_2izw_1_55d93b51ded1dcecfa044181', { attribution: '&copy; OpenStreetMap &copy; CARTO | Copernicus Sentinel-2, USGS Landsat, INE', maxZoom: 18 }).addTo(mapa);
+      capaNdvi = L.imageOverlay(d.imagen.url, d.imagen.bounds, { opacity: .85 });
+      pintar();
+      document.querySelectorAll('input[name="invMetrica"]').forEach(function (r) { r.addEventListener('change', function () { metrica = r.value; pintar(); }); });
+      document.getElementById('invNdvi').addEventListener('change', function (e) { if (e.target.checked) capaNdvi.addTo(mapa); else capaNdvi.remove(); pintar(); });
+      grafQuintiles();
+      grafDispersion();
+      grafDensidad();
+      tabla();
+    }).catch(function () { document.getElementById('invMapa').textContent = 'No se han podido cargar los datos.'; });
+  });
+})();
+</script>
+
+			{% include categories.html %}
+            </div>
+        </div>
+    </section>

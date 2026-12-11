@@ -1,0 +1,215 @@
+---
+layout: default
+title: "¿Qué zonas de Salamanca son más vulnerables a las olas de calor?"
+description: "Índice de vulnerabilidad al calor para las 117 secciones censales de Salamanca. Cruza temperatura del suelo, edad, hogares unipersonales, renta, vegetación y antigüedad de las viviendas. Los barrios más expuestos son Oeste, Garrido, Vidal y Salesas, no los más pobres."
+date: 11-12-2026
+modified: 11-12-2026
+folder: Medio Ambiente
+parent_url: /investigaciones/
+parent_title: Investigaciones
+permalink: investigaciones/olas-calor-salamanca
+dataset_name: "Índice de vulnerabilidad al calor por sección censal de Salamanca (2024-2025)"
+dataset_temporal: "2024/2025"
+dataset_source: "Landsat 8 y 9 (USGS/NASA), Copernicus Sentinel-2 (ESA), INE (Atlas de distribución de renta de los hogares) y Dirección General del Catastro"
+dataset_source_url: https://www.ine.es/jaxiT3/Tabla.htm?t=31186
+dataset_files:
+  - investigaciones/olas-calor-salamanca.json
+  - investigaciones/olas-calor-salamanca.csv
+---
+
+    <section class="featured dataset" id="datos">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ page.title }}</h1>
+                <p class="section-description">Un índice de vulnerabilidad al calor, sección censal a sección censal</p>
+            </div>
+
+            <div id="section-content">
+
+<p class="inv-firma">Una <a href="/investigaciones/">investigación de Open Salamanca</a> · Edición 2026 (temperatura del verano de 2025, población y renta de 2024, Catastro de 2026) · Por <a href="/autor">Emilio Rodríguez García</a></p>
+
+<div class="inv-respuesta">
+<h2>La respuesta corta</h2>
+<p><b>Las zonas más vulnerables al calor en Salamanca son los barrios densos construidos antes de 1980 alrededor del centro: Oeste, Garrido Sur, Vidal, Salesas, Garrido Norte, San Bernardo y Labradores.</b> En ellos coinciden tres cosas: el suelo se calienta más, vive más gente mayor y hay muy poca vegetación. De las 20 secciones censales con el índice más alto, 6 están en el barrio Oeste.</p>
+<p>La quinta parte más vulnerable de la ciudad reúne a unas 28.700 personas, <b>10.150 de ellas con 65 años o más</b>. Ahí el 74 % de las viviendas es anterior a 1980 y la vegetación densa cubre el 0,7 % del suelo. En la quinta parte menos vulnerable, el 27 % y el 10,7 %. <b>No es un mapa de la pobreza:</b> la renta media es prácticamente la misma en los cinco grupos.</p>
+</div>
+
+<div class="inv-cifras">
+  <div class="inv-cifra"><b>10.150</b><span>personas de 65 o más años viven en la quinta parte más vulnerable de la ciudad</span></div>
+  <div class="inv-cifra"><b>74 % y 27 %</b><span>viviendas anteriores a 1980 en las zonas más y menos vulnerables</span></div>
+  <div class="inv-cifra"><b>2 °C</b><span>de diferencia en la temperatura del suelo entre las zonas más y menos vulnerables</span></div>
+  <div class="inv-cifra"><b>51 %</b><span>de las viviendas de Salamanca es anterior a la primera norma de aislamiento térmico (1979)</span></div>
+</div>
+
+<h2>La pregunta</h2>
+<p>Una ola de calor no afecta igual a todo el mundo. El riesgo depende de <b>cuánto calor llega</b> (exposición), de <b>quién lo recibe</b> (sensibilidad: las personas mayores y las que viven solas son las más vulnerables) y de <b>qué medios hay para protegerse</b> (capacidad de adaptación: dinero para climatizar, sombra cerca y una vivienda que aísle). Es el esquema que usan los estudios de vulnerabilidad climática.</p>
+<p>Ninguna fuente publica estas tres cosas juntas. Las hemos reunido para cada una de las 117 secciones censales con datos de la ciudad, a partir de cuatro fuentes: el satélite (temperatura y vegetación, de nuestra investigación sobre la <a href="/investigaciones/brecha-verde-salamanca">brecha verde</a>), el INE (edad, hogares y renta) y el Catastro (año de construcción de los 8.166 edificios con viviendas de la ciudad).</p>
+
+<h2>El mapa</h2>
+<p>Por defecto, el mapa muestra el índice. Cuanto más oscuro, más vulnerable es la sección en comparación con el resto de Salamanca. Puedes ver cada dimensión por separado y pulsar una sección para ver todos sus datos.</p>
+<div class="inv-mapa-ctl" role="group" aria-label="Qué colorear en el mapa">
+  <label><input type="radio" name="ocMetrica" value="indice" checked> Índice</label>
+  <label><input type="radio" name="ocMetrica" value="exposicion"> Exposición</label>
+  <label><input type="radio" name="ocMetrica" value="sensibilidad"> Sensibilidad</label>
+  <label><input type="radio" name="ocMetrica" value="capacidad"> Falta de capacidad</label>
+  <label><input type="radio" name="ocMetrica" value="pct_antes_1980"> Viviendas anteriores a 1980</label>
+</div>
+<div id="ocMapa" class="inv-mapa" role="img" aria-label="Mapa de las secciones censales de Salamanca coloreadas por vulnerabilidad al calor"></div>
+<div class="inv-leyenda" id="ocLeyenda"></div>
+
+<h2>Quién vive en las zonas más vulnerables</h2>
+<p>Hemos dividido a los vecinos en cinco grupos del mismo tamaño, unas 28.000 personas cada uno, según el índice de su sección. Así cambian los ingredientes del índice de un grupo a otro:</p>
+<div class="inv-grafico"><canvas id="ocQuintiles" aria-label="Perfil de cada quintil de vulnerabilidad al calor"></canvas></div>
+<div class="inv-tabla-wrap" id="ocTablaQ"></div>
+<p>Hay tres ingredientes que aumentan claramente de un grupo al siguiente: la antigüedad de las viviendas (del 27 % al 74 % anteriores a 1980), la falta de vegetación (del 10,7 % al 0,7 %) y la edad (del 26 % al 35 % de mayores de 65). La temperatura del suelo pasa de 1,5 °C por debajo de la media urbana a 0,6 °C por encima. La renta, en cambio, apenas cambia: entre 15.100 y 16.600 € por persona.</p>
+<p>Esto tiene una explicación. En Salamanca, las secciones con más mayores tienen <i>más</i> renta, no menos (ρ = 0,47), y también viviendas más antiguas (ρ = 0,42). Los barrios que se construyeron en los años sesenta y setenta han envejecido con sus vecinos. Cualquier plan contra el calor que se oriente solo por la renta dejaría fuera a buena parte de la población más expuesta.</p>
+
+<h2>Las 20 secciones más vulnerables</h2>
+<p>El puesto es relativo: ordena las secciones de Salamanca entre sí y no mide un riesgo absoluto. Pulsa una columna para ordenar.</p>
+<div class="inv-tabla-wrap" id="ocTabla"></div>
+<details><summary>Ver las 117 secciones</summary><div class="inv-tabla-wrap" id="ocTablaTodas"></div></details>
+<p><small>El barrio es aquel en el que está la mayoría de las viviendas de la sección, según el Catastro. Los límites de barrio son aproximados. La temperatura es la del suelo frente a la media urbana, hacia las 13:00 de cinco días despejados del verano de 2025.</small></p>
+
+<h2>¿Cambia el resultado si se calcula de otra forma?</h2>
+<p>Un índice depende de las decisiones de quien lo construye. Por eso lo hemos recalculado de cinco maneras distintas para ver cuántas de las 20 secciones más vulnerables siguen siéndolo:</p>
+<ul>
+<li>Dando doble peso a la temperatura: siguen el <b>85 %</b>.</li>
+<li>Quitando la dimensión de capacidad (renta, vegetación y viviendas): siguen el <b>85 %</b>.</li>
+<li>Dando el mismo peso a los seis indicadores, sin agruparlos en dimensiones: siguen el <b>80 %</b>.</li>
+<li>Quitando la temperatura: sigue el <b>60 %</b>.</li>
+<li>Quitando la sensibilidad (edad y hogares unipersonales): sigue el <b>45 %</b>.</li>
+</ul>
+<p>La lista de barrios es estable, pero depende bastante del perfil de edad de los vecinos. Si solo te interesa dónde hace más calor, mira la dimensión de exposición en el mapa.</p>
+
+<div class="inv-nodice">
+<h2>Qué no dice este estudio</h2>
+<ul>
+<li><b>No mide muertes ni ingresos hospitalarios por calor.</b> No hay datos públicos por sección censal que permitan comprobar si las zonas con índice alto sufren más. El índice señala dónde coinciden los factores de riesgo, no dónde ocurren los daños.</li>
+<li><b>No mide el calor de la noche ni el de dentro de las casas.</b> El satélite mide el suelo y los tejados hacia las 13:00. En una ola de calor, lo que más afecta a la salud es no poder refrescarse de noche dentro de casa, y eso depende del aislamiento, la orientación y el aire acondicionado, que no conocemos.</li>
+<li><b>El año del Catastro es el de construcción.</b> No refleja las rehabilitaciones posteriores, como el aislamiento de fachadas o el cambio de ventanas. Un edificio de 1965 rehabilitado cuenta aquí igual que uno sin reformar.</li>
+<li><b>Hogar unipersonal no significa persona mayor sola.</b> El INE no publica por sección el dato de mayores que viven solos. En una ciudad universitaria, parte de los hogares de una persona son de gente joven.</li>
+<li><b>Correlación no es causalidad.</b> Que la edad, las viviendas antiguas y la falta de verde coincidan en los mismos barrios no significa que una cosa cause la otra. Las tres vienen de cuándo y cómo se construyó cada zona.</li>
+<li><b>Medias de zona, no de personas.</b> En una sección vulnerable vive gente con aire acondicionado y en una sección poco vulnerable hay personas mayores solas en pisos sin aislar.</li>
+<li><b>Qué cambiaría la conclusión:</b> datos de mortalidad o urgencias por calor por zona, temperatura nocturna del aire medida calle a calle, o el registro de rehabilitaciones energéticas.</li>
+</ul>
+</div>
+
+<h2 id="metodo">Método y fuentes</h2>
+<ul>
+<li><b>Exposición.</b> Temperatura de superficie de Landsat 8 y 9 en cinco días despejados de julio y agosto de 2025, medida como diferencia con la media urbana del día (detalle en la <a href="/investigaciones/brecha-verde-salamanca#metodo">brecha verde</a>).</li>
+<li><b>Sensibilidad.</b> Porcentaje de población de 65 y más años y porcentaje de hogares unipersonales por sección censal (INE, Atlas de distribución de renta de los hogares 2024, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=31186" rel="noopener">tabla 31186</a>).</li>
+<li><b>Falta de capacidad de adaptación.</b> Renta neta media por persona (INE, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=31178" rel="noopener">tabla 31178</a>), porcentaje de suelo con vegetación densa en verano (Sentinel-2) y porcentaje de viviendas en edificios anteriores a 1980. Ese año se tomó como corte porque la NBE-CT-79, la primera norma española con exigencias de aislamiento térmico, se aprobó en 1979. El año de construcción y el número de viviendas de cada edificio proceden de los <a href="https://www.catastro.hacienda.gob.es/INSPIRE/buildings/37/ES.SDGC.bu.atom_37.xml" rel="noopener">datos INSPIRE de la Dirección General del Catastro</a>. Cada edificio se asigna a la sección que contiene su centro.</li>
+<li><b>Construcción del índice.</b> Cada indicador se convierte en un percentil de 0 a 100 entre las 117 secciones, de modo que 100 es el valor más desfavorable. La renta y la vegetación se invierten. Cada dimensión es la media de sus indicadores, y el índice es la media de las tres dimensiones, con el mismo peso.</li>
+<li><b>Reproducible.</b> El cálculo está en <code>scripts/investigaciones/olas_calor.py</code>, que usa los resultados de <code>brecha_verde.py</code>.</li>
+</ul>
+
+<div class="inv-kit">
+<h2>Para medios</h2>
+<p>Puedes usar las cifras, el mapa y los gráficos citando a Open Salamanca y enlazando esta página (licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>
+<ul>
+<li>Las zonas más vulnerables al calor en Salamanca son los barrios densos construidos antes de 1980: Oeste, Garrido Sur, Vidal, Salesas, Garrido Norte, San Bernardo y Labradores.</li>
+<li>En la quinta parte más vulnerable de la ciudad viven unas 10.150 personas de 65 o más años. El 74 % de sus viviendas es anterior a 1980 y la vegetación cubre el 0,7 % del suelo.</li>
+<li>No es un mapa de la pobreza: la renta media es casi la misma en las zonas más y menos vulnerables.</li>
+<li>El 51 % de las viviendas de Salamanca es anterior a la primera norma de aislamiento térmico.</li>
+</ul>
+<p>Cómo citar:</p>
+<code class="inv-cita">Open Salamanca (2026). ¿Qué zonas de Salamanca son más vulnerables a las olas de calor? Índice por sección censal. https://opensalamanca.es/investigaciones/olas-calor-salamanca</code>
+<p>Datos: <a href="/investigaciones/olas-calor-salamanca.csv">CSV por sección censal</a> · <a href="/investigaciones/olas-calor-salamanca.json">JSON completo con polígonos</a>. ¿Has visto un error? <a href="/contacto">Escríbenos</a>.</p>
+</div>
+
+<p>Relacionado: <a href="/investigaciones/brecha-verde-salamanca">¿existe una brecha verde en Salamanca?</a> · <a href="/clima-temperaturas-salamanca">clima y temperaturas</a> · <a href="/residencias-mayores-salamanca">residencias de mayores</a> · <a href="/renta-barrios">renta por barrios</a> · <a href="/investigaciones/">todas las investigaciones</a>.</p>
+
+	<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+	<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>L.Map.addInitHook(function(){var m=this;if(!m.scrollWheelZoom)return;m.scrollWheelZoom.disable();m.on("click",function(){m.scrollWheelZoom.enable()});m.on("mouseout",function(){m.scrollWheelZoom.disable()})});</script>
+<script>
+(function () {
+  var D, mapa, capa, metrica = 'indice';
+  var fmt = function (n, d) { return n == null ? '–' : Number(n).toLocaleString('es-ES', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 }); };
+  var ESC = ['#fff5eb', '#fdd0a2', '#fd8d3c', '#e6550d', '#a63603'];
+  var METRICAS = {
+    indice: { nombre: 'Índice de vulnerabilidad (0-100)', cortes: [35, 45, 55, 65], fmt: function (v) { return fmt(v); } },
+    exposicion: { nombre: 'Exposición (percentil)', cortes: [20, 40, 60, 80], fmt: function (v) { return fmt(v); } },
+    sensibilidad: { nombre: 'Sensibilidad (percentil)', cortes: [20, 40, 60, 80], fmt: function (v) { return fmt(v); } },
+    capacidad: { nombre: 'Falta de capacidad (percentil)', cortes: [20, 40, 60, 80], fmt: function (v) { return fmt(v); } },
+    pct_antes_1980: { nombre: '% de viviendas anteriores a 1980', cortes: [20, 40, 60, 80], fmt: function (v) { return fmt(v) + ' %'; } }
+  };
+  function color(v) {
+    if (v == null) return '#ddd';
+    var c = METRICAS[metrica].cortes, i = 0;
+    while (i < c.length && v >= c[i]) i++;
+    return ESC[i];
+  }
+  function leyenda() {
+    var m = METRICAS[metrica], h = '<span>' + m.nombre + ':</span>';
+    for (var i = 0; i < ESC.length; i++) {
+      var t = i === 0 ? '< ' + m.fmt(m.cortes[0]) : (i === m.cortes.length ? '≥ ' + m.fmt(m.cortes[i - 1]) : m.fmt(m.cortes[i - 1]) + ' – ' + m.fmt(m.cortes[i]));
+      h += '<i style="background:' + ESC[i] + '"></i><span>' + t + '</span>';
+    }
+    document.getElementById('ocLeyenda').innerHTML = h;
+  }
+  function popup(s) {
+    return '<b>Sección ' + s.seccion.slice(0, 2) + '-' + s.seccion.slice(2) + '</b>' + (s.barrio ? ' (' + s.barrio + ')' : '') + '<br>' +
+      'Índice: <b>' + fmt(s.indice) + '</b> · puesto ' + s.puesto + ' de ' + D.secciones.length + '<br>' +
+      'Temperatura del suelo: ' + (s.anomalia_temp > 0 ? '+' : '') + fmt(s.anomalia_temp, 1) + ' °C respecto a la media<br>' +
+      '65 y más años: ' + fmt(s.pct_65, 1) + ' % · hogares de una persona: ' + fmt(s.pct_unipersonal, 1) + ' %<br>' +
+      'Renta: ' + fmt(s.renta) + ' € · vegetación densa: ' + fmt(s.pct_vegetacion, 1) + ' %<br>' +
+      'Viviendas anteriores a 1980: ' + fmt(s.pct_antes_1980, 1) + ' % (año mediano ' + (s.anio_mediano || '–') + ')';
+  }
+  function pintar() {
+    if (capa) capa.remove();
+    capa = L.layerGroup();
+    D.secciones.forEach(function (s) {
+      L.polygon(s.geo, { color: '#555', weight: .6, fillColor: color(s[metrica]), fillOpacity: .8 }).bindPopup(popup(s)).addTo(capa);
+    });
+    capa.addTo(mapa);
+    leyenda();
+  }
+  function grafQuintiles() {
+    var q = D.quintiles;
+    new Chart(document.getElementById('ocQuintiles'), {
+      type: 'bar',
+      data: {
+        labels: q.map(function (x) { return 'Q' + x.quintil + (x.quintil === 1 ? ' (menos vulnerable)' : x.quintil === 5 ? ' (más vulnerable)' : ''); }),
+        datasets: [
+          { label: '% de viviendas anteriores a 1980', data: q.map(function (x) { return x.pct_antes_1980; }), backgroundColor: '#a63603', borderRadius: 4 },
+          { label: '% de 65 y más años', data: q.map(function (x) { return x.pct_65; }), backgroundColor: '#fd8d3c', borderRadius: 4 },
+          { label: '% de suelo con vegetación densa', data: q.map(function (x) { return x.pct_vegetacion; }), backgroundColor: '#3f8040', borderRadius: 4 }
+        ]
+      },
+      options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'top' } }, scales: { y: { beginAtZero: true, title: { display: true, text: '%' } } } }
+    });
+    var h = '<table class="inv-tabla"><thead><tr><th scope="col">Grupo</th><th scope="col">Habitantes</th><th scope="col">De 65 y más</th><th scope="col">Temp. suelo vs media</th><th scope="col">Hogares de una persona</th><th scope="col">Renta €/persona</th></tr></thead><tbody>';
+    q.forEach(function (x) { h += '<tr><td>Q' + x.quintil + '</td><td>' + fmt(x.poblacion) + '</td><td>' + fmt(x.mayores65) + '</td><td>' + (x.anomalia_temp > 0 ? '+' : '') + fmt(x.anomalia_temp, 1) + ' °C</td><td>' + fmt(x.pct_unipersonal, 1) + ' %</td><td>' + fmt(x.renta) + '</td></tr>'; });
+    document.getElementById('ocTablaQ').innerHTML = h + '</tbody></table>';
+  }
+  var COLS = [['puesto', 'Puesto'], ['seccion', 'Sección'], ['barrio', 'Barrio'], ['poblacion', 'Habitantes'], ['indice', 'Índice'], ['anomalia_temp', 'Temp. suelo'], ['pct_65', '% 65+'], ['pct_unipersonal', '% hogares 1 persona'], ['renta', 'Renta €'], ['pct_vegetacion', '% vegetación'], ['pct_antes_1980', '% viviendas pre-1980']];
+  function tabla(id, filas, orden) {
+    var b = filas.slice().sort(function (a, c) { var x = a[orden.k], y = c[orden.k]; if (typeof x === 'string' || typeof y === 'string') return (orden.asc ? 1 : -1) * String(x || '').localeCompare(String(y || '')); x = x == null ? -1e9 : x; y = y == null ? -1e9 : y; return orden.asc ? x - y : y - x; });
+    var h = '<table class="inv-tabla"><thead><tr>' + COLS.map(function (c) { return '<th data-k="' + c[0] + '" scope="col">' + c[1] + (orden.k === c[0] ? (orden.asc ? ' ▲' : ' ▼') : '') + '</th>'; }).join('') + '</tr></thead><tbody>';
+    b.forEach(function (r) {
+      h += '<tr><td>' + r.puesto + '</td><td>' + r.seccion.slice(0, 2) + '-' + r.seccion.slice(2) + '</td><td>' + (r.barrio || '–') + '</td><td>' + fmt(r.poblacion) + '</td><td><b>' + fmt(r.indice) + '</b></td><td>' + (r.anomalia_temp > 0 ? '+' : '') + fmt(r.anomalia_temp, 1) + ' °C</td><td>' + fmt(r.pct_65, 1) + '</td><td>' + fmt(r.pct_unipersonal, 1) + '</td><td>' + fmt(r.renta) + '</td><td>' + fmt(r.pct_vegetacion, 1) + '</td><td>' + fmt(r.pct_antes_1980, 1) + '</td></tr>';
+    });
+    var w = document.getElementById(id);
+    w.innerHTML = h + '</tbody></table>';
+    w.querySelectorAll('th').forEach(function (th) { th.addEventListener('click', function () { var k = th.dataset.k; tabla(id, filas, { k: k, asc: orden.k === k ? !orden.asc : (k === 'puesto' || k === 'barrio' || k === 'seccion') }); }); });
+  }
+  document.addEventListener('DOMContentLoaded', function () {
+    fetch('/investigaciones/olas-calor-salamanca.json?v=1').then(function (r) { return r.json(); }).then(function (d) {
+      D = d;
+      mapa = L.map('ocMapa').setView([40.9650, -5.6630], 13);
+      L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}{r}.png?key=cb1_2izw_1_55d93b51ded1dcecfa044181', { attribution: '&copy; OpenStreetMap &copy; CARTO | USGS Landsat, Copernicus Sentinel-2, INE, Catastro', maxZoom: 18 }).addTo(mapa);
+      pintar();
+      document.querySelectorAll('input[name="ocMetrica"]').forEach(function (r) { r.addEventListener('change', function () { metrica = r.value; pintar(); }); });
+      grafQuintiles();
+      var top = d.secciones.filter(function (s) { return s.puesto <= 20; });
+      tabla('ocTabla', top, { k: 'puesto', asc: true });
+      tabla('ocTablaTodas', d.secciones, { k: 'puesto', asc: true });
+    }).catch(function () { document.getElementById('ocMapa').textContent = 'No se han podido cargar los datos.'; });
+  });
+})();
+</script>
+
+			{% include categories.html %}
+            </div>
+        </div>
+    </section>
