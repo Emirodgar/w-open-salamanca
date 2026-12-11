@@ -25,7 +25,9 @@ modelos y reintenta.
 import argparse
 import json
 import statistics
+import subprocess
 import time
+import urllib.error
 import urllib.request
 from datetime import date
 from pathlib import Path
@@ -57,9 +59,19 @@ def descarga(url, nombre, cache):
             return d
     for intento in range(30):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "opensalamanca-datos"})
-            with urllib.request.urlopen(req, timeout=300) as r:
-                d = json.loads(r.read().decode("utf-8"))
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": "opensalamanca-datos"})
+                with urllib.request.urlopen(req, timeout=300) as r:
+                    texto = r.read().decode("utf-8")
+            except urllib.error.URLError as e:
+                if "CERTIFICATE" not in str(e):
+                    raise
+                # Python con certificados raíz caducados: se descarga con curl
+                texto = subprocess.run(["curl", "-s", "-m", "300", url], capture_output=True,
+                                       text=True, encoding="utf-8", check=True).stdout
+            d = json.loads(texto)
+            if "daily" not in d:
+                raise RuntimeError(d.get("reason", "respuesta sin datos"))
             if f:
                 f.write_text(json.dumps(d), encoding="utf-8")
             return d
