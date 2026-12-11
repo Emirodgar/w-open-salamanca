@@ -1,0 +1,173 @@
+---
+layout: default
+title: "¿Se está vaciando Salamanca hacia su alfoz?"
+description: "Cruzamos 30 años de padrón, las migraciones de 2021 a 2025 y el perfil de cada municipio. Desde 1996 la capital ha perdido 12.200 habitantes y su alfoz ha ganado 37.600: hoy uno de cada tres vecinos del área vive fuera de la ciudad. Pero la salida se ha frenado: en 2024 y 2025 la capital volvió a ganar población con el resto de España."
+date: 11-12-2026
+modified: 11-12-2026
+folder: Demografia
+parent_url: /investigaciones/
+parent_title: Investigaciones
+permalink: investigaciones/alfoz-salamanca
+dataset_name: "Población, migraciones y perfil de Salamanca capital y los 32 municipios de su alfoz (1996-2026)"
+dataset_temporal: "1996/2026"
+dataset_source: "INE: padrón municipal, Estadística de Migraciones y Cambios de Residencia, Atlas de distribución de renta de los hogares"
+dataset_source_url: https://www.ine.es/jaxiT3/Tabla.htm?t=2891
+dataset_files:
+  - investigaciones/alfoz-salamanca.json
+  - investigaciones/alfoz-salamanca.csv
+---
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <section class="featured dataset" id="datos">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ page.title }}</h1>
+                <p class="section-description">Treinta años de padrón, cinco de migraciones y el perfil de cada municipio</p>
+            </div>
+
+            <div id="section-content">
+
+<p class="inv-firma">Una <a href="/investigaciones/">investigación de Open Salamanca</a> · Edición 2026 (padrón de 1996 a 2026) · Por <a href="/autor">Emilio Rodríguez García</a></p>
+
+<div class="inv-respuesta">
+<h2>La respuesta corta</h2>
+<p><b>Se vació, pero ya no tanto.</b> Entre 1996 y 2026 la capital perdió 12.200 habitantes y los 32 municipios de su alfoz ganaron 37.600: pasaron de 28.000 a 65.500 vecinos. Hoy <b>casi uno de cada tres habitantes del área de Salamanca (31 %) vive fuera de la ciudad</b>, el doble que en 1996 (15 %). Quien se iba eran sobre todo familias: adultos de 25 a 44 años con niños.</p>
+<p>La ciudad no se ha vaciado: se ha extendido. El área formada por la capital y su alfoz ha ganado 25.300 habitantes en treinta años. Y la tendencia ha cambiado: la capital tocó fondo en 2022 y desde entonces ha recuperado 4.600 vecinos. En 2024 y 2025 <b>ganó más vecinos de los que perdió en sus mudanzas con el resto de España</b>.</p>
+</div>
+
+<div class="inv-cifras">
+  <div class="inv-cifra"><b>+134 %</b><span>crecimiento del alfoz entre 1996 y 2026, de 28.000 a 65.500 habitantes</span></div>
+  <div class="inv-cifra"><b>−12.200</b><span>habitantes de la capital en el mismo periodo (−13.400 desde su máximo de 2004)</span></div>
+  <div class="inv-cifra"><b>31 %</b><span>de los vecinos del área de Salamanca vive en el alfoz, frente al 15 % de 1996</span></div>
+  <div class="inv-cifra"><b>+428</b><span>saldo de la capital con el resto de España en 2025, tras perder 960 en 2021</span></div>
+</div>
+
+<h2>La pregunta</h2>
+<p>Santa Marta, Carbajosa, Villamayor o Villares de la Reina han crecido tanto que en algunos casos ya parecen barrios de la ciudad. La pregunta es si ese crecimiento ha vaciado la capital, y si sigue haciéndolo. Para responderla hemos reunido tres fuentes del INE: el <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=2891" rel="noopener">padrón de cada municipio</a> desde 1996, los <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=69767" rel="noopener">saldos migratorios por municipio</a> de 2021 a 2025 y el <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=31186" rel="noopener">perfil demográfico y de renta</a> de 2015 y 2024.</p>
+<p>Llamamos <b>alfoz</b> a los 32 municipios cuyo centro está a menos de 15 km del centro de la capital. No es una delimitación oficial; la usamos también en el <a href="/investigaciones/residencias-mayores-salamanca">estudio de residencias</a>.</p>
+
+<h2>Treinta años: la ciudad baja, el alfoz se multiplica</h2>
+<p>Población de cada zona respecto a 1996 (1996 = 100). Pasa el ratón para ver los habitantes.</p>
+<div class="inv-grafico"><canvas id="azSerie" aria-label="Evolución de la población de la capital, el alfoz y el resto de la provincia, 1996-2026"></canvas></div>
+<p>La capital llegó a su máximo en 2004, con 160.415 habitantes, y bajó hasta 142.412 en 2022. El alfoz creció todos los años, con más fuerza en la primera década del siglo, durante el auge de la construcción. El resto de la provincia perdió un 29 % de su población en el mismo periodo: el alfoz es la excepción en una provincia que se despuebla.</p>
+<p>Sumando ciudad y alfoz, el área de Salamanca ha pasado de 187.200 a 212.500 habitantes. La ciudad no ha perdido gente porque el área se vaciara, sino porque parte de su crecimiento se ha ido a los municipios de alrededor.</p>
+
+<h2>El crecimiento se concentra en los más cercanos</h2>
+<p>Cada círculo es un municipio del alfoz, con un tamaño según su población actual y un color según lo que ha crecido desde 1996.</p>
+<div id="mapaAlfoz" style="height:480px;border-radius:8px;margin:1rem 0"></div>
+<p>Cuanto más cerca de la capital, más ha crecido un municipio (correlación de Spearman entre distancia y crecimiento, ρ = −0,74). Castellanos de Moriscos ha multiplicado su población por 8,5, Carbajosa de la Sagrada por 7 y Aldeatejada por 4,6. En números absolutos, el que más ha crecido es Santa Marta de Tormes: 5.700 habitantes más. La mayoría de los más alejados, a 12-15 km, apenas han cambiado o han perdido población.</p>
+<div class="inv-tabla-wrap" id="azTabla"></div>
+
+<h2>Quién se va: familias con niños</h2>
+<p>Las mudanzas de la capital con otros municipios de España por edad, sumando 2021 a 2025, muestran quién sale. La ciudad pierde adultos de 25 a 44 años y niños menores de 10: el perfil de una familia joven. Gana jóvenes de 15 a 24, que llegan a estudiar.</p>
+<div class="inv-grafico" style="height:320px"><canvas id="azEdad" aria-label="Saldo intermunicipal de la capital por edad, 2021-2025"></canvas></div>
+<p>El perfil de los municipios lo confirma. En el alfoz, el 18,7 % de los vecinos es menor de 18 años, frente al 13,3 % en la capital. Los hogares son más grandes (2,55 personas frente a 2,2) y la edad media es seis años más baja (42 frente a 48).</p>
+<div class="inv-tabla-wrap" id="azPerfil"></div>
+<p>La renta por persona es hoy casi igual en la capital y en el alfoz (16.150 € frente a 15.980 € en 2024). En 2015 la del alfoz era un 7 % más baja. Al ser una renta por persona, los hogares con niños salen con una cifra menor aunque sus ingresos sean altos.</p>
+
+<h2>¿Sigue la salida? Los últimos cinco años</h2>
+<p>El saldo «interior» de cada zona es el resultado de sus mudanzas con el resto de municipios de España, sin contar el extranjero:</p>
+<div class="inv-grafico" style="height:300px"><canvas id="azSaldo" aria-label="Saldo con el resto de España por año, capital y alfoz"></canvas></div>
+<p>En 2021 la capital perdió 960 vecinos en sus mudanzas con el resto de España. En 2024 ganó 127 y en 2025, 428. El alfoz sigue ganando, unas 490 personas al año (7,4 por cada 1.000 habitantes), pero la capital ya no pierde. Si a eso se suma el saldo con el extranjero, que en la capital ha sido de entre 1.700 y 2.300 personas al año desde 2022, se explica que la ciudad haya vuelto a crecer.</p>
+<p>Con cinco años no se puede hablar todavía de un cambio de tendencia: 2021 todavía estuvo marcado por la pandemia, y el INE no publica esta estadística por municipio antes de 2021.</p>
+
+<div class="inv-nodice">
+<h2>Qué no dice este estudio</h2>
+<ul>
+<li><b>No sabemos cuántos se van de la capital al alfoz.</b> El INE publica cuántas personas llegan y se van de cada municipio, pero no de qué municipio a cuál. Que la capital pierda familias y el alfoz las gane es muy compatible con un trasvase directo, pero no lo demuestra.</li>
+<li><b>No mide los motivos.</b> El precio de la vivienda, el tipo de casa, los colegios o el empleo pueden pesar, pero aquí no se han medido.</li>
+<li><b>El alfoz es una delimitación nuestra.</b> Usamos un radio de 15 km desde el centro de la capital. Con otro criterio, por ejemplo el área urbana del Ministerio de Vivienda, las cifras cambiarían.</li>
+<li><b>El padrón no es la población real.</b> Hay estudiantes y trabajadores que viven en la capital sin empadronarse, y vecinos del alfoz que siguen empadronados en la ciudad.</li>
+<li><b>Las series de migraciones son cortas.</b> El INE solo publica esta estadística por municipio desde 2021.</li>
+</ul>
+</div>
+
+<h2 id="metodo">Método y fuentes</h2>
+<ul>
+<li><b>Población.</b> Cifras oficiales del padrón a 1 de enero por municipio de la provincia de Salamanca (INE, tabla <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=2891" rel="noopener">2891</a>), de 1996 a 2026. No hay dato de 1997.</li>
+<li><b>Alfoz.</b> 32 municipios cuyo centro está a menos de 15 km del centro de la capital, con las coordenadas de cada municipio del portal.</li>
+<li><b>Migraciones.</b> Saldos por municipio y tipo (interior, exterior y total) de la Estadística de Migraciones y Cambios de Residencia (tabla <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=69767" rel="noopener">69767</a>), de 2021 a 2025. Saldo de la capital por edad: tablas 69747 y 69750, las mismas del <a href="/investigaciones/jovenes-salamanca">estudio de los jóvenes</a>.</li>
+<li><b>Perfil.</b> Atlas de distribución de renta de los hogares (tablas 31178 y 31186), 2015 y 2024. Los indicadores de cada zona son medias de sus municipios ponderadas por población.</li>
+<li><b>Reproducible.</b> El cálculo está en <code>scripts/investigaciones/alfoz.py</code>.</li>
+</ul>
+
+<div class="inv-kit">
+<h2>Para medios</h2>
+<p>Puedes usar las cifras y los gráficos citando a Open Salamanca y enlazando esta página (licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>
+<ul>
+<li>Entre 1996 y 2026 Salamanca capital perdió 12.200 habitantes y los 32 municipios de su alfoz ganaron 37.600 (+134 %).</li>
+<li>Hoy el 31 % de los vecinos del área de Salamanca vive fuera de la capital, frente al 15 % en 1996.</li>
+<li>La capital pierde en sus mudanzas sobre todo adultos de 25 a 44 años y niños: familias jóvenes.</li>
+<li>La salida se ha frenado: en 2025 la capital ganó 428 vecinos en sus mudanzas con el resto de España, tras perder 960 en 2021.</li>
+</ul>
+<p>Cómo citar:</p>
+<code class="inv-cita">Open Salamanca (2026). ¿Se está vaciando Salamanca hacia su alfoz? Población, migraciones y perfil de la capital y su entorno. https://opensalamanca.es/investigaciones/alfoz-salamanca</code>
+<p>Datos: <a href="/investigaciones/alfoz-salamanca.csv">CSV de los municipios del alfoz</a> · <a href="/investigaciones/alfoz-salamanca.json">JSON completo</a>. ¿Has visto un error? <a href="/contacto">Escríbenos</a>.</p>
+</div>
+
+<p>Relacionado: <a href="/evolucion-demografica">evolución demográfica</a> · <a href="/municipios-mayor-renta-salamanca">municipios con más renta</a> · <a href="/precio-vivienda">precio de la vivienda</a> · <a href="/investigaciones/jovenes-salamanca">¿expulsa Salamanca a sus jóvenes?</a> · <a href="/investigaciones/">todas las investigaciones</a>.</p>
+
+<script>
+L.Map.addInitHook(function(){var m=this;if(!m.scrollWheelZoom)return;m.scrollWheelZoom.disable();m.on("click",function(){m.scrollWheelZoom.enable()});m.on("mouseout",function(){m.scrollWheelZoom.disable()})});
+(function () {
+  var fmt = function (n, d) { return n == null ? '–' : Number(n).toLocaleString('es-ES', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 }); };
+  var VERDE = '#2C5F2D', ROJO = '#c8402c', AZUL = '#1E56A0', GRIS = '#9a9a9a';
+  var color = function (c) { return c < 0 ? ROJO : c < 50 ? '#f2c38b' : c < 200 ? '#8fbf7f' : VERDE; };
+  document.addEventListener('DOMContentLoaded', function () {
+    fetch('/investigaciones/alfoz-salamanca.json?v=1').then(function (r) { return r.json(); }).then(function (d) {
+      var s = d.serie, b = s[0];
+      var ds = function (k, lab, col) { return { label: lab, data: s.map(function (x) { return +(x[k] / b[k] * 100).toFixed(1); }), borderColor: col, backgroundColor: col, tension: .2, pointRadius: 0, hab: s.map(function (x) { return x[k]; }) }; };
+      new Chart(document.getElementById('azSerie'), {
+        type: 'line',
+        data: { labels: s.map(function (x) { return x.anio; }), datasets: [ds('alfoz', 'Alfoz (32 municipios)', VERDE), ds('capital', 'Capital', AZUL), ds('resto', 'Resto de la provincia', GRIS)] },
+        options: { responsive: true, maintainAspectRatio: false, interaction: { mode: 'index', intersect: false }, plugins: { legend: { position: 'top' }, tooltip: { callbacks: { label: function (c) { return c.dataset.label + ': ' + fmt(c.dataset.hab[c.dataIndex]) + ' hab. (' + fmt(c.parsed.y, 1) + ')'; } } } },
+          scales: { y: { title: { display: true, text: 'Población (1996 = 100)' } } } }
+      });
+
+      var map = L.map('mapaAlfoz').setView([40.97, -5.66], 11);
+      L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}{r}.png?key=cb1_2izw_1_55d93b51ded1dcecfa044181', { attribution: '&copy; OpenStreetMap &copy; CARTO', subdomains: 'abcd', maxZoom: 18 }).addTo(map);
+      L.circle([40.965, -5.66417], { radius: 15000, color: GRIS, weight: 1, dashArray: '4 4', fill: false, interactive: false }).addTo(map);
+      d.alfoz.forEach(function (m) {
+        L.circleMarker([m.lat, m.lng], { radius: 4 + Math.sqrt(m.pob_fin) / 9, color: '#fff', weight: 1, fillColor: color(m.crecimiento_pct), fillOpacity: .85 })
+          .bindPopup('<b>' + m.municipio + '</b><br>' + fmt(m.pob_inicio) + ' → ' + fmt(m.pob_fin) + ' habitantes (' + (m.crecimiento_pct > 0 ? '+' : '') + fmt(m.crecimiento_pct, 1) + ' %)<br>A ' + fmt(m.km_capital, 1) + ' km de la capital<br>Menores de 18: ' + fmt(m.p18, 1) + ' %').addTo(map);
+      });
+      var lg = L.control({ position: 'bottomright' });
+      lg.onAdd = function () { var div = L.DomUtil.create('div'); div.style.cssText = 'background:#fff;padding:6px 9px;border-radius:6px;font-size:.78em;line-height:1.6;box-shadow:0 1px 4px rgba(0,0,0,.3)';
+        div.innerHTML = '<b>Crecimiento 1996-2026</b><br>' + [[ROJO, 'Pierde población'], ['#f2c38b', 'Hasta +50 %'], ['#8fbf7f', '+50 % a +200 %'], [VERDE, 'Más de +200 %']].map(function (x) { return '<span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:' + x[0] + ';margin-right:5px"></span>' + x[1]; }).join('<br>'); return div; };
+      lg.addTo(map);
+
+      var h = '<table class="inv-tabla"><caption>Los 32 municipios del alfoz, de más a menos habitantes</caption><thead><tr><th scope="col">Municipio</th><th scope="col">Km a la capital</th><th scope="col">1996</th><th scope="col">2026</th><th scope="col">Crecimiento</th><th scope="col">Saldo interior al año por 1.000 hab. (2021-2025)</th><th scope="col">Menores de 18</th></tr></thead><tbody>';
+      d.alfoz.forEach(function (m) { h += '<tr><td>' + m.municipio + '</td><td>' + fmt(m.km_capital, 1) + '</td><td>' + fmt(m.pob_inicio) + '</td><td>' + fmt(m.pob_fin) + '</td><td>' + (m.crecimiento_pct > 0 ? '+' : '') + fmt(m.crecimiento_pct, 1) + ' %</td><td>' + fmt(m.saldo_interior_1000, 1) + '</td><td>' + fmt(m.p18, 1) + ' %</td></tr>'; });
+      document.getElementById('azTabla').innerHTML = h + '</tbody></table>';
+
+      var e = d.capital_por_edad.filter(function (x) { return parseInt(x.edad, 10) < 50; });
+      new Chart(document.getElementById('azEdad'), {
+        type: 'bar',
+        data: { labels: e.map(function (x) { return x.edad; }), datasets: [{ data: e.map(function (x) { return x.saldo; }), backgroundColor: e.map(function (x) { return x.saldo >= 0 ? VERDE : ROJO; }), borderRadius: 3 }] },
+        options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { x: { title: { display: true, text: 'Edad' } }, y: { title: { display: true, text: 'Saldo de la capital 2021-2025' } } } }
+      });
+
+      var p = d.perfiles, filas = [['p18', 'Menores de 18 años', ' %', 1], ['p65', '65 y más años', ' %', 1], ['edad', 'Edad media', ' años', 1], ['hogar', 'Personas por hogar', '', 2], ['renta', 'Renta neta por persona', ' €', 0]];
+      h = '<table class="inv-tabla"><caption>Perfil de cada zona (media ponderada por población)</caption><thead><tr><th scope="col">Indicador</th><th scope="col">Capital 2015</th><th scope="col">Capital 2024</th><th scope="col">Alfoz 2015</th><th scope="col">Alfoz 2024</th><th scope="col">Resto 2024</th></tr></thead><tbody>';
+      filas.forEach(function (f) { var v = function (z, y) { return fmt(p[z][y][f[0]], f[3]) + f[2]; }; h += '<tr><td>' + f[1] + '</td><td>' + v('Capital', '2015') + '</td><td>' + v('Capital', '2024') + '</td><td>' + v('Alfoz', '2015') + '</td><td>' + v('Alfoz', '2024') + '</td><td>' + v('Resto', '2024') + '</td></tr>'; });
+      document.getElementById('azPerfil').innerHTML = h + '</tbody></table>';
+
+      var sz = d.saldos;
+      new Chart(document.getElementById('azSaldo'), {
+        type: 'bar',
+        data: { labels: sz.map(function (x) { return x.anio; }), datasets: [
+          { label: 'Capital', data: sz.map(function (x) { return x.capital_interior; }), backgroundColor: AZUL },
+          { label: 'Alfoz', data: sz.map(function (x) { return x.alfoz_interior; }), backgroundColor: VERDE }] },
+        options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'top' } }, scales: { y: { title: { display: true, text: 'Saldo con el resto de España (personas)' } } } }
+      });
+    });
+  });
+})();
+</script>
+
+			{% include categories.html %}
+            </div>
+        </div>
+    </section>

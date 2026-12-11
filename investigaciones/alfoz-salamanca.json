@@ -1,0 +1,1059 @@
+{
+ "metadata": {
+  "titulo": "¿Se está vaciando Salamanca hacia su alfoz? Población, migraciones y perfil de la capital y su entorno",
+  "generado": "2026-12-11",
+  "fuentes": {
+   "padron": "INE, cifras oficiales de población por municipio, tabla 2891 (1996-2026)",
+   "migraciones": "INE, Estadística de Migraciones y Cambios de Residencia, saldos por municipio, tabla 69767 (2021-2025); capital por edad, tablas 69747 y 69750",
+   "perfil": "INE, Atlas de distribución de renta de los hogares, tablas 31178 y 31186 (2015 y 2024)"
+  },
+  "alfoz": "Municipios cuyo centro está a menos de 15 km del centro de la capital"
+ },
+ "resumen": {
+  "anio_inicio": 1996,
+  "anio_fin": 2026,
+  "capital_pico": {
+   "anio": 2004,
+   "pob": 160415
+  },
+  "capital": {
+   "inicio": 159225,
+   "fin": 146984,
+   "cambio": -12241,
+   "desde_pico": -13431
+  },
+  "alfoz": {
+   "municipios": 32,
+   "inicio": 27986,
+   "fin": 65547,
+   "cambio": 37561,
+   "crecimiento_pct": 134.2
+  },
+  "resto": {
+   "inicio": 165809,
+   "fin": 117668,
+   "cambio": -48141
+  },
+  "area": {
+   "inicio": 187211,
+   "fin": 212531
+  },
+  "pct_alfoz_area": {
+   "inicio": 14.95,
+   "fin": 30.84
+  },
+  "saldo_interior_medio_anual": {
+   "capital": -165,
+   "alfoz": 488,
+   "resto": -182
+  },
+  "saldo_interior_por_1000": {
+   "capital": -1.12,
+   "alfoz": 7.44,
+   "resto": -1.55
+  },
+  "corr_distancia_crecimiento": {
+   "rho": -0.744,
+   "p": 0.0,
+   "n": 32
+  }
+ },
+ "serie": [
+  {
+   "anio": 1996,
+   "capital": 159225,
+   "alfoz": 27986,
+   "resto": 165809,
+   "pct_alfoz_area": 14.95
+  },
+  {
+   "anio": 1998,
+   "capital": 158457,
+   "alfoz": 29382,
+   "resto": 161711,
+   "pct_alfoz_area": 15.64
+  },
+  {
+   "anio": 1999,
+   "capital": 158720,
+   "alfoz": 31080,
+   "resto": 161328,
+   "pct_alfoz_area": 16.38
+  },
+  {
+   "anio": 2000,
+   "capital": 158556,
+   "alfoz": 32412,
+   "resto": 158765,
+   "pct_alfoz_area": 16.97
+  },
+  {
+   "anio": 2001,
+   "capital": 158523,
+   "alfoz": 34266,
+   "resto": 157420,
+   "pct_alfoz_area": 17.77
+  },
+  {
+   "anio": 2002,
+   "capital": 156006,
+   "alfoz": 35780,
+   "resto": 155334,
+   "pct_alfoz_area": 18.66
+  },
+  {
+   "anio": 2003,
+   "capital": 157906,
+   "alfoz": 37771,
+   "resto": 152594,
+   "pct_alfoz_area": 19.3
+  },
+  {
+   "anio": 2004,
+   "capital": 160415,
+   "alfoz": 39579,
+   "resto": 150990,
+   "pct_alfoz_area": 19.79
+  },
+  {
+   "anio": 2005,
+   "capital": 160331,
+   "alfoz": 42043,
+   "resto": 150040,
+   "pct_alfoz_area": 20.77
+  },
+  {
+   "anio": 2006,
+   "capital": 159754,
+   "alfoz": 44739,
+   "resto": 148617,
+   "pct_alfoz_area": 21.88
+  },
+  {
+   "anio": 2007,
+   "capital": 155921,
+   "alfoz": 47845,
+   "resto": 147560,
+   "pct_alfoz_area": 23.48
+  },
+  {
+   "anio": 2008,
+   "capital": 155740,
+   "alfoz": 50496,
+   "resto": 147168,
+   "pct_alfoz_area": 24.48
+  },
+  {
+   "anio": 2009,
+   "capital": 155619,
+   "alfoz": 52843,
+   "resto": 146146,
+   "pct_alfoz_area": 25.35
+  },
+  {
+   "anio": 2010,
+   "capital": 154462,
+   "alfoz": 54502,
+   "resto": 144655,
+   "pct_alfoz_area": 26.08
+  },
+  {
+   "anio": 2011,
+   "capital": 153472,
+   "alfoz": 55915,
+   "resto": 143599,
+   "pct_alfoz_area": 26.7
+  },
+  {
+   "anio": 2012,
+   "capital": 152048,
+   "alfoz": 57055,
+   "resto": 141461,
+   "pct_alfoz_area": 27.29
+  },
+  {
+   "anio": 2013,
+   "capital": 149528,
+   "alfoz": 57859,
+   "resto": 138161,
+   "pct_alfoz_area": 27.9
+  },
+  {
+   "anio": 2014,
+   "capital": 148042,
+   "alfoz": 58517,
+   "resto": 135900,
+   "pct_alfoz_area": 28.33
+  },
+  {
+   "anio": 2015,
+   "capital": 146438,
+   "alfoz": 58848,
+   "resto": 134109,
+   "pct_alfoz_area": 28.67
+  },
+  {
+   "anio": 2016,
+   "capital": 144949,
+   "alfoz": 59260,
+   "resto": 131776,
+   "pct_alfoz_area": 29.02
+  },
+  {
+   "anio": 2017,
+   "capital": 144436,
+   "alfoz": 59523,
+   "resto": 129644,
+   "pct_alfoz_area": 29.18
+  },
+  {
+   "anio": 2018,
+   "capital": 143978,
+   "alfoz": 60048,
+   "resto": 127447,
+   "pct_alfoz_area": 29.43
+  },
+  {
+   "anio": 2019,
+   "capital": 144228,
+   "alfoz": 60538,
+   "resto": 125353,
+   "pct_alfoz_area": 29.56
+  },
+  {
+   "anio": 2020,
+   "capital": 144825,
+   "alfoz": 60904,
+   "resto": 123516,
+   "pct_alfoz_area": 29.6
+  },
+  {
+   "anio": 2021,
+   "capital": 143269,
+   "alfoz": 61669,
+   "resto": 122400,
+   "pct_alfoz_area": 30.09
+  },
+  {
+   "anio": 2022,
+   "capital": 142412,
+   "alfoz": 62284,
+   "resto": 121202,
+   "pct_alfoz_area": 30.43
+  },
+  {
+   "anio": 2023,
+   "capital": 143954,
+   "alfoz": 63026,
+   "resto": 120190,
+   "pct_alfoz_area": 30.45
+  },
+  {
+   "anio": 2024,
+   "capital": 144866,
+   "alfoz": 63756,
+   "resto": 119063,
+   "pct_alfoz_area": 30.56
+  },
+  {
+   "anio": 2025,
+   "capital": 146110,
+   "alfoz": 64734,
+   "resto": 117935,
+   "pct_alfoz_area": 30.7
+  },
+  {
+   "anio": 2026,
+   "capital": 146984,
+   "alfoz": 65547,
+   "resto": 117668,
+   "pct_alfoz_area": 30.84
+  }
+ ],
+ "saldos": [
+  {
+   "anio": 2021,
+   "capital_interior": -960.0,
+   "capital_exterior": 875.0,
+   "capital_total": -85.0,
+   "alfoz_interior": 465.0,
+   "alfoz_exterior": 117.0,
+   "alfoz_total": 582.0,
+   "resto_interior": -57.0,
+   "resto_exterior": 395.0,
+   "resto_total": 338.0
+  },
+  {
+   "anio": 2022,
+   "capital_interior": -154.0,
+   "capital_exterior": 2309.0,
+   "capital_total": 2155.0,
+   "alfoz_interior": 422.0,
+   "alfoz_exterior": 235.0,
+   "alfoz_total": 657.0,
+   "resto_interior": -168.0,
+   "resto_exterior": 917.0,
+   "resto_total": 749.0
+  },
+  {
+   "anio": 2023,
+   "capital_interior": -264.0,
+   "capital_exterior": 1897.0,
+   "capital_total": 1633.0,
+   "alfoz_interior": 561.0,
+   "alfoz_exterior": 229.0,
+   "alfoz_total": 790.0,
+   "resto_interior": -423.0,
+   "resto_exterior": 615.0,
+   "resto_total": 192.0
+  },
+  {
+   "anio": 2024,
+   "capital_interior": 127.0,
+   "capital_exterior": 1847.0,
+   "capital_total": 1974.0,
+   "alfoz_interior": 466.0,
+   "alfoz_exterior": 409.0,
+   "alfoz_total": 875.0,
+   "resto_interior": -303.0,
+   "resto_exterior": 673.0,
+   "resto_total": 370.0
+  },
+  {
+   "anio": 2025,
+   "capital_interior": 428.0,
+   "capital_exterior": 1696.0,
+   "capital_total": 2124.0,
+   "alfoz_interior": 525.0,
+   "alfoz_exterior": 313.0,
+   "alfoz_total": 838.0,
+   "resto_interior": 40.0,
+   "resto_exterior": 1227.0,
+   "resto_total": 1267.0
+  }
+ ],
+ "perfiles": {
+  "Capital": {
+   "2015": {
+    "p18": 14.7,
+    "p65": 25.7,
+    "hogar": 2.3,
+    "edad": 46.6,
+    "renta": 11735.0
+   },
+   "2024": {
+    "p18": 13.3,
+    "p65": 29.1,
+    "hogar": 2.2,
+    "edad": 48.3,
+    "renta": 16150.0
+   }
+  },
+  "Alfoz": {
+   "2015": {
+    "p18": 20.86,
+    "p65": 11.28,
+    "hogar": 2.66,
+    "edad": 38.47,
+    "renta": 10920.02
+   },
+   "2024": {
+    "p18": 18.66,
+    "p65": 15.69,
+    "hogar": 2.55,
+    "edad": 42.06,
+    "renta": 15978.9
+   }
+  },
+  "Resto": {
+   "2015": {
+    "p18": 10.86,
+    "p65": 30.24,
+    "hogar": 2.29,
+    "edad": 49.84,
+    "renta": 9349.75
+   },
+   "2024": {
+    "p18": 10.0,
+    "p65": 33.89,
+    "hogar": 2.12,
+    "edad": 52.58,
+    "renta": 14322.34
+   }
+  }
+ },
+ "capital_por_edad": [
+  {
+   "edad": "0-4",
+   "entradas": 1206.0,
+   "salidas": 1332.0,
+   "saldo": -126.0,
+   "saldo_anual": -25
+  },
+  {
+   "edad": "5-9",
+   "entradas": 837.0,
+   "salidas": 1090.0,
+   "saldo": -253.0,
+   "saldo_anual": -51
+  },
+  {
+   "edad": "10-14",
+   "entradas": 930.0,
+   "salidas": 967.0,
+   "saldo": -37.0,
+   "saldo_anual": -7
+  },
+  {
+   "edad": "15-19",
+   "entradas": 1273.0,
+   "salidas": 1049.0,
+   "saldo": 224.0,
+   "saldo_anual": 45
+  },
+  {
+   "edad": "20-24",
+   "entradas": 2808.0,
+   "salidas": 2566.0,
+   "saldo": 242.0,
+   "saldo_anual": 48
+  },
+  {
+   "edad": "25-29",
+   "entradas": 3764.0,
+   "salidas": 4107.0,
+   "saldo": -343.0,
+   "saldo_anual": -69
+  },
+  {
+   "edad": "30-34",
+   "entradas": 3037.0,
+   "salidas": 3485.0,
+   "saldo": -448.0,
+   "saldo_anual": -90
+  },
+  {
+   "edad": "35-39",
+   "entradas": 2314.0,
+   "salidas": 2696.0,
+   "saldo": -382.0,
+   "saldo_anual": -76
+  },
+  {
+   "edad": "40-44",
+   "entradas": 2034.0,
+   "salidas": 2225.0,
+   "saldo": -191.0,
+   "saldo_anual": -38
+  },
+  {
+   "edad": "45-49",
+   "entradas": 1644.0,
+   "salidas": 1699.0,
+   "saldo": -55.0,
+   "saldo_anual": -11
+  },
+  {
+   "edad": "50-54",
+   "entradas": 1322.0,
+   "salidas": 1368.0,
+   "saldo": -46.0,
+   "saldo_anual": -9
+  },
+  {
+   "edad": "55-59",
+   "entradas": 1134.0,
+   "salidas": 1186.0,
+   "saldo": -52.0,
+   "saldo_anual": -10
+  },
+  {
+   "edad": "60-64",
+   "entradas": 940.0,
+   "salidas": 905.0,
+   "saldo": 35.0,
+   "saldo_anual": 7
+  },
+  {
+   "edad": "65-69",
+   "entradas": 932.0,
+   "salidas": 730.0,
+   "saldo": 202.0,
+   "saldo_anual": 40
+  },
+  {
+   "edad": "70-74",
+   "entradas": 601.0,
+   "salidas": 464.0,
+   "saldo": 137.0,
+   "saldo_anual": 27
+  },
+  {
+   "edad": "75-79",
+   "entradas": 556.0,
+   "salidas": 398.0,
+   "saldo": 158.0,
+   "saldo_anual": 32
+  },
+  {
+   "edad": "80-84",
+   "entradas": 484.0,
+   "salidas": 338.0,
+   "saldo": 146.0,
+   "saldo_anual": 29
+  },
+  {
+   "edad": "85-89",
+   "entradas": 370.0,
+   "salidas": 325.0,
+   "saldo": 45.0,
+   "saldo_anual": 9
+  }
+ ],
+ "alfoz": [
+  {
+   "codigo": "37294",
+   "municipio": "Santa Marta de Tormes",
+   "km_capital": 3.2,
+   "lat": 40.94944,
+   "lng": -5.6325,
+   "pob_inicio": 9392,
+   "pob_fin": 15113,
+   "crecimiento_pct": 60.9,
+   "saldo_interior_5a": 40.0,
+   "saldo_interior_1000": 0.5,
+   "p18": 15.5,
+   "p65": 20.3,
+   "renta": 16147.0,
+   "hogar": 2.5
+  },
+  {
+   "codigo": "37085",
+   "municipio": "Carbajosa de la Sagrada",
+   "km_capital": 3.7,
+   "lat": 40.93306,
+   "lng": -5.65139,
+   "pob_inicio": 1126,
+   "pob_fin": 7851,
+   "crecimiento_pct": 597.2,
+   "saldo_interior_5a": 191.0,
+   "saldo_interior_1000": 4.9,
+   "p18": 22.9,
+   "p65": 9.2,
+   "renta": 15932.0,
+   "hogar": 2.8
+  },
+  {
+   "codigo": "37354",
+   "municipio": "Villamayor",
+   "km_capital": 4.5,
+   "lat": 41.00083,
+   "lng": -5.68972,
+   "pob_inicio": 2337,
+   "pob_fin": 7817,
+   "crecimiento_pct": 234.5,
+   "saldo_interior_5a": 336.0,
+   "saldo_interior_1000": 8.6,
+   "p18": 19.0,
+   "p65": 13.5,
+   "renta": 16661.0,
+   "hogar": 2.6
+  },
+  {
+   "codigo": "37362",
+   "municipio": "Villares de la Reina",
+   "km_capital": 4.9,
+   "lat": 41.00278,
+   "lng": -5.63333,
+   "pob_inicio": 1920,
+   "pob_fin": 6874,
+   "crecimiento_pct": 258.0,
+   "saldo_interior_5a": 173.0,
+   "saldo_interior_1000": 5.0,
+   "p18": 21.0,
+   "p65": 12.6,
+   "renta": 15206.0,
+   "hogar": 2.6
+  },
+  {
+   "codigo": "37067",
+   "municipio": "Cabrerizos",
+   "km_capital": 4.6,
+   "lat": 40.97917,
+   "lng": -5.61278,
+   "pob_inicio": 1434,
+   "pob_fin": 4217,
+   "crecimiento_pct": 194.1,
+   "saldo_interior_5a": -73.0,
+   "saldo_interior_1000": -3.5,
+   "p18": 17.0,
+   "p65": 17.1,
+   "renta": 18145.0,
+   "hogar": 2.7
+  },
+  {
+   "codigo": "37092",
+   "municipio": "Castellanos de Moriscos",
+   "km_capital": 8.6,
+   "lat": 41.01972,
+   "lng": -5.5925,
+   "pob_inicio": 377,
+   "pob_fin": 3222,
+   "crecimiento_pct": 754.6,
+   "saldo_interior_5a": 218.0,
+   "saldo_interior_1000": 13.5,
+   "p18": 25.4,
+   "p65": 8.0,
+   "renta": 14275.0,
+   "hogar": 2.4
+  },
+  {
+   "codigo": "37023",
+   "municipio": "Aldeatejada",
+   "km_capital": 5.2,
+   "lat": 40.92333,
+   "lng": -5.6925,
+   "pob_inicio": 588,
+   "pob_fin": 2716,
+   "crecimiento_pct": 361.9,
+   "saldo_interior_5a": 319.0,
+   "saldo_interior_1000": 23.5,
+   "p18": 23.9,
+   "p65": 10.5,
+   "renta": 17893.0,
+   "hogar": 2.6
+  },
+  {
+   "codigo": "37117",
+   "municipio": "Doñinos de Salamanca",
+   "km_capital": 6.9,
+   "lat": 40.96083,
+   "lng": -5.74667,
+   "pob_inicio": 684,
+   "pob_fin": 2337,
+   "crecimiento_pct": 241.7,
+   "saldo_interior_5a": 74.0,
+   "saldo_interior_1000": 6.3,
+   "p18": 23.9,
+   "p65": 12.2,
+   "renta": 14925.0,
+   "hogar": 2.7
+  },
+  {
+   "codigo": "37087",
+   "municipio": "Carrascal de Barregas",
+   "km_capital": 8.4,
+   "lat": 40.97806,
+   "lng": -5.7625,
+   "pob_inicio": 376,
+   "pob_fin": 1479,
+   "crecimiento_pct": 293.4,
+   "saldo_interior_5a": 126.0,
+   "saldo_interior_1000": 17.0,
+   "p18": 23.1,
+   "p65": 10.9,
+   "renta": 17459.0,
+   "hogar": 2.7
+  },
+  {
+   "codigo": "37240",
+   "municipio": "Pelabravo",
+   "km_capital": 7.9,
+   "lat": 40.93667,
+   "lng": -5.57806,
+   "pob_inicio": 712,
+   "pob_fin": 1473,
+   "crecimiento_pct": 106.9,
+   "saldo_interior_5a": 233.0,
+   "saldo_interior_1000": 31.6,
+   "p18": 17.7,
+   "p65": 16.2,
+   "renta": 15328.0,
+   "hogar": 2.4
+  },
+  {
+   "codigo": "37202",
+   "municipio": "Monterrubio de Armuña",
+   "km_capital": 7.2,
+   "lat": 41.02806,
+   "lng": -5.6425,
+   "pob_inicio": 339,
+   "pob_fin": 1323,
+   "crecimiento_pct": 290.3,
+   "saldo_interior_5a": -16.0,
+   "saldo_interior_1000": -2.4,
+   "p18": 19.4,
+   "p65": 13.1,
+   "renta": 16401.0,
+   "hogar": 2.8
+  },
+  {
+   "codigo": "37069",
+   "municipio": "Calvarrasa de Abajo",
+   "km_capital": 9.5,
+   "lat": 40.94583,
+   "lng": -5.55389,
+   "pob_inicio": 997,
+   "pob_fin": 1260,
+   "crecimiento_pct": 26.4,
+   "saldo_interior_5a": 101.0,
+   "saldo_interior_1000": 16.0,
+   "p18": 13.5,
+   "p65": 22.6,
+   "renta": 14302.0,
+   "hogar": 2.2
+  },
+  {
+   "codigo": "37278",
+   "municipio": "San Cristóbal de la Cuesta",
+   "km_capital": 8.2,
+   "lat": 41.03028,
+   "lng": -5.61861,
+   "pob_inicio": 337,
+   "pob_fin": 1220,
+   "crecimiento_pct": 262.0,
+   "saldo_interior_5a": 137.0,
+   "saldo_interior_1000": 22.5,
+   "p18": 17.5,
+   "p65": 11.9,
+   "renta": 14909.0,
+   "hogar": 2.3
+  },
+  {
+   "codigo": "37032",
+   "municipio": "Arapiles",
+   "km_capital": 8.0,
+   "lat": 40.89417,
+   "lng": -5.64472,
+   "pob_inicio": 520,
+   "pob_fin": 770,
+   "crecimiento_pct": 48.1,
+   "saldo_interior_5a": 72.0,
+   "saldo_interior_1000": 18.7,
+   "p18": 18.9,
+   "p65": 23.6,
+   "renta": 13788.0,
+   "hogar": 2.5
+  },
+  {
+   "codigo": "37185",
+   "municipio": "Castellanos de Villiquera",
+   "km_capital": 9.6,
+   "lat": 41.04972,
+   "lng": -5.63944,
+   "pob_inicio": 565,
+   "pob_fin": 765,
+   "crecimiento_pct": 35.4,
+   "saldo_interior_5a": 148.0,
+   "saldo_interior_1000": 38.7,
+   "p18": 14.4,
+   "p65": 24.7,
+   "renta": 16631.0,
+   "hogar": 2.2
+  },
+  {
+   "codigo": "37073",
+   "municipio": "Calzada de Valdunciel",
+   "km_capital": 13.9,
+   "lat": 41.08639,
+   "lng": -5.7025,
+   "pob_inicio": 627,
+   "pob_fin": 728,
+   "crecimiento_pct": 16.1,
+   "saldo_interior_5a": 39.0,
+   "saldo_interior_1000": 10.7,
+   "p18": 13.3,
+   "p65": 22.8,
+   "renta": 14646.0,
+   "hogar": 2.3
+  },
+  {
+   "codigo": "37016",
+   "municipio": "Aldealengua",
+   "km_capital": 9.8,
+   "lat": 40.98222,
+   "lng": -5.55,
+   "pob_inicio": 513,
+   "pob_fin": 726,
+   "crecimiento_pct": 41.5,
+   "saldo_interior_5a": 29.0,
+   "saldo_interior_1000": 8.0,
+   "p18": 13.2,
+   "p65": 19.5,
+   "renta": 14918.0,
+   "hogar": 2.3
+  },
+  {
+   "codigo": "37070",
+   "municipio": "Calvarrasa de Arriba",
+   "km_capital": 10.1,
+   "lat": 40.92667,
+   "lng": -5.55556,
+   "pob_inicio": 661,
+   "pob_fin": 610,
+   "crecimiento_pct": -7.7,
+   "saldo_interior_5a": 19.0,
+   "saldo_interior_1000": 6.2,
+   "p18": 10.3,
+   "p65": 28.7,
+   "renta": 13889.0,
+   "hogar": 2.2
+  },
+  {
+   "codigo": "37207",
+   "municipio": "Moriscos",
+   "km_capital": 8.3,
+   "lat": 41.00833,
+   "lng": -5.58333,
+   "pob_inicio": 143,
+   "pob_fin": 590,
+   "crecimiento_pct": 312.6,
+   "saldo_interior_5a": 80.0,
+   "saldo_interior_1000": 27.1,
+   "p18": 23.6,
+   "p65": 10.7,
+   "renta": 14293.0,
+   "hogar": 2.3
+  },
+  {
+   "codigo": "37347",
+   "municipio": "La Vellés",
+   "km_capital": 14.5,
+   "lat": 41.07389,
+   "lng": -5.56806,
+   "pob_inicio": 511,
+   "pob_fin": 554,
+   "crecimiento_pct": 8.4,
+   "saldo_interior_5a": 27.0,
+   "saldo_interior_1000": 9.7,
+   "p18": 13.9,
+   "p65": 20.5,
+   "renta": 16564.0,
+   "hogar": 2.3
+  },
+  {
+   "codigo": "37209",
+   "municipio": "Mozárbez",
+   "km_capital": 12.0,
+   "lat": 40.85778,
+   "lng": -5.65139,
+   "pob_inicio": 401,
+   "pob_fin": 537,
+   "crecimiento_pct": 33.9,
+   "saldo_interior_5a": 38.0,
+   "saldo_interior_1000": 14.2,
+   "p18": 12.4,
+   "p65": 22.8,
+   "renta": 13925.0,
+   "hogar": 2.2
+  },
+  {
+   "codigo": "37020",
+   "municipio": "Aldearrubia",
+   "km_capital": 14.8,
+   "lat": 41.00806,
+   "lng": -5.4975,
+   "pob_inicio": 526,
+   "pob_fin": 533,
+   "crecimiento_pct": 1.3,
+   "saldo_interior_5a": 27.0,
+   "saldo_interior_1000": 10.1,
+   "p18": 13.3,
+   "p65": 25.4,
+   "renta": 15937.0,
+   "hogar": 2.2
+  },
+  {
+   "codigo": "37192",
+   "municipio": "Miranda de Azán",
+   "km_capital": 8.8,
+   "lat": 40.88722,
+   "lng": -5.68139,
+   "pob_inicio": 351,
+   "pob_fin": 452,
+   "crecimiento_pct": 28.8,
+   "saldo_interior_5a": 27.0,
+   "saldo_interior_1000": 11.9,
+   "p18": 17.3,
+   "p65": 16.8,
+   "renta": 14569.0,
+   "hogar": 2.3
+  },
+  {
+   "codigo": "37175",
+   "municipio": "Machacón",
+   "km_capital": 12.5,
+   "lat": 40.92667,
+   "lng": -5.52444,
+   "pob_inicio": 543,
+   "pob_fin": 439,
+   "crecimiento_pct": -19.2,
+   "saldo_interior_5a": 8.0,
+   "saldo_interior_1000": 3.6,
+   "p18": 8.6,
+   "p65": 30.0,
+   "renta": 14216.0,
+   "hogar": 2.4
+  },
+  {
+   "codigo": "37152",
+   "municipio": "Gomecello",
+   "km_capital": 13.9,
+   "lat": 41.04306,
+   "lng": -5.53444,
+   "pob_inicio": 583,
+   "pob_fin": 418,
+   "crecimiento_pct": -28.3,
+   "saldo_interior_5a": 1.0,
+   "saldo_interior_1000": 0.5,
+   "p18": 9.4,
+   "p65": 30.0,
+   "renta": 16212.0,
+   "hogar": 2.0
+  },
+  {
+   "codigo": "37288",
+   "municipio": "San Morales",
+   "km_capital": 13.9,
+   "lat": 40.99306,
+   "lng": -5.50278,
+   "pob_inicio": 203,
+   "pob_fin": 341,
+   "crecimiento_pct": 68.0,
+   "saldo_interior_5a": 23.0,
+   "saldo_interior_1000": 13.5,
+   "p18": 15.6,
+   "p65": 18.5,
+   "renta": 15385.0,
+   "hogar": 2.5
+  },
+  {
+   "codigo": "37342",
+   "municipio": "Valverdón",
+   "km_capital": 12.8,
+   "lat": 41.0475,
+   "lng": -5.77028,
+   "pob_inicio": 270,
+   "pob_fin": 267,
+   "crecimiento_pct": -1.1,
+   "saldo_interior_5a": 9.0,
+   "saldo_interior_1000": 6.7,
+   "p18": 11.3,
+   "p65": 25.9,
+   "renta": 16016.0,
+   "hogar": 2.2
+  },
+  {
+   "codigo": "37230",
+   "municipio": "Parada de Arriba",
+   "km_capital": 11.1,
+   "lat": 40.98694,
+   "lng": -5.79278,
+   "pob_inicio": 248,
+   "pob_fin": 263,
+   "crecimiento_pct": 6.0,
+   "saldo_interior_5a": 15.0,
+   "saldo_interior_1000": 11.4,
+   "p18": 12.9,
+   "p65": 23.9,
+   "renta": 13745.0,
+   "hogar": 2.3
+  },
+  {
+   "codigo": "37129",
+   "municipio": "Florida de Liébana",
+   "km_capital": 10.0,
+   "lat": 41.02667,
+   "lng": -5.75083,
+   "pob_inicio": 252,
+   "pob_fin": 242,
+   "crecimiento_pct": -4.0,
+   "saldo_interior_5a": -8.0,
+   "saldo_interior_1000": -6.6,
+   "p18": 4.5,
+   "p65": 36.4,
+   "renta": 18891.0,
+   "hogar": 1.8
+  },
+  {
+   "codigo": "37238",
+   "municipio": "Pedrosillo el Ralo",
+   "km_capital": 14.5,
+   "lat": 41.06278,
+   "lng": -5.54972,
+   "pob_inicio": 146,
+   "pob_fin": 148,
+   "crecimiento_pct": 1.4,
+   "saldo_interior_5a": 17.0,
+   "saldo_interior_1000": 23.0,
+   "p18": 12.9,
+   "p65": 19.7,
+   "renta": 16852.0,
+   "hogar": 2.3
+  },
+  {
+   "codigo": "37253",
+   "municipio": "El Pino de Tormes",
+   "km_capital": 13.6,
+   "lat": 41.04,
+   "lng": -5.79278,
+   "pob_inicio": 181,
+   "pob_fin": 142,
+   "crecimiento_pct": -21.5,
+   "saldo_interior_5a": -9.0,
+   "saldo_interior_1000": -12.7,
+   "p18": 8.2,
+   "p65": 25.9,
+   "renta": 15744.0,
+   "hogar": 2.4
+  },
+  {
+   "codigo": "37338",
+   "municipio": "Valdunciel",
+   "km_capital": 13.4,
+   "lat": 41.08528,
+   "lng": -5.67139,
+   "pob_inicio": 123,
+   "pob_fin": 120,
+   "crecimiento_pct": -2.4,
+   "saldo_interior_5a": 18.0,
+   "saldo_interior_1000": 30.0,
+   "p18": 14.5,
+   "p65": 25.8,
+   "renta": 14944.0,
+   "hogar": 2.3
+  }
+ ],
+ "capital_pob": {
+  "2026": 146984,
+  "2025": 146110,
+  "2024": 144866,
+  "2023": 143954,
+  "2022": 142412,
+  "2021": 143269,
+  "2020": 144825,
+  "2019": 144228,
+  "2018": 143978,
+  "2017": 144436,
+  "2016": 144949,
+  "2015": 146438,
+  "2014": 148042,
+  "2013": 149528,
+  "2012": 152048,
+  "2011": 153472,
+  "2010": 154462,
+  "2009": 155619,
+  "2008": 155740,
+  "2007": 155921,
+  "2006": 159754,
+  "2005": 160331,
+  "2004": 160415,
+  "2003": 157906,
+  "2002": 156006,
+  "2001": 158523,
+  "2000": 158556,
+  "1999": 158720,
+  "1998": 158457,
+  "1996": 159225
+ }
+}
