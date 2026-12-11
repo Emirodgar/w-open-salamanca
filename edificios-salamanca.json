@@ -1,0 +1,1307 @@
+{
+ "fuente": {
+  "edificios": "Catastro (Dirección General del Catastro), conjunto INSPIRE de edificios del municipio 37900, versión de agosto de 2026",
+  "inundacion": "Sistema Nacional de Cartografía de Zonas Inundables (MITECO), zonas inundables fluviales T10, T100 y T500 vía WMS INSPIRE de IDEE",
+  "barrios": "Límites aproximados de barrios (OpenStreetMap), los mismos del mapa de capas",
+  "fecha_proceso": "2026-12-11"
+ },
+ "metodo": {
+  "anio": "Año de construcción del Catastro. Para edificios reformados por completo puede reflejar el año de la reforma. Antes de 1960 muchos años están redondeados a la década.",
+  "plantas": "Máximo de plantas sobre rasante entre las partes del edificio.",
+  "inundacion": "Un edificio cuenta como afectado si la lámina de inundación aparece a menos de 4 m de su huella (la capa de calados excluye el interior de los edificios). Imagen de 2 m por píxel.",
+  "barrio": "Barrio asignado por el punto interior de la huella; los edificios fuera de los límites aproximados quedan sin barrio."
+ },
+ "totales": {
+  "edificios": 9516,
+  "viviendas": 92317,
+  "con_anio": 9424,
+  "con_plantas": 9471,
+  "sin_barrio": 203,
+  "anio_mediano": 1976,
+  "pct_antes_1960": 24.0,
+  "pct_anios_redondos_antes_1960": 45.5,
+  "pct_viviendas_antes_1980": 50.7
+ },
+ "decadas": [
+  {
+   "decada": "Antes de 1900",
+   "edificios": 93,
+   "viviendas": 186
+  },
+  {
+   "decada": "1900s",
+   "edificios": 99,
+   "viviendas": 114
+  },
+  {
+   "decada": "1910s",
+   "edificios": 40,
+   "viviendas": 92
+  },
+  {
+   "decada": "1920s",
+   "edificios": 131,
+   "viviendas": 204
+  },
+  {
+   "decada": "1930s",
+   "edificios": 174,
+   "viviendas": 281
+  },
+  {
+   "decada": "1940s",
+   "edificios": 454,
+   "viviendas": 879
+  },
+  {
+   "decada": "1950s",
+   "edificios": 1272,
+   "viviendas": 4345
+  },
+  {
+   "decada": "1960s",
+   "edificios": 1694,
+   "viviendas": 17828
+  },
+  {
+   "decada": "1970s",
+   "edificios": 1051,
+   "viviendas": 22875
+  },
+  {
+   "decada": "1980s",
+   "edificios": 1044,
+   "viviendas": 12734
+  },
+  {
+   "decada": "1990s",
+   "edificios": 1480,
+   "viviendas": 16079
+  },
+  {
+   "decada": "2000s",
+   "edificios": 1628,
+   "viviendas": 14533
+  },
+  {
+   "decada": "2010s",
+   "edificios": 176,
+   "viviendas": 1467
+  },
+  {
+   "decada": "2020s",
+   "edificios": 88,
+   "viviendas": 700
+  }
+ ],
+ "usos": [
+  {
+   "uso": "Residencial",
+   "edificios": 8135
+  },
+  {
+   "uso": "Industrial",
+   "edificios": 448
+  },
+  {
+   "uso": "Servicios públicos",
+   "edificios": 384
+  },
+  {
+   "uso": "Comercial",
+   "edificios": 244
+  },
+  {
+   "uso": "Sin dato",
+   "edificios": 220
+  },
+  {
+   "uso": "Oficinas",
+   "edificios": 57
+  },
+  {
+   "uso": "Agrario",
+   "edificios": 28
+  }
+ ],
+ "plantas": [
+  {
+   "plantas": "1",
+   "edificios": 1454
+  },
+  {
+   "plantas": "2",
+   "edificios": 1498
+  },
+  {
+   "plantas": "3",
+   "edificios": 1714
+  },
+  {
+   "plantas": "4",
+   "edificios": 1356
+  },
+  {
+   "plantas": "5",
+   "edificios": 1278
+  },
+  {
+   "plantas": "6",
+   "edificios": 806
+  },
+  {
+   "plantas": "7",
+   "edificios": 523
+  },
+  {
+   "plantas": "8",
+   "edificios": 229
+  },
+  {
+   "plantas": "9",
+   "edificios": 340
+  },
+  {
+   "plantas": "10 o más",
+   "edificios": 273
+  }
+ ],
+ "mas_altos": [
+  {
+   "ref": "6291401TL7369A",
+   "plantas": 16,
+   "anio": 1963,
+   "barrio": "Labradores",
+   "lat": 40.97158,
+   "lng": -5.66025
+  },
+  {
+   "ref": "5187112TL7358E",
+   "plantas": 13,
+   "anio": 1975,
+   "barrio": "San Bernardo",
+   "lat": 40.96421,
+   "lng": -5.67399
+  },
+  {
+   "ref": "6489305TL7368G",
+   "plantas": 13,
+   "anio": 1962,
+   "barrio": "Labradores",
+   "lat": 40.96946,
+   "lng": -5.65779
+  },
+  {
+   "ref": "6191806TL7369A",
+   "plantas": 12,
+   "anio": 1961,
+   "barrio": "Labradores",
+   "lat": 40.97046,
+   "lng": -5.66156
+  },
+  {
+   "ref": "6191807TL7369A",
+   "plantas": 12,
+   "anio": 1965,
+   "barrio": "Labradores",
+   "lat": 40.97057,
+   "lng": -5.66174
+  },
+  {
+   "ref": "6291402TL7369A",
+   "plantas": 12,
+   "anio": 1963,
+   "barrio": "Labradores",
+   "lat": 40.97144,
+   "lng": -5.66032
+  },
+  {
+   "ref": "6483401TL7368C",
+   "plantas": 12,
+   "anio": 1981,
+   "barrio": "Santo Tomás",
+   "lat": 40.96414,
+   "lng": -5.65797
+  },
+  {
+   "ref": "4983501TL7348D",
+   "plantas": 11,
+   "anio": 1975,
+   "barrio": "San Bernardo",
+   "lat": 40.96397,
+   "lng": -5.67771
+  },
+  {
+   "ref": "5487205TL7358E",
+   "plantas": 11,
+   "anio": 1969,
+   "barrio": "San Bernardo",
+   "lat": 40.9669,
+   "lng": -5.66945
+  },
+  {
+   "ref": "5589702TL7358H",
+   "plantas": 11,
+   "anio": 1971,
+   "barrio": "Oeste",
+   "lat": 40.96828,
+   "lng": -5.66796
+  }
+ ],
+ "inundacion": {
+  "T10": {
+   "edificios": 6,
+   "viviendas": 0
+  },
+  "T100": {
+   "edificios": 36,
+   "viviendas": 180
+  },
+  "T500": {
+   "edificios": 222,
+   "viviendas": 1297
+  }
+ },
+ "barrios": [
+  {
+   "barrio": "Alamedilla",
+   "edificios": 46,
+   "viviendas": 1344,
+   "anio_mediano": 1975,
+   "pct_antes_1960": 19.6,
+   "pct_desde_2000": 2.2,
+   "plantas_media": 7.3,
+   "plantas_max": 11,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Arrabal",
+   "edificios": 84,
+   "viviendas": 413,
+   "anio_mediano": 1992,
+   "pct_antes_1960": 40.2,
+   "pct_desde_2000": 37.8,
+   "plantas_media": 3.8,
+   "plantas_max": 10,
+   "inundacion": {
+    "T10": {
+     "edificios": 2,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 7,
+     "viviendas": 48
+    },
+    "T500": {
+     "edificios": 57,
+     "viviendas": 237
+    }
+   },
+   "pct_viviendas_T100": 11.6,
+   "pct_viviendas_T500": 57.4
+  },
+  {
+   "barrio": "Blanco",
+   "edificios": 441,
+   "viviendas": 2390,
+   "anio_mediano": 1983,
+   "pct_antes_1960": 24.6,
+   "pct_desde_2000": 29.6,
+   "plantas_media": 3.9,
+   "plantas_max": 7,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Buenos Aires",
+   "edificios": 28,
+   "viviendas": 352,
+   "anio_mediano": 1983,
+   "pct_antes_1960": 0.0,
+   "pct_desde_2000": 0.0,
+   "plantas_media": 3.7,
+   "plantas_max": 4,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Capuchinos",
+   "edificios": 105,
+   "viviendas": 1820,
+   "anio_mediano": 1999,
+   "pct_antes_1960": 5.9,
+   "pct_desde_2000": 38.2,
+   "plantas_media": 5.5,
+   "plantas_max": 9,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Carmen",
+   "edificios": 261,
+   "viviendas": 1417,
+   "anio_mediano": 1960,
+   "pct_antes_1960": 30.3,
+   "pct_desde_2000": 2.7,
+   "plantas_media": 4.0,
+   "plantas_max": 8,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Centro",
+   "edificios": 1263,
+   "viviendas": 10953,
+   "anio_mediano": 1969,
+   "pct_antes_1960": 36.6,
+   "pct_desde_2000": 9.6,
+   "plantas_media": 5.7,
+   "plantas_max": 11,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Chamberí",
+   "edificios": 262,
+   "viviendas": 1684,
+   "anio_mediano": 1998,
+   "pct_antes_1960": 14.1,
+   "pct_desde_2000": 45.9,
+   "plantas_media": 3.1,
+   "plantas_max": 5,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 111,
+     "viviendas": 831
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 49.3
+  },
+  {
+   "barrio": "Chinchibarra",
+   "edificios": 141,
+   "viviendas": 3038,
+   "anio_mediano": 1971,
+   "pct_antes_1960": 2.2,
+   "pct_desde_2000": 8.8,
+   "plantas_media": 5.4,
+   "plantas_max": 10,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Ciudad Jardín",
+   "edificios": 28,
+   "viviendas": 387,
+   "anio_mediano": 1971,
+   "pct_antes_1960": 10.7,
+   "pct_desde_2000": 42.9,
+   "plantas_media": 4.0,
+   "plantas_max": 6,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Delicias",
+   "edificios": 160,
+   "viviendas": 2930,
+   "anio_mediano": 1977,
+   "pct_antes_1960": 2.5,
+   "pct_desde_2000": 5.7,
+   "plantas_media": 7.2,
+   "plantas_max": 11,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Fontana",
+   "edificios": 35,
+   "viviendas": 343,
+   "anio_mediano": 1982,
+   "pct_antes_1960": 31.2,
+   "pct_desde_2000": 31.2,
+   "plantas_media": 4.5,
+   "plantas_max": 10,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 2,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 5,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Garrido Norte",
+   "edificios": 489,
+   "viviendas": 7745,
+   "anio_mediano": 1996,
+   "pct_antes_1960": 9.2,
+   "pct_desde_2000": 40.0,
+   "plantas_media": 5.5,
+   "plantas_max": 11,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Garrido Sur",
+   "edificios": 303,
+   "viviendas": 5161,
+   "anio_mediano": 1972,
+   "pct_antes_1960": 12.2,
+   "pct_desde_2000": 4.6,
+   "plantas_media": 7.0,
+   "plantas_max": 11,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Glorieta",
+   "edificios": 12,
+   "viviendas": 4,
+   "anio_mediano": 1970,
+   "pct_antes_1960": 41.7,
+   "pct_desde_2000": 16.7,
+   "plantas_media": 4.3,
+   "plantas_max": 9,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "La Vega",
+   "edificios": 445,
+   "viviendas": 643,
+   "anio_mediano": 1953,
+   "pct_antes_1960": 95.1,
+   "pct_desde_2000": 2.7,
+   "plantas_media": 1.7,
+   "plantas_max": 3,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Labradores",
+   "edificios": 203,
+   "viviendas": 3692,
+   "anio_mediano": 1971,
+   "pct_antes_1960": 15.8,
+   "pct_desde_2000": 5.4,
+   "plantas_media": 8.0,
+   "plantas_max": 16,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Los Alambres",
+   "edificios": 256,
+   "viviendas": 435,
+   "anio_mediano": 1961,
+   "pct_antes_1960": 46.1,
+   "pct_desde_2000": 8.3,
+   "plantas_media": 2.0,
+   "plantas_max": 4,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Los Alcaldes",
+   "edificios": 111,
+   "viviendas": 1152,
+   "anio_mediano": 2003,
+   "pct_antes_1960": 6.4,
+   "pct_desde_2000": 72.5,
+   "plantas_media": 4.6,
+   "plantas_max": 7,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Marín",
+   "edificios": 6,
+   "viviendas": 156,
+   "anio_mediano": 2019,
+   "pct_antes_1960": 0.0,
+   "pct_desde_2000": 100.0,
+   "plantas_media": 3.8,
+   "plantas_max": 4,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Montalvos",
+   "edificios": 160,
+   "viviendas": 0,
+   "anio_mediano": 2000,
+   "pct_antes_1960": 0.0,
+   "pct_desde_2000": 51.2,
+   "plantas_media": 1.5,
+   "plantas_max": 4,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0,
+   "pct_viviendas_T500": 0
+  },
+  {
+   "barrio": "Oeste",
+   "edificios": 378,
+   "viviendas": 6295,
+   "anio_mediano": 1974,
+   "pct_antes_1960": 11.4,
+   "pct_desde_2000": 5.9,
+   "plantas_media": 6.9,
+   "plantas_max": 11,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Pizarrales",
+   "edificios": 706,
+   "viviendas": 5189,
+   "anio_mediano": 1978,
+   "pct_antes_1960": 31.6,
+   "pct_desde_2000": 26.0,
+   "plantas_media": 4.3,
+   "plantas_max": 9,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Platina",
+   "edificios": 93,
+   "viviendas": 2009,
+   "anio_mediano": 2003,
+   "pct_antes_1960": 0.0,
+   "pct_desde_2000": 97.8,
+   "plantas_media": 4.2,
+   "plantas_max": 6,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Prosperidad",
+   "edificios": 309,
+   "viviendas": 3164,
+   "anio_mediano": 1990,
+   "pct_antes_1960": 4.7,
+   "pct_desde_2000": 11.0,
+   "plantas_media": 4.4,
+   "plantas_max": 9,
+   "inundacion": {
+    "T10": {
+     "edificios": 1,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 1,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 2,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Puente Ladrillo",
+   "edificios": 391,
+   "viviendas": 2621,
+   "anio_mediano": 1992,
+   "pct_antes_1960": 18.8,
+   "pct_desde_2000": 43.1,
+   "plantas_media": 3.5,
+   "plantas_max": 7,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Rollo",
+   "edificios": 324,
+   "viviendas": 3977,
+   "anio_mediano": 1989,
+   "pct_antes_1960": 9.7,
+   "pct_desde_2000": 17.2,
+   "plantas_media": 5.8,
+   "plantas_max": 10,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Salesas",
+   "edificios": 273,
+   "viviendas": 3926,
+   "anio_mediano": 1970,
+   "pct_antes_1960": 13.8,
+   "pct_desde_2000": 6.3,
+   "plantas_media": 6.3,
+   "plantas_max": 11,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "San Bernardo",
+   "edificios": 382,
+   "viviendas": 4293,
+   "anio_mediano": 1963,
+   "pct_antes_1960": 25.9,
+   "pct_desde_2000": 7.3,
+   "plantas_media": 5.3,
+   "plantas_max": 13,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "San Isidro",
+   "edificios": 42,
+   "viviendas": 1317,
+   "anio_mediano": 1972,
+   "pct_antes_1960": 11.9,
+   "pct_desde_2000": 2.4,
+   "plantas_media": 6.3,
+   "plantas_max": 11,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "San José",
+   "edificios": 144,
+   "viviendas": 1535,
+   "anio_mediano": 1969,
+   "pct_antes_1960": 0.7,
+   "pct_desde_2000": 2.8,
+   "plantas_media": 4.9,
+   "plantas_max": 11,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 1,
+     "viviendas": 1
+    },
+    "T500": {
+     "edificios": 1,
+     "viviendas": 1
+    }
+   },
+   "pct_viviendas_T100": 0.1,
+   "pct_viviendas_T500": 0.1
+  },
+  {
+   "barrio": "San Vicente",
+   "edificios": 113,
+   "viviendas": 926,
+   "anio_mediano": 1998,
+   "pct_antes_1960": 8.9,
+   "pct_desde_2000": 41.1,
+   "plantas_media": 4.4,
+   "plantas_max": 10,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Santo Tomás",
+   "edificios": 49,
+   "viviendas": 1033,
+   "anio_mediano": 1973,
+   "pct_antes_1960": 22.4,
+   "pct_desde_2000": 6.1,
+   "plantas_media": 7.2,
+   "plantas_max": 12,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Tejares",
+   "edificios": 172,
+   "viviendas": 626,
+   "anio_mediano": 1950,
+   "pct_antes_1960": 58.6,
+   "pct_desde_2000": 12.4,
+   "plantas_media": 2.2,
+   "plantas_max": 5,
+   "inundacion": {
+    "T10": {
+     "edificios": 1,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 5,
+     "viviendas": 125
+    },
+    "T500": {
+     "edificios": 9,
+     "viviendas": 160
+    }
+   },
+   "pct_viviendas_T100": 20.0,
+   "pct_viviendas_T500": 25.6
+  },
+  {
+   "barrio": "Tenerías",
+   "edificios": 21,
+   "viviendas": 567,
+   "anio_mediano": 1984,
+   "pct_antes_1960": 33.3,
+   "pct_desde_2000": 33.3,
+   "plantas_media": 4.4,
+   "plantas_max": 6,
+   "inundacion": {
+    "T10": {
+     "edificios": 1,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 1,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 5,
+     "viviendas": 57
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 10.1
+  },
+  {
+   "barrio": "Teso de la Feria",
+   "edificios": 230,
+   "viviendas": 804,
+   "anio_mediano": 1987,
+   "pct_antes_1960": 8.3,
+   "pct_desde_2000": 20.0,
+   "plantas_media": 3.4,
+   "plantas_max": 8,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Tormes",
+   "edificios": 31,
+   "viviendas": 860,
+   "anio_mediano": 1980,
+   "pct_antes_1960": 0.0,
+   "pct_desde_2000": 6.7,
+   "plantas_media": 5.1,
+   "plantas_max": 7,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Vidal",
+   "edificios": 337,
+   "viviendas": 3952,
+   "anio_mediano": 1964,
+   "pct_antes_1960": 29.0,
+   "pct_desde_2000": 3.6,
+   "plantas_media": 5.4,
+   "plantas_max": 11,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Vistahermosa",
+   "edificios": 381,
+   "viviendas": 1289,
+   "anio_mediano": 1998,
+   "pct_antes_1960": 1.8,
+   "pct_desde_2000": 45.7,
+   "plantas_media": 3.4,
+   "plantas_max": 5,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  },
+  {
+   "barrio": "Zurguén",
+   "edificios": 98,
+   "viviendas": 1790,
+   "anio_mediano": 1999,
+   "pct_antes_1960": 0.0,
+   "pct_desde_2000": 37.1,
+   "plantas_media": 4.9,
+   "plantas_max": 7,
+   "inundacion": {
+    "T10": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T100": {
+     "edificios": 0,
+     "viviendas": 0
+    },
+    "T500": {
+     "edificios": 0,
+     "viviendas": 0
+    }
+   },
+   "pct_viviendas_T100": 0.0,
+   "pct_viviendas_T500": 0.0
+  }
+ ]
+}

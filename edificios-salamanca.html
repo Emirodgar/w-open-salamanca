@@ -1,0 +1,235 @@
+---
+layout: default
+title: "Edificios de Salamanca: antigüedad, altura y zonas inundables"
+description: Mapa de los 9.516 edificios del Catastro por año de construcción y número de plantas, cómo creció la ciudad década a década y cuántas viviendas quedan dentro de las zonas inundables oficiales del Tormes
+date: 11-12-2026
+folder: Urbanismo
+permalink: edificios-salamanca
+dataset_files:
+  - edificios-salamanca.json
+  - edificios-salamanca-mapa.json
+---
+
+    <section class="featured dataset" id="datos">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ page.title }}</h1>
+                <p class="section-description">{{ page.description }}</p>
+            </div>
+
+			<div id="section-content">
+
+				<div class="capas-controles">
+					<div class="capas-grupo">
+						<h3 class="capas-grupo-title">Colorear edificios por</h3>
+						<select id="edifModo" class="capas-select">
+							<option value="anio">Año de construcción</option>
+							<option value="plantas">Número de plantas</option>
+							<option value="inund">Zona inundable</option>
+						</select>
+						<div id="edifLeyenda" class="edif-leyenda"></div>
+					</div>
+					<div class="capas-grupo">
+						<h3 class="capas-grupo-title">La ciudad hasta el año <span id="edifAnioTxt">2026</span></h3>
+						<input type="range" id="edifAnio" min="1900" max="2026" step="1" value="2026" style="width:100%;">
+						<button type="button" id="edifPlay" class="edif-boton">&#9654; Ver cómo crece</button>
+					</div>
+					<div class="capas-grupo">
+						<h3 class="capas-grupo-title">Capas de fondo</h3>
+						<label class="capas-check"><input type="radio" name="edifFondo" value="mapa" checked> Mapa actual</label>
+						<label class="capas-check"><input type="radio" name="edifFondo" value="1956"> Foto aérea de 1956 (IGN)</label>
+						<label class="capas-check"><input type="radio" name="edifFondo" value="1977"> Foto aérea de 1973-1986 (IGN)</label>
+						<label class="capas-check"><input type="checkbox" id="edifT100"> Zona inundable 100 años</label>
+						<label class="capas-check"><input type="checkbox" id="edifT500"> Zona inundable 500 años</label>
+					</div>
+				</div>
+
+				<div id="mapaEdificios" class="bus-map-canvas"></div>
+				<p class="bus-map-nota">Cada edificio es su huella en el Catastro, simplificada. Pulsa uno para ver su año y sus plantas. Las zonas inundables son las del Sistema Nacional de Cartografía de Zonas Inundables (MITECO) y las fotos aéreas, las del vuelo americano de 1956-1957 y el interministerial de 1973-1986 del IGN. Con la foto de 1956 de fondo y el deslizador en 1956 se ve qué edificios de hoy ya estaban entonces (con las cautelas sobre el año que se explican abajo).</p>
+
+				<h2>La mitad de las viviendas de Salamanca está en edificios anteriores a 1980</h2>
+
+				<p>El Catastro publica en abierto los <b>9.516 edificios</b> del término municipal de Salamanca con su huella, su uso, su número de viviendas, su año de construcción y las plantas de cada parte del edificio. Suman <b>92.317 viviendas</b>. La mitad de los edificios es de 1976 o anterior, y el <b>50,7 % de las viviendas</b> está en edificios construidos antes de 1980, cuando aún no se exigía aislamiento térmico (la primera norma, la NBE-CT-79, es de ese año).</p>
+
+				<h3>Hallazgos clave</h3>
+				<ul>
+					<li><b>Los años sesenta y setenta levantaron casi la mitad de las viviendas.</b> Los edificios de esas dos décadas reúnen 40.703 viviendas, el 44 % del total: el 19,3 % en los sesenta y el 24,8 % en los setenta. Son los bloques de Garrido, Delicias, Labradores, Oeste o San Bernardo.</li>
+					<li><b>La construcción se hundió tras 2008.</b> En los años 2000 se construyeron 1.628 edificios con 14.533 viviendas; en los 2010, 176 edificios con 1.467 viviendas, un 90 % menos. Lo que va de los 2020 suma 88 edificios y 700 viviendas.</li>
+					<li><b>Salamanca es una ciudad de altura media.</b> El 31 % de los edificios tiene una o dos plantas y solo 842 (el 9 %) tienen ocho o más. El más alto llega a 16 plantas, en Labradores, y es de 1963.</li>
+					<li><b>Los barrios más antiguos son La Vega y Tejares.</b> En La Vega, el 95 % de los edificios es anterior a 1960 (año mediano, 1953) y en Tejares, el 59 % (1950). Los más nuevos, entre los barrios con muchos edificios, son Los Alcaldes y Platina (2003), Montalvos (2000), Zurguén y Capuchinos (1999).</li>
+					<li><b>Los más altos de media son Labradores, Alamedilla y Delicias</b>, con 8,0, 7,3 y 7,2 plantas de media ponderada por superficie, frente a 1,7 en La Vega o 2,0 en Los Alambres.</li>
+				</ul>
+
+				<h2>1.297 viviendas en zona inundable de 500 años y 180 en la de 100 años</h2>
+
+				<p>Las zonas inundables oficiales marcan hasta dónde llegaría el agua en una crecida que se da, de media, una vez cada 10, 100 o 500 años. Al cruzarlas con las huellas del Catastro salen <b>222 edificios con 1.297 viviendas</b> dentro o junto a la lámina de 500 años, y <b>36 edificios con 180 viviendas</b> en la de 100 años. En la de 10 años solo hay 6 edificios, ninguno con viviendas.</p>
+				<ul>
+					<li><b>Chamberí concentra casi dos tercios del riesgo de 500 años:</b> 111 edificios y 831 viviendas, en la llanura del Tormes al sur del río.</li>
+					<li><b>Tejares es el barrio con más viviendas en la zona de 100 años:</b> 125 en 5 edificios, de un total de 180 en toda la ciudad. En la de 500 años sube a 160.</li>
+					<li><b>El Arrabal suma 48 viviendas en la de 100 años y 237 en la de 500</b>, en 57 edificios.</li>
+					<li>Fuera de esos tres barrios el riesgo se limita a unos pocos edificios en Tenerías, Fontana, Prosperidad y San José, y a naves y construcciones sin barrio asignado junto al río.</li>
+				</ul>
+				<p>Estar en zona inundable no significa que el edificio se vaya a inundar: indica que está en terreno que el agua alcanzaría en una crecida de ese periodo según los modelos del Ministerio. La zona de 100 años es la que la normativa usa para limitar nuevas construcciones.</p>
+
+				<h2>Edificios y viviendas por década de construcción</h2>
+				<canvas id="edifDecadasChart" width="800" height="380"></canvas>
+
+				<h2>Edificios por número de plantas</h2>
+				<canvas id="edifPlantasChart" width="800" height="340"></canvas>
+
+				<h2>Cómo leer estos datos</h2>
+				<ul>
+					<li><b>El año es el que figura en el Catastro.</b> En edificios rehabilitados por completo puede ser el de la rehabilitación y no el de la obra original. Por eso el casco histórico aparece más joven de lo que es: su año mediano es 1969.</li>
+					<li><b>Muchos años antiguos están redondeados.</b> El 45,5 % de los edificios anteriores a 1960 tiene un año acabado en cero (1900, 1940, 1950...), así que las cifras antes de esa fecha son aproximadas. Por eso el mapa histórico es orientativo.</li>
+					<li><b>El mapa solo muestra los edificios que siguen en pie.</b> Lo derribado no aparece, así que la ciudad de 1956 que dibuja el deslizador es más pequeña que la real; la foto aérea de ese año sirve para compararla.</li>
+					<li><b>Las plantas</b> son el máximo de plantas sobre rasante entre las partes del edificio. La media por barrio se pondera por la superficie de la huella, para que garajes y casetas no la rebajen.</li>
+					<li><b>Zona inundable.</b> La capa oficial excluye el interior de los edificios, así que un edificio cuenta como afectado si la lámina de agua aparece a menos de 4 metros de su huella. Se ha medido sobre la imagen oficial del servicio de mapas a 2 metros por píxel, porque no hay un servicio público con los polígonos; puede haber errores de un par de metros en los bordes. Solo cuentan los edificios del conjunto del Catastro dentro del término municipal: las naves y casas en suelo rústico pueden no figurar en él, y la lámina que se ve en el mapa fuera del término (por ejemplo, aguas abajo hacia Santa Marta de Tormes) no entra en las cifras.</li>
+					<li><b>Barrios.</b> Cada edificio se asigna al barrio donde cae su punto interior, con los mismos límites aproximados del <a href="/mapa-capas">mapa de capas</a>. 203 edificios quedan fuera de esos límites y no cuentan en la tabla.</li>
+				</ul>
+
+				<p>Para otras capas de la ciudad, consulta el <a href="/mapa-capas">mapa de capas</a>, que ahora permite colorear los barrios por año de los edificios, plantas y viviendas en zona inundable. El ruido que recibe cada uno de estos edificios está en <a href="/ruido-edificios-salamanca">ruido en los edificios</a>, y la actividad constructora reciente, en <a href="/licencias-obras-urbanismo">licencias de obra</a>.</p>
+
+			</div>
+
+			<div id="section-table">
+				<table border="1" cellpadding="5" cellspacing="0" id="edifTabla">
+				  <thead>
+					<tr><th>Barrio</th><th>Edificios</th><th>Viviendas</th><th>Año mediano</th><th>% antes de 1960</th><th>% desde 2000</th><th>Plantas medias</th><th>Viviendas en zona de 100 años</th><th>Viviendas en zona de 500 años</th></tr>
+				  </thead>
+				  <tbody></tbody>
+				</table>
+				<p><small>Fuente: Dirección General del Catastro, conjunto INSPIRE de edificios del municipio 37900 (agosto de 2026); Sistema Nacional de Cartografía de Zonas Inundables (MITECO) vía el servicio de mapas INSPIRE de IDEE. Cálculos elaborados por Open Salamanca con <a href="https://github.com/Emirodgar/w-open-salamanca/tree/main/scripts/edificios">este script</a>. Solo barrios con 20 o más edificios.</small></p>
+			</div>
+
+			{% include categories.html %}
+
+        </div>
+    </section>
+
+	<style>
+		.edif-leyenda { display:flex; flex-wrap:wrap; gap:6px 12px; margin-top:8px; font-size:0.85em; }
+		.edif-leyenda span { display:inline-flex; align-items:center; gap:4px; }
+		.edif-leyenda i { width:12px; height:12px; border-radius:2px; display:inline-block; }
+		.edif-boton { margin-top:8px; padding:4px 10px; border:1px solid var(--primary-color, #2C5F2D); background:#fff; color:var(--primary-color, #2C5F2D); border-radius:4px; cursor:pointer; }
+	</style>
+	<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+	<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>L.Map.addInitHook(function(){var m=this;if(!m.scrollWheelZoom)return;m.scrollWheelZoom.disable();m.on("click",function(){m.scrollWheelZoom.enable()});m.on("mouseout",function(){m.scrollWheelZoom.disable()})});</script>
+	<script>
+	(function () {
+		const mapa = L.map('mapaEdificios', { preferCanvas: true }).setView([40.9650, -5.6630], 14);
+		const fondoMapa = L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}{r}.png?key=cb1_2izw_1_55d93b51ded1dcecfa044181', {
+			attribution: '&copy; OpenStreetMap &copy; CARTO | Edificios: Catastro', maxZoom: 19
+		}).addTo(mapa);
+		const wmsIGN = capa => L.tileLayer.wms('https://www.ign.es/wms/pnoa-historico', {
+			layers: capa, format: 'image/jpeg', attribution: 'Fotografía aérea: IGN', maxZoom: 19
+		});
+		const fondos = { mapa: fondoMapa, '1956': wmsIGN('AMS_1956-1957'), '1977': wmsIGN('Interministerial_1973-1986') };
+		const wmsInund = capa => L.tileLayer.wms('https://servicios.idee.es/wms-inspire/riesgos-naturales/inundaciones', {
+			layers: capa, format: 'image/png', transparent: true, opacity: 0.6, attribution: 'Zonas inundables: SNCZI (MITECO)'
+		});
+		const capaT100 = wmsInund('NZ.Flood.FluvialT100');
+		const capaT500 = wmsInund('NZ.Flood.FluvialT500');
+
+		// Escalas
+		const TRAMOS_ANIO = [[0, 'Sin dato', '#BDBDBD'], [1, 'Antes de 1940', '#4A1486'], [1940, '1940-1959', '#6A51A3'], [1960, '1960-1979', '#2B8CBE'],
+			[1980, '1980-1999', '#41AE76'], [2000, '2000-2009', '#F4A261'], [2010, 'Desde 2010', '#E63946']];
+		const TRAMOS_PLANTAS = [[0, 'Sin dato', '#BDBDBD'], [1, '1-2', '#FFF3B0'], [3, '3-4', '#FDB863'], [5, '5-6', '#E08214'], [7, '7-9', '#B35806'], [10, '10 o más', '#542788']];
+		const TRAMOS_INUND = [[0, 'Fuera de zona inundable', '#D9D9D9'], [500, 'Zona de 500 años', '#9ECAE1'], [100, 'Zona de 100 años', '#3182BD'], [10, 'Zona de 10 años', '#08306B']];
+		function tramo(tramos, v) {
+			let r = tramos[0];
+			for (const t of tramos) if (v >= t[0]) r = t;
+			return r;
+		}
+		function colorDe(modo, e) {
+			if (modo === 'anio') return e[0] ? tramo(TRAMOS_ANIO.slice(1), e[0])[2] : TRAMOS_ANIO[0][2];
+			if (modo === 'plantas') return tramo(TRAMOS_PLANTAS, e[1])[2];
+			return (TRAMOS_INUND.find(t => t[0] === e[2]) || TRAMOS_INUND[0])[2];
+		}
+		function leyenda(modo) {
+			const tramos = modo === 'anio' ? TRAMOS_ANIO : modo === 'plantas' ? TRAMOS_PLANTAS : TRAMOS_INUND;
+			document.getElementById('edifLeyenda').innerHTML = tramos.map(t => `<span><i style="background:${t[2]}"></i>${t[1]}</span>`).join('');
+		}
+
+		let edificios = [];
+		const capa = L.layerGroup().addTo(mapa);
+		const renderer = L.canvas({ padding: 0.3 });
+		const modoSel = document.getElementById('edifModo');
+		const anioSel = document.getElementById('edifAnio');
+
+		function pintar() {
+			const modo = modoSel.value, hasta = +anioSel.value;
+			document.getElementById('edifAnioTxt').textContent = hasta;
+			edificios.forEach(o => {
+				const visible = hasta >= 2026 || (o.e[0] && o.e[0] <= hasta);
+				if (visible && !o.enMapa) { o.poly.addTo(capa); o.enMapa = true; }
+				if (!visible && o.enMapa) { capa.removeLayer(o.poly); o.enMapa = false; }
+				if (visible) o.poly.setStyle({ fillColor: colorDe(modo, o.e) });
+			});
+			leyenda(modo);
+		}
+
+		fetch('/edificios-salamanca-mapa.json').then(r => r.json()).then(d => {
+			edificios = d.edificios.map(e => {
+				const latlngs = [];
+				for (let i = 0; i < e[3].length; i += 2) latlngs.push([e[3][i], e[3][i + 1]]);
+				const poly = L.polygon(latlngs, { renderer, weight: 0.3, color: '#555', fillOpacity: 0.85 });
+				const inund = e[2] ? `<br>Zona inundable de ${e[2]} años` : '';
+				poly.bindPopup(`<b>${e[0] ? 'Año ' + e[0] : 'Año sin dato'}</b><br>${e[1] ? e[1] + (e[1] === 1 ? ' planta' : ' plantas') : 'Plantas sin dato'}${inund}`);
+				return { e, poly, enMapa: false };
+			});
+			pintar();
+		}).catch(err => console.error('No se pudieron cargar los edificios', err));
+
+		modoSel.addEventListener('change', pintar);
+		anioSel.addEventListener('input', pintar);
+
+		let timer = null;
+		document.getElementById('edifPlay').addEventListener('click', e => {
+			if (timer) { clearInterval(timer); timer = null; e.target.innerHTML = '&#9654; Ver cómo crece'; return; }
+			anioSel.value = 1900; e.target.innerHTML = '&#10073;&#10073; Pausa';
+			timer = setInterval(() => {
+				anioSel.value = Math.min(2026, +anioSel.value + 2); pintar();
+				if (+anioSel.value >= 2026) { clearInterval(timer); timer = null; e.target.innerHTML = '&#9654; Ver cómo crece'; }
+			}, 180);
+		});
+
+		document.querySelectorAll('input[name="edifFondo"]').forEach(r => r.addEventListener('change', () => {
+			Object.values(fondos).forEach(f => mapa.removeLayer(f));
+			fondos[r.value].addTo(mapa); fondos[r.value].bringToBack();
+		}));
+		document.getElementById('edifT100').addEventListener('change', e => e.target.checked ? capaT100.addTo(mapa) : mapa.removeLayer(capaT100));
+		document.getElementById('edifT500').addEventListener('change', e => e.target.checked ? capaT500.addTo(mapa) : mapa.removeLayer(capaT500));
+
+		// Gráficos y tabla desde el resumen
+		const fmt = v => v === null || v === undefined ? '-' : v.toLocaleString('es-ES');
+		fetch('/edificios-salamanca.json').then(r => r.json()).then(r => {
+			new Chart(document.getElementById('edifDecadasChart').getContext('2d'), {
+				type: 'bar',
+				data: {
+					labels: r.decadas.map(x => x.decada),
+					datasets: [
+						{ label: 'Viviendas', data: r.decadas.map(x => x.viviendas), backgroundColor: '#2C5F2D', borderRadius: 4, yAxisID: 'y' },
+						{ label: 'Edificios', data: r.decadas.map(x => x.edificios), backgroundColor: '#F4A261', borderRadius: 4, yAxisID: 'y1' }
+					]
+				},
+				options: { responsive: true, scales: {
+					y: { beginAtZero: true, position: 'left', title: { display: true, text: 'Viviendas' } },
+					y1: { beginAtZero: true, position: 'right', grid: { drawOnChartArea: false }, title: { display: true, text: 'Edificios' } } } }
+			});
+			new Chart(document.getElementById('edifPlantasChart').getContext('2d'), {
+				type: 'bar',
+				data: { labels: r.plantas.map(x => x.plantas), datasets: [{ label: 'Edificios', data: r.plantas.map(x => x.edificios), backgroundColor: '#2B8CBE', borderRadius: 4 }] },
+				options: { responsive: true, plugins: { legend: { display: false } }, scales: {
+					x: { title: { display: true, text: 'Plantas sobre rasante' } }, y: { beginAtZero: true, title: { display: true, text: 'Edificios' } } } }
+			});
+			const tbody = document.querySelector('#edifTabla tbody');
+			r.barrios.filter(b => b.edificios >= 20).forEach(b => {
+				const tr = document.createElement('tr');
+				tr.innerHTML = `<td>${b.barrio}</td><td>${fmt(b.edificios)}</td><td>${fmt(b.viviendas)}</td><td>${b.anio_mediano || '-'}</td>` +
+					`<td>${fmt(b.pct_antes_1960)}</td><td>${fmt(b.pct_desde_2000)}</td><td>${fmt(b.plantas_media)}</td>` +
+					`<td>${fmt(b.inundacion.T100.viviendas)}</td><td>${fmt(b.inundacion.T500.viviendas)}</td>`;
+				tbody.appendChild(tr);
+			});
+		});
+	})();
+	</script>

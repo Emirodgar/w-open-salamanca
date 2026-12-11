@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Mapa de capas de Salamanca
-description: Activa capas de barrios, centros de salud y líneas de autobús, y colorea los barrios según renta, vivienda o población
+description: Activa capas de barrios, centros de salud, líneas de autobús, ruido y zonas inundables, y colorea los barrios según renta, vivienda, población, densidad, ruido, antigüedad y altura de los edificios o viviendas en zona inundable
 date: 01-09-2026
 folder: Urbanismo
 permalink: mapa-capas
@@ -9,6 +9,8 @@ dataset_files:
   - barrios-salamanca.json
   - barrios-metricas.json
   - centros-salud.json
+  - edificios-salamanca.json
+  - ruido-cuadriculas.json
 ---
 
     <!-- Featured Datasets Section -->
@@ -27,6 +29,9 @@ dataset_files:
 						<label class="capas-check"><input type="checkbox" id="capaBarrios" checked> Barrios</label>
 						<label class="capas-check"><input type="checkbox" id="capaSalud" checked> Centros de salud</label>
 						<label class="capas-check"><input type="checkbox" id="capaBus"> Líneas de autobús</label>
+						<label class="capas-check"><input type="checkbox" id="capaRuido"> Ruido en edificios (cuadrículas de 150 m)</label>
+						<label class="capas-check"><input type="checkbox" id="capaT100"> Zona inundable de 100 años</label>
+						<label class="capas-check"><input type="checkbox" id="capaT500"> Zona inundable de 500 años</label>
 					</div>
 
 					<div class="capas-grupo">
@@ -44,7 +49,7 @@ dataset_files:
 
 				<div id="mapaCapas" class="bus-map-canvas"></div>
 
-				<p class="bus-map-nota">Los límites de los barrios son aproximados (simplificados a partir de OpenStreetMap, no son límites administrativos oficiales exactos). La población procede de la capa oficial de indicadores por barrio de la IDE (<a href="/poblacion-demografia">población</a>); la renta es la renta neta media por persona de 2024 del INE, agregada de secciones censales a barrios de forma aproximada (<a href="/renta-barrios">renta por barrios</a>); el precio de la vivienda procede de la página de <a href="/precio-vivienda">precio de la vivienda</a> de este portal y <b>no está verificado</b>, porque carece de fuente contrastada; los barrios sin dato disponible para la métrica elegida aparecen en gris. ¿Buscas barrio? Prueba el <a href="/barrio-ideal">buscador de barrio ideal</a>.</p>
+				<p class="bus-map-nota">Los límites de los barrios son aproximados (simplificados a partir de OpenStreetMap, no son límites administrativos oficiales exactos). La población procede de la capa oficial de indicadores por barrio de la IDE (<a href="/poblacion-demografia">población</a>); la renta es la renta neta media por persona de 2024 del INE, agregada de secciones censales a barrios de forma aproximada (<a href="/renta-barrios">renta por barrios</a>); el precio de la vivienda procede de la página de <a href="/precio-vivienda">precio de la vivienda</a> de este portal y <b>no está verificado</b>, porque carece de fuente contrastada; la antigüedad, las plantas y las viviendas en zona inundable salen del Catastro y del Sistema Nacional de Cartografía de Zonas Inundables (<a href="/edificios-salamanca">edificios de Salamanca</a>), solo para barrios con 20 o más edificios; las zonas inundables las sirve el servicio de mapas INSPIRE de IDEE; el ruido es el porcentaje de viviendas en edificios con 65 dB o más según la capa de la IDE municipal, y sus cuadrículas son las de <a href="/ruido-edificios-salamanca">ruido en los edificios</a>; la densidad divide la población entre la superficie del límite aproximado del barrio, así que es solo orientativa; los barrios sin dato disponible para la métrica elegida aparecen en gris. ¿Buscas barrio? Prueba el <a href="/barrio-ideal">buscador de barrio ideal</a>.</p>
 
 			</div>
 
@@ -77,12 +82,30 @@ dataset_files:
 		}
 
 		function formatearValor(valor, unidad) {
+			if (!unidad) return String(valor);  // años: sin separador de miles
 			return `${valor.toLocaleString('es-ES')} ${unidad}`;
 		}
 
 		let capaBarrios = L.layerGroup();
 		let capaSalud = L.layerGroup();
 		let capaBus = L.layerGroup();
+		const wmsInund = capa => L.tileLayer.wms('https://servicios.idee.es/wms-inspire/riesgos-naturales/inundaciones', {
+			layers: capa, format: 'image/png', transparent: true, opacity: 0.6, attribution: 'Zonas inundables: SNCZI (MITECO)'
+		});
+		const capaT100 = wmsInund('NZ.Flood.FluvialT100');
+		const capaT500 = wmsInund('NZ.Flood.FluvialT500');
+		const capaRuido = L.layerGroup();
+		const colorRuido = p => p > 60 ? '#800026' : (p > 30 ? '#F03B20' : (p >= 10 ? '#FEB24C' : '#FFEDA0'));
+		let ruidoCargado = false;
+		function cargarRuido() {
+			if (ruidoCargado) return;
+			ruidoCargado = true;
+			fetch('/ruido-cuadriculas.json').then(r => r.json()).then(d => {
+				const [dLat, dLng] = d.tamano_grados;
+				d.celdas.forEach(c => L.rectangle([[c[0], c[1]], [c[0] + dLat, c[1] + dLng]], { color: '#999', weight: 0.5, fillColor: colorRuido(c[4]), fillOpacity: 0.7 })
+					.bindPopup(`<b>${c[2]} edificios</b><br>Nivel mediano: ${String(c[3]).replace('.', ',')} dB<br>${c[4]} % con 65 dB o más`).addTo(capaRuido));
+			}).catch(err => { ruidoCargado = false; console.error('No se pudo cargar el ruido', err); });
+		}
 		let poligonosBarrio = [];
 		let metricas = {};
 
@@ -185,6 +208,15 @@ dataset_files:
 		});
 		document.getElementById('capaBus').addEventListener('change', e => {
 			if (e.target.checked) capaBus.addTo(mapa); else mapa.removeLayer(capaBus);
+		});
+		document.getElementById('capaRuido').addEventListener('change', e => {
+			if (e.target.checked) { cargarRuido(); capaRuido.addTo(mapa); } else mapa.removeLayer(capaRuido);
+		});
+		document.getElementById('capaT100').addEventListener('change', e => {
+			if (e.target.checked) capaT100.addTo(mapa); else mapa.removeLayer(capaT100);
+		});
+		document.getElementById('capaT500').addEventListener('change', e => {
+			if (e.target.checked) capaT500.addTo(mapa); else mapa.removeLayer(capaT500);
 		});
 	})();
 	</script>
