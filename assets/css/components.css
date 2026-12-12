@@ -606,3 +606,75 @@ body.has-breadcrumb .dataset {
     }
 }
 
+
+/* ==========================================================================
+   Gráficos y mapas insertables (assets/js/embed.js)
+   ========================================================================== */
+.embed-tools { display: flex; justify-content: flex-end; margin: 4px 0 18px; }
+.embed-btn {
+    display: inline-flex; align-items: center; gap: 6px;
+    font: 500 0.8rem/1 var(--font-family, 'Inter', sans-serif);
+    color: var(--primary-color); background: #fff;
+    border: 1px solid var(--border-color); border-radius: 6px;
+    padding: 6px 10px; cursor: pointer;
+}
+.embed-btn:hover, .embed-btn:focus-visible { border-color: var(--primary-color); background: #F3F8F1; }
+
+.embed-dialog {
+    width: min(620px, calc(100vw - 32px)); margin: auto; border: 0; border-radius: 10px;
+    padding: 24px; box-shadow: 0 20px 60px rgba(0, 0, 0, .25); color: var(--text-color);
+}
+.embed-dialog::backdrop { background: rgba(20, 30, 25, .45); }
+.embed-dialog h2 { margin: 0 0 4px; font-size: 1.25rem; }
+.embed-dialog-t { margin: 0 0 16px; color: #4A5560; font-size: .92rem; }
+.embed-dialog label { display: block; font-size: .9rem; margin-bottom: 6px; }
+.embed-dialog textarea {
+    width: 100%; box-sizing: border-box; font: .8rem/1.45 'JetBrains Mono', monospace;
+    border: 1px solid var(--border-color); border-radius: 6px; padding: 10px; resize: vertical; background: #F8F9FA;
+}
+.embed-dialog-nota { font-size: .82rem; color: #4A5560; margin: 10px 0 16px; }
+.embed-dialog-acciones { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* Página en modo insertado: solo el bloque elegido */
+html.is-embed body { visibility: hidden; background: #fff; padding: 0; margin: 0; }
+html.is-embed.embed-ready body { visibility: visible; }
+html.is-embed.embed-ready body > *:not(.embed-wrap) { display: none !important; }
+.embed-wrap { padding: 12px 14px 8px; font-family: 'Inter', sans-serif; }
+.embed-wrap .embed-title { margin: 0 0 10px; font-size: 1.05rem; font-weight: 600; color: var(--neutral-color); }
+.embed-wrap .embed-foot { margin: 10px 0 0; font-size: .78rem; color: #4A5560; }
+.embed-wrap .embed-foot a, .embed-wrap .embed-missing a { color: var(--primary-color); }
+.embed-wrap .leaflet-container { margin-bottom: 0 !important; }
+
+/* Caja «Datos de esta página» (layout default) */
+.datos-pagina {
+    margin: var(--spacing-lg, 32px) 0 0; padding: 16px 20px;
+    border: 1px solid #D5E3D0;
+    border-radius: 8px; background: #F7FAF6; font-size: .9rem;
+}
+.datos-pagina-t { margin: 0 0 8px; font-weight: 600; color: var(--neutral-color); }
+.datos-pagina ul { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 4px; }
+.datos-pagina li a { color: var(--primary-color); font-weight: 500; }
+.datos-pagina li span { color: #5A6570; font-size: .8rem; margin-left: 4px; }
+.datos-pagina-nota { margin: 0; color: #4A5560; font-size: .82rem; }
+.datos-pagina-nota a { color: var(--primary-color); }
+
+/* Página /periodistas */
+.per-indice { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 28px; }
+.per-indice a {
+    padding: 6px 12px; border: 1px solid var(--border-color); border-radius: 999px;
+    color: var(--primary-color); font-size: .88rem; text-decoration: none; background: #fff;
+}
+.per-indice a:hover { border-color: var(--primary-color); }
+.per-csv { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; margin: 12px 0 28px; }
+.per-csv-item { border: 1px solid var(--border-color); border-radius: 8px; padding: 16px 18px; background: #fff; display: flex; flex-direction: column; }
+.per-csv-item h4 { margin: 0 0 6px; font-size: 1rem; line-height: 1.35; }
+.per-csv-item h4 a { color: var(--neutral-color); }
+.per-csv-item p { margin: 0 0 8px; font-size: .9rem; }
+.per-csv-item .per-csv-meta { color: #5A6570; font-size: .8rem; margin-top: auto; padding-top: 4px; }
+.per-csv-btn { align-self: flex-start; margin-top: 8px; }
+.per-barrios { line-height: 1.9; }
+.api-ruta { font-family: var(--font-mono, monospace); font-size: .88rem; white-space: nowrap; }
+.api-tabla { width: 100%; border-collapse: collapse; margin: 12px 0 24px; font-size: .9rem; }
+.api-tabla th, .api-tabla td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--border-color); }
+.api-tabla th { background: #F7FAF6; }
+.api-codigo { background: #F8F9FA; border: 1px solid var(--border-color); border-radius: 6px; padding: 12px 14px; overflow-x: auto; font-size: .82rem; }

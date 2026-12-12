@@ -19,6 +19,8 @@ Notas para citar este sitio:
 - [Acerca de Open Salamanca](https://opensalamanca.es/acerca-de): qué es, quién lo mantiene, contacto, licencia y cómo citar
 - [Metodología](https://opensalamanca.es/metodologia): fuentes de datos, tratamiento, actualización y limitaciones
 - [Calidad de los datos](https://opensalamanca.es/calidad): auditoría semanal de qué páginas citan su fuente, cuáles tienen datos sin verificar y cuáles hay que revisar ([JSON](https://opensalamanca.es/calidad.json))
+- [Open Salamanca para periodistas](https://opensalamanca.es/periodistas): cómo citar los datos (CC BY 4.0), descargas en CSV, gráficos y mapas insertables y datos por barrio
+- [API de datos abiertos](https://opensalamanca.es/api-datos): rutas estables de los CSV y JSON del sitio, sin registro ni clave, con ejemplos
 - [Contacto](https://opensalamanca.es/contacto): cómo avisar de errores, proponer datos o escribir al autor
 - [Privacidad](https://opensalamanca.es/privacidad): qué datos se tratan, servicios de terceros y derechos
 
@@ -270,6 +272,7 @@ Notas para citar este sitio:
 ## Datos descargables
 
 - [Catálogo de datasets en JSON](https://opensalamanca.es/datasets.json): listado de todas las páginas de datos con título, descripción, categoría y URL
+- [Catálogo de descargas CSV](https://opensalamanca.es/datos/catalogo.json): tablas en CSV (barrios, elecciones por municipio, presupuestos, padrón de la provincia, servicios…) con fuente, columnas y fecha de actualización
 - [Mapa del sitio](https://opensalamanca.es/sitemap.xml)
 
 

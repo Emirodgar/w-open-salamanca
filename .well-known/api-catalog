@@ -6,8 +6,12 @@
         { "href": "https://opensalamanca.es/dataset-schema.xsd", "type": "application/xml" }
       ],
       "service-doc": [
+        { "href": "https://opensalamanca.es/api-datos", "type": "text/html" },
         { "href": "https://opensalamanca.es/metodologia", "type": "text/html" },
         { "href": "https://opensalamanca.es/llms.txt", "type": "text/plain" }
+      ],
+      "item": [
+        { "href": "https://opensalamanca.es/datos/catalogo.json", "type": "application/json" }
       ],
       "status": [
         { "href": "https://opensalamanca.es/sitemap.xml", "type": "application/xml" }

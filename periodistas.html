@@ -1,0 +1,87 @@
+---
+layout: default
+title: "Open Salamanca para periodistas: datos, gráficos insertables y API"
+description: "Recursos para medios y periodistas: descargas en CSV de barrios, elecciones, presupuestos y servicios de Salamanca, gráficos y mapas para insertar en tu web, cómo citar los datos y una API abierta sin registro"
+date: 12-12-2026
+folder:
+permalink: periodistas
+---
+
+    <section class="featured dataset" id="periodistas">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ page.title }}</h1>
+                <p class="section-description">{{ page.description }}</p>
+            </div>
+
+            <div id="section-content">
+
+  <p>Todo lo que publica Open Salamanca se puede reutilizar en una noticia, un reportaje o una investigación propia, también con fines comerciales, siempre que se cite la fuente. Esta página reúne lo que más útil resulta en una redacción: las tablas listas para abrir en una hoja de cálculo, los gráficos y mapas que se pueden insertar en un artículo y la forma de acceder a los datos desde un programa.</p>
+
+  <nav class="per-indice" aria-label="Contenido de esta página">
+    <a href="#citar">Cómo citar</a>
+    <a href="#descargas">Descargas CSV</a>
+    <a href="#insertar">Gráficos y mapas insertables</a>
+    <a href="#barrios">Datos por barrio</a>
+    <a href="#api">API</a>
+    <a href="#avisos">Antes de publicar</a>
+  </nav>
+
+  <h2 id="citar">Licencia y cómo citar</h2>
+  <p>Los datos y gráficos tienen licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="noopener">Creative Commons Atribución 4.0 (CC BY 4.0)</a>: se pueden copiar, transformar y publicar con la única condición de citar la fuente.</p>
+  <ul>
+    <li><b>En una pieza web:</b> «Fuente: <a href="https://opensalamanca.es">Open Salamanca</a>, con datos del INE», con enlace a la página concreta de la que sale el dato.</li>
+    <li><b>En papel, radio o televisión:</b> «Fuente: Open Salamanca, a partir de datos del INE» (o del organismo que corresponda).</li>
+    <li><b>Cita también la fuente original.</b> Open Salamanca reelabora datos públicos; cada página y cada CSV dicen de qué organismo proceden y con qué fecha.</li>
+  </ul>
+
+  <h2 id="descargas">Descargas en CSV</h2>
+  <p>Tablas listas para Excel, Google Sheets, Datawrapper o Flourish. Están en UTF-8, separadas por comas y con punto decimal; en Excel, ábrelas desde <i>Datos &gt; Desde texto/CSV</i> para que respete las columnas. Se regeneran solas cuando cambian los datos de origen, y su dirección no cambia: puedes enlazarlas directamente desde Datawrapper o con <code>=IMPORTDATA()</code> en Google Sheets.</p>
+
+  {%- assign grupos = site.data.csv_catalogo.datasets | group_by: "tema" %}
+  {%- for g in grupos %}
+  <h3>{{ g.name }}</h3>
+  <div class="per-csv">
+    {%- for d in g.items %}
+    <article class="per-csv-item">
+      <h4><a href="{{ d.pagina }}">{{ d.titulo }}</a></h4>
+      <p>{{ d.descripcion }}</p>
+      <p class="per-csv-meta">Fuente: {{ d.fuente }} · {{ d.filas }} filas, {{ d.columnas.size }} columnas · Actualizado el {{ d.actualizado | date: "%d/%m/%Y" }}</p>
+      <a class="btn btn-secondary per-csv-btn" href="{{ d.url }}" download>Descargar CSV</a>
+    </article>
+    {%- endfor %}
+  </div>
+  {%- endfor %}
+
+  <p>Además, muchas páginas del sitio ofrecen sus datos en JSON (listado completo en el <a href="/datasets.json">catálogo de datasets</a>) y cada una lleva al pie un recuadro «Datos de esta página» con sus descargas.</p>
+
+  <h2 id="insertar">Gráficos y mapas insertables</h2>
+  <p>Debajo de cada gráfico y de cada mapa del sitio hay un botón <b>Insertar</b>. Al pulsarlo aparece el código de un <code>&lt;iframe&gt;</code> que se pega en el editor HTML de tu web (en WordPress, con un bloque «HTML personalizado»). El gráfico insertado muestra solo la visualización, su título y la fuente, y se actualiza cuando cambian los datos, así que no se queda desfasado en tu hemeroteca.</p>
+  <p>Ejemplo, con el gráfico de viajeros del autobús urbano:</p>
+  <iframe src="/autobus-urbano?embed=busHistoricoChart" title="Viajeros por año del autobús urbano de Salamanca (Open Salamanca)" width="100%" height="520" style="border:1px solid var(--border-color);border-radius:8px;max-width:100%" loading="lazy"></iframe>
+  <p>Si prefieres una imagen fija para papel o redes, haz una captura del gráfico y añade «Fuente: Open Salamanca». Si necesitas un gráfico distinto a partir de nuestros datos, descarga el CSV y hazlo con tu herramienta habitual.</p>
+
+  <h2 id="barrios">Datos por barrio, para el periodismo de proximidad</h2>
+  <p>Los 44 barrios de la capital tienen una ficha con población, edad, densidad, renta, colegios, centros de salud, parques y autobús, y la fuente de cada dato. Todos juntos están en <a href="/datos/barrios.csv" download>barrios.csv</a>; cada ficha tiene además su propio JSON (por ejemplo, <a href="/barrios/garrido-norte.json">/barrios/garrido-norte.json</a>). Para comparar dos barrios lado a lado usa el <a href="/comparar-barrios">comparador de barrios</a>.</p>
+  <p class="per-barrios">
+    {%- for b in site.data.barrios_indice.barrios %}
+    <a href="/barrios/{{ b.slug }}">{{ b.nombre }}</a>{% unless forloop.last %} · {% endunless %}
+    {%- endfor %}
+  </p>
+  <p>Para los pueblos de la provincia hay fichas de los <a href="/municipios-salamanca">municipios principales</a>, el padrón de los 361 municipios desde 1996 en <a href="/datos/padron-municipios-provincia.csv" download>CSV</a> y los resultados de cada elección municipio a municipio en la sección de <a href="#descargas">descargas</a>.</p>
+
+  <h2 id="api">API de datos</h2>
+  <p>No hace falta registro ni clave: todos los datos son ficheros estáticos en direcciones estables que se pueden pedir desde cualquier programa, hoja de cálculo o herramienta de visualización, también desde otro dominio. La documentación, con las rutas disponibles y ejemplos en Python, JavaScript y Google Sheets, está en <a href="/api-datos">API de datos abiertos de Open Salamanca</a>.</p>
+
+  <h2 id="avisos">Antes de publicar</h2>
+  <ul>
+    <li><b>Comprueba la fecha y el ámbito.</b> Cada dato tiene su año de referencia, y no es lo mismo la ciudad que el área urbana o la provincia.</li>
+    <li><b>Consulta la <a href="/calidad">auditoría de calidad</a>.</b> Indica qué páginas citan su fuente, cuáles tienen cifras pendientes de verificar y cuándo se revisó cada una. Si una cifra va a ser titular, contrástala con la fuente original que se cita.</li>
+    <li><b>Resultados provisionales.</b> Los de las elecciones generales de noviembre de 2026 son del escrutinio provisional y se sustituirán por los definitivos.</li>
+    <li><b>Estimaciones.</b> Algunas cifras se calculan (superficies, repartos por barrio, proyecciones). La página de cada dato lo explica, y la <a href="/metodologia">metodología</a> recoge los criterios generales.</li>
+  </ul>
+  <p>Si encuentras un error o necesitas un dato que no está, escribe desde la página de <a href="/contacto">contacto</a>.</p>
+
+            </div>
+        </div>
+    </section>

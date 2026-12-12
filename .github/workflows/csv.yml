@@ -1,0 +1,52 @@
+name: Regenerar descargas CSV
+
+on:
+  # Los workflows que actualizan datos hacen push con GITHUB_TOKEN, que no
+  # dispara este evento: por eso hay además un disparo diario, después de los
+  # de actualidad, trámites y farmacias.
+  push:
+    branches: [main]
+    paths:
+      - '_data/**.json'
+      - 'elecciones/*.json'
+      - '*.json'
+      - 'investigaciones/*.json'
+      - 'scripts/csv/**'
+  schedule:
+    - cron: '23 11 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: csv
+  cancel-in-progress: false
+
+jobs:
+  csv:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generar CSV
+        run: python3 scripts/csv/generar_csv.py
+
+      - name: Commit si hay cambios
+        run: |
+          git add -A datos _data/csv_catalogo.json
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "Regenera las descargas CSV"
+          git pull --rebase
+          git push

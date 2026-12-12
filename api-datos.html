@@ -1,0 +1,78 @@
+---
+layout: default
+title: "API de datos abiertos de Open Salamanca: rutas, formatos y ejemplos"
+description: "Cómo acceder por programa a los datos de Open Salamanca: catálogo, CSV y JSON de barrios, municipios, elecciones, concejales y empresas, sin registro ni clave, con ejemplos en Python, JavaScript y Google Sheets"
+date: 12-12-2026
+folder:
+permalink: api-datos
+---
+
+    <section class="featured dataset" id="api-datos">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ page.title }}</h1>
+                <p class="section-description">{{ page.description }}</p>
+            </div>
+
+            <div id="section-content">
+
+  <p>Open Salamanca no tiene un servidor de consultas: publica sus datos como ficheros estáticos en direcciones estables. Eso los hace sencillos de usar: basta con pedir una URL, sin registro, sin clave y sin límite de peticiones declarado. Las respuestas permiten el acceso desde otros dominios (CORS abierto), así que también se pueden leer desde el navegador. Si vas a hacer muchas peticiones seguidas, guarda una copia local en lugar de descargarlo todo cada vez.</p>
+
+  <h2>Licencia</h2>
+  <p><a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="noopener">CC BY 4.0</a>. Cita «Fuente: Open Salamanca» con enlace a <a href="https://opensalamanca.es">opensalamanca.es</a> y menciona también el organismo de origen que figura en cada conjunto de datos. Más detalles en <a href="/periodistas#citar">cómo citar</a>.</p>
+
+  <h2>Rutas</h2>
+  <p>Todas cuelgan de <code>https://opensalamanca.es</code>.</p>
+  <table class="api-tabla">
+    <thead><tr><th>Ruta</th><th>Qué devuelve</th></tr></thead>
+    <tbody>
+      <tr><td class="api-ruta">/datos/catalogo.json</td><td>Catálogo de las descargas CSV: título, descripción, fuente, página que lo explica, número de filas, nombres de columna y fecha de la última actualización.</td></tr>
+      <tr><td class="api-ruta">/datos/&lt;archivo&gt;.csv</td><td>Cada tabla en CSV (UTF-8, comas, punto decimal). Los nombres de archivo están en el catálogo.</td></tr>
+      <tr><td class="api-ruta">/datasets.json</td><td>Catálogo de las páginas de datos del sitio, con título, descripción, categoría, URL y fecha.</td></tr>
+      <tr><td class="api-ruta">/barrios.json</td><td>Indicadores de los barrios de la capital.</td></tr>
+      <tr><td class="api-ruta">/barrios/&lt;barrio&gt;.json</td><td>Ficha completa de un barrio, con resumen, datos y fuentes. Ejemplo: <a href="/barrios/garrido-norte.json">/barrios/garrido-norte.json</a>.</td></tr>
+      <tr><td class="api-ruta">/municipios-salamanca.json</td><td>Municipios principales de la provincia: población, renta, variación y ganador de las municipales.</td></tr>
+      <tr><td class="api-ruta">/municipios/&lt;municipio&gt;.json</td><td>Ficha de un municipio. Ejemplo: <a href="/municipios/guijuelo.json">/municipios/guijuelo.json</a>.</td></tr>
+      <tr><td class="api-ruta">/elecciones/index.json</td><td>Elecciones disponibles, con su identificador.</td></tr>
+      <tr><td class="api-ruta">/elecciones/&lt;id&gt;.json</td><td>Resultados de una elección en los 362 municipios de la provincia. Ejemplo: <a href="/elecciones/municipales-2023-05.json">/elecciones/municipales-2023-05.json</a>.</td></tr>
+      <tr><td class="api-ruta">/elecciones/politicos/&lt;persona&gt;.json</td><td>Ficha de un concejal o cargo político. Ejemplo: <a href="/elecciones/politicos/carlos-garcia-carbayo.json">/elecciones/politicos/carlos-garcia-carbayo.json</a>.</td></tr>
+      <tr><td class="api-ruta">/empresas/&lt;empresa&gt;.json</td><td>Ficha de una de las empresas con mayor facturación de la provincia.</td></tr>
+      <tr><td class="api-ruta">/llms.txt</td><td>Resumen en texto del sitio y sus datos, pensado para asistentes de IA.</td></tr>
+      <tr><td class="api-ruta">/.well-known/api-catalog</td><td>Descubrimiento automático del catálogo (RFC 9727).</td></tr>
+    </tbody>
+  </table>
+  <p>Además, muchas páginas publican su propio JSON: aparece en el recuadro «Datos de esta página» al pie de cada una y en los datos estructurados (<code>schema.org/Dataset</code>) de su código.</p>
+
+  <h2>Ejemplos</h2>
+  <h3>Google Sheets</h3>
+  <pre class="api-codigo"><code>=IMPORTDATA("https://opensalamanca.es/datos/barrios.csv")</code></pre>
+
+  <h3>Python (pandas)</h3>
+  <pre class="api-codigo"><code>import pandas as pd
+
+barrios = pd.read_csv("https://opensalamanca.es/datos/barrios.csv")
+print(barrios.sort_values("renta", ascending=False)[["nombre", "renta", "pct_65"]].head())
+
+# Resultados de las municipales de 2023, municipio a municipio
+mun = pd.read_csv("https://opensalamanca.es/datos/elecciones-municipales-2023-05.csv")</code></pre>
+
+  <h3>JavaScript</h3>
+  <pre class="api-codigo"><code>const r = await fetch("https://opensalamanca.es/barrios/garrido-norte.json");
+const barrio = await r.json();
+console.log(barrio.resumen);</code></pre>
+
+  <h3>Línea de comandos</h3>
+  <pre class="api-codigo"><code>curl -s https://opensalamanca.es/datos/catalogo.json</code></pre>
+
+  <h2>Estabilidad y cambios</h2>
+  <ul>
+    <li>Las direcciones de esta página no cambian. Los ficheros se sobrescriben cuando hay datos nuevos; consulta la fecha <code>actualizado</code> del catálogo para saber si debes volver a descargarlos.</li>
+    <li>Pueden aparecer columnas o campos nuevos. Lee las columnas por su nombre, no por su posición.</li>
+    <li>Los JSON de cada página tienen formas distintas, porque cada uno sirve a su visualización. Para un uso tabular, empieza por los CSV.</li>
+    <li>Las páginas de las que salen los datos indican fuente, año de referencia y limitaciones. La <a href="/calidad">auditoría de calidad</a> señala cuáles tienen cifras pendientes de verificar.</li>
+  </ul>
+  <p>Si echas en falta un conjunto de datos o una ruta, escríbenos desde <a href="/contacto">contacto</a>.</p>
+
+            </div>
+        </div>
+    </section>

@@ -1,0 +1,5 @@
+---
+permalink: /datos/catalogo.json
+sitemap: false
+---
+{{ site.data.csv_catalogo | jsonify }}
