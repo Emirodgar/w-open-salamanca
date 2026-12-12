@@ -1,0 +1,52 @@
+name: Regenerar catálogo, feed y OpenAPI
+
+on:
+  # Los pushes de otros workflows (GITHUB_TOKEN) no disparan este evento: el
+  # disparo diario va después del de los CSV (11:23) para recoger sus fechas.
+  push:
+    branches: [main]
+    paths:
+      - '**.html'
+      - '_data/csv_catalogo.json'
+      - '_data/investigaciones.json'
+      - 'scripts/catalogo/**'
+  schedule:
+    - cron: '53 11 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalogo
+  cancel-in-progress: false
+
+jobs:
+  catalogo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generar catálogo
+        run: |
+          pip install pyyaml
+          python3 scripts/catalogo/generar_catalogo.py
+
+      - name: Commit si hay cambios
+        run: |
+          git add catalogo.jsonld catalogo.rdf feed.xml openapi.json _data/catalogo_datos.json
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "Regenera catálogo de datos, feed y OpenAPI"
+          git pull --rebase
+          git push

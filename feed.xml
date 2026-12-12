@@ -1,0 +1,551 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
+  <title>Open Salamanca: datos e investigaciones nuevos y actualizados</title>
+  <subtitle>Conjuntos de datos abiertos sobre Salamanca que se publican o actualizan, e investigaciones originales. Licencia CC BY 4.0.</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://opensalamanca.es/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://opensalamanca.es/"/>
+  <id>https://opensalamanca.es/feed.xml</id>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <author><name>Open Salamanca</name><uri>https://opensalamanca.es/acerca-de</uri></author>
+  <rights>CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/</rights>
+  <entry>
+    <title>Actualizado: Trámites del Ayuntamiento de Salamanca: qué documentación necesitas</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/tramites-salamanca"/>
+    <id>tag:opensalamanca.es,2026-12-12:/tramites-salamanca</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <category term="Hacienda local"/>
+    <summary>Buscador de los trámites municipales de Salamanca con la documentación que pide cada uno, dónde se presenta, plazos, formularios y si se puede hacer por internet, según la sede electrónica del Ayuntamiento. Fuente: Catálogo de servicios de la Sede Electrónica del Ayuntamiento de Salamanca.</summary>
+  </entry>
+  <entry>
+    <title>Actualizado: Salamanca en 2030, 2040 y 2050: simulador de población</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/salamanca-2050"/>
+    <id>tag:opensalamanca.es,2026-12-12:/salamanca-2050</id>
+    <published>2026-12-11T00:00:00Z</published>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Proyección de la población de la ciudad y la provincia de Salamanca hasta 2050 con hipótesis que puedes cambiar (fecundidad, migración y esperanza de vida), los barrios que más envejecerían, las plazas de residencia que harían falta, los niños en edad escolar por barrio y por pueblo, el efecto de una empresa con 1.000 empleos, el calor que viene y los municipios con más riesgo de despoblación. Fuente: INE: Padrón municipal, Censo anual de población, Estadística Continua de Población, Tablas de mortalidad, Indicadores Demográficos Básicos y Proyecciones de población; Junta de Castilla y León (plazas de residencia); IDE del Ayuntamiento (población por barrios); Copernicus ERA5 y CMIP6 HighResMIP vía Open-Meteo (clima).</summary>
+  </entry>
+  <entry>
+    <title>Actualizado: Renta per cápita por barrios y municipios de Salamanca (INE 2024)</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/renta-barrios"/>
+    <id>tag:opensalamanca.es,2026-12-12:/renta-barrios</id>
+    <published>2026-10-06T00:00:00Z</published>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <category term="Economía"/>
+    <summary>Renta neta media por persona en los barrios de Salamanca capital y en los municipios del alfoz, según el Atlas de Distribución de Renta de los Hogares del INE (2024) Fuente: INE, Atlas de distribución de renta de los hogares (ADRH), año 2024.</summary>
+  </entry>
+  <entry>
+    <title>Actualizado: Ranking de empresas de Salamanca por facturación</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/ranking-empresas-facturacion"/>
+    <id>tag:opensalamanca.es,2026-12-12:/ranking-empresas-facturacion</id>
+    <published>2026-08-30T00:00:00Z</published>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <category term="Economía"/>
+    <summary>Las 15 mayores sociedades con domicilio en la provincia de Salamanca por ventas 2024, con la fuente de cada cifra y enlace a la ficha de cada empresa. Fuente: InfoNIF (orden), elEconomista, Infotaller, Alimarket y webs de las empresas.</summary>
+  </entry>
+  <entry>
+    <title>Actualizado: Presupuestos de Salamanca: en qué se gasta el dinero público y cómo ha evolucionado (2005-2024)</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/presupuestos-salamanca"/>
+    <id>tag:opensalamanca.es,2026-12-12:/presupuestos-salamanca</id>
+    <published>2026-11-11T00:00:00Z</published>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <category term="Hacienda local"/>
+    <summary>Veinte años de cuentas reales del Ayuntamiento de Salamanca, de 2005 a 2024. Qué se ingresa, en qué se gasta, cuánto por habitante y cómo cambia con la inflación. Fuente: Ministerio de Hacienda, CONPREL (presupuestos y liquidaciones de las entidades locales).</summary>
+  </entry>
+  <entry>
+    <title>Actualizado: Observatorio de compromisos municipales de Salamanca</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/observatorio-compromisos-salamanca"/>
+    <id>tag:opensalamanca.es,2026-12-12:/observatorio-compromisos-salamanca</id>
+    <published>2026-12-11T00:00:00Z</published>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <category term="Política"/>
+    <summary>Qué prometió en 2023 el equipo de gobierno del Ayuntamiento de Salamanca y qué ha hecho, compromiso a compromiso, con la fuente original, las evidencias de ejecución y el histórico de cambios, junto a los programas de la oposición.</summary>
+  </entry>
+  <entry>
+    <title>Actualizado: Museos de Salamanca</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/museos-salamanca"/>
+    <id>tag:opensalamanca.es,2026-12-12:/museos-salamanca</id>
+    <published>2026-10-08T00:00:00Z</published>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <category term="Cultura y Ocio"/>
+    <summary>Todos los museos y casas-museo de la ciudad de Salamanca, con un apartado dedicado a los museos del resto de la provincia.</summary>
+  </entry>
+  <entry>
+    <title>Investigación: ¿Dónde faltan plazas de residencia para mayores en Salamanca?</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/investigaciones/residencias-mayores-salamanca"/>
+    <id>tag:opensalamanca.es,2026-12-11:/investigaciones/residencias-mayores-salamanca</id>
+    <published>2026-12-11T00:00:00Z</published>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <category term="Mayores"/>
+    <summary>La capital tiene 4,3 plazas por cada 100 mayores, la mitad que la provincia, y su alfoz 18,5: tiene más plazas que la propia ciudad. El 84 % de las plazas públicas está en los pueblos. Fuente: registro de residencias de la Junta, población de 65 y más años del INE por municipio y sección, y distancias.</summary>
+  </entry>
+  <entry>
+    <title>Actualizado: Farmacias de guardia en Salamanca hoy y listado de farmacias</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/farmacias-guardia-salamanca"/>
+    <id>tag:opensalamanca.es,2026-12-12:/farmacias-guardia-salamanca</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <category term="Salud"/>
+    <summary>Qué farmacias están de guardia ahora mismo en Salamanca capital, con su dirección y cómo llegar, y el listado completo de las oficinas de farmacia de la provincia según el registro de la Junta de Castilla y León. Fuente: Consejo General de Colegios Farmacéuticos (guardias) y Junta de Castilla y León (registro de establecimientos farmacéuticos).</summary>
+  </entry>
+  <entry>
+    <title>Actualizado: Elecciones en Salamanca: histórico, mapa y encuestas</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/elecciones/"/>
+    <id>tag:opensalamanca.es,2026-12-12:/elecciones/</id>
+    <published>2026-11-10T00:00:00Z</published>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <category term="Política"/>
+    <summary>Panel de control con el histórico de todas las elecciones en la provincia de Salamanca: mapa por municipio, quién se presenta, comparador entre convocatorias y sondeos.</summary>
+  </entry>
+  <entry>
+    <title>Actualizado: Concejales del Ayuntamiento de Salamanca (2015-2026)</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/concejales-ayuntamiento-salamanca"/>
+    <id>tag:opensalamanca.es,2026-12-12:/concejales-ayuntamiento-salamanca</id>
+    <published>2026-09-22T00:00:00Z</published>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <category term="Política"/>
+    <summary>Todos los concejales de los tres últimos mandatos municipales, con su partido, su cargo y los años exactos en el puesto.</summary>
+  </entry>
+  <entry>
+    <title>Actualizado: Radiografía escolar de Salamanca: alumnos y centros</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/colegios-centros-educativos-salamanca"/>
+    <id>tag:opensalamanca.es,2026-12-12:/colegios-centros-educativos-salamanca</id>
+    <published>2026-09-01T00:00:00Z</published>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <category term="Educación"/>
+    <summary>Análisis exhaustivo de los centros educativos en la ciudad, distribución de alumnos por zonas y comparativa entre la red pública y concertada.</summary>
+  </entry>
+  <entry>
+    <title>Actualizado: Centros de salud de Salamanca: mapa y direcciones</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/centros-salud-salamanca"/>
+    <id>tag:opensalamanca.es,2026-12-12:/centros-salud-salamanca</id>
+    <published>2026-09-22T00:00:00Z</published>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <category term="Salud"/>
+    <summary>Los centros de salud públicos de atención primaria de la ciudad de Salamanca, con su zona básica, dirección y teléfono, incluido el nuevo centro de Prosperidad inaugurado en septiembre de 2026. Fuente: Sacyl y Junta de Castilla y León.</summary>
+  </entry>
+  <entry>
+    <title>Actualizado: Barrios de Salamanca: ficha de datos de cada barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios"/>
+    <id>tag:opensalamanca.es,2026-12-12:/barrios</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Los 44 barrios de Salamanca con población residente, uno a uno: habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con mapa, tabla comparativa y la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Actualizado: Autobús urbano de Salamanca: viajeros y líneas más utilizadas</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/autobus-urbano"/>
+    <id>tag:opensalamanca.es,2026-12-12:/autobus-urbano</id>
+    <published>2026-10-15T00:00:00Z</published>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <category term="Movilidad"/>
+    <summary>Viajeros del autobús urbano de Salamanca de 2019 a 2025 y viajeros de cada línea en 2025, con datos del Ayuntamiento de Salamanca. Fuente: Ayuntamiento de Salamanca (balances anuales del servicio de autobús urbano).</summary>
+  </entry>
+  <entry>
+    <title>Investigación: ¿Qué zonas de Salamanca son más vulnerables a las olas de calor?</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/investigaciones/olas-calor-salamanca"/>
+    <id>tag:opensalamanca.es,2026-12-11:/investigaciones/olas-calor-salamanca</id>
+    <published>2026-12-11T00:00:00Z</published>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="Medio ambiente y salud"/>
+    <summary>Los barrios densos anteriores a 1980 (Oeste, Garrido Sur, Vidal, Salesas) son los más vulnerables: más calor en el suelo, más mayores y casi sin vegetación. En la quinta parte más vulnerable viven 10.150 personas de 65 o más años. No es un mapa de la pobreza: la renta apenas cambia. Fuente: temperatura de superficie (Landsat), vegetación (Sentinel-2), edad, hogares y renta del INE, y año de construcción de las viviendas (Catastro).</summary>
+  </entry>
+  <entry>
+    <title>Investigación: ¿Es Salamanca una ciudad que expulsa a sus jóvenes?</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/investigaciones/jovenes-salamanca"/>
+    <id>tag:opensalamanca.es,2026-12-11:/investigaciones/jovenes-salamanca</id>
+    <published>2026-12-11T00:00:00Z</published>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>La provincia pierde unos 260 jóvenes españoles de 25 a 34 años al año hacia otras provincias (16.ª de 52 en proporción), pero la llegada desde el extranjero lo compensa: el saldo total en esa franja es de +1.600 en cinco años. La ciudad gana estudiantes y pierde treintañeros. Fuente: migraciones por edad y nacionalidad del INE (2021-2025), padrón, EPA e índice de alquiler.</summary>
+  </entry>
+  <entry>
+    <title>Investigación: ¿Existe una brecha verde en Salamanca?</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/investigaciones/brecha-verde-salamanca"/>
+    <id>tag:opensalamanca.es,2026-12-11:/investigaciones/brecha-verde-salamanca</id>
+    <published>2026-12-11T00:00:00Z</published>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="Medio ambiente"/>
+    <summary>No hay brecha verde por renta: los vecinos con menos y con más renta tienen la misma vegetación (4,6 % y 4,7 % del suelo en verano). La brecha es de densidad: 8,4 % en las zonas menos densas frente a 1,7 % en las más densas. El 48 % de los vecinos vive donde el verde no llega al 2 %. Fuente: imágenes de satélite Sentinel-2 y Landsat, renta y población del INE por sección censal.</summary>
+  </entry>
+  <entry>
+    <title>Investigación: ¿Se está vaciando Salamanca hacia su alfoz?</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/investigaciones/alfoz-salamanca"/>
+    <id>tag:opensalamanca.es,2026-12-11:/investigaciones/alfoz-salamanca</id>
+    <published>2026-12-11T00:00:00Z</published>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Desde 1996 la capital ha perdido 12.200 habitantes y su alfoz ha ganado 37.600: hoy el 31 % del área vive fuera de la ciudad. Se iban familias con niños, pero la salida se ha frenado: en 2024 y 2025 la capital volvió a ganar vecinos con el resto de España. Fuente: padrón municipal 1996-2026, migraciones por municipio y edad (2021-2025) y perfil demográfico y de renta.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Edificios de Salamanca: antigüedad, altura y zonas inundables</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/edificios-salamanca"/>
+    <id>tag:opensalamanca.es,2026-12-11:/edificios-salamanca</id>
+    <published>2026-12-11T00:00:00Z</published>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="Urbanismo"/>
+    <summary>Mapa de los 9.516 edificios del Catastro por año de construcción y número de plantas, cómo creció la ciudad década a década y cuántas viviendas quedan dentro de las zonas inundables oficiales del Tormes.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Mi dirección en datos: qué hay cerca de tu casa en Salamanca</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/mi-direccion-salamanca"/>
+    <id>tag:opensalamanca.es,2026-12-10:/mi-direccion-salamanca</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Urbanismo"/>
+    <summary>Escribe una dirección de Salamanca o pincha en el mapa y descubre en qué barrio está y a qué distancia tienes el centro de salud, el colegio, el parque, la biblioteca y la parada de autobús más cercanos. Fuente: Ayuntamiento de Salamanca (IDE), Junta de Castilla y León, Sacyl y paradas del autobús urbano publicadas en el portal.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: ¿Cuánto cuesta vivir en Salamanca? Calculadora de gastos del hogar (2026)</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/coste-vida-salamanca"/>
+    <id>tag:opensalamanca.es,2026-12-10:/coste-vida-salamanca</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Economía"/>
+    <summary>Calcula cuánto gastas al mes viviendo en Salamanca capital, o cuánto gastarías si te mudas: alquiler, comida, suministros, autobús y ocio, con el alquiler medio declarado a Hacienda, el gasto medio de los hogares de Castilla y León y las tarifas municipales de 2026. Fuente: Agencia Tributaria (alquiler IRPF 2024), INE (Encuesta de Presupuestos Familiares 2024 y Atlas de renta de los hogares) y ordenanzas fiscales 2026 del Ayuntamiento de Salamanca.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Comparador de barrios de Salamanca: pon dos o tres barrios frente a frente</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/comparar-barrios"/>
+    <id>tag:opensalamanca.es,2026-12-10:/comparar-barrios</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Compara población, edad, densidad, renta media, colegios, centros de salud, parques y autobús de hasta tres barrios de Salamanca, con datos de la IDE municipal, el INE y la Junta. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Calculadora del IBI y del impuesto de vehículos en Salamanca (2026)</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/calculadora-ibi-vehiculos-salamanca"/>
+    <id>tag:opensalamanca.es,2026-12-10:/calculadora-ibi-vehiculos-salamanca</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Hacienda local"/>
+    <summary>Calcula cuánto pagarás de IBI y de impuesto de circulación en Salamanca capital con los tipos y cuotas de las ordenanzas fiscales vigentes, incluidas las bonificaciones por familia numerosa, VPO, energía solar y vehículos eléctricos o ECO. Fuente: Ordenanzas fiscales núm. 1 (IBI) y núm. 2 (IVTM) del Ayuntamiento de Salamanca, publicadas por el OAGER.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Zurguén (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/zurguen"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/zurguen</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Zurguén de Salamanca: 3.842 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Vistahermosa (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/vistahermosa"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/vistahermosa</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Vistahermosa de Salamanca: 2.673 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Vidal (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/vidal"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/vidal</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Vidal de Salamanca: 5.053 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Úrsulas - San Marcos (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/ursulas-san-marcos"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/ursulas-san-marcos</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Úrsulas - San Marcos de Salamanca: 2.017 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Universidad (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/universidad"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/universidad</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Universidad de Salamanca: 1.325 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Tormes (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/tormes"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/tormes</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Tormes de Salamanca: 2.117 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Teso de la Feria (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/teso-de-la-feria"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/teso-de-la-feria</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Teso de la Feria de Salamanca: 1.537 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Tenerias (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/tenerias"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/tenerias</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Tenerias de Salamanca: 599 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Tejares (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/tejares"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/tejares</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Tejares de Salamanca: 4.242 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Santo Tomás (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/santo-tomas"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/santo-tomas</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Santo Tomás de Salamanca: 1.986 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Sancti Spíritus (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/sancti-spiritus"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/sancti-spiritus</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Sancti Spíritus de Salamanca: 1.000 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: San Vicente (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/san-vicente"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/san-vicente</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio San Vicente de Salamanca: 961 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: San Juan (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/san-juan"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/san-juan</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio San Juan de Salamanca: 1.973 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: San José (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/san-jose"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/san-jose</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio San José de Salamanca: 2.954 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: San Isidro (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/san-isidro"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/san-isidro</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio San Isidro de Salamanca: 2.178 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: San Esteban (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/san-esteban"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/san-esteban</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio San Esteban de Salamanca: 730 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: San Bernardo (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/san-bernardo"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/san-bernardo</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio San Bernardo de Salamanca: 4.427 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Salesas (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/salesas"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/salesas</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Salesas de Salamanca: 5.850 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Rollo (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/rollo"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/rollo</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Rollo de Salamanca: 6.841 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Puente Ladrillo (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/puente-ladrillo"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/puente-ladrillo</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Puente Ladrillo de Salamanca: 5.038 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Prosperidad (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/prosperidad"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/prosperidad</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Prosperidad de Salamanca: 5.393 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Pizarrales (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/pizarrales"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/pizarrales</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Pizarrales de Salamanca: 9.657 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Oeste (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/oeste"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/oeste</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Oeste de Salamanca: 8.109 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Los Alambres (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/los-alambres"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/los-alambres</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Los Alambres de Salamanca: 880 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Las Claras (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/las-claras"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/las-claras</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Las Claras de Salamanca: 2.925 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Labradores (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/labradores"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/labradores</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Labradores de Salamanca: 6.020 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: La Vega (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/la-vega"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/la-vega</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio La Vega de Salamanca: 903 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: La Fontana (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/la-fontana"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/la-fontana</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio La Fontana de Salamanca: 503 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Huerta Otea (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/huerta-otea"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/huerta-otea</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Huerta Otea de Salamanca: 2.738 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Hospital (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/hospital"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/hospital</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Hospital de Salamanca: 466 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Garrido Sur (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/garrido-sur"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/garrido-sur</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Garrido Sur de Salamanca: 8.445 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Garrido Norte (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/garrido-norte"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/garrido-norte</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Garrido Norte de Salamanca: 11.271 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Estación (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/estacion"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/estacion</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Estación de Salamanca: 2.289 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Delicias (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/delicias"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/delicias</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Delicias de Salamanca: 4.794 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Ciudad Jardín (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/ciudad-jardin"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/ciudad-jardin</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Ciudad Jardín de Salamanca: 977 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+  <entry>
+    <title>Nuevo: Chinchibarra (Salamanca): población, renta y servicios del barrio</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/chinchibarra"/>
+    <id>tag:opensalamanca.es,2026-12-10:/barrios/chinchibarra</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Demografía"/>
+    <summary>Ficha del barrio Chinchibarra de Salamanca: 4.341 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
+  </entry>
+</feed>

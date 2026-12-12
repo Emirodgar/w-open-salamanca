@@ -273,6 +273,10 @@ Notas para citar este sitio:
 
 - [Catálogo de datasets en JSON](https://opensalamanca.es/datasets.json): listado de todas las páginas de datos con título, descripción, categoría y URL
 - [Catálogo de descargas CSV](https://opensalamanca.es/datos/catalogo.json): tablas en CSV (barrios, elecciones por municipio, presupuestos, padrón de la provincia, servicios…) con fuente, columnas y fecha de actualización
+- [Catálogo completo en schema.org](https://opensalamanca.es/catalogo.jsonld): todos los conjuntos de datos (DataCatalog/Dataset) con fuente, cobertura geográfica y temporal, fecha de actualización, columnas y descargas
+- [Catálogo en DCAT-AP-ES](https://opensalamanca.es/catalogo.rdf): el mismo catálogo en RDF/XML con el perfil de datos.gob.es
+- [OpenAPI](https://opensalamanca.es/openapi.json): descripción OpenAPI 3.1 de las rutas de datos, con los valores válidos de cada parámetro
+- [Novedades (Atom)](https://opensalamanca.es/feed.xml): conjuntos de datos nuevos o actualizados e investigaciones, por fecha
 - [Mapa del sitio](https://opensalamanca.es/sitemap.xml)
 
 

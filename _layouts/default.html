@@ -24,6 +24,10 @@
     <title>{{ meta_title | escape }}</title>
     <meta name="description" content="{{ meta_desc | escape }}">
     <link rel="canonical" href="{{ canonical }}">
+    <link rel="alternate" type="application/atom+xml" title="Open Salamanca: datos e investigaciones nuevos" href="/feed.xml">
+    <link rel="alternate" type="application/ld+json" title="Catálogo de datos (schema.org)" href="/catalogo.jsonld">
+    <link rel="alternate" type="application/rdf+xml" title="Catálogo de datos (DCAT-AP-ES)" href="/catalogo.rdf">
+    <link rel="service-desc" type="application/vnd.oai.openapi+json" href="/openapi.json">
     <meta name="robots" content="{% if page.noindex %}noindex, follow{% else %}index, follow, max-image-preview:large{% endif %}">
 
     <!-- Open Graph / Twitter -->
@@ -153,6 +157,23 @@
           "creator": { "@id": {{ org_id | jsonify }} },
           "publisher": { "@id": {{ org_id | jsonify }} },
           "keywords": [{% if crumb_cat and crumb_cat != "" %}{{ crumb_cat | jsonify }}, {% endif %}"Salamanca", "datos abiertos"],
+          "creditText": "Open Salamanca (https://opensalamanca.es), CC BY 4.0",
+          "usageInfo": {{ "/periodistas" | absolute_url | jsonify }},
+          "measurementTechnique": {{ "Datos de fuentes oficiales recopilados, depurados y verificados según la metodología pública: " | append: site.url | append: "/metodologia" | jsonify }},
+          {%- assign ds_version = date_modified | default: date_published -%}
+          {%- if ds_version %}
+          "version": {{ ds_version | jsonify }},
+          {%- endif -%}
+          {%- comment -%} Columnas de los CSV de la página como variables medidas {%- endcomment -%}
+          {%- assign ds_vars = "|" -%}
+          {%- for c in page_csv -%}{%- for col in c.columnas -%}
+            {%- capture ds_key %}|{{ col }}|{% endcapture -%}
+            {%- unless ds_vars contains ds_key -%}{%- assign ds_vars = ds_vars | append: col | append: "|" -%}{%- endunless -%}
+          {%- endfor -%}{%- endfor -%}
+          {%- assign ds_var_list = ds_vars | split: "|" | compact -%}
+          {%- if ds_var_list.size > 0 %}
+          "variableMeasured": [{% assign ds_first = true %}{% for v in ds_var_list %}{% if v != "" %}{% unless ds_first %}, {% endunless %}{% assign ds_first = false %}{ "@type": "PropertyValue", "name": {{ v | jsonify }} }{% endif %}{% endfor %}],
+          {%- endif -%}
           {%- if page.dataset_source %}
           "isBasedOn": {
             "@type": "CreativeWork",
@@ -160,14 +181,29 @@
             "url": {{ page.dataset_source_url | jsonify }}{% endif %}
           },
           {%- endif %}
+          {%- comment -%} Ámbito: provincia si se declara dataset_spatial: provincia o el título habla de la provincia o de municipios (misma regla que scripts/catalogo/generar_catalogo.py) {%- endcomment -%}
+          {%- assign ds_txt = page.title | append: " " | append: page.dataset_name | downcase -%}
+          {%- assign ds_prov = false -%}
+          {%- if page.dataset_spatial == "provincia" -%}{%- assign ds_prov = true -%}
+          {%- elsif page.dataset_spatial != "ciudad" -%}
+            {%- if ds_txt contains "provincia" or ds_txt contains "municipios" -%}{%- assign ds_prov = true -%}{%- endif -%}
+            {%- for c in page_csv -%}{%- if c.tema == "Provincia" or c.archivo contains "provincia" -%}{%- assign ds_prov = true -%}{%- endif -%}{%- endfor -%}
+          {%- endif -%}
+          {%- if ds_prov %}
           "spatialCoverage": {
-            "@type": "Place",
-            "name": "Salamanca, España",
-            "geo": {
-              "@type": "GeoCoordinates",
-              "latitude": 40.9701,
-              "longitude": -5.6635
-            }
+            "@type": "AdministrativeArea",
+            "name": "Provincia de Salamanca, España",
+            "sameAs": "https://www.wikidata.org/wiki/Q71080",
+            "geo": { "@type": "GeoCoordinates", "latitude": 40.8, "longitude": -6.0 }
+          }
+          {%- else %}
+          "spatialCoverage": {
+            "@type": "City",
+            "name": "Salamanca (municipio), España",
+            "sameAs": "https://www.wikidata.org/wiki/Q15695",
+            "geo": { "@type": "GeoCoordinates", "latitude": 40.9701, "longitude": -5.6635 }
+          }
+          {%- endif %}
           }
           {%- if page.dataset_temporal %},
           "temporalCoverage": {{ page.dataset_temporal | jsonify }}
@@ -182,6 +218,7 @@
             {%- for f in page.dataset_files %}
             {
               "@type": "DataDownload",
+              "name": {{ f | split: "/" | last | jsonify }},
               "contentUrl": {{ f | prepend: "/" | absolute_url | jsonify }},
               "encodingFormat": {% if f contains ".xml" %}"application/xml"{% elsif f contains ".csv" %}"text/csv"{% else %}"application/json"{% endif %}
             }{% unless forloop.last and page_csv.size == 0 %},{% endunless %}
@@ -206,7 +243,14 @@
           "inLanguage": "es",
           "license": "https://creativecommons.org/licenses/by/4.0/",
           "creator": { "@id": {{ org_id | jsonify }} },
-          "publisher": { "@id": {{ org_id | jsonify }} }
+          "publisher": { "@id": {{ org_id | jsonify }} },
+          "subjectOf": [
+            { "@type": "WebPage", "name": "API de datos abiertos", "url": {{ "/api-datos" | absolute_url | jsonify }} },
+            { "@type": "WebPage", "name": "Metodología", "url": {{ "/metodologia" | absolute_url | jsonify }} },
+            { "@type": "DigitalDocument", "name": "Catálogo completo (schema.org, JSON-LD)", "url": {{ "/catalogo.jsonld" | absolute_url | jsonify }}, "encodingFormat": "application/ld+json" },
+            { "@type": "DigitalDocument", "name": "Catálogo completo (DCAT-AP-ES, RDF/XML)", "url": {{ "/catalogo.rdf" | absolute_url | jsonify }}, "encodingFormat": "application/rdf+xml" }
+          ],
+          "dataset": [{% for d in site.data.catalogo_datos %}{ "@type": "Dataset", "@id": {{ d.id | jsonify }}, "name": {{ d.nombre | jsonify }}, "url": {{ d.url | jsonify }} }{% unless forloop.last %},{% endunless %}{% endfor %}]
         }
         {%- endif %}
         {%- if has_crumbs -%}

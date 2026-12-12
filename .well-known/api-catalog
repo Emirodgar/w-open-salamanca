@@ -3,6 +3,7 @@
     {
       "anchor": "https://opensalamanca.es/datasets.json",
       "service-desc": [
+        { "href": "https://opensalamanca.es/openapi.json", "type": "application/vnd.oai.openapi+json" },
         { "href": "https://opensalamanca.es/dataset-schema.xsd", "type": "application/xml" }
       ],
       "service-doc": [
@@ -11,7 +12,10 @@
         { "href": "https://opensalamanca.es/llms.txt", "type": "text/plain" }
       ],
       "item": [
-        { "href": "https://opensalamanca.es/datos/catalogo.json", "type": "application/json" }
+        { "href": "https://opensalamanca.es/datos/catalogo.json", "type": "application/json" },
+        { "href": "https://opensalamanca.es/catalogo.jsonld", "type": "application/ld+json" },
+        { "href": "https://opensalamanca.es/catalogo.rdf", "type": "application/rdf+xml" },
+        { "href": "https://opensalamanca.es/feed.xml", "type": "application/atom+xml" }
       ],
       "status": [
         { "href": "https://opensalamanca.es/sitemap.xml", "type": "application/xml" }

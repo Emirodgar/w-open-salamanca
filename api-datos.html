@@ -28,6 +28,10 @@ permalink: api-datos
     <tbody>
       <tr><td class="api-ruta">/datos/catalogo.json</td><td>Catálogo de las descargas CSV: título, descripción, fuente, página que lo explica, número de filas, nombres de columna y fecha de la última actualización.</td></tr>
       <tr><td class="api-ruta">/datos/&lt;archivo&gt;.csv</td><td>Cada tabla en CSV (UTF-8, comas, punto decimal). Los nombres de archivo están en el catálogo.</td></tr>
+      <tr><td class="api-ruta">/catalogo.jsonld</td><td>Catálogo completo en <code>schema.org</code> (JSON-LD): cada conjunto de datos con descripción, fuente, cobertura geográfica y temporal, fechas, columnas y enlaces de descarga. <a href="/catalogo.jsonld">Abrir</a>.</td></tr>
+      <tr><td class="api-ruta">/catalogo.rdf</td><td>El mismo catálogo en DCAT-AP-ES (RDF/XML), el perfil que usa datos.gob.es, con temas de la taxonomía NTI-RISP. <a href="/catalogo.rdf">Abrir</a>.</td></tr>
+      <tr><td class="api-ruta">/openapi.json</td><td>Descripción OpenAPI 3.1 de todas estas rutas, con los valores válidos de cada parámetro. <a href="/openapi.json">Abrir</a>.</td></tr>
+      <tr><td class="api-ruta">/feed.xml</td><td>Novedades en Atom: conjuntos de datos nuevos o actualizados e investigaciones. Suscríbete en cualquier lector de RSS. <a href="/feed.xml">Abrir</a>.</td></tr>
       <tr><td class="api-ruta">/datasets.json</td><td>Catálogo de las páginas de datos del sitio, con título, descripción, categoría, URL y fecha.</td></tr>
       <tr><td class="api-ruta">/barrios.json</td><td>Indicadores de los barrios de la capital.</td></tr>
       <tr><td class="api-ruta">/barrios/&lt;barrio&gt;.json</td><td>Ficha completa de un barrio, con resumen, datos y fuentes. Ejemplo: <a href="/barrios/garrido-norte.json">/barrios/garrido-norte.json</a>.</td></tr>

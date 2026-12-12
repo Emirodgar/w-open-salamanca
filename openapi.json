@@ -1,0 +1,661 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "API de datos abiertos de Open Salamanca",
+  "version": "2026-12-12",
+  "summary": "Ficheros estáticos JSON, CSV y RDF sobre la ciudad y la provincia de Salamanca.",
+  "description": "Solo lectura, sin registro ni clave. Todas las rutas son ficheros estáticos con CORS abierto según el alojamiento. Licencia de los datos: CC BY 4.0, citando «Open Salamanca» y enlazando la página de origen.",
+  "license": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "contact": {
+   "name": "Open Salamanca",
+   "url": "https://opensalamanca.es/contacto"
+  }
+ },
+ "externalDocs": {
+  "description": "Documentación de la API",
+  "url": "https://opensalamanca.es/api-datos"
+ },
+ "servers": [
+  {
+   "url": "https://opensalamanca.es"
+  }
+ ],
+ "paths": {
+  "/datos/catalogo.json": {
+   "get": {
+    "summary": "Catálogo de descargas CSV",
+    "description": "Título, descripción, fuente, página, filas, columnas y fecha de actualización de cada CSV.",
+    "responses": {
+     "200": {
+      "description": "Fichero completo.",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": [
+          "object",
+          "array"
+         ]
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "No existe ese recurso."
+     }
+    }
+   }
+  },
+  "/datos/{archivo}.csv": {
+   "get": {
+    "summary": "Tabla en CSV",
+    "description": "UTF-8, separada por comas y con punto decimal. Los nombres de archivo están en /datos/catalogo.json.",
+    "responses": {
+     "200": {
+      "description": "Fichero completo.",
+      "content": {
+       "text/csv": {
+        "schema": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "No existe ese recurso."
+     }
+    },
+    "parameters": [
+     {
+      "name": "archivo",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "autobus-viajeros-anuales",
+        "autobus-viajeros-lineas-2025",
+        "barrios",
+        "centros-educativos-capital",
+        "centros-salud-capital",
+        "compromisos-gobierno-municipal",
+        "concejales-retribuciones",
+        "elecciones-autonomicas-2019-05",
+        "elecciones-autonomicas-2022-02",
+        "elecciones-europeas-2024-06",
+        "elecciones-generales-2019-11",
+        "elecciones-generales-2023-07",
+        "elecciones-generales-2026-11",
+        "elecciones-municipales-2019-05",
+        "elecciones-municipales-2023-05",
+        "elecciones-senado-2023-07",
+        "empresas-mayor-facturacion",
+        "farmacias-provincia",
+        "museos",
+        "padron-municipios-provincia",
+        "presupuesto-ayuntamiento-evolucion",
+        "renta-barrios-2024",
+        "residencias-mayores-provincia",
+        "tramites-ayuntamiento"
+       ]
+      },
+      "example": "barrios"
+     }
+    ]
+   }
+  },
+  "/datasets.json": {
+   "get": {
+    "summary": "Páginas de datos del sitio",
+    "description": "Título, descripción, categoría, URL y fecha de cada página de datos.",
+    "responses": {
+     "200": {
+      "description": "Fichero completo.",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": [
+          "object",
+          "array"
+         ]
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "No existe ese recurso."
+     }
+    }
+   }
+  },
+  "/catalogo.jsonld": {
+   "get": {
+    "summary": "Catálogo completo en schema.org",
+    "description": "DataCatalog con todos los Dataset del sitio, sus descargas, fuentes, cobertura y fechas.",
+    "responses": {
+     "200": {
+      "description": "Fichero completo.",
+      "content": {
+       "application/ld+json": {
+        "schema": {
+         "type": [
+          "object",
+          "array"
+         ]
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "No existe ese recurso."
+     }
+    }
+   }
+  },
+  "/catalogo.rdf": {
+   "get": {
+    "summary": "Catálogo completo en DCAT-AP-ES",
+    "description": "El mismo catálogo en RDF/XML con el perfil DCAT-AP-ES de datos.gob.es.",
+    "responses": {
+     "200": {
+      "description": "Fichero completo.",
+      "content": {
+       "application/rdf+xml": {}
+      }
+     },
+     "404": {
+      "description": "No existe ese recurso."
+     }
+    }
+   }
+  },
+  "/feed.xml": {
+   "get": {
+    "summary": "Novedades (Atom)",
+    "description": "Datasets nuevos o actualizados e investigaciones, de más reciente a más antiguo.",
+    "responses": {
+     "200": {
+      "description": "Fichero completo.",
+      "content": {
+       "application/atom+xml": {}
+      }
+     },
+     "404": {
+      "description": "No existe ese recurso."
+     }
+    }
+   }
+  },
+  "/barrios.json": {
+   "get": {
+    "summary": "Indicadores de los barrios",
+    "description": "Indicadores de los barrios de Salamanca capital.",
+    "responses": {
+     "200": {
+      "description": "Fichero completo.",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": [
+          "object",
+          "array"
+         ]
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "No existe ese recurso."
+     }
+    }
+   }
+  },
+  "/barrios/{barrio}.json": {
+   "get": {
+    "summary": "Ficha de un barrio",
+    "description": "Resumen, datos y fuentes de un barrio.",
+    "responses": {
+     "200": {
+      "description": "Fichero completo.",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": [
+          "object",
+          "array"
+         ]
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "No existe ese recurso."
+     }
+    },
+    "parameters": [
+     {
+      "name": "barrio",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "alamedilla",
+        "arrabal",
+        "blanco",
+        "buenos-aires",
+        "capuchinos",
+        "carmen",
+        "centro",
+        "chamberi",
+        "chinchibarra",
+        "ciudad-jardin",
+        "delicias",
+        "estacion",
+        "garrido-norte",
+        "garrido-sur",
+        "hospital",
+        "huerta-otea",
+        "la-fontana",
+        "la-vega",
+        "labradores",
+        "las-claras",
+        "los-alambres",
+        "oeste",
+        "pizarrales",
+        "prosperidad",
+        "puente-ladrillo",
+        "rollo",
+        "salesas",
+        "san-bernardo",
+        "san-esteban",
+        "san-isidro",
+        "san-jose",
+        "san-juan",
+        "san-vicente",
+        "sancti-spiritus",
+        "santo-tomas",
+        "tejares",
+        "tenerias",
+        "teso-de-la-feria",
+        "tormes",
+        "universidad",
+        "ursulas-san-marcos",
+        "vidal",
+        "vistahermosa",
+        "zurguen"
+       ]
+      },
+      "example": "garrido-norte"
+     }
+    ]
+   }
+  },
+  "/municipios-salamanca.json": {
+   "get": {
+    "summary": "Municipios principales",
+    "description": "Población, renta, variación y ganador de las municipales de los municipios principales de la provincia.",
+    "responses": {
+     "200": {
+      "description": "Fichero completo.",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": [
+          "object",
+          "array"
+         ]
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "No existe ese recurso."
+     }
+    }
+   }
+  },
+  "/municipios/{municipio}.json": {
+   "get": {
+    "summary": "Ficha de un municipio",
+    "description": "Ficha de un municipio con código INE, población, renta, paro, elecciones y servicios.",
+    "responses": {
+     "200": {
+      "description": "Fichero completo.",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": [
+          "object",
+          "array"
+         ]
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "No existe ese recurso."
+     }
+    },
+    "parameters": [
+     {
+      "name": "municipio",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "alba-de-tormes",
+        "bejar",
+        "cabrerizos",
+        "carbajosa-de-la-sagrada",
+        "ciudad-rodrigo",
+        "guijuelo",
+        "penaranda-de-bracamonte",
+        "santa-marta-de-tormes",
+        "terradillos",
+        "villamayor",
+        "villares-de-la-reina"
+       ]
+      },
+      "example": "guijuelo"
+     }
+    ]
+   }
+  },
+  "/elecciones/index.json": {
+   "get": {
+    "summary": "Elecciones disponibles",
+    "description": "Lista de elecciones con su identificador.",
+    "responses": {
+     "200": {
+      "description": "Fichero completo.",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": [
+          "object",
+          "array"
+         ]
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "No existe ese recurso."
+     }
+    }
+   }
+  },
+  "/elecciones/{eleccion}.json": {
+   "get": {
+    "summary": "Resultados de una elección",
+    "description": "Resultados en los municipios de la provincia.",
+    "responses": {
+     "200": {
+      "description": "Fichero completo.",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": [
+          "object",
+          "array"
+         ]
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "No existe ese recurso."
+     }
+    },
+    "parameters": [
+     {
+      "name": "eleccion",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "autonomicas-2019-05",
+        "autonomicas-2022-02",
+        "encuestas",
+        "europeas-2024-06",
+        "generales-2019-11",
+        "generales-2023-07",
+        "generales-2026-11",
+        "mesas-salamanca-capital-2023-07",
+        "municipales-2019-05",
+        "municipales-2023-05",
+        "proximas",
+        "senado-2023-07"
+       ]
+      },
+      "example": "municipales-2023-05"
+     }
+    ]
+   }
+  },
+  "/elecciones/politicos/{persona}.json": {
+   "get": {
+    "summary": "Ficha de un cargo político",
+    "description": "Ficha de un concejal o cargo político.",
+    "responses": {
+     "200": {
+      "description": "Fichero completo.",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": [
+          "object",
+          "array"
+         ]
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "No existe ese recurso."
+     }
+    },
+    "parameters": [
+     {
+      "name": "persona",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "alejandro-miguel-perez-de-la-sota",
+        "almudena-parres-cabrera",
+        "alvaro-antolin-montero",
+        "angel-fernandez-silva",
+        "angel-molina-martinez",
+        "carlos-garcia-carbayo",
+        "cesar-gomez-barthe-celada",
+        "concejales-indice",
+        "declaraciones-bienes",
+        "elvira-sanchez-sanchez",
+        "fernando-javier-rodriguez-alonso",
+        "fidel-frances-sanchez",
+        "ignacio-javier-rivas-serrano",
+        "jose-fernando-carabias-acosta",
+        "jose-luis-mateos-crespo",
+        "jose-maria-collados-grande",
+        "juan-jose-garcia-meilan",
+        "luis-sanchez-arevalo",
+        "maria-de-la-vega-villar",
+        "maria-de-los-angeles-carpio-perez",
+        "maria-del-carmen-seguin-kattan",
+        "maria-del-mar-fuentes-chaves",
+        "maria-garcia-gomez",
+        "maria-isabel-macias-tello",
+        "maria-jesus-santa-maria-trigo",
+        "maria-jose-coca-sanchez",
+        "maria-sanchez-gomez",
+        "miryam-rodriguez-lopez",
+        "roberto-martin-parra",
+        "votaciones-pleno"
+       ]
+      },
+      "example": "carlos-garcia-carbayo"
+     }
+    ]
+   }
+  },
+  "/empresas/{empresa}.json": {
+   "get": {
+    "summary": "Ficha de una empresa",
+    "description": "Ficha de una de las empresas con mayor facturación de la provincia.",
+    "responses": {
+     "200": {
+      "description": "Fichero completo.",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": [
+          "object",
+          "array"
+         ]
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "No existe ese recurso."
+     }
+    },
+    "parameters": [
+     {
+      "name": "empresa",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "abanico-guijuelo",
+        "aceinsa-salamanca",
+        "aceitunas-miroliva",
+        "agricola-anton",
+        "agrifeed",
+        "agro-traccion-vehiculos",
+        "agropecuaria-beher",
+        "aguas-de-san-joaquin",
+        "airworks-helicopters",
+        "aldeacharra",
+        "anferpa-cars",
+        "aurelio-castro-y-gonzalez",
+        "auto-salamanca",
+        "bellota-unico",
+        "bernabe-campal",
+        "bernardo-hernandez",
+        "biocarburantes-castilla-y-leon",
+        "calderon-y-ramos",
+        "campal-oil-gasoleos-y-lubricantes",
+        "canpipork",
+        "carbadis",
+        "carnicas-joselito",
+        "castellana-de-subproductos-carnicos",
+        "cauchos-bracamonte",
+        "cayo-rodriguez",
+        "cereales-martin-miguel",
+        "cesar-nieto-group",
+        "cipriano-hernandez",
+        "complejo-agroalimentario-bejar",
+        "construcciones-electricas-jara",
+        "construcciones-martobar",
+        "crespo-villoria",
+        "cuperal",
+        "dehesa-de-guijuelo",
+        "delin-mitel",
+        "distribuidora-de-alimentos-ganaderos-salamanca",
+        "dulca",
+        "embutidos-eusebio",
+        "embutidos-fermin",
+        "embutidos-fili",
+        "es-5-perez-santiago",
+        "etsa-global-logistics",
+        "eurodivisas",
+        "eurodivisas-corporacion",
+        "ganaderia-casaseca-2010",
+        "gestion-agro-ganadera",
+        "granja-rodriguez-serrano",
+        "grupo-corral-rendering",
+        "gruponani",
+        "helmantica",
+        "helmantica-de-cerrajeria",
+        "hermanos-julian-m",
+        "hermanos-recio",
+        "hijos-de-atilano-gonzalez",
+        "hispano-carnicas-salmantinas",
+        "ibericos-de-arauzo-2004",
+        "industrias-carnicas-iglesias",
+        "innovaporc",
+        "isidro-gonzalez-revilla",
+        "jamones-aljomar",
+        "jamones-y-embutidos-jaem",
+        "juan-manuel-hernandez",
+        "julian-martin",
+        "limpiezas-castilla-de-salamanca",
+        "lisardo-castro-martin",
+        "maes-honey-int",
+        "marcos-sotoserrano",
+        "matadero-de-guijuelo",
+        "matadero-fuentes-de-bejar",
+        "meins-consulting",
+        "minijuegos",
+        "mirat-combustibles",
+        "mirat-fertilizantes",
+        "montcasyer",
+        "mozarbez",
+        "msd-animal-health-salamanca",
+        "neumaticos-andres",
+        "new-fire-ice",
+        "nutcor-nutrients",
+        "oyrsa-soluciones",
+        "panelais-producciones",
+        "petroleos-bejar-oil",
+        "plasticos-durex",
+        "renaccia",
+        "revisan",
+        "rodrigo-sanchez-blazquez",
+        "salamanca-de-transportes",
+        "salamanca-expres",
+        "saloro",
+        "seauto",
+        "servcor-logistics",
+        "tecnicas-e-instalaciones-electricas-salamanca",
+        "ternepayo",
+        "ternera-de-salamanca",
+        "transformadores-gedelsa",
+        "vacuno-de-salamanca",
+        "vera-vieja",
+        "vigilantes-asociados-al-servicio-de-banca-y-empresas-vasbe",
+        "vilor-carreteras-y-firmes"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "/llms.txt": {
+   "get": {
+    "summary": "Resumen para asistentes de IA",
+    "description": "Índice en texto de todo el sitio.",
+    "responses": {
+     "200": {
+      "description": "Fichero completo.",
+      "content": {
+       "text/plain": {}
+      }
+     },
+     "404": {
+      "description": "No existe ese recurso."
+     }
+    }
+   }
+  }
+ }
+}
