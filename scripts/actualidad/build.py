@@ -49,7 +49,14 @@ USER_AGENT = "Mozilla/5.0 (compatible; OpenSalamancaBot/1.0; +https://opensalama
 
 CATEGORIAS = ["Sucesos", "Política", "Economía", "Cultura", "Deportes", "Sociedad", "Educación", "Urbanismo"]
 MAX_HITOS_MES = 8
-MAX_PREGUNTAS_NUEVAS = 2
+MAX_PREGUNTAS_NUEVAS = 1
+# Opina solo debe recoger temas de peso: como mucho una pregunta nueva por
+# semana, nunca más de MAX_ACTIVAS a la vez y solo si Gemini la puntúa alto
+# en los criterios de relevancia (ver CRITERIOS_OPINA). Es normal que pasen
+# semanas sin preguntas nuevas.
+DIAS_ENTRE_PREGUNTAS = 7
+MAX_ACTIVAS = 12
+PUNTUACION_MINIMA_OPINA = 8
 MAX_RETIRADAS = 3
 EDAD_MINIMA_RETIRADA_DIAS = 5
 
@@ -571,6 +578,11 @@ ESQ_OPINA = obj({
         "pregunta": S("STRING"),
         "opciones": lista(S("STRING")),
         "basado_en": S("STRING", enum=["actualidad.json", "eventos.json"]),
+        "ambito": S("STRING", enum=["ciudad", "provincia", "comarca", "municipio", "colectivo"]),
+        "debate_abierto": S("BOOLEAN"),
+        "decision_pendiente": S("BOOLEAN"),
+        "puntuacion": S("INTEGER"),
+        "justificacion": S("STRING"),
     })),
     "retirar": lista(obj({"id": S("STRING"), "motivo": S("STRING")})),
 })
@@ -595,6 +607,41 @@ def actualizar_opina(resumen, conceptos, eventos):
     activas = opina.get("preguntas", [])
     ids_usados = {p["id"] for p in activas} | {p["id"] for p in historico.get("preguntas_archivadas", [])}
 
+    # Límites deterministas: si no se cumplen, ni se pide pregunta nueva.
+    fechas = [f for f in (fecha_valida(p.get("fecha_creacion")) for p in activas) if f]
+    ultima = max(fechas) if fechas else None
+    cupo = MAX_PREGUNTAS_NUEVAS
+    if ultima and (HOY - ultima).days < DIAS_ENTRE_PREGUNTAS:
+        log(f"[opina] Última pregunta del {ultima}: no se crean nuevas hasta pasados {DIAS_ENTRE_PREGUNTAS} días.")
+        cupo = 0
+    elif len(activas) >= MAX_ACTIVAS:
+        log(f"[opina] {len(activas)} preguntas activas (máximo {MAX_ACTIVAS}): no se crean nuevas.")
+        cupo = 0
+
+    if cupo == 0:
+        instrucciones_nuevas = "devuelve una lista VACÍA: hoy no toca crear preguntas."
+    else:
+        instrucciones_nuevas = f"""como máximo {cupo} pregunta nueva, y lo normal es \
+devolver una lista vacía: /opina no se rellena por rellenar. Solo merece una pregunta un tema IMPORTANTE para \
+Salamanca que cumpla TODO esto:
+- Afecta a mucha gente de la ciudad o de la provincia (vivienda, sanidad, transporte, empleo, impuestos, \
+urbanismo, servicios públicos, grandes inversiones o proyectos), no a un pueblo pequeño ni a un colectivo reducido.
+- Hay un debate real con posturas enfrentadas razonables, o una decisión pública aún pendiente en la que la \
+opinión vecinal cuenta. El reparto de votos debe decir algo que no se sepa ya.
+- Seguirá vigente durante semanas, no se agota en unos días.
+- No hay ya una pregunta activa o archivada sobre el mismo asunto (revisa la lista e ids de arriba).
+DESCARTA SIEMPRE: sucesos y accidentes concretos, resultados o rachas deportivas, fichajes y entrenadores, \
+concursos, galas, fiestas, campañas navideñas o comerciales, actos conmemorativos, iniciativas solidarias, \
+nombramientos sin polémica, el tiempo, y cualquier pregunta cuya respuesta sea obvia o casi unánime (\
+"¿cree que X es importante?", "¿deberían las autoridades reforzar Y?", "¿beneficia Z al comercio?").
+Para cada propuesta rellena "ambito", "debate_abierto", "decision_pendiente", "puntuacion" (1-10, donde 8 \
+o más significa que es de los temas más relevantes del mes para la ciudad; sé exigente, la mayoría de \
+temas están entre 3 y 6) y "justificacion" (una frase: por qué el resultado será útil). Formato: "id" corto \
+en kebab-case terminado en el año (p.ej. "ferias-salamanca-2026"), "pregunta" cerrada, en segunda persona \
+del singular de cortesía o impersonal, que incluya en la propia frase el contexto necesario para entenderla; \
+3-5 "opciones" con redacción neutral que no induzca la respuesta y que representen posturas reales distintas \
+(incluye una salida tipo "No tengo suficiente información" cuando proceda); "basado_en" indica el fichero de origen."""
+
     prompt = f"""FECHA DE EJECUCIÓN: {HOY.isoformat()}
 
 RESUMEN DE LA ACTUALIDAD RECIENTE:
@@ -612,16 +659,7 @@ PREGUNTAS ACTIVAS EN /opina (con su fecha de creación):
 IDS YA USADOS (no repetir): {sorted(ids_usados)}
 
 TAREA
-A) "nuevas": propón como máximo {MAX_PREGUNTAS_NUEVAS} preguntas nuevas. BARRA DE CALIDAD ESTRICTA: solo si la \
-distribución de respuestas puede aportar una conclusión de interés real sobre la ciudad y está ligada a una noticia, \
-decisión o evento local concreto (un evento próximo con opciones reales entre las que elegir; una decisión o \
-resultado local con posturas claras). Descarta la charla trivial (tiempo, humor genérico, cosas obvias) y las \
-preguntas sobre temas que ya tenga una pregunta activa. Es PREFERIBLE devolver una lista vacía a rellenar con una \
-pregunta floja; ante la duda, no la añadas. Formato: "id" corto en kebab-case terminado en el año (p.ej. \
-"ferias-salamanca-2026"), "pregunta" cerrada, en segunda persona del singular de cortesía o impersonal, que \
-incluya en la propia frase el contexto necesario para entenderla; 3-5 "opciones" con redacción neutral que no \
-induzca la respuesta (incluye una salida tipo "No tengo suficiente información" cuando proceda); "basado_en" \
-indica el fichero de origen.
+A) "nuevas": {instrucciones_nuevas}
 B) "retirar": ids de preguntas ACTIVAS que ya no son de actualidad (el evento pasó, el tema quedó resuelto u \
 obsoleto). El criterio es relevancia, no antigüedad: no retires una pregunta solo porque lleve semanas si el tema \
 sigue vigente. Máximo {MAX_RETIRADAS}. Lista vacía si no hay ninguna."""
@@ -656,8 +694,14 @@ sigue vigente. Máximo {MAX_RETIRADAS}. Lista vacía si no hay ninguna."""
             f"PENDIENTE (manual): wrangler kv key put \"closed:{p['id']}\" \"1\" --namespace-id=<id>")
 
     añadidas = 0
-    for n in r.get("nuevas", [])[:MAX_PREGUNTAS_NUEVAS]:
+    for n in r.get("nuevas", [])[:cupo]:
         pid = (n.get("id") or "").strip()
+        nota = n.get("puntuacion") or 0
+        if (nota < PUNTUACION_MINIMA_OPINA or n.get("ambito") not in ("ciudad", "provincia")
+                or not (n.get("debate_abierto") or n.get("decision_pendiente"))):
+            log(f"[opina] Descartada {pid or '?'} (puntuación {nota}, ámbito {n.get('ambito')}): "
+                f"{n.get('justificacion', '')}")
+            continue
         ops = [o.strip() for o in n.get("opciones", []) if o.strip()]
         if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", pid) or pid in ids_usados:
             continue
