@@ -5311,6 +5311,22 @@
       <dct:format><dct:IMT><rdf:value>application/json</rdf:value><rdfs:label>JSON</rdfs:label></dct:IMT></dct:format>
       <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
     </dcat:Distribution></dcat:distribution>
+    <dcat:distribution><dcat:Distribution rdf:about="https://opensalamanca.es/datos/indice-calidad-vida-indicadores.csv">
+      <dct:title xml:lang="es">Índice de calidad de vida: los 16 indicadores de Salamanca y seis capitales</dct:title>
+      <dcat:accessURL rdf:resource="https://opensalamanca.es/indice-calidad-vida-salamanca"/>
+      <dcat:downloadURL rdf:resource="https://opensalamanca.es/datos/indice-calidad-vida-indicadores.csv"/>
+      <dcat:mediaType rdf:resource="http://www.iana.org/assignments/media-types/text/csv"/>
+      <dct:format><dct:IMT><rdf:value>text/csv</rdf:value><rdfs:label>CSV</rdfs:label></dct:IMT></dct:format>
+      <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    </dcat:Distribution></dcat:distribution>
+    <dcat:distribution><dcat:Distribution rdf:about="https://opensalamanca.es/datos/indice-calidad-vida-puntuaciones.csv">
+      <dct:title xml:lang="es">Índice de calidad de vida: puntuación y puesto de cada ciudad</dct:title>
+      <dcat:accessURL rdf:resource="https://opensalamanca.es/indice-calidad-vida-salamanca"/>
+      <dcat:downloadURL rdf:resource="https://opensalamanca.es/datos/indice-calidad-vida-puntuaciones.csv"/>
+      <dcat:mediaType rdf:resource="http://www.iana.org/assignments/media-types/text/csv"/>
+      <dct:format><dct:IMT><rdf:value>text/csv</rdf:value><rdfs:label>CSV</rdfs:label></dct:IMT></dct:format>
+      <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    </dcat:Distribution></dcat:distribution>
   </dcat:Dataset></dcat:dataset>
   <dcat:dataset><dcat:Dataset rdf:about="https://opensalamanca.es/investigaciones/alfoz-salamanca#dataset">
     <dct:identifier>https://opensalamanca.es/investigaciones/alfoz-salamanca#dataset</dct:identifier>

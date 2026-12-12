@@ -11240,12 +11240,132 @@
    "datePublished": "2026-12-12",
    "dateModified": "2026-12-12",
    "version": "2026-12-12",
+   "variableMeasured": [
+    {
+     "@type": "PropertyValue",
+     "name": "dimension"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "indicador"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "unidad"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "anio"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "mejor_si"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Salamanca"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Ávila"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Zamora"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "León"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Burgos"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Cáceres"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Segovia"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "fuente"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "fuente_url"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "configuracion"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "ciudad"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "puesto"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "indice"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Economía y empleo"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Acceso a la vivienda"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Salud y servicios públicos"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Medio ambiente"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Educación"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Movilidad"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Seguridad"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Cultura y ocio"
+    }
+   ],
    "distribution": [
     {
      "@type": "DataDownload",
      "name": "indice-open-salamanca.json (JSON)",
      "contentUrl": "https://opensalamanca.es/indice-open-salamanca.json",
      "encodingFormat": "application/json"
+    },
+    {
+     "@type": "DataDownload",
+     "name": "Índice de calidad de vida: los 16 indicadores de Salamanca y seis capitales",
+     "contentUrl": "https://opensalamanca.es/datos/indice-calidad-vida-indicadores.csv",
+     "encodingFormat": "text/csv",
+     "description": "Valor de cada indicador del Índice Open Salamanca (renta, paro, esfuerzo de la vivienda, esperanza de vida, calidad del aire, estudios, movilidad, delitos y gasto municipal) en Salamanca, Ávila, Zamora, León, Burgos, Cáceres y Segovia, con año, unidad y fuente."
+    },
+    {
+     "@type": "DataDownload",
+     "name": "Índice de calidad de vida: puntuación y puesto de cada ciudad",
+     "contentUrl": "https://opensalamanca.es/datos/indice-calidad-vida-puntuaciones.csv",
+     "encodingFormat": "text/csv",
+     "description": "Puntuación de 0 a 100 por dimensión, índice y puesto de las siete ciudades con los pesos propuestos por Open Salamanca y con las cuatro configuraciones alternativas."
     }
    ]
   },
