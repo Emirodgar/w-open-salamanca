@@ -644,6 +644,58 @@
    "actualizado": "2026-12-12"
   },
   {
+   "archivo": "indice-calidad-vida-indicadores",
+   "url": "/datos/indice-calidad-vida-indicadores.csv",
+   "tema": "Economía",
+   "titulo": "Índice de calidad de vida: los 16 indicadores de Salamanca y seis capitales",
+   "descripcion": "Valor de cada indicador del Índice Open Salamanca (renta, paro, esfuerzo de la vivienda, esperanza de vida, calidad del aire, estudios, movilidad, delitos y gasto municipal) en Salamanca, Ávila, Zamora, León, Burgos, Cáceres y Segovia, con año, unidad y fuente.",
+   "pagina": "/indice-calidad-vida-salamanca",
+   "fuente": "INE (Indicadores Urbanos y ADRH), Agencia Tributaria, Ministerio de Vivienda, Ministerio del Interior, MITECO y Ministerio de Hacienda (CONPREL)",
+   "filas": 16,
+   "columnas": [
+    "dimension",
+    "indicador",
+    "unidad",
+    "anio",
+    "mejor_si",
+    "Salamanca",
+    "Ávila",
+    "Zamora",
+    "León",
+    "Burgos",
+    "Cáceres",
+    "Segovia",
+    "fuente",
+    "fuente_url"
+   ],
+   "actualizado": "2026-12-12"
+  },
+  {
+   "archivo": "indice-calidad-vida-puntuaciones",
+   "url": "/datos/indice-calidad-vida-puntuaciones.csv",
+   "tema": "Economía",
+   "titulo": "Índice de calidad de vida: puntuación y puesto de cada ciudad",
+   "descripcion": "Puntuación de 0 a 100 por dimensión, índice y puesto de las siete ciudades con los pesos propuestos por Open Salamanca y con las cuatro configuraciones alternativas.",
+   "pagina": "/indice-calidad-vida-salamanca",
+   "fuente": "Open Salamanca, a partir de los indicadores oficiales del índice",
+   "filas": 35,
+   "columnas": [
+    "configuracion",
+    "ciudad",
+    "puesto",
+    "indice",
+    "Economía y empleo",
+    "Acceso a la vivienda",
+    "Salud y servicios públicos",
+    "Medio ambiente",
+    "Educación",
+    "Movilidad",
+    "Seguridad",
+    "Cultura y ocio"
+   ],
+   "actualizado": "2026-12-12"
+  },
+  {
    "archivo": "residencias-mayores-provincia",
    "url": "/datos/residencias-mayores-provincia.csv",
    "tema": "Servicios sociales",

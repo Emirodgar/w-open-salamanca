@@ -117,6 +117,43 @@ def presupuestos():
     return filas
 
 
+def redondear(v, dec):
+    """Redondeo convencional (la mitad hacia arriba), como toLocaleString en la página."""
+    from decimal import Decimal, ROUND_HALF_UP
+    q = Decimal(str(v)).quantize(Decimal(1).scaleb(-dec), rounding=ROUND_HALF_UP)
+    return int(q) if dec == 0 else float(q)
+
+
+def indice_indicadores():
+    d = leer("indice-open-salamanca.json")
+    dims = {x["id"]: x["nombre"] for x in d["dimensiones"]}
+    filas = []
+    for i in d["indicadores"]:
+        fila = {"dimension": dims[i["dimension"]], "indicador": i["nombre"], "unidad": i["unidad"],
+                "anio": i["anio"], "mejor_si": "alto" if i["sentido"] > 0 else "bajo"}
+        for c in d["ciudades"]:
+            v = i["valores"][c["id"]]
+            fila[c["nombre"]] = None if v is None else redondear(v, i["decimales"])
+        fila["fuente"] = i["fuente"]
+        fila["fuente_url"] = i["fuente_url"]
+        filas.append(fila)
+    return filas
+
+
+def indice_puntuaciones():
+    d = leer("indice-open-salamanca.json")
+    nombres = {c["id"]: c["nombre"] for c in d["ciudades"]}
+    dims = {x["id"]: x["nombre"] for x in d["dimensiones"]}
+    filas = []
+    for p in d["presets"]:
+        res = d["resultados"][p["id"]]["puntuaciones"]
+        for c in sorted(res, key=lambda c: res[c]["puesto"]):
+            fila = {"configuracion": p["nombre"], "ciudad": nombres[c], "puesto": res[c]["puesto"], "indice": res[c]["indice"]}
+            fila.update({dims[k]: v for k, v in res[c]["dimensiones"].items()})
+            filas.append(fila)
+    return filas
+
+
 def museos():
     d = leer("museos-salamanca.json")
     return ([{"ambito": "capital", **aplanar(x)} for x in d["capital"]] +
@@ -231,6 +268,24 @@ CATALOGO = [
         "pagina": "/ranking-empresas-facturacion",
         "fuente": "InfoNIF (Economía3), ranking de ventas de empresas de Salamanca 2024; cifras de ventas de elEconomista y otras fuentes citadas en cada fila",
         "filas": lista("_data/empresas_indice.json", "empresas"),
+    },
+    {
+        "archivo": "indice-calidad-vida-indicadores",
+        "tema": "Economía",
+        "titulo": "Índice de calidad de vida: los 16 indicadores de Salamanca y seis capitales",
+        "descripcion": "Valor de cada indicador del Índice Open Salamanca (renta, paro, esfuerzo de la vivienda, esperanza de vida, calidad del aire, estudios, movilidad, delitos y gasto municipal) en Salamanca, Ávila, Zamora, León, Burgos, Cáceres y Segovia, con año, unidad y fuente.",
+        "pagina": "/indice-calidad-vida-salamanca",
+        "fuente": "INE (Indicadores Urbanos y ADRH), Agencia Tributaria, Ministerio de Vivienda, Ministerio del Interior, MITECO y Ministerio de Hacienda (CONPREL)",
+        "filas": indice_indicadores,
+    },
+    {
+        "archivo": "indice-calidad-vida-puntuaciones",
+        "tema": "Economía",
+        "titulo": "Índice de calidad de vida: puntuación y puesto de cada ciudad",
+        "descripcion": "Puntuación de 0 a 100 por dimensión, índice y puesto de las siete ciudades con los pesos propuestos por Open Salamanca y con las cuatro configuraciones alternativas.",
+        "pagina": "/indice-calidad-vida-salamanca",
+        "fuente": "Open Salamanca, a partir de los indicadores oficiales del índice",
+        "filas": indice_puntuaciones,
     },
     {
         "archivo": "residencias-mayores-provincia",
