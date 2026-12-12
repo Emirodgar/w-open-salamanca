@@ -204,7 +204,6 @@
             "geo": { "@type": "GeoCoordinates", "latitude": 40.9701, "longitude": -5.6635 }
           }
           {%- endif %}
-          }
           {%- if page.dataset_temporal %},
           "temporalCoverage": {{ page.dataset_temporal | jsonify }}
           {%- endif %}
