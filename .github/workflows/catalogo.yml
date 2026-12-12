@@ -1,4 +1,4 @@
-name: Regenerar catálogo, feed y OpenAPI
+name: Regenerar catálogo, feed, OpenAPI, GeoJSON, identificadores y tablas estáticas
 
 on:
   # Los pushes de otros workflows (GITHUB_TOKEN) no disparan este evento: el
@@ -10,6 +10,12 @@ on:
       - '_data/csv_catalogo.json'
       - '_data/investigaciones.json'
       - 'scripts/catalogo/**'
+      - 'scripts/estatico/**'
+      - 'scripts/identificadores/**'
+      - '*.json'
+      - 'elecciones/*.json'
+      - '_data/barrios/**'
+      - '_data/municipios/**'
   schedule:
     - cron: '53 11 * * *'
   workflow_dispatch: {}
@@ -33,20 +39,22 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Generar catálogo
+      - name: Generar tablas estáticas, GeoJSON, identificadores y catálogo
         run: |
           pip install pyyaml
+          python3 scripts/estatico/tablas.py
+          python3 scripts/identificadores/generar_geo_ids.py
           python3 scripts/catalogo/generar_catalogo.py
 
       - name: Commit si hay cambios
         run: |
-          git add catalogo.jsonld catalogo.rdf feed.xml openapi.json _data/catalogo_datos.json
+          git add catalogo.jsonld catalogo.rdf feed.xml openapi.json _data/catalogo_datos.json _includes/estatico geo id _data/wikidata_barrios.json
           if git diff --cached --quiet; then
             echo "Sin cambios."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git commit -m "Regenera catálogo de datos, feed y OpenAPI"
+          git commit -m "Regenera catálogo, feed, OpenAPI, GeoJSON, identificadores y tablas estáticas"
           git pull --rebase
           git push
