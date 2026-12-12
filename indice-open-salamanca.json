@@ -1,0 +1,1134 @@
+{
+ "metadata": {
+  "titulo": "Índice Open Salamanca de calidad de vida, edición 2026",
+  "descripcion": "Compara Salamanca con seis capitales de tamaño y perfil parecidos (Ávila, Zamora, León, Burgos, Cáceres y Segovia) en 16 indicadores oficiales agrupados en 8 dimensiones.",
+  "metodo": "Cada indicador se pasa a una escala de 0 a 100 entre las siete ciudades (100 = mejor valor de las siete, 0 = peor). La puntuación de una dimensión es la media de sus indicadores con dato; el índice es la media ponderada de las dimensiones. Es una comparación relativa entre estas siete ciudades: un 0 no significa que la ciudad esté mal en términos absolutos.",
+  "edicion": "2026",
+  "generado": "2026-12-12",
+  "licencia": "CC BY 4.0, citando Open Salamanca"
+ },
+ "ciudades": [
+  {
+   "id": "salamanca",
+   "nombre": "Salamanca",
+   "ine": "37274"
+  },
+  {
+   "id": "avila",
+   "nombre": "Ávila",
+   "ine": "05019"
+  },
+  {
+   "id": "zamora",
+   "nombre": "Zamora",
+   "ine": "49275"
+  },
+  {
+   "id": "leon",
+   "nombre": "León",
+   "ine": "24089"
+  },
+  {
+   "id": "burgos",
+   "nombre": "Burgos",
+   "ine": "09059"
+  },
+  {
+   "id": "caceres",
+   "nombre": "Cáceres",
+   "ine": "10037"
+  },
+  {
+   "id": "segovia",
+   "nombre": "Segovia",
+   "ine": "40194"
+  }
+ ],
+ "dimensiones": [
+  {
+   "id": "economia",
+   "nombre": "Economía y empleo",
+   "peso": 20,
+   "justificacion": "Los ingresos y el empleo condicionan casi todo lo demás: qué vivienda te puedes permitir, si puedes quedarte en la ciudad y cuánto margen tiene un hogar. Por eso comparte el peso más alto con la vivienda."
+  },
+  {
+   "id": "vivienda",
+   "nombre": "Acceso a la vivienda",
+   "peso": 20,
+   "justificacion": "Es la partida más grande del gasto de los hogares y la que más ha cambiado en los últimos años. Se mide como esfuerzo (precio frente a la renta de la propia ciudad), no como precio a secas: una vivienda cara en una ciudad rica pesa menos que una algo más barata en una ciudad con rentas bajas."
+  },
+  {
+   "id": "salud",
+   "nombre": "Salud y servicios públicos",
+   "peso": 15,
+   "justificacion": "La esperanza de vida resume la salud de una población mejor que cualquier recuento de centros. Pesa algo menos que economía y vivienda porque buena parte de la sanidad depende de la comunidad autónoma, no de la ciudad, y las siete ciudades tienen hospital de referencia."
+  },
+  {
+   "id": "medio_ambiente",
+   "nombre": "Medio ambiente",
+   "peso": 10,
+   "justificacion": "La calidad del aire es la variable ambiental con efecto más directo y mejor medido sobre la salud. Las siete ciudades están muy por debajo de los límites legales, así que las diferencias entre ellas son pequeñas en términos absolutos."
+  },
+  {
+   "id": "educacion",
+   "nombre": "Educación",
+   "peso": 10,
+   "justificacion": "El nivel de estudios de la población adulta mide el capital humano de la ciudad, que se relaciona con empleo, renta y salud. No se incluyen resultados escolares porque no se publican por municipio."
+  },
+  {
+   "id": "movilidad",
+   "nombre": "Movilidad",
+   "peso": 10,
+   "justificacion": "Cuánta gente puede ir a trabajar a pie o en transporte público, y cuánto tarda, dice mucho de cómo está hecha una ciudad. Los datos son de 2021, el último censo que lo pregunta."
+  },
+  {
+   "id": "seguridad",
+   "nombre": "Seguridad",
+   "peso": 10,
+   "justificacion": "Las siete son ciudades seguras en comparación con la media española; las diferencias existen pero no son grandes. Se separa el total de infracciones de los delitos violentos, que son los que más afectan a la percepción de seguridad."
+  },
+  {
+   "id": "cultura",
+   "nombre": "Cultura y ocio",
+   "peso": 5,
+   "justificacion": "Es la dimensión peor medida: no hay una estadística municipal comparable de oferta cultural, así que se usa el gasto del ayuntamiento en cultura y deporte por habitante. Por eso pesa menos."
+  }
+ ],
+ "presets": [
+  {
+   "id": "open",
+   "nombre": "Propuesta Open Salamanca",
+   "pesos": {
+    "economia": 20,
+    "vivienda": 20,
+    "salud": 15,
+    "medio_ambiente": 10,
+    "educacion": 10,
+    "movilidad": 10,
+    "seguridad": 10,
+    "cultura": 5
+   }
+  },
+  {
+   "id": "iguales",
+   "nombre": "Todas pesan lo mismo",
+   "pesos": {
+    "economia": 12.5,
+    "vivienda": 12.5,
+    "salud": 12.5,
+    "medio_ambiente": 12.5,
+    "educacion": 12.5,
+    "movilidad": 12.5,
+    "seguridad": 12.5,
+    "cultura": 12.5
+   }
+  },
+  {
+   "id": "familia",
+   "nombre": "Familia con hijos",
+   "pesos": {
+    "economia": 20,
+    "vivienda": 25,
+    "salud": 10,
+    "medio_ambiente": 5,
+    "educacion": 20,
+    "movilidad": 5,
+    "seguridad": 10,
+    "cultura": 5
+   }
+  },
+  {
+   "id": "mayores",
+   "nombre": "Personas mayores",
+   "pesos": {
+    "economia": 5,
+    "vivienda": 10,
+    "salud": 30,
+    "medio_ambiente": 15,
+    "educacion": 5,
+    "movilidad": 15,
+    "seguridad": 15,
+    "cultura": 5
+   }
+  },
+  {
+   "id": "joven",
+   "nombre": "Joven que busca su primer empleo",
+   "pesos": {
+    "economia": 30,
+    "vivienda": 30,
+    "salud": 5,
+    "medio_ambiente": 5,
+    "educacion": 5,
+    "movilidad": 10,
+    "seguridad": 5,
+    "cultura": 10
+   }
+  }
+ ],
+ "indicadores": [
+  {
+   "id": "paro",
+   "dimension": "economia",
+   "nombre": "Tasa de paro",
+   "unidad": "% de la población activa",
+   "sentido": -1,
+   "anio": "2025",
+   "fuente": "INE, Indicadores Urbanos (grandes municipios), tabla 69331",
+   "fuente_url": "https://www.ine.es/jaxiT3/Tabla.htm?t=69331",
+   "nota": "Estimación del INE para cada municipio a partir de la EPA y de registros administrativos. No es el paro registrado en el SEPE.",
+   "decimales": 1,
+   "valores": {
+    "salamanca": 9.38,
+    "avila": 7.64,
+    "zamora": 12.45,
+    "leon": 10.83,
+    "burgos": 7.8,
+    "caceres": 15.61,
+    "segovia": 7.52
+   }
+  },
+  {
+   "id": "renta",
+   "dimension": "economia",
+   "nombre": "Renta neta media por unidad de consumo",
+   "unidad": "euros al año",
+   "sentido": 1,
+   "anio": 2024,
+   "fuente": "INE, Atlas de distribución de renta de los hogares 2024",
+   "fuente_url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177088&menu=ultiDatos&idp=1254735976608",
+   "nota": "Renta del hogar dividida por la escala de la OCDE modificada (1 por el primer adulto, 0,5 por cada otra persona de 14 o más años y 0,3 por cada menor), para comparar hogares de distinto tamaño.",
+   "decimales": 0,
+   "valores": {
+    "salamanca": 22608.0,
+    "avila": 23143.0,
+    "zamora": 22508.0,
+    "leon": 24786.0,
+    "burgos": 25321.0,
+    "caceres": 23214.0,
+    "segovia": 23847.0
+   }
+  },
+  {
+   "id": "pobreza",
+   "dimension": "economia",
+   "nombre": "Población con ingresos bajos",
+   "unidad": "% con ingresos por unidad de consumo por debajo del 60 % de la mediana",
+   "sentido": -1,
+   "anio": 2024,
+   "fuente": "INE, Atlas de distribución de renta de los hogares 2024",
+   "fuente_url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177088&menu=ultiDatos&idp=1254735976608",
+   "nota": "El umbral es el 60 % de la mediana nacional, el mismo para las siete ciudades. Es la medida habitual de riesgo de pobreza relativa.",
+   "decimales": 1,
+   "valores": {
+    "salamanca": 21.8,
+    "avila": 19.3,
+    "zamora": 19.6,
+    "leon": 17.8,
+    "burgos": 13.4,
+    "caceres": 17.5,
+    "segovia": 19.6
+   }
+  },
+  {
+   "id": "esfuerzo_alquiler",
+   "dimension": "vivienda",
+   "nombre": "Esfuerzo del alquiler",
+   "unidad": "% de la renta media del hogar",
+   "sentido": -1,
+   "anio": 2024,
+   "fuente": "Agencia Tributaria (alquiler medio declarado en el IRPF 2024) e INE (ADRH 2024, renta neta media por hogar)",
+   "fuente_url": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfvivienda/2024/jrubik646e6303b80e61eaf1990d4fa2ce4e957c5965bb.html",
+   "nota": "Alquiler medio anual de los contratos de vivienda habitual en vigor, dividido por la renta neta media de los hogares de la ciudad. Incluye contratos antiguos: el alquiler de un contrato nuevo es más alto.",
+   "decimales": 1,
+   "valores": {
+    "salamanca": 19.0286,
+    "avila": 16.0981,
+    "zamora": 14.8702,
+    "leon": 15.9106,
+    "burgos": 16.1316,
+    "caceres": 15.8019,
+    "segovia": 18.0406
+   }
+  },
+  {
+   "id": "esfuerzo_compra",
+   "dimension": "vivienda",
+   "nombre": "Años de renta para comprar una vivienda de 90 m²",
+   "unidad": "años de renta neta media del hogar",
+   "sentido": -1,
+   "anio": 2025,
+   "fuente": "Ministerio de Vivienda (valor tasado de la vivienda libre, media de 2025) e INE (ADRH 2024)",
+   "fuente_url": "https://cdn.transportes.gob.es/estadistica/BoletinOnline2/35103500.xls",
+   "nota": "Valor tasado medio por m² (media de los cuatro trimestres de 2025, cálculo propio) × 90 m², dividido por la renta neta media del hogar. En Segovia hay pocas tasaciones por trimestre (130-178) y el valor oscila más.",
+   "decimales": 1,
+   "valores": {
+    "salamanca": 4.8861,
+    "avila": 3.5306,
+    "zamora": 3.1574,
+    "leon": 3.4418,
+    "burgos": 3.8682,
+    "caceres": 3.2649,
+    "segovia": 4.2337
+   }
+  },
+  {
+   "id": "esperanza_vida",
+   "dimension": "salud",
+   "nombre": "Esperanza de vida al nacer",
+   "unidad": "años",
+   "sentido": 1,
+   "anio": "2021-2023",
+   "fuente": "INE, Indicadores Urbanos (grandes municipios), tabla 69329",
+   "fuente_url": "https://www.ine.es/jaxiT3/Tabla.htm?t=69329",
+   "nota": "Último año publicado por el INE para cada ciudad: 2023 salvo Ávila (2021). Segovia no tiene dato y su puntuación de salud sale solo del otro indicador.",
+   "decimales": 2,
+   "valores": {
+    "salamanca": 84.72,
+    "avila": 83.79,
+    "zamora": 84.77,
+    "leon": 83.9,
+    "burgos": 84.33,
+    "caceres": 83.38,
+    "segovia": null
+   }
+  },
+  {
+   "id": "gasto_social",
+   "dimension": "salud",
+   "nombre": "Gasto municipal en servicios sociales por habitante",
+   "unidad": "euros por habitante",
+   "sentido": 1,
+   "anio": 2024,
+   "fuente": "Ministerio de Hacienda, CONPREL: liquidación del presupuesto municipal consolidado 2024, política de gasto 23",
+   "fuente_url": "https://www.hacienda.gob.es/es-ES/CDI/Paginas/SistemasFinanciacionDeuda/InformacionEELLs/DatosPresupuestarios.aspx",
+   "nota": "Obligaciones reconocidas netas del ayuntamiento en servicios sociales y promoción social. Mide el esfuerzo municipal, no la calidad del servicio, y no incluye lo que pagan la comunidad autónoma o la Diputación.",
+   "decimales": 0,
+   "valores": {
+    "salamanca": 122.8159,
+    "avila": 119.0711,
+    "zamora": 111.038,
+    "leon": 118.6103,
+    "burgos": 103.0741,
+    "caceres": 70.7803,
+    "segovia": 102.0881
+   }
+  },
+  {
+   "id": "no2",
+   "dimension": "medio_ambiente",
+   "nombre": "Dióxido de nitrógeno (NO₂)",
+   "unidad": "µg/m³, media anual",
+   "sentido": -1,
+   "anio": 2024,
+   "fuente": "MITECO, datos oficiales validados de calidad del aire 2024 (ficheros horarios y diarios por estación)",
+   "fuente_url": "https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/atmosfera-y-calidad-del-aire/evaluacion-y-datos-de-calidad-del-aire/datos/datos-oficiales-2024.html",
+   "nota": "Estaciones: Salamanca: Salamanca 5 (tráfico) y Salamanca 6 (fondo suburbana); Ávila: Ávila 2 (fondo suburbana); Zamora: Zamora 2 (tráfico); León: Barrio Pinilla (tráfico) y León 4 (fondo suburbana); Burgos: Burgos 4 (fondo) y Burgos 6 (tráfico); Cáceres: Cáceres (fondo); Segovia: Segovia 2 (tráfico). Se usa 2024 porque los datos oficiales de 2025 no traen la estación de Cáceres. Cáceres (75 % de datos válidos) y la estación Burgos 6 (83-84 %) no llegan al 90 % de cobertura que pide la normativa para una media anual.",
+   "decimales": 1,
+   "valores": {
+    "salamanca": 8.0,
+    "avila": 6.6,
+    "zamora": 9.0,
+    "leon": 13.8,
+    "burgos": 12.3,
+    "caceres": 5.2,
+    "segovia": 11.4
+   }
+  },
+  {
+   "id": "pm10",
+   "dimension": "medio_ambiente",
+   "nombre": "Partículas PM10",
+   "unidad": "µg/m³, media anual",
+   "sentido": -1,
+   "anio": 2024,
+   "fuente": "MITECO, datos oficiales validados de calidad del aire 2024 (ficheros horarios y diarios por estación)",
+   "fuente_url": "https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/atmosfera-y-calidad-del-aire/evaluacion-y-datos-de-calidad-del-aire/datos/datos-oficiales-2024.html",
+   "nota": "Mismas estaciones que el NO₂. El PM2,5 no se usa porque Ávila, Zamora, Cáceres y Segovia no lo midieron en 2024.",
+   "decimales": 1,
+   "valores": {
+    "salamanca": 13.2,
+    "avila": 14.6,
+    "zamora": 11.4,
+    "leon": 15.6,
+    "burgos": 13.2,
+    "caceres": 17.0,
+    "segovia": 17.4
+   }
+  },
+  {
+   "id": "estudios_superiores",
+   "dimension": "educacion",
+   "nombre": "Adultos con estudios superiores",
+   "unidad": "% de la población de 25 a 64 años",
+   "sentido": 1,
+   "anio": "2024",
+   "fuente": "INE, Indicadores Urbanos (grandes municipios), tabla 69332",
+   "fuente_url": "https://www.ine.es/jaxiT3/Tabla.htm?t=69332",
+   "nota": "Formación profesional de grado superior, grado universitario, máster o doctorado (CINE 5-8).",
+   "decimales": 1,
+   "valores": {
+    "salamanca": 53.8,
+    "avila": 46.4,
+    "zamora": 46.8,
+    "leon": 51.5,
+    "burgos": 55.4,
+    "caceres": 51.7,
+    "segovia": 47.9
+   }
+  },
+  {
+   "id": "estudios_basicos",
+   "dimension": "educacion",
+   "nombre": "Adultos con estudios básicos como máximo",
+   "unidad": "% de la población de 25 a 64 años",
+   "sentido": -1,
+   "anio": "2024",
+   "fuente": "INE, Indicadores Urbanos (grandes municipios), tabla 69332",
+   "fuente_url": "https://www.ine.es/jaxiT3/Tabla.htm?t=69332",
+   "nota": "Como mucho la ESO o equivalente (CINE 0-2).",
+   "decimales": 1,
+   "valores": {
+    "salamanca": 26.8,
+    "avila": 30.2,
+    "zamora": 32.4,
+    "leon": 26.4,
+    "burgos": 24.7,
+    "caceres": 29.1,
+    "segovia": 29.3
+   }
+  },
+  {
+   "id": "movilidad_sostenible",
+   "dimension": "movilidad",
+   "nombre": "Van a trabajar a pie o en transporte público",
+   "unidad": "% de los desplazamientos al trabajo",
+   "sentido": 1,
+   "anio": 2021,
+   "fuente": "INE, Indicadores Urbanos (grandes municipios), tabla 69334; Segovia: INE, Encuesta de Características Esenciales de la Población y las Viviendas (ECEPOV) 2021, tabla municipal 55377 (medio de transporte)",
+   "fuente_url": "https://www.ine.es/jaxiT3/Tabla.htm?t=69334",
+   "nota": "Los Indicadores Urbanos dejan vacía la movilidad de Segovia. La ECEPOV es la encuesta de la que salen esos indicadores: sus porcentajes «andando» y «público» reproducen exactamente los de las otras seis ciudades. Segovia: 6.171 a pie y 4.294 en transporte público de 22.203 personas.",
+   "decimales": 1,
+   "valores": {
+    "salamanca": 50.5,
+    "avila": 32.3,
+    "zamora": 46.1,
+    "leon": 38.3,
+    "burgos": 33.2,
+    "caceres": 28.5,
+    "segovia": 47.1
+   }
+  },
+  {
+   "id": "duracion_desplazamiento",
+   "dimension": "movilidad",
+   "nombre": "Duración media del desplazamiento al trabajo",
+   "unidad": "minutos",
+   "sentido": -1,
+   "anio": "2021",
+   "fuente": "INE, Indicadores Urbanos (grandes municipios), tabla 69334",
+   "fuente_url": "https://www.ine.es/jaxiT3/Tabla.htm?t=69334",
+   "nota": "Segovia no tiene dato (la ECEPOV solo publica tramos de tiempo) y su puntuación de movilidad sale solo del otro indicador.",
+   "decimales": 1,
+   "valores": {
+    "salamanca": 39.6,
+    "avila": 37.0,
+    "zamora": 34.1,
+    "leon": 38.9,
+    "burgos": 35.8,
+    "caceres": 36.3,
+    "segovia": null
+   }
+  },
+  {
+   "id": "criminalidad",
+   "dimension": "seguridad",
+   "nombre": "Infracciones penales",
+   "unidad": "por cada 1.000 habitantes",
+   "sentido": -1,
+   "anio": 2025,
+   "fuente": "Ministerio del Interior, Balance de Criminalidad, 4.º trimestre de 2025, municipios de más de 20.000 habitantes (datos pendientes de consolidar)",
+   "fuente_url": "https://estadisticasdecriminalidad.ses.mir.es/sec/dynPx/inebase/index.htm?type=pcaxis&path=/DatosBalanceAnt/20254/&file=pcaxis",
+   "nota": "Total de infracciones penales conocidas (incluida la cibercriminalidad) dividido por la población a 1 de enero de 2025. Una ciudad con mucho turismo o muchos estudiantes suma hechos de personas que no están empadronadas.",
+   "decimales": 1,
+   "valores": {
+    "salamanca": 48.9892,
+    "avila": 37.8447,
+    "zamora": 35.4177,
+    "leon": 54.5487,
+    "burgos": 41.1616,
+    "caceres": 36.5121,
+    "segovia": 44.8179
+   }
+  },
+  {
+   "id": "violencia",
+   "dimension": "seguridad",
+   "nombre": "Delitos violentos",
+   "unidad": "por cada 1.000 habitantes",
+   "sentido": -1,
+   "anio": 2025,
+   "fuente": "Ministerio del Interior, Balance de Criminalidad, 4.º trimestre de 2025, municipios de más de 20.000 habitantes (datos pendientes de consolidar)",
+   "fuente_url": "https://estadisticasdecriminalidad.ses.mir.es/sec/dynPx/inebase/index.htm?type=pcaxis&path=/DatosBalanceAnt/20254/&file=pcaxis",
+   "nota": "Suma de robos con violencia o intimidación, lesiones y riña tumultuaria, homicidios y asesinatos (consumados y en tentativa) y delitos contra la libertad sexual. Son cifras pequeñas: unas decenas de casos más o menos mueven mucho la tasa.",
+   "decimales": 2,
+   "valores": {
+    "salamanca": 1.4493,
+    "avila": 0.7229,
+    "zamora": 1.1026,
+    "leon": 2.3128,
+    "burgos": 1.2838,
+    "caceres": 1.3147,
+    "segovia": 1.1688
+   }
+  },
+  {
+   "id": "gasto_cultura",
+   "dimension": "cultura",
+   "nombre": "Gasto municipal en cultura y deporte por habitante",
+   "unidad": "euros por habitante",
+   "sentido": 1,
+   "anio": 2024,
+   "fuente": "Ministerio de Hacienda, CONPREL: liquidación del presupuesto municipal consolidado 2024, políticas de gasto 33 y 34",
+   "fuente_url": "https://www.hacienda.gob.es/es-ES/CDI/Paginas/SistemasFinanciacionDeuda/InformacionEELLs/DatosPresupuestarios.aspx",
+   "nota": "Mide lo que gasta el ayuntamiento, no la oferta cultural total de la ciudad (universidad, Junta, iniciativa privada).",
+   "decimales": 0,
+   "valores": {
+    "salamanca": 157.6867,
+    "avila": 121.3283,
+    "zamora": 149.6765,
+    "leon": 154.9646,
+    "burgos": 192.4969,
+    "caceres": 47.4414,
+    "segovia": 132.1473
+   }
+  }
+ ],
+ "contexto": {
+  "poblacion": {
+   "anio": "2025",
+   "valores": {
+    "salamanca": 145583.0,
+    "avila": 59480.0,
+    "zamora": 59857.0,
+    "leon": 124091.0,
+    "burgos": 178370.0,
+    "caceres": 96598.0,
+    "segovia": 52189.0
+   },
+   "fuente": "INE, Indicadores Urbanos (grandes municipios), tabla 69329"
+  },
+  "alquiler_mensual": {
+   "anio": 2024,
+   "valores": {
+    "salamanca": 557,
+    "avila": 501,
+    "zamora": 431,
+    "leon": 508,
+    "burgos": 549,
+    "caceres": 500,
+    "segovia": 600
+   },
+   "fuente": "Agencia Tributaria, Estadística de viviendas declaradas en IRPF 2024: precios de alquiler como vivienda habitual (tablas por tramo de población, filas «<Municipio>-<código INE>»)"
+  },
+  "renta_hogar": {
+   "anio": 2024,
+   "valores": {
+    "salamanca": 35126.0,
+    "avila": 37346.0,
+    "zamora": 34781.0,
+    "leon": 38314.0,
+    "burgos": 40839.0,
+    "caceres": 37970.0,
+    "segovia": 39910.0
+   },
+   "fuente": "INE, Atlas de distribución de renta de los hogares 2024"
+  },
+  "valor_tasado_ultimo": {
+   "periodo": "2T 2026",
+   "salamanca": 2134.7,
+   "avila": 1637.1,
+   "zamora": 1436.4,
+   "leon": 1646.8,
+   "burgos": 2059.8,
+   "caceres": 1542.8,
+   "segovia": 2179.1
+  },
+  "infracciones_2024": {
+   "salamanca": 6850,
+   "avila": 2240,
+   "zamora": 2024,
+   "leon": 6585,
+   "burgos": 6394,
+   "caceres": 3725,
+   "segovia": 2039
+  }
+ },
+ "resultados": {
+  "open": {
+   "nombre": "Propuesta Open Salamanca",
+   "pesos": {
+    "economia": 20,
+    "vivienda": 20,
+    "salud": 15,
+    "medio_ambiente": 10,
+    "educacion": 10,
+    "movilidad": 10,
+    "seguridad": 10,
+    "cultura": 5
+   },
+   "puntuaciones": {
+    "salamanca": {
+     "indice": 47.7,
+     "dimensiones": {
+      "economia": 26.9,
+      "vivienda": 0.0,
+      "salud": 98.2,
+      "medio_ambiente": 68.7,
+      "educacion": 77.5,
+      "movilidad": 50.0,
+      "seguridad": 41.7,
+      "cultura": 76.0
+     },
+     "puesto": 6
+    },
+    "avila": {
+     "indice": 57.2,
+     "dimensiones": {
+      "economia": 50.3,
+      "vivienda": 74.4,
+      "salud": 61.1,
+      "medio_ambiente": 65.2,
+      "educacion": 14.3,
+      "movilidad": 32.3,
+      "seguridad": 93.7,
+      "cultura": 50.9
+     },
+     "puesto": 3
+    },
+    "zamora": {
+     "indice": 67.0,
+     "dimensiones": {
+      "economia": 21.8,
+      "vivienda": 100.0,
+      "salud": 88.7,
+      "medio_ambiente": 77.9,
+      "educacion": 2.2,
+      "movilidad": 90.0,
+      "seguridad": 88.1,
+      "cultura": 70.5
+     },
+     "puesto": 2
+    },
+    "leon": {
+     "indice": 52.9,
+     "dimensiones": {
+      "economia": 62.6,
+      "vivienda": 79.3,
+      "salud": 64.7,
+      "medio_ambiente": 15.0,
+      "educacion": 67.3,
+      "movilidad": 28.6,
+      "seguridad": 0.0,
+      "cultura": 74.1
+     },
+     "puesto": 4
+    },
+    "burgos": {
+     "indice": 73.0,
+     "dimensiones": {
+      "economia": 98.8,
+      "vivienda": 64.3,
+      "salud": 65.2,
+      "medio_ambiente": 43.7,
+      "educacion": 100.0,
+      "movilidad": 45.2,
+      "seguridad": 67.3,
+      "cultura": 100.0
+     },
+     "puesto": 1
+    },
+    "caceres": {
+     "indice": 43.5,
+     "dimensiones": {
+      "economia": 25.4,
+      "vivienda": 85.7,
+      "salud": 0.0,
+      "medio_ambiente": 53.3,
+      "educacion": 50.9,
+      "movilidad": 30.0,
+      "seguridad": 78.5,
+      "cultura": 0.0
+     },
+     "puesto": 7
+    },
+    "segovia": {
+     "indice": 48.5,
+     "dimensiones": {
+      "economia": 57.9,
+      "vivienda": 30.7,
+      "salud": 60.2,
+      "medio_ambiente": 14.0,
+      "educacion": 28.5,
+      "movilidad": 84.5,
+      "seguridad": 61.4,
+      "cultura": 58.4
+     },
+     "puesto": 5
+    }
+   }
+  },
+  "iguales": {
+   "nombre": "Todas pesan lo mismo",
+   "pesos": {
+    "economia": 12.5,
+    "vivienda": 12.5,
+    "salud": 12.5,
+    "medio_ambiente": 12.5,
+    "educacion": 12.5,
+    "movilidad": 12.5,
+    "seguridad": 12.5,
+    "cultura": 12.5
+   },
+   "puntuaciones": {
+    "salamanca": {
+     "indice": 54.9,
+     "dimensiones": {
+      "economia": 26.9,
+      "vivienda": 0.0,
+      "salud": 98.2,
+      "medio_ambiente": 68.7,
+      "educacion": 77.5,
+      "movilidad": 50.0,
+      "seguridad": 41.7,
+      "cultura": 76.0
+     },
+     "puesto": 4
+    },
+    "avila": {
+     "indice": 55.3,
+     "dimensiones": {
+      "economia": 50.3,
+      "vivienda": 74.4,
+      "salud": 61.1,
+      "medio_ambiente": 65.2,
+      "educacion": 14.3,
+      "movilidad": 32.3,
+      "seguridad": 93.7,
+      "cultura": 50.9
+     },
+     "puesto": 3
+    },
+    "zamora": {
+     "indice": 67.4,
+     "dimensiones": {
+      "economia": 21.8,
+      "vivienda": 100.0,
+      "salud": 88.7,
+      "medio_ambiente": 77.9,
+      "educacion": 2.2,
+      "movilidad": 90.0,
+      "seguridad": 88.1,
+      "cultura": 70.5
+     },
+     "puesto": 2
+    },
+    "leon": {
+     "indice": 48.9,
+     "dimensiones": {
+      "economia": 62.6,
+      "vivienda": 79.3,
+      "salud": 64.7,
+      "medio_ambiente": 15.0,
+      "educacion": 67.3,
+      "movilidad": 28.6,
+      "seguridad": 0.0,
+      "cultura": 74.1
+     },
+     "puesto": 6
+    },
+    "burgos": {
+     "indice": 73.1,
+     "dimensiones": {
+      "economia": 98.8,
+      "vivienda": 64.3,
+      "salud": 65.2,
+      "medio_ambiente": 43.7,
+      "educacion": 100.0,
+      "movilidad": 45.2,
+      "seguridad": 67.3,
+      "cultura": 100.0
+     },
+     "puesto": 1
+    },
+    "caceres": {
+     "indice": 40.5,
+     "dimensiones": {
+      "economia": 25.4,
+      "vivienda": 85.7,
+      "salud": 0.0,
+      "medio_ambiente": 53.3,
+      "educacion": 50.9,
+      "movilidad": 30.0,
+      "seguridad": 78.5,
+      "cultura": 0.0
+     },
+     "puesto": 7
+    },
+    "segovia": {
+     "indice": 49.5,
+     "dimensiones": {
+      "economia": 57.9,
+      "vivienda": 30.7,
+      "salud": 60.2,
+      "medio_ambiente": 14.0,
+      "educacion": 28.5,
+      "movilidad": 84.5,
+      "seguridad": 61.4,
+      "cultura": 58.4
+     },
+     "puesto": 5
+    }
+   }
+  },
+  "familia": {
+   "nombre": "Familia con hijos",
+   "pesos": {
+    "economia": 20,
+    "vivienda": 25,
+    "salud": 10,
+    "medio_ambiente": 5,
+    "educacion": 20,
+    "movilidad": 5,
+    "seguridad": 10,
+    "cultura": 5
+   },
+   "puntuaciones": {
+    "salamanca": {
+     "indice": 44.6,
+     "dimensiones": {
+      "economia": 26.9,
+      "vivienda": 0.0,
+      "salud": 98.2,
+      "medio_ambiente": 68.7,
+      "educacion": 77.5,
+      "movilidad": 50.0,
+      "seguridad": 41.7,
+      "cultura": 76.0
+     },
+     "puesto": 7
+    },
+    "avila": {
+     "indice": 54.4,
+     "dimensiones": {
+      "economia": 50.3,
+      "vivienda": 74.4,
+      "salud": 61.1,
+      "medio_ambiente": 65.2,
+      "educacion": 14.3,
+      "movilidad": 32.3,
+      "seguridad": 93.7,
+      "cultura": 50.9
+     },
+     "puesto": 4
+    },
+    "zamora": {
+     "indice": 59.4,
+     "dimensiones": {
+      "economia": 21.8,
+      "vivienda": 100.0,
+      "salud": 88.7,
+      "medio_ambiente": 77.9,
+      "educacion": 2.2,
+      "movilidad": 90.0,
+      "seguridad": 88.1,
+      "cultura": 70.5
+     },
+     "puesto": 2
+    },
+    "leon": {
+     "indice": 58.1,
+     "dimensiones": {
+      "economia": 62.6,
+      "vivienda": 79.3,
+      "salud": 64.7,
+      "medio_ambiente": 15.0,
+      "educacion": 67.3,
+      "movilidad": 28.6,
+      "seguridad": 0.0,
+      "cultura": 74.1
+     },
+     "puesto": 3
+    },
+    "burgos": {
+     "indice": 78.5,
+     "dimensiones": {
+      "economia": 98.8,
+      "vivienda": 64.3,
+      "salud": 65.2,
+      "medio_ambiente": 43.7,
+      "educacion": 100.0,
+      "movilidad": 45.2,
+      "seguridad": 67.3,
+      "cultura": 100.0
+     },
+     "puesto": 1
+    },
+    "caceres": {
+     "indice": 48.7,
+     "dimensiones": {
+      "economia": 25.4,
+      "vivienda": 85.7,
+      "salud": 0.0,
+      "medio_ambiente": 53.3,
+      "educacion": 50.9,
+      "movilidad": 30.0,
+      "seguridad": 78.5,
+      "cultura": 0.0
+     },
+     "puesto": 5
+    },
+    "segovia": {
+     "indice": 45.0,
+     "dimensiones": {
+      "economia": 57.9,
+      "vivienda": 30.7,
+      "salud": 60.2,
+      "medio_ambiente": 14.0,
+      "educacion": 28.5,
+      "movilidad": 84.5,
+      "seguridad": 61.4,
+      "cultura": 58.4
+     },
+     "puesto": 6
+    }
+   }
+  },
+  "mayores": {
+   "nombre": "Personas mayores",
+   "pesos": {
+    "economia": 5,
+    "vivienda": 10,
+    "salud": 30,
+    "medio_ambiente": 15,
+    "educacion": 5,
+    "movilidad": 15,
+    "seguridad": 15,
+    "cultura": 5
+   },
+   "puntuaciones": {
+    "salamanca": {
+     "indice": 62.5,
+     "dimensiones": {
+      "economia": 26.9,
+      "vivienda": 0.0,
+      "salud": 98.2,
+      "medio_ambiente": 68.7,
+      "educacion": 77.5,
+      "movilidad": 50.0,
+      "seguridad": 41.7,
+      "cultura": 76.0
+     },
+     "puesto": 3
+    },
+    "avila": {
+     "indice": 60.2,
+     "dimensiones": {
+      "economia": 50.3,
+      "vivienda": 74.4,
+      "salud": 61.1,
+      "medio_ambiente": 65.2,
+      "educacion": 14.3,
+      "movilidad": 32.3,
+      "seguridad": 93.7,
+      "cultura": 50.9
+     },
+     "puesto": 4
+    },
+    "zamora": {
+     "indice": 79.7,
+     "dimensiones": {
+      "economia": 21.8,
+      "vivienda": 100.0,
+      "salud": 88.7,
+      "medio_ambiente": 77.9,
+      "educacion": 2.2,
+      "movilidad": 90.0,
+      "seguridad": 88.1,
+      "cultura": 70.5
+     },
+     "puesto": 1
+    },
+    "leon": {
+     "indice": 44.1,
+     "dimensiones": {
+      "economia": 62.6,
+      "vivienda": 79.3,
+      "salud": 64.7,
+      "medio_ambiente": 15.0,
+      "educacion": 67.3,
+      "movilidad": 28.6,
+      "seguridad": 0.0,
+      "cultura": 74.1
+     },
+     "puesto": 6
+    },
+    "burgos": {
+     "indice": 64.4,
+     "dimensiones": {
+      "economia": 98.8,
+      "vivienda": 64.3,
+      "salud": 65.2,
+      "medio_ambiente": 43.7,
+      "educacion": 100.0,
+      "movilidad": 45.2,
+      "seguridad": 67.3,
+      "cultura": 100.0
+     },
+     "puesto": 2
+    },
+    "caceres": {
+     "indice": 36.7,
+     "dimensiones": {
+      "economia": 25.4,
+      "vivienda": 85.7,
+      "salud": 0.0,
+      "medio_ambiente": 53.3,
+      "educacion": 50.9,
+      "movilidad": 30.0,
+      "seguridad": 78.5,
+      "cultura": 0.0
+     },
+     "puesto": 7
+    },
+    "segovia": {
+     "indice": 52.4,
+     "dimensiones": {
+      "economia": 57.9,
+      "vivienda": 30.7,
+      "salud": 60.2,
+      "medio_ambiente": 14.0,
+      "educacion": 28.5,
+      "movilidad": 84.5,
+      "seguridad": 61.4,
+      "cultura": 58.4
+     },
+     "puesto": 5
+    }
+   }
+  },
+  "joven": {
+   "nombre": "Joven que busca su primer empleo",
+   "pesos": {
+    "economia": 30,
+    "vivienda": 30,
+    "salud": 5,
+    "medio_ambiente": 5,
+    "educacion": 5,
+    "movilidad": 10,
+    "seguridad": 5,
+    "cultura": 10
+   },
+   "puntuaciones": {
+    "salamanca": {
+     "indice": 35.0,
+     "dimensiones": {
+      "economia": 26.9,
+      "vivienda": 0.0,
+      "salud": 98.2,
+      "medio_ambiente": 68.7,
+      "educacion": 77.5,
+      "movilidad": 50.0,
+      "seguridad": 41.7,
+      "cultura": 76.0
+     },
+     "puesto": 7
+    },
+    "avila": {
+     "indice": 57.5,
+     "dimensiones": {
+      "economia": 50.3,
+      "vivienda": 74.4,
+      "salud": 61.1,
+      "medio_ambiente": 65.2,
+      "educacion": 14.3,
+      "movilidad": 32.3,
+      "seguridad": 93.7,
+      "cultura": 50.9
+     },
+     "puesto": 4
+    },
+    "zamora": {
+     "indice": 65.4,
+     "dimensiones": {
+      "economia": 21.8,
+      "vivienda": 100.0,
+      "salud": 88.7,
+      "medio_ambiente": 77.9,
+      "educacion": 2.2,
+      "movilidad": 90.0,
+      "seguridad": 88.1,
+      "cultura": 70.5
+     },
+     "puesto": 2
+    },
+    "leon": {
+     "indice": 60.2,
+     "dimensiones": {
+      "economia": 62.6,
+      "vivienda": 79.3,
+      "salud": 64.7,
+      "medio_ambiente": 15.0,
+      "educacion": 67.3,
+      "movilidad": 28.6,
+      "seguridad": 0.0,
+      "cultura": 74.1
+     },
+     "puesto": 3
+    },
+    "burgos": {
+     "indice": 77.3,
+     "dimensiones": {
+      "economia": 98.8,
+      "vivienda": 64.3,
+      "salud": 65.2,
+      "medio_ambiente": 43.7,
+      "educacion": 100.0,
+      "movilidad": 45.2,
+      "seguridad": 67.3,
+      "cultura": 100.0
+     },
+     "puesto": 1
+    },
+    "caceres": {
+     "indice": 45.5,
+     "dimensiones": {
+      "economia": 25.4,
+      "vivienda": 85.7,
+      "salud": 0.0,
+      "medio_ambiente": 53.3,
+      "educacion": 50.9,
+      "movilidad": 30.0,
+      "seguridad": 78.5,
+      "cultura": 0.0
+     },
+     "puesto": 6
+    },
+    "segovia": {
+     "indice": 49.1,
+     "dimensiones": {
+      "economia": 57.9,
+      "vivienda": 30.7,
+      "salud": 60.2,
+      "medio_ambiente": 14.0,
+      "educacion": 28.5,
+      "movilidad": 84.5,
+      "seguridad": 61.4,
+      "cultura": 58.4
+     },
+     "puesto": 5
+    }
+   }
+  }
+ }
+}

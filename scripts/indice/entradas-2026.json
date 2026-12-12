@@ -1,0 +1,67 @@
+{
+  "_nota": "Cifras que no se pueden descargar con una llamada estable (la URL depende de la sesión, el fichero es XLS/PC-Axis o hay que agregar estaciones). Copiadas a mano de la fuente oficial que se indica en cada bloque; revisadas el 12-12-2026. Cada edición anual se sustituye por un fichero entradas-<año>.json nuevo.",
+  "codigos": {"salamanca": "37274", "avila": "05019", "zamora": "49275", "leon": "24089", "burgos": "09059", "caceres": "10037", "segovia": "40194"},
+  "alquiler_aeat": {
+    "anio": 2024,
+    "unidad": "euros al mes",
+    "fuente": "Agencia Tributaria, Estadística de viviendas declaradas en IRPF 2024: precios de alquiler como vivienda habitual (tablas por tramo de población, filas «<Municipio>-<código INE>»)",
+    "fuente_url": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfvivienda/2024/jrubik646e6303b80e61eaf1990d4fa2ce4e957c5965bb.html",
+    "fuente_url_2": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfvivienda/2024/jrubikf2bc33bc03b8054d9d2cee36aa7931fe5f746ed4f.html",
+    "valores": {"salamanca": 557, "avila": 501, "zamora": 431, "leon": 508, "burgos": 549, "caceres": 500, "segovia": 600},
+    "eur_m2_mes": {"salamanca": 6.8, "avila": 6.2, "zamora": 5.2, "leon": 6.0, "burgos": 7.4, "caceres": 5.6, "segovia": 7.4}
+  },
+  "valor_tasado_mivau": {
+    "anio": 2025,
+    "unidad": "euros por m² (media simple de los cuatro trimestres de 2025, columna Total)",
+    "fuente": "Ministerio de Vivienda y Agenda Urbana, Valor tasado medio de vivienda libre, municipios de más de 25.000 habitantes (tabla 4)",
+    "fuente_url": "https://cdn.transportes.gob.es/estadistica/BoletinOnline2/35103500.xls",
+    "trimestres_2025": {
+      "salamanca": [1794.1, 1889.2, 1933.0, 2011.6],
+      "avila": [1363.2, 1414.0, 1532.5, 1550.4],
+      "zamora": [1164.5, 1197.1, 1247.5, 1271.7],
+      "leon": [1418.5, 1418.3, 1497.7, 1526.3],
+      "burgos": [1697.1, 1709.1, 1774.9, 1839.9],
+      "caceres": [1335.4, 1374.1, 1378.7, 1421.5],
+      "segovia": [1773.4, 1827.8, 1959.9, 1948.5]
+    },
+    "ultimo_trimestre": {"periodo": "2T 2026", "salamanca": 2134.7, "avila": 1637.1, "zamora": 1436.4, "leon": 1646.8, "burgos": 2059.8, "caceres": 1542.8, "segovia": 2179.1}
+  },
+  "criminalidad_interior": {
+    "anio": 2025,
+    "unidad": "hechos conocidos, enero-diciembre",
+    "fuente": "Ministerio del Interior, Balance de Criminalidad, 4.º trimestre de 2025, municipios de más de 20.000 habitantes (datos pendientes de consolidar)",
+    "fuente_url": "https://estadisticasdecriminalidad.ses.mir.es/sec/dynPx/inebase/index.htm?type=pcaxis&path=/DatosBalanceAnt/20254/&file=pcaxis",
+    "total_infracciones": {"salamanca": 7132, "avila": 2251, "zamora": 2120, "leon": 6769, "burgos": 7342, "caceres": 3527, "segovia": 2339},
+    "total_infracciones_2024": {"salamanca": 6850, "avila": 2240, "zamora": 2024, "leon": 6585, "burgos": 6394, "caceres": 3725, "segovia": 2039},
+    "robos_violencia_intimidacion": {"salamanca": 92, "avila": 3, "zamora": 24, "leon": 137, "burgos": 104, "caceres": 42, "segovia": 15},
+    "lesiones_rina": {"salamanca": 54, "avila": 23, "zamora": 22, "leon": 88, "burgos": 71, "caceres": 45, "segovia": 10},
+    "homicidios_consumados_tentativa": {"salamanca": 5, "avila": 2, "zamora": 0, "leon": 10, "burgos": 3, "caceres": 6, "segovia": 5},
+    "libertad_sexual": {"salamanca": 60, "avila": 15, "zamora": 20, "leon": 52, "burgos": 51, "caceres": 34, "segovia": 31}
+  },
+  "aire_miteco": {
+    "anio": 2024,
+    "unidad": "µg/m³, media anual de las estaciones urbanas y suburbanas de tráfico o fondo del municipio",
+    "fuente": "MITECO, datos oficiales validados de calidad del aire 2024 (ficheros horarios y diarios por estación)",
+    "fuente_url": "https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/atmosfera-y-calidad-del-aire/evaluacion-y-datos-de-calidad-del-aire/datos/datos-oficiales-2024.html",
+    "nota": "Se usa 2024 porque los datos oficiales de 2025 no traen la estación de Cáceres. Cáceres (75 % de datos válidos) y la estación Burgos 6 (83-84 %) no llegan al 90 % de cobertura que pide la normativa para una media anual.",
+    "no2": {"salamanca": 8.0, "avila": 6.6, "zamora": 9.0, "leon": 13.8, "burgos": 12.3, "caceres": 5.2, "segovia": 11.4},
+    "pm10": {"salamanca": 13.2, "avila": 14.6, "zamora": 11.4, "leon": 15.6, "burgos": 13.2, "caceres": 17.0, "segovia": 17.4},
+    "estaciones": {
+      "salamanca": "Salamanca 5 (tráfico) y Salamanca 6 (fondo suburbana)",
+      "avila": "Ávila 2 (fondo suburbana)",
+      "zamora": "Zamora 2 (tráfico)",
+      "leon": "Barrio Pinilla (tráfico) y León 4 (fondo suburbana)",
+      "burgos": "Burgos 4 (fondo) y Burgos 6 (tráfico)",
+      "caceres": "Cáceres (fondo)",
+      "segovia": "Segovia 2 (tráfico)"
+    }
+  },
+  "movilidad_segovia_ecepov": {
+    "anio": 2021,
+    "fuente": "INE, Encuesta de Características Esenciales de la Población y las Viviendas (ECEPOV) 2021, tabla municipal 55377 (medio de transporte)",
+    "fuente_url": "https://www.ine.es/jaxi/Tabla.htm?L=0&tpx=55377",
+    "nota": "Los Indicadores Urbanos dejan vacía la movilidad de Segovia. La ECEPOV es la encuesta de la que salen esos indicadores: sus porcentajes «andando» y «público» reproducen exactamente los de las otras seis ciudades. Segovia: 6.171 a pie y 4.294 en transporte público de 22.203 personas.",
+    "pie_pct": 27.8,
+    "publico_pct": 19.3
+  }
+}

@@ -1,0 +1,303 @@
+---
+layout: default
+title: "El estado de Salamanca 2026: índice de calidad de vida frente a Ávila, Zamora, León, Burgos, Cáceres y Segovia"
+description: "Índice Open Salamanca: 16 indicadores oficiales en 8 dimensiones (economía, vivienda, salud, medio ambiente, educación, movilidad, seguridad y cultura) para comparar Salamanca con seis capitales parecidas, con los pesos justificados y la opción de cambiarlos"
+date: 12-12-2026
+modified: 12-12-2026
+folder: Economia
+permalink: indice-calidad-vida-salamanca
+dataset_name: "Índice Open Salamanca de calidad de vida, edición 2026"
+dataset_source: "INE (Indicadores Urbanos y Atlas de distribución de renta de los hogares), Agencia Tributaria, Ministerio de Vivienda, Ministerio del Interior, MITECO y Ministerio de Hacienda (CONPREL)"
+dataset_source_url: https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176957&menu=ultiDatos&idp=1254735976608
+dataset_temporal: "2021/2025"
+dataset_files:
+  - indice-open-salamanca.json
+---
+<style>
+  .iq-bloque{border:1px solid var(--border-color);border-radius:12px;padding:1rem 1.2rem;margin:1.2rem 0;background:#fff}
+  .iq-bloque h2{margin:0 0 .4rem;font-size:1.25rem}
+  .iq-ayuda{margin:0 0 .8rem;color:#5b6778;font-size:.92rem}
+  .iq-claves{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.8rem;margin:1rem 0}
+  .iq-clave{border:1px solid var(--border-color);border-radius:8px;padding:.7rem .9rem;background:#fff}
+  .iq-clave b{display:block;font-size:1.5rem;line-height:1.2;font-variant-numeric:tabular-nums;color:var(--primary-color)}
+  .iq-clave span{font-size:.88rem;color:#4a5563}
+  .iq-clave.mal b{color:#B3261E}
+  .iq-presets{display:flex;flex-wrap:wrap;gap:.5rem;margin:.2rem 0 1rem}
+  .iq-preset{font:inherit;font-size:.9rem;padding:.4rem .8rem;border-radius:999px;border:1px solid #cfd6dd;background:#fff;cursor:pointer}
+  .iq-preset[aria-pressed=true]{background:var(--primary-color);border-color:var(--primary-color);color:#fff}
+  .iq-preset:focus-visible,.iq-btn:focus-visible,.iq-peso input:focus-visible{outline:3px solid var(--accent-color);outline-offset:2px}
+  .iq-cols{display:grid;grid-template-columns:minmax(260px,1fr) minmax(300px,1.3fr);gap:1.4rem;align-items:start}
+  .iq-peso{display:grid;grid-template-columns:1fr 3.2rem;align-items:center;gap:0 .6rem;padding:.35rem 0;border-top:1px solid var(--border-color)}
+  .iq-peso:first-child{border-top:0}
+  .iq-peso label{font-weight:600;font-size:.93rem}
+  .iq-peso output{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+  .iq-peso input{grid-column:1/-1;width:100%;accent-color:var(--primary-color);margin:.1rem 0 0}
+  .iq-suma{font-size:.85rem;color:#5b6778;margin:.5rem 0 0}
+  .iq-rank{list-style:none;margin:0;padding:0}
+  .iq-rank li{display:grid;grid-template-columns:1.6rem 5.6rem 1fr 2.8rem;align-items:center;gap:.5rem;padding:.32rem 0}
+  .iq-rank .pos{color:#5b6778;font-variant-numeric:tabular-nums;text-align:right}
+  .iq-rank .bar{height:18px;background:var(--heat-gray-0);border-radius:4px;overflow:hidden}
+  .iq-rank .bar i{display:block;height:100%;background:var(--heat-gray-2);border-radius:4px;transition:width .3s}
+  .iq-rank .sal{font-weight:700}
+  .iq-rank .sal .bar i{background:var(--primary-color)}
+  .iq-rank .val{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+  .iq-frase{margin:.8rem 0 0;font-size:.95rem}
+  .iq-acciones{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.8rem 0 0}
+  .iq-btn{font:inherit;font-size:.9rem;padding:.4rem .8rem;border-radius:8px;border:1px solid var(--primary-color);background:#fff;color:var(--primary-color);cursor:pointer}
+  .iq-btn:hover{background:var(--heat-0)}
+  .iq-scroll{overflow-x:auto}
+  .iq-matriz{border-collapse:separate;border-spacing:3px;font-size:.88rem;width:100%;min-width:640px}
+  .iq-matriz th,.iq-tabla thead th,.iq-pesos-tabla th{background:#F3F5F2;color:#2A2A2A;text-transform:none;letter-spacing:0}
+  .iq-matriz th{font-weight:600;font-size:.8rem;padding:.3rem;text-align:center;vertical-align:bottom}
+  .iq-matriz th:first-child,.iq-matriz td:first-child{text-align:left}
+  .iq-matriz td{padding:.45rem .3rem;text-align:center;border-radius:4px;font-variant-numeric:tabular-nums}
+  .iq-matriz td.c{font-weight:600;background:none}
+  .iq-matriz tr.sal td.c{color:var(--primary-color);font-weight:800}
+  .iq-leyenda{display:flex;align-items:center;gap:.4rem;font-size:.8rem;color:#5b6778;margin:.5rem 0 0}
+  .iq-leyenda i{width:22px;height:12px;border-radius:2px;display:inline-block}
+  .iq-dim{margin:1.4rem 0 0}
+  .iq-dim h3{font-size:1.1rem;margin:0 0 .2rem}
+  .iq-dim .peso{font-weight:400;color:#5b6778;font-size:.9rem}
+  .iq-tabla{width:100%;border-collapse:collapse;font-size:.88rem;min-width:620px}
+  .iq-tabla th,.iq-tabla td{padding:.4rem .45rem;border-bottom:1px solid var(--border-color);text-align:right;font-variant-numeric:tabular-nums}
+  .iq-tabla th:first-child,.iq-tabla td:first-child{text-align:left}
+  .iq-tabla thead th{font-size:.8rem;font-weight:600}
+  .iq-tabla td.mejor{font-weight:700;color:#1f6f2c}
+  .iq-tabla td.peor{color:#B3261E}
+  .iq-tabla td.sal{background:#F3F8F1}
+  .iq-tabla thead th.sal{background:var(--heat-1);font-weight:800}
+  .iq-tabla td small{display:block;color:#5b6778;font-size:.78rem;font-weight:400;text-align:left;margin-top:.15rem}
+  .iq-aviso{background:#FFF4E5;border:1px solid #F2D3AE;padding:.6rem .9rem;border-radius:8px;font-size:.92rem}
+  .iq-pesos-tabla{width:100%;border-collapse:collapse;font-size:.92rem}
+  .iq-pesos-tabla td,.iq-pesos-tabla th{padding:.5rem .45rem;border-bottom:1px solid var(--border-color);vertical-align:top;text-align:left}
+  .iq-pesos-tabla td:nth-child(2){text-align:right;font-weight:700;white-space:nowrap}
+  @media (max-width:760px){.iq-cols{grid-template-columns:1fr}.iq-rank li{grid-template-columns:1.4rem 5rem 1fr 2.6rem}}
+</style>
+    <section class="featured dataset" id="datos">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ page.title }}</h1>
+                <p class="section-description">{{ page.description }}</p>
+            </div>
+
+            <div id="section-content">
+
+  <p><b>El estado de Salamanca</b> es el informe anual del <b>Índice Open Salamanca</b>, que mide la calidad de vida de la ciudad frente a seis capitales de tamaño y perfil parecidos: Ávila, Zamora, León, Burgos, Cáceres y Segovia. Usa 16 indicadores oficiales (INE, Agencia Tributaria, ministerios de Vivienda, Interior, Transición Ecológica y Hacienda), agrupados en 8 dimensiones. Los pesos de cada dimensión están justificados más abajo y puedes cambiarlos.</p>
+
+  <h2>Lo que dice la edición 2026</h2>
+  <div class="iq-claves">
+    <div class="iq-clave mal"><b>6.ª de 7</b><span>Puesto de Salamanca con los pesos propuestos (47,7 puntos sobre 100). Encabeza Burgos (73,0); cierra Cáceres (43,5).</span></div>
+    <div class="iq-clave mal"><b>19,0 %</b><span>de la renta media de un hogar se va en el alquiler medio en Salamanca, el esfuerzo más alto de las siete. En Zamora es el 14,9 %.</span></div>
+    <div class="iq-clave mal"><b>21,8 %</b><span>de los salmantinos tiene ingresos bajos (menos del 60 % de la mediana española por unidad de consumo), el porcentaje más alto de las siete. En Burgos, el 13,4 %.</span></div>
+    <div class="iq-clave"><b>84,7 años</b><span>de esperanza de vida al nacer (2023), la segunda más alta tras Zamora (84,8). Salamanca es la primera en salud y servicios públicos.</span></div>
+    <div class="iq-clave"><b>50,5 %</b><span>de quienes trabajan van a pie o en transporte público (Censo 2021), el porcentaje más alto de las siete.</span></div>
+  </div>
+  <p>El resultado depende de qué se valore. Con los pesos propuestos Salamanca queda <b>6.ª</b>, pero si todas las dimensiones pesan lo mismo sube a <b>4.ª</b>, y con el perfil de una persona mayor (que da más peso a salud, seguridad y medio ambiente) es <b>3.ª</b>. Con los perfiles de una familia con hijos o de un joven que busca empleo, que priman la vivienda y la economía, cae a la <b>7.ª</b> posición. Lo que no cambia es el diagnóstico: Salamanca es una ciudad sana, formada y caminable con un problema serio de vivienda y de rentas bajas.</p>
+
+  <div class="iq-bloque" id="calculadora">
+    <h2>Ordena las siete ciudades con tus prioridades</h2>
+    <p class="iq-ayuda">Elige un perfil o mueve los pesos. Se reparten en proporción, así que no hace falta que sumen 100.</p>
+    <div class="iq-presets" id="presets" role="group" aria-label="Configuraciones de pesos"></div>
+    <div class="iq-cols">
+      <div>
+        <div id="pesos"></div>
+        <p class="iq-suma" id="suma"></p>
+      </div>
+      <div>
+        <ol class="iq-rank" id="ranking" aria-live="polite"></ol>
+        <p class="iq-frase" id="frase"></p>
+        <div class="iq-acciones">
+          <button type="button" class="iq-btn" id="copiar">Copiar enlace con estos pesos</button>
+          <span id="copiado" role="status" style="font-size:.88rem;color:#5b6778"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="iq-bloque">
+    <h2>Puntuación por dimensión</h2>
+    <p class="iq-ayuda">De 0 a 100 entre las siete ciudades: 100 es la mejor de las siete en esa dimensión y 0 la peor. Es una comparación relativa: un 0 no significa que la ciudad esté mal, sino que es la que peor sale entre estas siete. Las filas siguen el orden del índice con los pesos que hayas elegido.</p>
+    <div class="iq-scroll"><table class="iq-matriz" id="matriz"></table></div>
+    <div class="iq-leyenda" aria-hidden="true">Peor <i style="background:#F6D5CF"></i><i style="background:#F2F2F2"></i><i style="background:var(--heat-1)"></i><i style="background:var(--heat-2)"></i><i style="background:var(--heat-3)"></i> Mejor</div>
+  </div>
+
+  <div class="iq-bloque">
+    <h2>Los 16 indicadores, ciudad por ciudad</h2>
+    <p class="iq-ayuda">Valor original de cada indicador. En verde, la mejor ciudad; en rojo, la peor. Cada tabla enlaza a su fuente.</p>
+    <div id="detalle"></div>
+  </div>
+
+  <h2 id="metodologia">Cómo se calcula</h2>
+  <ol>
+    <li><b>Ciudades.</b> Capitales de provincia del interior peninsular de entre 50.000 y 180.000 habitantes, con universidad pública o campus y una economía de servicios: Salamanca, Ávila, Zamora, León, Burgos, Cáceres y Segovia. Se toma el municipio, no el área metropolitana.</li>
+    <li><b>Indicadores.</b> Solo entran cifras oficiales publicadas para cada municipio y con la misma definición en las siete ciudades. Se descartaron encuestas de percepción, rankings privados y datos que solo existen para la provincia.</li>
+    <li><b>Normalización.</b> Cada indicador se pasa a una escala de 0 a 100 entre las siete ciudades (método mínimo-máximo): la mejor recibe 100, la peor 0 y el resto, en proporción a su distancia. Cuando un valor bajo es mejor (paro, alquiler, contaminación, delitos), la escala se invierte.</li>
+    <li><b>Dimensiones.</b> La puntuación de una dimensión es la media de sus indicadores. Si una ciudad no tiene un dato, su dimensión se calcula con los indicadores que sí tiene: le pasa a Segovia en esperanza de vida y en duración del desplazamiento.</li>
+    <li><b>Índice.</b> Es la media ponderada de las 8 dimensiones con los pesos de la tabla siguiente.</li>
+  </ol>
+  <p class="iq-aviso">Con solo siete ciudades, la escala de 0 a 100 amplía diferencias pequeñas: la peor en calidad del aire sigue estando muy por debajo de los límites legales. Mira siempre el valor original en las tablas de indicadores antes de sacar conclusiones.</p>
+
+  <h3>Por qué estos pesos</h3>
+  <div class="iq-scroll"><table class="iq-pesos-tabla" id="justificacion"><tbody></tbody></table></div>
+  <p>Las otras cuatro configuraciones de la calculadora son alternativas públicas, no la propuesta de Open Salamanca: sirven para ver cuánto depende el puesto de la ciudad de lo que cada cual valore. Si un resultado solo se sostiene con una ponderación concreta, no es un resultado sólido.</p>
+
+  <h3>Qué no mide</h3>
+  <ul>
+    <li><b>Sanidad pública.</b> Listas de espera, médicos por habitante o tiempos de urgencias dependen de la comunidad autónoma y no se publican por municipio con la misma definición en Castilla y León y Extremadura.</li>
+    <li><b>Oferta cultural.</b> No hay una estadística municipal comparable; se usa el gasto del ayuntamiento, que deja fuera a la universidad, la Junta y la iniciativa privada.</li>
+    <li><b>Zonas verdes.</b> El dato oficial comparable más reciente (Urban Atlas que usa el INE) es de 2014 y no está para Segovia.</li>
+    <li><b>Lo que opina la gente.</b> El índice usa datos objetivos. La percepción de los vecinos está en la <a href="/percepcion-ciudadana-salamanca-2023">encuesta de percepción ciudadana</a>.</li>
+  </ul>
+
+  <h3>Cada año, una edición</h3>
+  <p><b>El estado de Salamanca</b> se publica cada diciembre con los datos más recientes de cada fuente, la misma metodología y las mismas siete ciudades, para que los resultados se puedan comparar de un año a otro. Si se cambia un indicador o un peso, se explicará y se recalculará la edición anterior con el método nuevo. La próxima edición está prevista para diciembre de 2027.</p>
+  <p>Los datos están en <a href="/indice-open-salamanca.json">indice-open-salamanca.json</a> (licencia CC BY 4.0, citando Open Salamanca), con el valor original de cada indicador, su fuente y los resultados de cada configuración. Relacionado: <a href="/coste-vida-salamanca">cuánto cuesta vivir en Salamanca</a>, <a href="/presupuestos-salamanca-comparativa">presupuesto municipal frente a otras ciudades</a> y <a href="/renta-desigualdad">renta y desigualdad</a>.</p>
+
+            </div>
+        </div>
+    </section>
+
+<script>
+(function () {
+  'use strict';
+  var D = null, pesos = {}, preset = 'open';
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = function (v, d) { return v == null ? '–' : v.toLocaleString('es-ES', { minimumFractionDigits: d, maximumFractionDigits: d }); };
+  var p1 = function (v) { return nf(v, 1); };
+
+  function puntuar() {
+    var ids = D.ciudades.map(function (c) { return c.id; }), nota = {};
+    D.indicadores.forEach(function (ind) {
+      var vals = ids.map(function (c) { return ind.valores[c]; }).filter(function (v) { return v != null; });
+      var lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
+      ids.forEach(function (c) {
+        var v = ind.valores[c], s = null;
+        if (v != null) { s = hi === lo ? 50 : (v - lo) / (hi - lo) * 100; if (ind.sentido < 0 && hi !== lo) s = 100 - s; }
+        nota[ind.id + '|' + c] = s;
+      });
+    });
+    var tot = 0; D.dimensiones.forEach(function (d) { tot += pesos[d.id]; });
+    return ids.map(function (c) {
+      var dims = {}, idx = 0;
+      D.dimensiones.forEach(function (d) {
+        var ss = D.indicadores.filter(function (i) { return i.dimension === d.id; }).map(function (i) { return nota[i.id + '|' + c]; }).filter(function (s) { return s != null; });
+        dims[d.id] = ss.reduce(function (a, b) { return a + b; }, 0) / ss.length;
+        idx += tot ? dims[d.id] * pesos[d.id] / tot : 0;
+      });
+      return { id: c, nombre: D.ciudades.filter(function (x) { return x.id === c; })[0].nombre, indice: idx, dims: dims };
+    }).sort(function (a, b) { return b.indice - a.indice; });
+  }
+
+  function color(s) {
+    if (s < 20) return '#F6D5CF';
+    if (s < 40) return '#F2F2F2';
+    if (s < 60) return 'var(--heat-1)';
+    if (s < 80) return 'var(--heat-2)';
+    return 'var(--heat-3)';
+  }
+
+  function pintarPresets() {
+    $('presets').innerHTML = '';
+    D.presets.forEach(function (p) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'iq-preset'; b.textContent = p.nombre;
+      b.setAttribute('aria-pressed', String(p.id === preset));
+      b.addEventListener('click', function () { aplicarPreset(p.id); });
+      $('presets').appendChild(b);
+    });
+  }
+  function aplicarPreset(id) {
+    preset = id;
+    var p = D.presets.filter(function (x) { return x.id === id; })[0];
+    D.dimensiones.forEach(function (d) { pesos[d.id] = p.pesos[d.id]; var r = $('w_' + d.id); if (r) { r.value = pesos[d.id]; $('o_' + d.id).textContent = nf(pesos[d.id], pesos[d.id] % 1 ? 1 : 0); } });
+    pintarPresets(); calcular();
+  }
+  function pintarPesos() {
+    var cont = $('pesos'); cont.innerHTML = '';
+    D.dimensiones.forEach(function (d) {
+      var div = document.createElement('div'); div.className = 'iq-peso';
+      div.innerHTML = '<label for="w_' + d.id + '">' + d.nombre + '</label><output id="o_' + d.id + '" for="w_' + d.id + '"></output>' +
+        '<input type="range" id="w_' + d.id + '" min="0" max="40" step="2.5">';
+      cont.appendChild(div);
+      var r = div.querySelector('input');
+      r.addEventListener('input', function () {
+        pesos[d.id] = +r.value; $('o_' + d.id).textContent = nf(+r.value, r.value % 1 ? 1 : 0);
+        preset = null; pintarPresets(); calcular();
+      });
+    });
+  }
+
+  function calcular() {
+    var res = puntuar(), tot = 0;
+    D.dimensiones.forEach(function (d) { tot += pesos[d.id]; });
+    $('suma').textContent = tot ? 'Los pesos suman ' + nf(tot, tot % 1 ? 1 : 0) + '; cada dimensión cuenta en proporción.' : 'Pon algún peso por encima de 0.';
+    var ol = $('ranking'); ol.innerHTML = '';
+    var max = res[0].indice || 1;
+    res.forEach(function (r, i) {
+      var li = document.createElement('li'); if (r.id === 'salamanca') li.className = 'sal';
+      li.innerHTML = '<span class="pos">' + (i + 1) + '.</span><span>' + r.nombre + '</span><span class="bar"><i style="width:' + (r.indice) + '%"></i></span><span class="val">' + p1(r.indice) + '</span>';
+      ol.appendChild(li);
+    });
+    var pos = res.map(function (r) { return r.id; }).indexOf('salamanca') + 1;
+    var sal = res[pos - 1], dims = D.dimensiones.slice().sort(function (a, b) { return sal.dims[b.id] - sal.dims[a.id]; });
+    $('frase').innerHTML = 'Con estos pesos Salamanca es <b>' + pos + '.ª de 7</b>, con ' + p1(sal.indice) + ' puntos. Su mejor dimensión es ' + dims[0].nombre.toLowerCase() + ' (' + p1(sal.dims[dims[0].id]) + ') y la peor, ' + dims[dims.length - 1].nombre.toLowerCase() + ' (' + p1(sal.dims[dims[dims.length - 1].id]) + ').';
+    // matriz
+    var t = '<thead><tr><th scope="col">Ciudad</th>' + D.dimensiones.map(function (d) { return '<th scope="col">' + d.nombre + '</th>'; }).join('') + '<th scope="col">Índice</th></tr></thead><tbody>';
+    res.forEach(function (r) {
+      t += '<tr' + (r.id === 'salamanca' ? ' class="sal"' : '') + '><td class="c">' + r.nombre + '</td>' +
+        D.dimensiones.map(function (d) { var s = r.dims[d.id]; return '<td style="background:' + color(s) + '" title="' + r.nombre + ', ' + d.nombre + ': ' + p1(s) + '">' + nf(s, 0) + '</td>'; }).join('') +
+        '<td style="background:' + color(r.indice) + ';font-weight:700">' + p1(r.indice) + '</td></tr>';
+    });
+    $('matriz').innerHTML = t + '</tbody>';
+  }
+
+  function pintarDetalle() {
+    var cont = $('detalle'), html = '';
+    D.dimensiones.forEach(function (d) {
+      html += '<div class="iq-dim"><h3>' + d.nombre + ' <span class="peso">· peso propuesto ' + d.peso + ' %</span></h3><div class="iq-scroll"><table class="iq-tabla"><thead><tr><th scope="col">Indicador</th>' +
+        D.ciudades.map(function (c) { return '<th scope="col"' + (c.id === 'salamanca' ? ' class="sal"' : '') + '>' + c.nombre + '</th>'; }).join('') + '</tr></thead><tbody>';
+      D.indicadores.filter(function (i) { return i.dimension === d.id; }).forEach(function (i) {
+        var vals = D.ciudades.map(function (c) { return i.valores[c.id]; }).filter(function (v) { return v != null; });
+        var best = i.sentido > 0 ? Math.max.apply(null, vals) : Math.min.apply(null, vals);
+        var worst = i.sentido > 0 ? Math.min.apply(null, vals) : Math.max.apply(null, vals);
+        html += '<tr><td><b>' + i.nombre + '</b><small>' + i.unidad + ' · ' + i.anio + ' · <a href="' + i.fuente_url + '" rel="noopener">' + i.fuente + '</a>' + (i.nota ? '. ' + i.nota : '') + '</small></td>' +
+          D.ciudades.map(function (c) {
+            var v = i.valores[c.id], cls = [];
+            if (c.id === 'salamanca') cls.push('sal');
+            if (v != null && v === best) cls.push('mejor'); else if (v != null && v === worst) cls.push('peor');
+            return '<td class="' + cls.join(' ') + '">' + nf(v, i.decimales) + '</td>';
+          }).join('') + '</tr>';
+      });
+      html += '</tbody></table></div></div>';
+    });
+    cont.innerHTML = html;
+    var jb = $('justificacion').querySelector('tbody');
+    jb.innerHTML = D.dimensiones.map(function (d) { return '<tr><th scope="row">' + d.nombre + '</th><td>' + d.peso + ' %</td><td>' + d.justificacion + '</td></tr>'; }).join('');
+  }
+
+  function leerEnlace() {
+    if (!location.hash) return false;
+    var p = {}; location.hash.slice(1).split('&').forEach(function (x) { var kv = x.split('='); p[kv[0]] = kv[1]; });
+    if (p.perfil && D.presets.some(function (x) { return x.id === p.perfil; })) { aplicarPreset(p.perfil); return true; }
+    var ok = false;
+    D.dimensiones.forEach(function (d) { if (p[d.id] != null && isFinite(+p[d.id])) { pesos[d.id] = Math.max(0, Math.min(40, +p[d.id])); ok = true; } });
+    if (ok) { preset = null; D.dimensiones.forEach(function (d) { $('w_' + d.id).value = pesos[d.id]; $('o_' + d.id).textContent = nf(pesos[d.id], pesos[d.id] % 1 ? 1 : 0); }); pintarPresets(); calcular(); }
+    return ok;
+  }
+  $('copiar').addEventListener('click', function () {
+    var h = preset ? 'perfil=' + preset : D.dimensiones.map(function (d) { return d.id + '=' + pesos[d.id]; }).join('&');
+    var u = location.origin + location.pathname + '#' + h;
+    history.replaceState(null, '', u);
+    (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(function () { $('copiado').textContent = 'Enlace copiado.'; },
+      function () { $('copiado').textContent = 'Copia la dirección de la barra del navegador.'; });
+  });
+
+  fetch('/indice-open-salamanca.json').then(function (r) { return r.json(); }).then(function (d) {
+    D = d;
+    pintarPesos(); pintarDetalle();
+    if (!leerEnlace()) aplicarPreset('open');
+  }).catch(function () {
+    $('frase').textContent = 'No se han podido cargar los datos del índice. Inténtalo de nuevo más tarde.';
+  });
+})();
+</script>
