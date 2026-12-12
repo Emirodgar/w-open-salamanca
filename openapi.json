@@ -642,6 +642,189 @@
     ]
    }
   },
+  "/geo/{capa}.geojson": {
+   "get": {
+    "summary": "Capa geográfica en GeoJSON",
+    "description": "barrios: polígonos de los barrios de la capital; municipios: un punto por municipio de la provincia; equipamientos: servicios públicos. WGS84, longitud y latitud.",
+    "responses": {
+     "200": {
+      "description": "Fichero completo.",
+      "content": {
+       "application/geo+json": {}
+      }
+     },
+     "404": {
+      "description": "No existe ese recurso."
+     }
+    },
+    "parameters": [
+     {
+      "name": "capa",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "barrios",
+        "equipamientos",
+        "municipios"
+       ]
+      },
+      "example": "barrios"
+     }
+    ]
+   }
+  },
+  "/id/barrios.json": {
+   "get": {
+    "summary": "Registro de identificadores de barrio",
+    "description": "URI permanente, nombre, Wikidata, ficha y centro de cada barrio.",
+    "responses": {
+     "200": {
+      "description": "Fichero completo.",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": [
+          "object",
+          "array"
+         ]
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "No existe ese recurso."
+     }
+    }
+   }
+  },
+  "/id/municipios.json": {
+   "get": {
+    "summary": "Registro de identificadores de municipio",
+    "description": "URI permanente, código INE, Wikidata, ficha, población y coordenadas de los 362 municipios.",
+    "responses": {
+     "200": {
+      "description": "Fichero completo.",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": [
+          "object",
+          "array"
+         ]
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "No existe ese recurso."
+     }
+    }
+   }
+  },
+  "/id/municipio/{ine}": {
+   "get": {
+    "summary": "Identificador permanente de un municipio",
+    "description": "Página del identificador con JSON-LD (schema.org) y enlaces a la ficha y a Wikidata.",
+    "responses": {
+     "200": {
+      "description": "Fichero completo.",
+      "content": {
+       "text/html": {}
+      }
+     },
+     "404": {
+      "description": "No existe ese recurso."
+     }
+    },
+    "parameters": [
+     {
+      "name": "ine",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      },
+      "example": "37156"
+     }
+    ]
+   }
+  },
+  "/id/barrio/{barrio}": {
+   "get": {
+    "summary": "Identificador permanente de un barrio",
+    "description": "Página del identificador con JSON-LD (schema.org) y enlaces a la ficha y a Wikidata.",
+    "responses": {
+     "200": {
+      "description": "Fichero completo.",
+      "content": {
+       "text/html": {}
+      }
+     },
+     "404": {
+      "description": "No existe ese recurso."
+     }
+    },
+    "parameters": [
+     {
+      "name": "barrio",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "alamedilla",
+        "arrabal",
+        "blanco",
+        "buenos-aires",
+        "capuchinos",
+        "carmen",
+        "centro",
+        "chamberi",
+        "chinchibarra",
+        "ciudad-jardin",
+        "delicias",
+        "estacion",
+        "garrido-norte",
+        "garrido-sur",
+        "hospital",
+        "huerta-otea",
+        "la-fontana",
+        "la-vega",
+        "labradores",
+        "las-claras",
+        "los-alambres",
+        "oeste",
+        "pizarrales",
+        "prosperidad",
+        "puente-ladrillo",
+        "rollo",
+        "salesas",
+        "san-bernardo",
+        "san-esteban",
+        "san-isidro",
+        "san-jose",
+        "san-juan",
+        "san-vicente",
+        "sancti-spiritus",
+        "santo-tomas",
+        "tejares",
+        "tenerias",
+        "teso-de-la-feria",
+        "tormes",
+        "universidad",
+        "ursulas-san-marcos",
+        "vidal",
+        "vistahermosa",
+        "zurguen"
+       ]
+      },
+      "example": "oeste"
+     }
+    ]
+   }
+  },
   "/llms.txt": {
    "get": {
     "summary": "Resumen para asistentes de IA",
