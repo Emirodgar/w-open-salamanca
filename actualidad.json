@@ -1,177 +1,171 @@
 {
-  "url_base": "https://www.lagacetadesalamanca.es",
-  "generado_en": "2026-12-09T05:45:17+00:00",
+  "url_base": "https://www.salamanca24horas.com",
+  "generado_en": "2026-12-12T00:36:43+00:00",
   "periodo_cubierto": {
-    "desde": "2026-12-06",
-    "hasta": "2026-12-09"
+    "desde": "2026-12-10",
+    "hasta": "2026-12-11"
   },
-  "total_urls_analizadas": 124,
+  "total_urls_analizadas": 62,
   "secciones_excluidas": [
-    "gente-estilo",
-    "nacional",
+    "esquelas",
     "opinion",
-    "podcast",
-    "tu-gaceta"
+    "publirreportajes"
   ],
   "nota_cobertura": "El análisis cubre únicamente las URLs presentes en el sitemap en el momento de la consulta (excluyendo, si se indicó, las secciones filtradas). Si el sitemap es incremental o 'rolling', el periodo real puede ser más corto que el solicitado — revisa 'periodo_cubierto' para confirmarlo.",
   "por_seccion": [
     [
-      "salamanca",
-      39
+      "local",
+      24
     ],
     [
       "provincia",
-      39
+      18
     ],
     [
       "deportes",
-      19
+      8
     ],
     [
       "sucesos",
-      14
-    ],
-    [
-      "campo",
       7
     ],
     [
-      "encuestas",
+      "cultura",
       3
     ],
     [
-      "toros",
-      2
+      "universidad",
+      1
     ],
     [
-      "cine-y-series",
+      "campo",
       1
     ]
   ],
   "por_subseccion": [
     [
-      "deportes/futbol-local",
-      13
+      "provincia/alba-de-tormes",
+      4
     ],
     [
-      "deportes/baloncesto-local",
-      3
-    ],
-    [
-      "deportes/carreras-populares",
+      "provincia/ledesma-campo-charro",
       2
+    ],
+    [
+      "deportes/perfumerias-avenida",
+      2
+    ],
+    [
+      "provincia/guijuelo",
+      2
+    ],
+    [
+      "deportes/unionistas-cf",
+      2
+    ],
+    [
+      "provincia/ciudad-rodrigo",
+      2
+    ],
+    [
+      "provincia/comarca-de-salamanca",
+      2
+    ],
+    [
+      "deportes/salamanca-cf-uds",
+      1
+    ],
+    [
+      "provincia/bejar",
+      1
     ]
   ],
   "por_tipo_contenido": [
     [
       "noticia",
-      105
-    ],
-    [
-      "galería",
-      18
-    ],
-    [
-      "directo / en vivo",
-      1
+      62
     ]
   ],
   "heatmap_calendario": [
     {
-      "fecha": "2026-12-06",
-      "total": 43,
-      "salamanca": 9,
-      "provincia": 18,
-      "deportes": 11,
-      "sucesos": 2,
-      "campo": 0,
-      "encuestas": 1,
-      "toros": 2,
-      "cine-y-series": 0
-    },
-    {
-      "fecha": "2026-12-07",
-      "total": 35,
-      "salamanca": 14,
-      "provincia": 7,
-      "deportes": 4,
-      "sucesos": 5,
-      "campo": 3,
-      "encuestas": 1,
-      "toros": 0,
-      "cine-y-series": 1
-    },
-    {
-      "fecha": "2026-12-08",
-      "total": 43,
-      "salamanca": 13,
-      "provincia": 14,
-      "deportes": 4,
-      "sucesos": 7,
-      "campo": 4,
-      "encuestas": 1,
-      "toros": 0,
-      "cine-y-series": 0
-    },
-    {
-      "fecha": "2026-12-09",
-      "total": 3,
-      "salamanca": 3,
-      "provincia": 0,
+      "fecha": "2026-12-10",
+      "total": 25,
+      "local": 11,
+      "provincia": 10,
       "deportes": 0,
-      "sucesos": 0,
-      "campo": 0,
-      "encuestas": 0,
-      "toros": 0,
-      "cine-y-series": 0
+      "sucesos": 1,
+      "cultura": 1,
+      "universidad": 1,
+      "campo": 1
+    },
+    {
+      "fecha": "2026-12-11",
+      "total": 37,
+      "local": 13,
+      "provincia": 8,
+      "deportes": 8,
+      "sucesos": 6,
+      "cultura": 2,
+      "universidad": 0,
+      "campo": 0
     }
   ],
   "conceptos_destacados": [
     {
-      "concepto": "Heridos y sucesos graves en la provincia",
-      "piezas": 5,
-      "seccion_principal": "sucesos",
-      "desde": "2026-12-06",
-      "hasta": "2026-12-08",
-      "ejemplos_redactados": [
-        "Se registraron diversos sucesos de gravedad en la provincia, incluyendo una pelea con desenlace mortal.",
-        "Un conductor de turismo resultó herido tras colisionar con un autobús en el paseo."
-      ]
-    },
-    {
-      "concepto": "Ambiente y preparativos navideños",
-      "piezas": 5,
-      "seccion_principal": "salamanca",
-      "desde": "2026-12-06",
-      "hasta": "2026-12-09",
-      "ejemplos_redactados": [
-        "La ciudad se prepara para la Navidad con la instalación de photocalls y elementos decorativos que atraen a numeroso público.",
-        "Localidades como Ciudad Rodrigo intensifican su programación lumínica y festiva para estas fechas."
-      ]
-    },
-    {
-      "concepto": "Jornada deportiva para Unionistas",
-      "piezas": 5,
-      "seccion_principal": "deportes",
-      "desde": "2026-12-06",
-      "hasta": "2026-12-08",
-      "ejemplos_redactados": [
-        "Unionistas afronta la competición liguera buscando enderezar el rumbo en la primera vuelta del campeonato.",
-        "El club organiza iniciativas solidarias como la recogida de juguetes de cara a las próximas fiestas."
-      ]
-    },
-    {
-      "concepto": "Matanzas tradicionales",
-      "piezas": 3,
+      "concepto": "Navidad en Guijuelo y la provincia",
+      "piezas": 8,
       "seccion_principal": "provincia",
-      "desde": "2026-12-06",
-      "hasta": "2026-12-06",
+      "desde": "2026-12-10",
+      "hasta": "2026-12-11",
       "ejemplos_redactados": [
-        "Diversos municipios de la provincia mantienen vivas las tradicionales jornadas de matanza popular con gran afluencia de vecinos.",
-        "Localidades como Santibáñez de la Sierra y San Pedro Rozados celebraron sus citas matanceras."
+        "El Ayuntamiento de Guijuelo ha presentado su campaña de Navidad destinada a apoyar el comercio local.",
+        "Se han dado a conocer los ganadores del duodécimo concurso solidario de árboles de Navidad en la localidad."
+      ]
+    },
+    {
+      "concepto": "Gerencia del Hospital de Salamanca",
+      "piezas": 3,
+      "seccion_principal": "local",
+      "desde": "2026-12-10",
+      "hasta": "2026-12-11",
+      "ejemplos_redactados": [
+        "Eloína Núñez Masid ha sido nombrada nueva gerente del Hospital de Salamanca.",
+        "El nombramiento ha generado peticiones de explicaciones por parte de formaciones políticas como el PSOE."
+      ]
+    },
+    {
+      "concepto": "Sucesos y accidentes en Salamanca",
+      "piezas": 3,
+      "seccion_principal": "sucesos",
+      "desde": "2026-12-11",
+      "hasta": "2026-12-11",
+      "ejemplos_redactados": [
+        "Una persona ha sido hallada fallecida en una vivienda de la avenida de Portugal tras un posible incidente por gas.",
+        "Se han registrado varios heridos en distintos siniestros viales ocurridos en vías urbanas de la capital."
+      ]
+    },
+    {
+      "concepto": "Inversiones y ayudas de la Junta",
+      "piezas": 5,
+      "seccion_principal": "provincia",
+      "desde": "2026-12-10",
+      "hasta": "2026-12-11",
+      "ejemplos_redactados": [
+        "La Junta asumirá el control de los pequeños aeródromos en la provincia y autorizará nuevas pistas de vuelo.",
+        "Se han aprobado fondos destinados a diecinueve municipios salmantinos para acometer inversiones urgentes en servicios básicos."
+      ]
+    },
+    {
+      "concepto": "Operativa policial y detenciones",
+      "piezas": 3,
+      "seccion_principal": "sucesos",
+      "desde": "2026-12-11",
+      "hasta": "2026-12-11",
+      "ejemplos_redactados": [
+        "La Guardia Civil ha detenido a tres personas y ha esclarecido cinco robos cometidos en varios municipios salmantinos."
       ]
     }
   ],
-  "resumen_borrador": "Se han publicado 124 noticias entre el 2026-12-06 y el 2026-12-09. La actividad se ha concentrado sobre todo en salamanca (39 piezas), provincia (39 piezas), deportes (19 piezas).\n\nLos conceptos con más piezas relacionadas son: Herido; Navidad; Unionistas; Castilla · Leon. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
-  "resumen": "El periodo comprendido entre el 6 y el 9 de diciembre de 2026 ha estado marcado por una intensa actividad festiva y comercial vinculada al inicio de las celebraciones navideñas en Salamanca y su provincia, destacando la afluencia de visitantes a los mercados y alumbrados locales. En paralelo, la crónica local ha registrado diversas citas culturales y tradicionales, como las tradicionales matanzas populares en los municipios.\n\nEn el ámbito de los sucesos y la seguridad, se han producido varios incidentes de consideración en las carreteras y núcleos urbanos, así como actuaciones policiales destacadas. Por su parte, la actualidad deportiva ha girado en torno a los compromisos de los principales equipos de la provincia en sus respectivas categorías, combinados con iniciativas de carácter solidario impulsadas por los clubes."
+  "resumen_borrador": "Se han publicado 62 noticias entre el 2026-12-10 y el 2026-12-11. La actividad se ha concentrado sobre todo en local (24 piezas), provincia (18 piezas), deportes (8 piezas).\n\nLos conceptos con más piezas relacionadas son: Navidad; Junta; Gerente · Hospital; Personas. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
+  "resumen": "Eloína Núñez Masid ha asumido la gerencia del Hospital de Salamanca en un relevo que ha motivado exigencias de explicaciones políticas, mientras los profesionales y responsables sanitarios afrontan retos prioritarios como la reducción de las listas de espera y la gestión del nuevo edificio de consultas.\n\nEn el ámbito municipal y provincial, los ayuntamientos ultiman las programaciones y concursos navideños para dinamizar el comercio de proximidad, destacando iniciativas en localidades como Guijuelo, Alba de Tormes y Santa Marta, y la Junta ha confirmado nuevas partidas económicas para servicios básicos en el medio rural y el control de aeródromos locales."
 }
