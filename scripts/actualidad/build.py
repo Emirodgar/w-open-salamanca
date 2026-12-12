@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Actualiza actualidad, timeline, eventos y Opina usando la API de Gemini.
 
-Es la versión "sin Claude Code" de la skill sitemap-mapa-calor-tematico
-(.claude/skills/sitemap-mapa-calor-tematico/SKILL.md): mismas reglas y mismos
-ficheros de salida, pero la redacción la hace Gemini y la lógica de fusión
+Nació como la versión "sin Claude Code" de la skill sitemap-mapa-calor-tematico
+(ya retirada; su analizador vive ahora en scripts/actualidad/analizar_sitemap.py):
+mismas reglas y mismos ficheros de salida, pero la redacción la hace Gemini y la lógica de fusión
 (heatmap acumulado, meses, eventos vigentes, archivo de Opina) es código
 determinista, no depende de que el modelo "se acuerde" de hacerla.
 
@@ -13,8 +13,8 @@ Uso (desde la raíz del repo):
 Variables de entorno:
     GEMINI_API_KEY   obligatoria.
     GEMINI_MODEL     opcional (por defecto gemini-2.5-flash).
-    SITEMAP_URL      opcional, sitemap a analizar (por defecto el incremental
-                     de La Gaceta). También admite una ruta a un XML local.
+    SITEMAP_URL      opcional, sitemap a analizar (por defecto el de Google News
+                     de Salamanca24horas). También admite una ruta a un XML local.
     HOY              opcional, YYYY-MM-DD, para forzar la fecha (pruebas).
 
 Solo usa la librería estándar de Python.
@@ -35,11 +35,15 @@ from html import unescape
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2]
-ANALIZADOR = RAIZ / ".claude/skills/sitemap-mapa-calor-tematico/scripts/analizar_sitemap.py"
+ANALIZADOR = Path(__file__).resolve().parent / "analizar_sitemap.py"
 
-URL_BASE = "https://www.lagacetadesalamanca.es"
-SITEMAP_URL = os.environ.get("SITEMAP_URL") or f"{URL_BASE}/sitemap.incremental.xml"
-EXCLUIR = "nacional,opinion,tu-gaceta,gente-estilo,podcast"
+# Hasta el 9-12-2026 la fuente era el sitemap incremental de La Gaceta de
+# Salamanca, que desde el 10-12 responde 403 a este bot. Salamanca24horas
+# permite el acceso en su robots.txt y publica un sitemap de Google News
+# (~36-40 h de noticias, con titular y fecha), suficiente para una ejecución diaria.
+URL_BASE = "https://www.salamanca24horas.com"
+SITEMAP_URL = os.environ.get("SITEMAP_URL") or f"{URL_BASE}/sitemaps/news.xml"
+EXCLUIR = "opinion,esquelas,publirreportajes"
 MODELO = os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash"
 USER_AGENT = "Mozilla/5.0 (compatible; OpenSalamancaBot/1.0; +https://opensalamanca.es/actualidad)"
 
@@ -171,6 +175,11 @@ def ventana_dias():
     return max(3, min(8, dias))
 
 
+# Titular y fecha de cada URL cuando el sitemap es de Google News
+# (news:title, news:publication_date); se rellenan en obtener_sitemap.
+TITULOS, FECHAS = {}, {}
+
+
 def obtener_sitemap(tmp):
     if SITEMAP_URL.startswith("http"):
         xml = descargar(SITEMAP_URL)
@@ -181,10 +190,22 @@ def obtener_sitemap(tmp):
     recientes = []
     for b in bloques:
         loc = re.search(r"<loc>(.*?)</loc>", b, flags=re.I | re.S)
-        f = fecha_valida(fecha_desde_url(loc.group(1).strip())) if loc else None
-        if f is None:  # sin fecha en la URL: usar lastmod
+        u = unescape(loc.group(1).strip()) if loc else ""
+        tit = re.search(r"<news:title>(.*?)</news:title>", b, flags=re.I | re.S)
+        if u and tit:
+            TITULOS[u] = unescape(re.sub(r"^<!\[CDATA\[|\]\]>$", "", tit.group(1).strip())).strip()
+        pub = re.search(r"<news:publication_date>([^<]+)</news:publication_date>", b, flags=re.I)
+        if pub and not re.search(r"<lastmod>", b, flags=re.I):
+            # El analizador fecha cada URL por <lastmod>: se copia la de publicación.
+            b = b.replace("</loc>", f"</loc><lastmod>{pub.group(1).strip()}</lastmod>", 1)
+        f = fecha_valida(fecha_desde_url(u)) if u else None
+        if f is None:  # sin fecha en la URL: usar lastmod (o la de publicación)
             lm = re.search(r"<lastmod>(\d{4}-\d{2}-\d{2})", b)
             f = fecha_valida(lm.group(1)) if lm else None
+        if f and f > HOY:  # fechas futuras: dato erróneo del sitemap
+            continue
+        if u and f:
+            FECHAS[u] = f.isoformat()
         if f is None or f >= corte:
             recientes.append(b)
     log(f"[sitemap] {len(bloques)} URLs en origen; {len(recientes)} desde {corte.isoformat()}.")
@@ -220,12 +241,16 @@ def urls_permitidas(urls):
 
 
 def titulo_desde_url(u):
+    if u in TITULOS:
+        return TITULOS[u]
     nombre = u.rstrip("/").rsplit("/", 1)[-1]
     slug = re.sub(r"-\d{12,14}-[a-z]{2,4}\.html?$", "", nombre)
     return slug.replace("-", " ")
 
 
 def fecha_desde_url(u):
+    if u in FECHAS:
+        return FECHAS[u]
     m = re.search(r"-(\d{4})(\d{2})(\d{2})\d{6,8}-[a-z]{2,4}\.html?$", u)
     return f"{m.group(1)}-{m.group(2)}-{m.group(3)}" if m else ""
 
@@ -271,7 +296,7 @@ RECUENTO POR SECCIÓN: {json.dumps(analisis.get('por_seccion'), ensure_ascii=Fal
 CONCEPTOS DETECTADOS POR EL ANÁLISIS LÉXICO (crudo; "evidencia" son slugs de titulares):
 {json.dumps(conceptos, ensure_ascii=False, indent=1)}
 
-URLS DE NOTICIAS DEL PERIODO (fecha | url | titular en forma de slug):
+URLS DE NOTICIAS DEL PERIODO (fecha | url | titular):
 {urls_txt}
 
 HITOS YA GUARDADOS DE LOS MESES AFECTADOS (para fusionar, no duplicar):
@@ -281,7 +306,7 @@ TAREA
 1. "conceptos": cura la lista. Descarta ruido léxico (palabras genéricas emparejadas por casualidad); \
 si en las URLs ves una historia noticiable que el análisis no agrupó, añádela. Máximo 8. Para cada uno, \
 "concepto" es una etiqueta legible (titular breve) y "ejemplos_redactados" 1-2 frases en español correcto \
-con verbos conjugados y sin inventar ningún dato que no esté implícito en los slugs. Mantén "piezas", \
+con verbos conjugados y sin inventar ningún dato que no esté implícito en los titulares. Mantén "piezas", \
 "seccion_principal", "desde" y "hasta" del análisis (ajústalos solo si añades un concepto nuevo).
 2. "resumen": resumen periodístico de 2-3 párrafos separados por una línea en blanco, agrupado por \
 bloques temáticos con transiciones naturales. Ve al grano: la primera frase ya cuenta la noticia más \
