@@ -14,3 +14,14 @@ default_image: /assets/img/og-default.jpg
 
 include:
   - ".well-known"
+
+# Ámbito geográfico del schema Dataset (ver scripts/catalogo/generar_catalogo.py,
+# que replica estos valores por carpeta). Una página puede fijar el suyo con
+# dataset_spatial: ciudad | provincia en su front matter.
+defaults:
+  - scope: { path: "municipios" }
+    values: { dataset_spatial: provincia }
+  - scope: { path: "empresas" }
+    values: { dataset_spatial: provincia }
+  - scope: { path: "elecciones" }
+    values: { dataset_spatial: provincia }

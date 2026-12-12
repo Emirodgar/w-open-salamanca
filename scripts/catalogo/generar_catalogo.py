@@ -33,6 +33,7 @@ CIUDAD = {"nombre": "Salamanca (municipio), España", "wikidata": "http://www.wi
           "lat": 40.9701, "lng": -5.6635}
 PROVINCIA = {"nombre": "Provincia de Salamanca, España", "wikidata": "http://www.wikidata.org/entity/Q71080",
              "lat": 40.8, "lng": -6.0}
+CARPETAS_PROVINCIA = {"municipios", "empresas", "elecciones"}
 DCAT_PROVINCIA = "http://datos.gob.es/recurso/sector-publico/territorio/Provincia/Salamanca"
 
 # Categorías del sitio -> sectores de la taxonomía de datos.gob.es (NTI-RISP)
@@ -132,6 +133,8 @@ def cargar_datasets():
         fm = leer_front_matter(ruta)
         if not fm or fm.get("noindex"):
             continue
+        if "dataset_spatial" not in fm and partes[0] in CARPETAS_PROVINCIA:
+            fm["dataset_spatial"] = "provincia"  # igual que los defaults de _config.yml
         url = url_de(ruta, fm)
         csvs = csv_por_pagina.get(url, [])
         archivos = fm.get("dataset_files") or []
