@@ -284,7 +284,12 @@ si en las URLs ves una historia noticiable que el análisis no agrupó, añádel
 con verbos conjugados y sin inventar ningún dato que no esté implícito en los slugs. Mantén "piezas", \
 "seccion_principal", "desde" y "hasta" del análisis (ajústalos solo si añades un concepto nuevo).
 2. "resumen": resumen periodístico de 2-3 párrafos separados por una línea en blanco, agrupado por \
-bloques temáticos con transiciones naturales. No describas el análisis ni menciones el sitemap. \
+bloques temáticos con transiciones naturales. Ve al grano: la primera frase ya cuenta la noticia más \
+importante, con sujeto y verbo. Prohibido abrir con fórmulas sobre el periodo o las fechas \
+("El periodo comprendido entre...", "Estos días han estado marcados por...", "La semana ha sido...", \
+"En los últimos días...") y prohibido cerrar con frases de balance genéricas. No menciones las fechas \
+del periodo cubierto salvo cuando un hecho concreto lo exija. Frases cortas y directas, sin adjetivos \
+de relleno. No describas el análisis ni menciones el sitemap. \
 Si el periodo cubierto es más corto que una semana, no lo disimules ni lo alargues.
 3. "meses": un elemento por cada mes (formato YYYY-MM) que toque el periodo cubierto. Cada uno \
 devuelve la lista COMPLETA y final de hitos de ese mes (los ya guardados que sigan valiendo + los nuevos), \
