@@ -435,6 +435,11 @@ def escribir_openapi(hoy):
         "/elecciones/{eleccion}.json": ruta("Resultados de una elección", "Resultados en los municipios de la provincia.", "application/json", "eleccion", "municipales-2023-05", elecciones),
         "/elecciones/politicos/{persona}.json": ruta("Ficha de un cargo político", "Ficha de un concejal o cargo político.", "application/json", "persona", "carlos-garcia-carbayo", slugs("elecciones/politicos")),
         "/empresas/{empresa}.json": ruta("Ficha de una empresa", "Ficha de una de las empresas con mayor facturación de la provincia.", "application/json", "empresa", None, slugs("empresas")),
+        "/geo/{capa}.geojson": ruta("Capa geográfica en GeoJSON", "barrios: polígonos de los barrios de la capital; municipios: un punto por municipio de la provincia; equipamientos: servicios públicos. WGS84, longitud y latitud.", "application/geo+json", "capa", "barrios", ["barrios", "equipamientos", "municipios"]),
+        "/id/barrios.json": ruta("Registro de identificadores de barrio", "URI permanente, nombre, Wikidata, ficha y centro de cada barrio.", "application/json"),
+        "/id/municipios.json": ruta("Registro de identificadores de municipio", "URI permanente, código INE, Wikidata, ficha, población y coordenadas de los 362 municipios.", "application/json"),
+        "/id/municipio/{ine}": ruta("Identificador permanente de un municipio", "Página del identificador con JSON-LD (schema.org) y enlaces a la ficha y a Wikidata.", "text/html", "ine", "37156"),
+        "/id/barrio/{barrio}": ruta("Identificador permanente de un barrio", "Página del identificador con JSON-LD (schema.org) y enlaces a la ficha y a Wikidata.", "text/html", "barrio", "oeste", slugs("barrios")),
         "/llms.txt": ruta("Resumen para asistentes de IA", "Índice en texto de todo el sitio.", "text/plain"),
     }
     doc = {

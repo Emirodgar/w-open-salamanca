@@ -1038,7 +1038,7 @@ li a {
 }
 
 li a:hover {
-    color: var(--secondary-color);
+    color: var(--neutral-color);
     text-decoration: underline;
 }
 
@@ -1157,6 +1157,6 @@ li a:hover {
 .answer-first { background: var(--bg-secondary, #f4f7fb); border-left: 4px solid var(--primary-color); padding: 0.9rem 1.1rem; border-radius: 6px; margin: 0 0 1.5rem; }
 
 /* Línea de autoría y fecha al pie de las páginas de datos */
-.page-meta { font-size: 0.85rem; color: var(--secondary-color); margin: var(--spacing-lg) 0; padding-top: var(--spacing-md); border-top: 1px solid var(--border-color, #e5e7eb); }
+.page-meta { font-size: 0.85rem; color: var(--neutral-color); margin: var(--spacing-lg) 0; padding-top: var(--spacing-md); border-top: 1px solid var(--border-color, #e5e7eb); }
 .page-meta a { color: var(--primary-color); font-weight: 500; text-decoration: none; transition: var(--transition-fast); }
 .page-meta a:hover { color: var(--neutral-color); text-decoration: underline; text-underline-offset: 3px; }

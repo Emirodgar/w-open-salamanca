@@ -139,16 +139,6 @@
     overflow: hidden;
 }
 
-.kpi-card::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 4px;
-    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
-}
-
 .kpi-value {
     font-size: 2.5rem;
     font-weight: 700;
@@ -1832,3 +1822,174 @@
 .inv-item .inv-meta { font-size: .82rem; color: #666; }
 .inv-item .inv-hallazgo { margin: .5rem 0 0; }
 .inv-proximas li { margin-bottom: .35rem; }
+
+/* Salamanca desde el aire: comparador de ortofotos antiguas y actuales */
+.aereo-marco {
+    position: relative;
+    height: 600px;
+    margin: var(--spacing-lg) 0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+.aereo-marco .aereo-mapa { width: 100%; height: 100%; }
+.aereo-divisor {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 24px;
+    margin-left: -12px;
+    z-index: 1000;
+    cursor: ew-resize;
+    touch-action: none;
+}
+.aereo-divisor::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 10px;
+    width: 4px;
+    background: white;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.5);
+}
+.aereo-asa {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 40px;
+    height: 40px;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background: white;
+    border: 2px solid var(--primary-color);
+    box-shadow: var(--shadow-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+.aereo-divisor:focus-visible .aereo-asa { outline: 3px solid var(--accent-color); outline-offset: 2px; }
+.aereo-divisor:focus { outline: none; }
+.aereo-etiqueta {
+    position: absolute;
+    top: 10px;
+    z-index: 1000;
+    pointer-events: none;
+    background: rgba(38, 70, 83, 0.85);
+    color: white;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.3rem 0.6rem;
+    border-radius: 6px;
+}
+.aereo-etiqueta-izq { left: 54px; }
+.aereo-etiqueta-der { right: 10px; }
+@media (max-width: 640px) {
+    .aereo-marco { height: 460px; }
+    .aereo-etiqueta { font-size: 0.72rem; }
+}
+
+/* Fotos antiguas de Salamanca en el mapa */
+.fotos-epocas { display: flex; flex-wrap: wrap; gap: var(--spacing-sm); margin-bottom: var(--spacing-md); }
+.fotos-epoca {
+    font-family: var(--font-family);
+    font-size: 0.85rem;
+    padding: 0.4rem 0.8rem;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    background: white;
+    color: var(--text-color);
+    cursor: pointer;
+}
+.fotos-epoca:hover { border-color: var(--primary-color); }
+.fotos-epoca.activa { background: var(--primary-color); border-color: var(--primary-color); color: white; }
+.leaflet-marker-icon.fotos-marcador {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--neutral-color);
+    border: 2px solid white;
+    box-shadow: var(--shadow-md);
+    color: white;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+.leaflet-marker-icon.fotos-marcador.activo { background: var(--accent-color); color: var(--text-color); }
+.fotos-cabecera { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: var(--spacing-md); }
+.fotos-quitar, .fotos-lugar {
+    font-family: var(--font-family);
+    background: none;
+    border: none;
+    padding: 0;
+    color: var(--primary-color);
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: inherit;
+    text-align: left;
+}
+.fotos-quitar { font-size: 0.9rem; }
+.fotos-resumen { color: var(--neutral-color); font-size: 0.9rem; }
+.fotos-rejilla {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: var(--spacing-lg);
+    margin: var(--spacing-lg) 0 var(--spacing-xl);
+}
+.fotos-tarjeta {
+    margin: 0;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    overflow: hidden;
+    background: white;
+    display: flex;
+    flex-direction: column;
+}
+.fotos-img { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: #EEE; }
+.fotos-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.fotos-tarjeta figcaption {
+    padding: var(--spacing-sm) var(--spacing-md) var(--spacing-md);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-size: 0.85rem;
+    line-height: 1.4;
+}
+.fotos-fecha { color: var(--neutral-color); }
+.fotos-sin-lugar { color: #777; font-style: italic; }
+.fotos-credito { color: #666; font-size: 0.75rem; margin-top: 4px; }
+.fotos-credito a { color: inherit; }
+.fotos-descripcion { color: var(--text-color); font-size: 0.8rem; }
+.fotos-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    max-width: 760px;
+    padding: var(--spacing-lg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    background: white;
+    margin-bottom: var(--spacing-xl);
+}
+.fotos-form-fila { display: grid; grid-template-columns: 1fr 1fr; gap: var(--spacing-md); }
+.fotos-form-campo { display: flex; flex-direction: column; gap: 4px; }
+.fotos-form-campo label { font-weight: 600; font-size: 0.9rem; }
+.fotos-form-ayuda { font-weight: 400; color: #666; font-size: 0.8rem; }
+.fotos-form input[type="text"], .fotos-form input[type="email"], .fotos-form textarea {
+    font-family: var(--font-family);
+    font-size: 0.95rem;
+    padding: 0.5rem 0.7rem;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+.fotos-form input:focus-visible, .fotos-form textarea:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 1px; }
+.fotos-form-previa { max-width: 240px; max-height: 180px; margin-top: var(--spacing-sm); border-radius: 6px; }
+.fotos-form-trampa { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.fotos-form-enviar { align-self: flex-start; }
+.fotos-form-estado { margin: 0; font-size: 0.9rem; }
+.fotos-form-estado.ok { color: var(--success-color); }
+.fotos-form-estado.error { color: var(--error-color); }
+.fotos-form-aviso { margin: 0; padding: 0.6rem 0.8rem; border-radius: 8px; background: #FFF6E5; font-size: 0.9rem; }
+@media (max-width: 640px) { .fotos-form-fila { grid-template-columns: 1fr; } }

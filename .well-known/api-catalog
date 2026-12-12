@@ -15,7 +15,12 @@
         { "href": "https://opensalamanca.es/datos/catalogo.json", "type": "application/json" },
         { "href": "https://opensalamanca.es/catalogo.jsonld", "type": "application/ld+json" },
         { "href": "https://opensalamanca.es/catalogo.rdf", "type": "application/rdf+xml" },
-        { "href": "https://opensalamanca.es/feed.xml", "type": "application/atom+xml" }
+        { "href": "https://opensalamanca.es/feed.xml", "type": "application/atom+xml" },
+        { "href": "https://opensalamanca.es/geo/barrios.geojson", "type": "application/geo+json" },
+        { "href": "https://opensalamanca.es/geo/municipios.geojson", "type": "application/geo+json" },
+        { "href": "https://opensalamanca.es/geo/equipamientos.geojson", "type": "application/geo+json" },
+        { "href": "https://opensalamanca.es/id/municipios.json", "type": "application/json" },
+        { "href": "https://opensalamanca.es/id/barrios.json", "type": "application/json" }
       ],
       "status": [
         { "href": "https://opensalamanca.es/sitemap.xml", "type": "application/xml" }

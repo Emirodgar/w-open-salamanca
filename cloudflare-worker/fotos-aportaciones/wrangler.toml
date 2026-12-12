@@ -1,0 +1,13 @@
+name = "fotos-aportaciones"
+main = "src/index.js"
+compatibility_date = "2024-09-23"
+
+# Después de crear el namespace con `npx wrangler kv namespace create FOTOS`,
+# sustituye el valor de "id" por el que te devuelva ese comando.
+[[kv_namespaces]]
+binding = "FOTOS"
+id = "REEMPLAZA_CON_TU_ID_DE_KV"
+
+# Secretos (no van aquí, se crean con `npx wrangler secret put <NOMBRE>`):
+#   ADMIN_TOKEN       obligatorio, contraseña larga para moderar
+#   TURNSTILE_SECRET  opcional, si quieres captcha de Cloudflare Turnstile

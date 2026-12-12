@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Open Salamanca: datos abiertos y conocimiento de la ciudad"
-description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca. Explora, visualiza y contribuye con datos públicos.
+title: "Open Salamanca: datos abiertos e inteligencia urbana de Salamanca"
+description: "Plataforma independiente de conocimiento e inteligencia urbana de Salamanca: datos abiertos, análisis e investigaciones sobre población, vivienda, presupuesto, movilidad y más."
 ---
 {%- assign cat_pages = site.pages | where_exp: "p", "p.category" | sort: "title" -%}
 {%- capture actualidad_periodo -%}{% include actualidad-periodo.html %}{%- endcapture -%}
@@ -12,10 +12,11 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
         <div class="container">
             <div class="hero-content">
                 <div class="hero-text">
-                    <h1 class="hero-title">Salamanca en datos</h1>
+                    <p class="hero-marca">Open Salamanca</p>
+                    <h1 class="hero-title hero-lema"><span>Conoce tu ciudad.</span> <span>Comprende sus datos.</span> <span>Participa en su futuro.</span></h1>
                     <p class="hero-description">
-                        Explora, visualiza y contribuye con datos públicos de nuestra ciudad.
-                        Un portal colaborativo para la transparencia y el conocimiento ciudadano.
+                        La plataforma independiente de conocimiento e inteligencia urbana de Salamanca,
+                        construida con datos abiertos, verificables y explicados en lenguaje claro.
                     </p>
                     <div class="hero-actions">
                         <button class="btn btn-primary" onclick="scrollToSection('categorias')">Explorar Datos</button>
@@ -65,9 +66,12 @@ description: Portal de datos abiertos y colaborativos de la ciudad de Salamanca.
     </section>
 
     <style>
+        .hero-marca { margin: 0 0 var(--spacing-sm); font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #4a4a4a; }
+        .hero-lema span { display: block; }
+        .hero-lema { font-size: clamp(1.45rem, 2.6vw + 0.4rem, 2.5rem); }
         .hero-atajos { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin: var(--spacing-lg) 0 0; font-size: 0.9rem; }
         .hero-atajos span { color: #4a4a4a; margin-right: 0.2rem; }
-        .hero-atajos a { padding: 0.3rem 0.75rem; border-radius: 999px; background: #fff; border: 1px solid var(--border-color); text-decoration: none; }
+        .hero-atajos a { padding: 0.5rem 0.85rem; border-radius: 999px; background: #fff; border: 1px solid var(--border-color); text-decoration: none; }
         .hero-atajos a:hover, .hero-atajos a:focus-visible { border-color: var(--primary-color); }
     </style>
 

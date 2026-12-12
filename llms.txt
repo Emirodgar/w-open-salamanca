@@ -1,6 +1,6 @@
 # Open Salamanca
 
-> Portal independiente de datos abiertos sobre la ciudad y la provincia de Salamanca (España). Reúne, limpia y visualiza datos públicos de fuentes oficiales (INE, Ayuntamiento de Salamanca, Junta de Castilla y León y otros organismos) sobre población, renta, vivienda, presupuesto municipal, movilidad, medio ambiente, salud, educación, turismo, cultura y elecciones. Creado y mantenido por Emilio Rodríguez García. Los datos se publican bajo licencia CC BY 4.0: se pueden reutilizar citando "Open Salamanca" y enlazando la página de origen.
+> Conoce tu ciudad. Comprende sus datos. Participa en su futuro. Plataforma independiente de conocimiento e inteligencia urbana de Salamanca (España), basada en datos abiertos sobre la ciudad y la provincia. Reúne, limpia y visualiza datos públicos de fuentes oficiales (INE, Ayuntamiento de Salamanca, Junta de Castilla y León y otros organismos) sobre población, renta, vivienda, presupuesto municipal, movilidad, medio ambiente, salud, educación, turismo, cultura y elecciones. Creado y mantenido por Emilio Rodríguez García. Los datos se publican bajo licencia CC BY 4.0: se pueden reutilizar citando "Open Salamanca" y enlazando la página de origen.
 
 Notas para citar este sitio:
 - Cada página de datos incluye su análisis, tablas y, cuando existe, el fichero JSON o XML descargable enlazado desde la propia página.
@@ -38,6 +38,7 @@ Notas para citar este sitio:
 - [Historia de los cines de Salamanca](https://opensalamanca.es/historia-cines-salamanca): De las grandes salas del centro a los multicines y las plataformas de streaming, cómo ha cambiado la forma de ir al cine en Salamanca desde 1896 y qué supone el relevo de Van Dyck por Ocine en El Tormes
 - [Historia de Salamanca: nacimiento y grandes hitos](https://opensalamanca.es/historia-salamanca): Del primer asentamiento en el Cerro de San Vicente al Patrimonio de la Humanidad, un recorrido por los orígenes y los hitos más importantes de la historia de Salamanca
 - [Unión Deportiva Salamanca: historia (1923-2013)](https://opensalamanca.es/historia-union-deportiva-salamanca): Los 90 años de la UD Salamanca, desde su fundación hasta su desaparición, con títulos, plantillas, jugadores destacados, entrenadores y evolución de socios
+- [Fotos antiguas de Salamanca en el mapa](https://opensalamanca.es/imagenes-antiguas-salamanca): 85 fotografías de Salamanca entre 1850 y 1967, todas en dominio público o con licencia libre, situadas en el monumento que muestran y filtrables por época, con su autor, su fecha y el enlace al original en Wikimedia Commons
 - [Instalaciones deportivas de Salamanca y su ocupación](https://opensalamanca.es/instalaciones-deportivas): Las instalaciones deportivas municipales reales de Salamanca (piscinas, pabellones y campos), con dirección, aforo y horario
 - [Medios de comunicación en Salamanca: evolución](https://opensalamanca.es/medios-comunicacion-prensa-salamanca): Análisis comparativo de la prensa escrita en papel y los periódicos digitales, tiradas, audiencias y transformación del ecosistema informativo local
 - [Museos de Salamanca](https://opensalamanca.es/museos-salamanca): Todos los museos y casas-museo de la ciudad de Salamanca, con un apartado dedicado a los museos del resto de la provincia
@@ -249,6 +250,7 @@ Notas para citar este sitio:
 - [Mercado inmobiliario de Salamanca: precio y alquiler](https://opensalamanca.es/precio-vivienda-alquiler): Evolución del precio por metro cuadrado en compraventa y alquiler en los 40 barrios de Salamanca y su alfoz
 - [Evolución del precio de la vivienda en Salamanca](https://opensalamanca.es/precio-vivienda): Precio medio por metro cuadrado en compraventa y alquiler en los 40 barrios de Salamanca y su alfoz
 - [Puntos wifi municipales de Salamanca](https://opensalamanca.es/puntos-wifi-salamanca): 24 puntos WIFI del Ayuntamiento en 18 de los 49 barrios - el 53 % de los residentes tiene uno a menos de 300 m, pero Pizarrales, Garrido Sur, Oeste y Rollo no tienen ninguno y el CMI de Puente Ladrillo queda a más de 1 km del más cercano
+- [Salamanca desde el aire: fotos aéreas de 1956 a hoy](https://opensalamanca.es/salamanca-desde-el-aire): Compara con una barra deslizante la ortofoto del vuelo americano de 1956-1957 y otros diez vuelos históricos del Instituto Geográfico Nacional con la imagen aérea actual de cualquier barrio de Salamanca
 - [Servicios de Salamanca: farmacias, desfibriladores y más](https://opensalamanca.es/servicios-ciudad-salamanca): Mapa de 82 farmacias, 56 desfibriladores en instalaciones municipales, 18 gasolineras y 2 cementerios de la IDE municipal, y qué barrios tienen más o menos cobertura
 - [Vivienda y turismo en Salamanca: alquiler y VUT](https://opensalamanca.es/vivienda-alquiler-turismo-salamanca): Cómo la presión de las Viviendas de Uso Turístico (VUT) y del alquiler de temporada tensiona el mercado de alquiler residencial en Salamanca
 
@@ -278,6 +280,10 @@ Notas para citar este sitio:
 - [Catálogo en DCAT-AP-ES](https://opensalamanca.es/catalogo.rdf): el mismo catálogo en RDF/XML con el perfil de datos.gob.es
 - [OpenAPI](https://opensalamanca.es/openapi.json): descripción OpenAPI 3.1 de las rutas de datos, con los valores válidos de cada parámetro
 - [Novedades (Atom)](https://opensalamanca.es/feed.xml): conjuntos de datos nuevos o actualizados e investigaciones, por fecha
+- [Barrios en GeoJSON](https://opensalamanca.es/geo/barrios.geojson): polígonos de los 49 barrios de la IDE municipal con población, edad, sexo, superficie, renta e identificador
+- [Municipios en GeoJSON](https://opensalamanca.es/geo/municipios.geojson): los 362 municipios de la provincia con código INE, población de 2026, lista más votada en 2023 y Wikidata
+- [Equipamientos en GeoJSON](https://opensalamanca.es/geo/equipamientos.geojson): centros de salud, hospitales, colegios, museos, bibliotecas, parques y paradas de autobús
+- [Identificadores permanentes](https://opensalamanca.es/id/municipios.json): URIs estables https://opensalamanca.es/id/municipio/<código INE> y https://opensalamanca.es/id/barrio/<slug>, enlazadas con Wikidata ([barrios](https://opensalamanca.es/id/barrios.json))
 - [Mapa del sitio](https://opensalamanca.es/sitemap.xml)
 
 

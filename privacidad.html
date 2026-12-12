@@ -1,8 +1,8 @@
 ---
 layout: default
 title: "Política de privacidad de Open Salamanca"
-description: "Qué datos trata Open Salamanca, qué servicios de terceros se cargan en el sitio, cómo funciona el almacenamiento local de Opina y cómo ejercer tus derechos"
-date: 13-11-2026
+description: "Qué datos trata Open Salamanca, qué servicios de terceros se cargan en el sitio, cómo funciona el almacenamiento local de Opina, qué pasa con las fotos que envías y cómo ejercer tus derechos"
+date: 12-12-2026
 folder:
 permalink: privacidad
 ---
@@ -17,7 +17,7 @@ permalink: privacidad
             <div id="section-content">
 
   <h2>Resumen</h2>
-  <p>Open Salamanca no tiene registro de usuarios, no pide datos personales y no usa cookies publicitarias ni de seguimiento. Navegar por el sitio y consultar los datos no exige identificarse. Este documento explica los pocos tratamientos técnicos que sí existen.</p>
+  <p>Open Salamanca no tiene registro de usuarios y no usa cookies publicitarias ni de seguimiento. Solo pide datos personales si decides enviar una foto antigua, y en ese caso únicamente un nombre para el crédito y un correo de contacto. Navegar por el sitio y consultar los datos no exige identificarse. Este documento explica los pocos tratamientos técnicos que sí existen.</p>
 
   <h2>Responsable</h2>
   <p>El responsable del sitio es <a href="/autor">Emilio Rodríguez García</a>, que lo mantiene como proyecto personal. Para cualquier cuestión relacionada con esta política puedes escribir por los canales indicados en la página de <a href="/contacto">contacto</a>.</p>
@@ -26,6 +26,7 @@ permalink: privacidad
   <ul>
     <li><b>Datos de navegación y analítica.</b> El sitio se sirve a través de Cloudflare, que puede registrar datos técnicos de la visita (dirección IP, tipo de navegador, página solicitada) para proteger y entregar el sitio. El sitio puede usar además Cloudflare Web Analytics para medir visitas agregadas, un servicio pensado para no usar cookies ni identificar a personas concretas.</li>
     <li><b>Votaciones en Opina.</b> La sección <a href="/opina">Opina</a> cuenta cuántos votos recibe cada opción sin asociarlos a ninguna persona. Una función de Cloudflare Workers guarda únicamente el contador por respuesta; no se guarda nombre, correo ni perfil.</li>
+    <li><b>Fotos antiguas enviadas por vecinos.</b> Si envías una foto desde <a href="/imagenes-antiguas-salamanca#comparte">fotos antiguas de Salamanca</a>, se guardan la foto, los datos que escribes sobre ella, el nombre con el que quieres que se publique y tu correo, en un almacén de Cloudflare Workers. Antes de salir de tu navegador, la foto se reduce y se le quitan los metadatos (incluida la ubicación GPS de la cámara). El correo solo se usa para consultarte dudas sobre esa foto y se borra en cuanto se revisa, tanto si se publica como si no. Si se publica, aparecen la foto, su descripción y el nombre que indicaste, con licencia CC BY 4.0. Para limitar abusos, se guarda durante 24 horas un recuento de envíos asociado a un código que se calcula a partir de tu dirección IP con una clave secreta y que no permite recuperarla; la dirección en sí no se guarda.</li>
     <li><b>Almacenamiento local del navegador.</b> Para evitar que votes dos veces en la misma pregunta, tu navegador guarda localmente (<i>localStorage</i>) qué opción elegiste. Ese dato permanece en tu dispositivo y no se envía a ningún servidor. Puedes borrarlo en cualquier momento desde los ajustes de tu navegador, con lo que podrás votar de nuevo.</li>
   </ul>
 
@@ -37,6 +38,8 @@ permalink: privacidad
     <li><b>Google Fonts</b>: tipografías.</li>
     <li><b>jsDelivr y unpkg</b>: librerías de gráficos y mapas (Chart.js y Leaflet).</li>
     <li><b>Proveedores de teselas de mapa</b>: imágenes de fondo en las páginas con mapas.</li>
+    <li><b>Wikimedia Commons</b>: miniaturas de las fotos antiguas.</li>
+    <li><b>Instituto Geográfico Nacional</b>: fotos aéreas actuales e históricas.</li>
   </ul>
   <p>Las páginas enlazan a fuentes oficiales y a perfiles externos (X, LinkedIn). Al seguir esos enlaces sales de Open Salamanca y aplica la política de cada sitio de destino.</p>
 
@@ -44,7 +47,7 @@ permalink: privacidad
   <p>Open Salamanca trabaja con datos públicos y estadísticos publicados por organismos oficiales, en su mayoría agregados por barrio, distrito o municipio. No se publican datos personales de particulares. Si crees que alguna página incluye información que no debería estar, avísalo desde <a href="/contacto">contacto</a> y se revisará.</p>
 
   <h2>Tus derechos</h2>
-  <p>Conforme al Reglamento General de Protección de Datos (RGPD) y la normativa española aplicable, puedes pedir acceso, rectificación, supresión, limitación u oposición respecto a los datos personales que pudieran tratarse. Como el sitio no almacena datos personales identificables, lo habitual es que no haya nada que ejercer, pero puedes escribir igualmente y recibirás respuesta. Si no quedas satisfecho, puedes reclamar ante la <a href="https://www.aepd.es" target="_blank" rel="noopener">Agencia Española de Protección de Datos</a>.</p>
+  <p>Conforme al Reglamento General de Protección de Datos (RGPD) y la normativa española aplicable, puedes pedir acceso, rectificación, supresión, limitación u oposición respecto a los datos personales que pudieran tratarse. Salvo el correo y el nombre de quien envía una foto, el sitio no almacena datos personales identificables. Si enviaste una foto y quieres que se retire o que se borren tus datos antes de revisarla, escribe desde <a href="/contacto">contacto</a>. Si no quedas satisfecho, puedes reclamar ante la <a href="https://www.aepd.es" target="_blank" rel="noopener">Agencia Española de Protección de Datos</a>.</p>
 
   <h2>Cambios en esta política</h2>
   <p>Esta política puede actualizarse si cambian los servicios que usa el sitio. La fecha de la última modificación figura al pie de la página.</p>

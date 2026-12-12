@@ -3,6 +3,7 @@ layout: default
 title: "Metodología de Open Salamanca: fuentes y actualización de los datos"
 description: "De dónde salen los datos de Open Salamanca, cómo se procesan, qué se calcula o se estima, cada cuánto se actualizan y cuáles son sus limitaciones"
 date: 12-11-2026
+modified: 12-12-2026
 folder:
 permalink: metodologia
 ---
@@ -31,6 +32,7 @@ permalink: metodologia
     <li><b>Agencia Tributaria</b>: estadísticas de renta y de viviendas del IRPF.</li>
     <li><b>Presupuestos de las entidades locales</b>: datos presupuestarios del Ayuntamiento de Salamanca y de otras ciudades para las comparativas.</li>
     <li><b>Salamanca de Transportes</b>: líneas y paradas del autobús urbano.</li>
+    <li><b>Ministerios de Vivienda, del Interior y para la Transición Ecológica</b>: valor tasado de la vivienda, balance de criminalidad por municipio y datos validados de calidad del aire, sobre todo para comparar Salamanca con otras ciudades.</li>
     <li><b>Junta de Castilla y León y otros organismos públicos</b>, además de las webs oficiales de cada institución citada en cada página.</li>
     <li><b>OpenStreetMap / Nominatim</b>: para geocodificar direcciones en los listados con mapa.</li>
   </ul>
@@ -46,10 +48,22 @@ permalink: metodologia
   <h2>Actualización</h2>
   <ul>
     <li><b>Páginas de datos</b>: se revisan cuando la fuente publica una nueva edición. La fecha de publicación y, cuando existe, la de modificación figuran al pie de cada página, y el año de referencia aparece en el propio análisis.</li>
+    <li><b><a href="/indice-calidad-vida-salamanca">El estado de Salamanca</a></b>: índice de calidad de vida que se publica cada diciembre con los datos más recientes de cada fuente. Mantiene los indicadores, las ciudades y los pesos de un año a otro para que las ediciones se puedan comparar; si algo cambia, se explica y se recalcula la edición anterior con el método nuevo.</li>
     <li><b><a href="/actualidad">Actualidad</a></b>: resumen semanal que se genera de forma automática cada día a partir de las noticias publicadas en el mapa del sitio de la prensa local. La redacción del resumen la realiza un modelo de inteligencia artificial y el contenido es orientativo; no sustituye la lectura de las noticias originales.</li>
     <li><b><a href="/hemeroteca">Hemeroteca</a></b>: listado automático de titulares, fecha, medio y enlace de Tribuna Salamanca, Salamanca24Horas, La Gaceta de Salamanca y Salamancahoy durante los últimos 20 días. No reproduce el contenido de las noticias: enlaza a cada medio.</li>
     <li><b><a href="/opina">Opina</a></b>: pregunta ciudadana semanal. Es una consulta abierta, no una encuesta con muestra representativa, y sus resultados no deben interpretarse como opinión de toda la población.</li>
   </ul>
+
+  <h2>Índices compuestos</h2>
+  <p>Algunas páginas resumen varios indicadores en una sola puntuación, como el índice de calidad de vida <a href="/indice-calidad-vida-salamanca">El estado de Salamanca</a>. Siguen estas reglas:</p>
+  <ul>
+    <li><b>Solo datos oficiales y comparables.</b> Cada indicador tiene que existir para todas las unidades comparadas (ciudades o municipios) con la misma definición. Se descartan las encuestas de percepción, los rankings privados y los datos que solo existen para la provincia.</li>
+    <li><b>Escala relativa.</b> Cada indicador se pasa a una escala de 0 a 100 entre las unidades comparadas (100 = la mejor, 0 = la peor). Una puntuación baja significa «peor que las demás», no «mal» en términos absolutos, y con pocas unidades la escala amplía diferencias pequeñas: por eso el índice enseña también el valor original de cada indicador.</li>
+    <li><b>Pesos justificados y editables.</b> Los pesos se explican uno a uno en la propia página y se pueden cambiar. Se ofrecen además configuraciones alternativas para comprobar si un resultado se sostiene con otras prioridades o depende de una ponderación concreta.</li>
+    <li><b>Datos que faltan, a la vista.</b> Si una unidad no tiene un indicador, su puntuación se calcula con los que sí tiene y la página lo dice. No se rellenan huecos con estimaciones.</li>
+    <li><b>Reproducibles.</b> Los datos de entrada, con la fuente de cada cifra, se pueden descargar, y el cálculo está en un script público del repositorio.</li>
+  </ul>
+  <p>La explicación completa del índice de calidad de vida (indicadores, fuentes, por qué pesa cada dimensión lo que pesa y qué no mide) está en su apartado <a href="/indice-calidad-vida-salamanca#metodologia">Cómo se calcula</a>.</p>
 
   <h2>Control de calidad</h2>
   <p>Una auditoría automática revisa cada semana todas las páginas de datos: si citan su fuente, si contienen cifras sin verificar o series con patrones sospechosos, si sus enlaces funcionan y cuándo se revisaron por última vez. El resultado es público en <a href="/calidad">calidad de los datos</a>.</p>
@@ -64,7 +78,7 @@ permalink: metodologia
   <h2>Correcciones</h2>
   <p>Si detectas un error, avisa al autor por los canales de la página <a href="/acerca-de">Acerca de Open Salamanca</a>. Las correcciones se aplican en la propia página y se reflejan en su fecha de modificación.</p>
 
-  <p style="font-size:0.9em; color:#555;">Última revisión de esta página: 12 de noviembre de 2026.</p>
+  <p style="font-size:0.9em; color:#555;">Última revisión de esta página: 12 de diciembre de 2026.</p>
 
             </div>
         </div>

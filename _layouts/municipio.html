@@ -190,15 +190,16 @@ layout: default
   "@graph": [
     {
       "@type": ["City", "AdministrativeArea"],
-      "@id": {{ canon | append: "#place" | jsonify }},
+      "@id": {{ "/id/municipio/" | append: m.codigo_ine | absolute_url | jsonify }},
       "name": {{ m.nombre | jsonify }},
       "description": {{ m.resumen | jsonify }},
       "url": {{ canon | jsonify }},
       "identifier": { "@type": "PropertyValue", "propertyID": "Código INE de municipio", "value": {{ m.codigo_ine | jsonify }} },
       "geo": { "@type": "GeoCoordinates", "latitude": {{ m.geo.lat }}, "longitude": {{ m.geo.lng }}{% if m.geo.altitud_m %}, "elevation": {{ m.geo.altitud_m }}{% endif %} },
       "address": { "@type": "PostalAddress", "addressLocality": {{ m.nombre | jsonify }}, "addressRegion": "Salamanca, Castilla y León", "addressCountry": "ES" },
-      "containedInPlace": { "@type": "AdministrativeArea", "name": "Provincia de Salamanca" },
-      "sameAs": [{% for s in m.sameas %}{{ s | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}],
+      "containedInPlace": { "@type": "AdministrativeArea", "name": "Provincia de Salamanca", "sameAs": "https://www.wikidata.org/wiki/Q71080" },
+      {%- assign m_wd = site.data.wikidata_municipios.municipios[m.codigo_ine] %}
+      "sameAs": [{% for s in m.sameas %}{{ s | jsonify }}, {% endfor %}{{ canon | jsonify }}{% if m_wd %}, {{ "https://www.wikidata.org/wiki/" | append: m_wd | jsonify }}{% endif %}],
       "mainEntityOfPage": { "@id": {{ canon | append: "#webpage" | jsonify }} }
     },
     {

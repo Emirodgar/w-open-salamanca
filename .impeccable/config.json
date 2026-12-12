@@ -1,0 +1,35 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "tramites-salamanca.html"
+        ],
+        "createdAt": "2026-12-10T08:55:18.696Z",
+        "reason": "Claude: same 4px left accent card as the site's existing _includes/plazos.html, kept for consistency"
+      },
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "ayudas-salamanca.html"
+        ],
+        "createdAt": "2026-12-10T08:55:18.981Z",
+        "reason": "Claude: top border color encodes the administración (Ayuntamiento/Diputación/Junta); site cards already use accent borders (_includes/plazos.html)"
+      },
+      {
+        "rule": "all-caps-body",
+        "value": "*",
+        "files": [
+          "observatorio-compromisos-salamanca.html"
+        ],
+        "createdAt": "2026-12-11T08:33:55.640Z",
+        "reason": "Claude: only uppercase rule is .obs-estado, short status badges (max 22 chars like 'Hecho por otra vía'); no sentence-length text in caps"
+      }
+    ]
+  }
+}

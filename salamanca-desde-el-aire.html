@@ -1,0 +1,179 @@
+---
+layout: default
+title: "Salamanca desde el aire: fotos aéreas de 1956 a hoy"
+description: Compara con una barra deslizante la ortofoto del vuelo americano de 1956-1957 y otros diez vuelos históricos del Instituto Geográfico Nacional con la imagen aérea actual de cualquier barrio de Salamanca
+date: 12-12-2026
+folder: Urbanismo
+permalink: salamanca-desde-el-aire
+dataset_source: Instituto Geográfico Nacional - PNOA histórico y PNOA máxima actualidad (CC BY 4.0 scne.es)
+dataset_source_url: https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities
+---
+
+    <section class="featured dataset" id="datos">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ page.title }}</h1>
+                <p class="section-description">{{ page.description }}</p>
+            </div>
+
+			<div id="section-content">
+
+				<div class="capas-controles">
+					<div class="capas-grupo">
+						<h3 class="capas-grupo-title"><label for="selIzq">Imagen de la izquierda</label></h3>
+						<select id="selIzq" class="capas-select"></select>
+					</div>
+					<div class="capas-grupo">
+						<h3 class="capas-grupo-title"><label for="selDer">Imagen de la derecha</label></h3>
+						<select id="selDer" class="capas-select"></select>
+					</div>
+					<div class="capas-grupo">
+						<h3 class="capas-grupo-title"><label for="selBarrio">Ir a un barrio</label></h3>
+						<select id="selBarrio" class="capas-select">
+							<option value="">Centro histórico</option>
+						</select>
+					</div>
+				</div>
+
+				<div class="aereo-marco" id="aereoMarco">
+					<div id="mapaAereo" class="aereo-mapa"></div>
+					<span class="aereo-etiqueta aereo-etiqueta-izq" id="etqIzq"></span>
+					<span class="aereo-etiqueta aereo-etiqueta-der" id="etqDer"></span>
+					<div class="aereo-divisor" id="aereoDivisor" role="slider" tabindex="0" aria-label="Separación entre las dos imágenes" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+						<span class="aereo-asa" aria-hidden="true">&#8596;</span>
+					</div>
+				</div>
+
+				<p>Arrastra la barra central (o usa las flechas del teclado sobre ella) para pasar de una imagen a otra. Elige en los desplegables qué dos años comparar y acércate con la rueda del ratón o los botones de zoom.</p>
+
+				<h2>Qué vuelos hay</h2>
+				<ul>
+					<li><b>1956-1957, vuelo americano (serie B).</b> Fotografía en blanco y negro hecha por el ejército de Estados Unidos y ortorrectificada por el IGN, con 50 cm por píxel. Es la imagen completa más antigua de la ciudad que sirve el IGN.</li>
+					<li><b>1973-1986, vuelo interministerial.</b> El IGN no da una fecha más precisa; la capa reúne fotos tomadas en esos años.</li>
+					<li><b>1998, OLISTAT</b> (febrero de 1998 en el centro) y <b>2001, SIGPAC</b>, los vuelos que se hicieron para el control de las ayudas agrarias.</li>
+					<li><b>2005 a 2023, PNOA</b>, en color y con hasta 25 cm por píxel. Para Salamanca hay vuelos de 2005, 2007, 2011, 2014, 2017, 2020 y 2023.</li>
+					<li><b>Actual</b>, la ortofoto del PNOA de máxima actualidad, que el IGN renueva con cada vuelo nuevo.</li>
+				</ul>
+
+				<p class="bus-map-nota">Fuente: servicios de mapas <a href="https://www.ign.es/wms/pnoa-historico?service=WMS&amp;request=GetCapabilities" target="_blank" rel="noopener">PNOA histórico</a> y <a href="https://www.ign.es/wms-inspire/pnoa-ma?service=WMS&amp;request=GetCapabilities" target="_blank" rel="noopener">PNOA máxima actualidad</a> del Instituto Geográfico Nacional, con licencia CC BY 4.0 (scne.es). Las imágenes se cargan directamente desde el IGN, por lo que pueden tardar unos segundos. Las fechas de cada vuelo son las que el propio servicio indica para el centro de la ciudad; en los bordes del término municipal una misma capa puede mezclar fotos de otro año. Las zonas en blanco son lugares que ese vuelo no cubre. Las ortofotos antiguas se han rectificado a partir de fotos con otra técnica y otra escala, así que algunos edificios pueden aparecer desplazados unos metros respecto a la imagen actual. Los límites de los barrios son los aproximados del <a href="/mapa-capas">mapa de capas</a>, simplificados a partir de OpenStreetMap, y no son oficiales. Para ver la ciudad a pie de calle, consulta las <a href="/imagenes-antiguas-salamanca">fotos antiguas de Salamanca</a>. Para ver la edad de cada edificio según el Catastro, consulta <a href="/edificios-salamanca">edificios de Salamanca</a>.</p>
+
+			</div>
+
+			{% include categories.html %}
+
+        </div>
+    </section>
+
+	<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+	<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>L.Map.addInitHook(function(){var m=this;if(!m.scrollWheelZoom)return;m.scrollWheelZoom.disable();m.on("click",function(){m.scrollWheelZoom.enable()});m.on("mouseout",function(){m.scrollWheelZoom.disable()})});</script>
+	<script>
+	(function () {
+		const HIST = 'https://www.ign.es/wms/pnoa-historico';
+		const VUELOS = [
+			{ id: 'AMS_1956-1957', url: HIST, nombre: '1956-1957 · Vuelo americano' },
+			{ id: 'Interministerial_1973-1986', url: HIST, nombre: '1973-1986 · Interministerial' },
+			{ id: 'OLISTAT', url: HIST, nombre: '1998 · OLISTAT' },
+			{ id: 'SIGPAC', url: HIST, nombre: '2001 · SIGPAC' },
+			{ id: 'PNOA2005', url: HIST, nombre: '2005 · PNOA' },
+			{ id: 'PNOA2007', url: HIST, nombre: '2007 · PNOA' },
+			{ id: 'PNOA2011', url: HIST, nombre: '2011 · PNOA' },
+			{ id: 'PNOA2014', url: HIST, nombre: '2014 · PNOA' },
+			{ id: 'PNOA2017', url: HIST, nombre: '2017 · PNOA' },
+			{ id: 'PNOA2020', url: HIST, nombre: '2020 · PNOA' },
+			{ id: 'PNOA2023', url: HIST, nombre: '2023 · PNOA' },
+			{ id: 'OI.OrthoimageCoverage', url: 'https://www.ign.es/wms-inspire/pnoa-ma', nombre: 'Actual · PNOA' }
+		];
+		const CENTRO = [40.9640, -5.6645];
+		const ATRIB = 'Ortofotos: <a href="https://www.ign.es" target="_blank" rel="noopener">IGN</a>, PNOA, CC BY 4.0 scne.es';
+
+		const mapa = L.map('mapaAereo', { minZoom: 11, maxZoom: 19 }).setView(CENTRO, 16);
+		mapa.createPane('izquierda');
+		const paneIzq = mapa.getPane('izquierda');
+		paneIzq.style.zIndex = 250;
+
+		const capa = (v, pane) => L.tileLayer.wms(v.url, {
+			layers: v.id, format: 'image/jpeg', transparent: false, maxZoom: 19, pane: pane, attribution: ATRIB
+		});
+
+		const selIzq = document.getElementById('selIzq');
+		const selDer = document.getElementById('selDer');
+		VUELOS.forEach((v, i) => {
+			selIzq.add(new Option(v.nombre, i));
+			selDer.add(new Option(v.nombre, i));
+		});
+		selIzq.value = 0;
+		selDer.value = VUELOS.length - 1;
+
+		let capaIzq = null, capaDer = null;
+		function ponerIzq() {
+			if (capaIzq) mapa.removeLayer(capaIzq);
+			const v = VUELOS[selIzq.value];
+			capaIzq = capa(v, 'izquierda').addTo(mapa);
+			document.getElementById('etqIzq').textContent = v.nombre;
+		}
+		function ponerDer() {
+			if (capaDer) mapa.removeLayer(capaDer);
+			const v = VUELOS[selDer.value];
+			capaDer = capa(v, 'tilePane').addTo(mapa);
+			document.getElementById('etqDer').textContent = v.nombre;
+		}
+		selIzq.addEventListener('change', ponerIzq);
+		selDer.addEventListener('change', ponerDer);
+		ponerIzq();
+		ponerDer();
+
+		// Barra deslizante: recorta el panel de la izquierda hasta la posición de la barra.
+		const marco = document.getElementById('aereoMarco');
+		const divisor = document.getElementById('aereoDivisor');
+		let pos = 0.5;
+		function recortar() {
+			const nw = mapa.containerPointToLayerPoint([0, 0]);
+			const se = mapa.containerPointToLayerPoint(mapa.getSize());
+			const x = nw.x + (se.x - nw.x) * pos;
+			paneIzq.style.clip = `rect(${nw.y}px, ${x}px, ${se.y}px, ${nw.x}px)`;
+			divisor.style.left = (pos * 100) + '%';
+			divisor.setAttribute('aria-valuenow', Math.round(pos * 100));
+		}
+		function moverA(clienteX) {
+			const r = marco.getBoundingClientRect();
+			pos = Math.min(1, Math.max(0, (clienteX - r.left) / r.width));
+			recortar();
+		}
+		divisor.addEventListener('pointerdown', e => {
+			divisor.setPointerCapture(e.pointerId);
+			moverA(e.clientX);
+			e.preventDefault();
+		});
+		divisor.addEventListener('pointermove', e => {
+			if (divisor.hasPointerCapture(e.pointerId)) moverA(e.clientX);
+		});
+		divisor.addEventListener('keydown', e => {
+			const paso = e.shiftKey ? 0.1 : 0.02;
+			if (e.key === 'ArrowLeft') pos = Math.max(0, pos - paso);
+			else if (e.key === 'ArrowRight') pos = Math.min(1, pos + paso);
+			else if (e.key === 'Home') pos = 0;
+			else if (e.key === 'End') pos = 1;
+			else return;
+			e.preventDefault();
+			recortar();
+		});
+		mapa.on('move zoom resize', recortar);
+		recortar();
+
+		// Barrios: centrar el mapa y dibujar su límite aproximado.
+		const selBarrio = document.getElementById('selBarrio');
+		let barrios = [];
+		let contorno = null;
+		fetch('/barrios-salamanca.json').then(r => r.json()).then(d => {
+			barrios = d.barrios.slice().sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
+			barrios.forEach((b, i) => selBarrio.add(new Option(b.nombre, i)));
+		}).catch(err => console.error('No se pudieron cargar los barrios', err));
+		selBarrio.addEventListener('change', () => {
+			if (contorno) { mapa.removeLayer(contorno); contorno = null; }
+			if (selBarrio.value === '') { mapa.setView(CENTRO, 16); return; }
+			const b = barrios[selBarrio.value];
+			contorno = L.polygon(b.coordenadas, { color: '#F4A261', weight: 3, dashArray: '6 6', fill: false, interactive: false }).addTo(mapa);
+			mapa.fitBounds(contorno.getBounds(), { padding: [20, 20], maxZoom: 17 });
+		});
+	})();
+	</script>

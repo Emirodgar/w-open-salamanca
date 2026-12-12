@@ -1,0 +1,578 @@
+{
+ "nota": "Identificadores permanentes de Open Salamanca. La URI de «id» no cambia aunque cambie la ficha; úsala para enlazar entidades. «wikidata» solo se rellena cuando la correspondencia es exacta.",
+ "licencia": "CC BY 4.0, citando «Open Salamanca» (https://opensalamanca.es)",
+ "barrios": [
+  {
+   "id": "https://opensalamanca.es/id/barrio/alamedilla",
+   "slug": "alamedilla",
+   "nombre": "Alamedilla",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/alamedilla",
+   "ficha_json": "https://opensalamanca.es/barrios/alamedilla.json",
+   "habitantes": 2068,
+   "centro": [
+    40.96757,
+    -5.65573
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/arrabal",
+   "slug": "arrabal",
+   "nombre": "Arrabal",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/arrabal",
+   "ficha_json": "https://opensalamanca.es/barrios/arrabal.json",
+   "habitantes": 643,
+   "centro": [
+    40.95556,
+    -5.67136
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/blanco",
+   "slug": "blanco",
+   "nombre": "Blanco",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/blanco",
+   "ficha_json": "https://opensalamanca.es/barrios/blanco.json",
+   "habitantes": 2428,
+   "centro": [
+    40.97688,
+    -5.67098
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/buenos-aires",
+   "slug": "buenos-aires",
+   "nombre": "Buenos Aires",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/buenos-aires",
+   "ficha_json": "https://opensalamanca.es/barrios/buenos-aires.json",
+   "habitantes": 823,
+   "centro": [
+    40.95563,
+    -5.70274
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/capuchinos",
+   "slug": "capuchinos",
+   "nombre": "Capuchinos",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/capuchinos",
+   "ficha_json": "https://opensalamanca.es/barrios/capuchinos.json",
+   "habitantes": 3358,
+   "centro": [
+    40.98077,
+    -5.66727
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/carmen",
+   "slug": "carmen",
+   "nombre": "Carmen",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/carmen",
+   "ficha_json": "https://opensalamanca.es/barrios/carmen.json",
+   "habitantes": 2070,
+   "centro": [
+    40.97447,
+    -5.67471
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/centro",
+   "slug": "centro",
+   "nombre": "Centro",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/centro",
+   "ficha_json": "https://opensalamanca.es/barrios/centro.json",
+   "habitantes": 3415,
+   "centro": [
+    40.96535,
+    -5.66333
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/chamberi",
+   "slug": "chamberi",
+   "nombre": "Chamberí",
+   "wikidata": "https://www.wikidata.org/wiki/Q76749877",
+   "ficha": "https://opensalamanca.es/barrios/chamberi",
+   "ficha_json": "https://opensalamanca.es/barrios/chamberi.json",
+   "habitantes": 1719,
+   "centro": [
+    40.95624,
+    -5.67931
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/chinchibarra",
+   "slug": "chinchibarra",
+   "nombre": "Chinchibarra",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/chinchibarra",
+   "ficha_json": "https://opensalamanca.es/barrios/chinchibarra.json",
+   "habitantes": 4341,
+   "centro": [
+    40.98106,
+    -5.65249
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/ciudad-jardin",
+   "slug": "ciudad-jardin",
+   "nombre": "Ciudad Jardín",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/ciudad-jardin",
+   "ficha_json": "https://opensalamanca.es/barrios/ciudad-jardin.json",
+   "habitantes": 977,
+   "centro": [
+    40.97947,
+    -5.66161
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/delicias",
+   "slug": "delicias",
+   "nombre": "Delicias",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/delicias",
+   "ficha_json": "https://opensalamanca.es/barrios/delicias.json",
+   "habitantes": 4794,
+   "centro": [
+    40.96667,
+    -5.65348
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/estacion",
+   "slug": "estacion",
+   "nombre": "Estación",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/estacion",
+   "ficha_json": "https://opensalamanca.es/barrios/estacion.json",
+   "habitantes": 2289,
+   "centro": [
+    40.97385,
+    -5.64625
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/garrido-norte",
+   "slug": "garrido-norte",
+   "nombre": "Garrido Norte",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/garrido-norte",
+   "ficha_json": "https://opensalamanca.es/barrios/garrido-norte.json",
+   "habitantes": 11271,
+   "centro": [
+    40.97759,
+    -5.64898
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/garrido-sur",
+   "slug": "garrido-sur",
+   "nombre": "Garrido Sur",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/garrido-sur",
+   "ficha_json": "https://opensalamanca.es/barrios/garrido-sur.json",
+   "habitantes": 8445,
+   "centro": [
+    40.97142,
+    -5.65346
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/hospital",
+   "slug": "hospital",
+   "nombre": "Hospital",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/hospital",
+   "ficha_json": "https://opensalamanca.es/barrios/hospital.json",
+   "habitantes": 466,
+   "centro": [
+    40.96359,
+    -5.67455
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/huerta-otea",
+   "slug": "huerta-otea",
+   "nombre": "Huerta Otea",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/huerta-otea",
+   "ficha_json": "https://opensalamanca.es/barrios/huerta-otea.json",
+   "habitantes": 2738,
+   "centro": [
+    40.9663,
+    -5.68451
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/la-fontana",
+   "slug": "la-fontana",
+   "nombre": "La Fontana",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/la-fontana",
+   "ficha_json": "https://opensalamanca.es/barrios/la-fontana.json",
+   "habitantes": 503,
+   "centro": [
+    40.9573,
+    -5.65618
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/la-vega",
+   "slug": "la-vega",
+   "nombre": "La Vega",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/la-vega",
+   "ficha_json": "https://opensalamanca.es/barrios/la-vega.json",
+   "habitantes": 903,
+   "centro": [
+    40.95113,
+    -5.66839
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/labradores",
+   "slug": "labradores",
+   "nombre": "Labradores",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/labradores",
+   "ficha_json": "https://opensalamanca.es/barrios/labradores.json",
+   "habitantes": 6020,
+   "centro": [
+    40.97014,
+    -5.65989
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/las-claras",
+   "slug": "las-claras",
+   "nombre": "Las Claras",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/las-claras",
+   "ficha_json": "https://opensalamanca.es/barrios/las-claras.json",
+   "habitantes": 2925,
+   "centro": [
+    40.96268,
+    -5.66022
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/los-alambres",
+   "slug": "los-alambres",
+   "nombre": "Los Alambres",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/los-alambres",
+   "ficha_json": "https://opensalamanca.es/barrios/los-alambres.json",
+   "habitantes": 880,
+   "centro": [
+    40.95157,
+    -5.68483
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/oeste",
+   "slug": "oeste",
+   "nombre": "Oeste",
+   "wikidata": "https://www.wikidata.org/wiki/Q24027263",
+   "ficha": "https://opensalamanca.es/barrios/oeste",
+   "ficha_json": "https://opensalamanca.es/barrios/oeste.json",
+   "habitantes": 8109,
+   "centro": [
+    40.97065,
+    -5.66676
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/pizarrales",
+   "slug": "pizarrales",
+   "nombre": "Pizarrales",
+   "wikidata": "https://www.wikidata.org/wiki/Q24939503",
+   "ficha": "https://opensalamanca.es/barrios/pizarrales",
+   "ficha_json": "https://opensalamanca.es/barrios/pizarrales.json",
+   "habitantes": 9657,
+   "centro": [
+    40.97643,
+    -5.67805
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/prosperidad",
+   "slug": "prosperidad",
+   "nombre": "Prosperidad",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/prosperidad",
+   "ficha_json": "https://opensalamanca.es/barrios/prosperidad.json",
+   "habitantes": 5393,
+   "centro": [
+    40.9614,
+    -5.64536
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/puente-ladrillo",
+   "slug": "puente-ladrillo",
+   "nombre": "Puente Ladrillo",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/puente-ladrillo",
+   "ficha_json": "https://opensalamanca.es/barrios/puente-ladrillo.json",
+   "habitantes": 5038,
+   "centro": [
+    40.97197,
+    -5.63708
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/rollo",
+   "slug": "rollo",
+   "nombre": "Rollo",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/rollo",
+   "ficha_json": "https://opensalamanca.es/barrios/rollo.json",
+   "habitantes": 6841,
+   "centro": [
+    40.9677,
+    -5.64724
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/salesas",
+   "slug": "salesas",
+   "nombre": "Salesas",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/salesas",
+   "ficha_json": "https://opensalamanca.es/barrios/salesas.json",
+   "habitantes": 5850,
+   "centro": [
+    40.97415,
+    -5.66035
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/san-bernardo",
+   "slug": "san-bernardo",
+   "nombre": "San Bernardo",
+   "wikidata": "https://www.wikidata.org/wiki/Q25413925",
+   "ficha": "https://opensalamanca.es/barrios/san-bernardo",
+   "ficha_json": "https://opensalamanca.es/barrios/san-bernardo.json",
+   "habitantes": 4427,
+   "centro": [
+    40.96957,
+    -5.67296
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/san-esteban",
+   "slug": "san-esteban",
+   "nombre": "San Esteban",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/san-esteban",
+   "ficha_json": "https://opensalamanca.es/barrios/san-esteban.json",
+   "habitantes": 730,
+   "centro": [
+    40.9606,
+    -5.66196
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/san-isidro",
+   "slug": "san-isidro",
+   "nombre": "San Isidro",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/san-isidro",
+   "ficha_json": "https://opensalamanca.es/barrios/san-isidro.json",
+   "habitantes": 2178,
+   "centro": [
+    40.96523,
+    -5.65119
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/san-jose",
+   "slug": "san-jose",
+   "nombre": "San José",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/san-jose",
+   "ficha_json": "https://opensalamanca.es/barrios/san-jose.json",
+   "habitantes": 2954,
+   "centro": [
+    40.94756,
+    -5.66281
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/san-juan",
+   "slug": "san-juan",
+   "nombre": "San Juan",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/san-juan",
+   "ficha_json": "https://opensalamanca.es/barrios/san-juan.json",
+   "habitantes": 1973,
+   "centro": [
+    40.96842,
+    -5.66115
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/san-vicente",
+   "slug": "san-vicente",
+   "nombre": "San Vicente",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/san-vicente",
+   "ficha_json": "https://opensalamanca.es/barrios/san-vicente.json",
+   "habitantes": 961,
+   "centro": [
+    40.96305,
+    -5.67189
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/sancti-spiritus",
+   "slug": "sancti-spiritus",
+   "nombre": "Sancti Spíritus",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/sancti-spiritus",
+   "ficha_json": "https://opensalamanca.es/barrios/sancti-spiritus.json",
+   "habitantes": 1000,
+   "centro": [
+    40.96651,
+    -5.65896
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/santo-tomas",
+   "slug": "santo-tomas",
+   "nombre": "Santo Tomás",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/santo-tomas",
+   "ficha_json": "https://opensalamanca.es/barrios/santo-tomas.json",
+   "habitantes": 1986,
+   "centro": [
+    40.96104,
+    -5.65606
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/tejares",
+   "slug": "tejares",
+   "nombre": "Tejares",
+   "wikidata": "https://www.wikidata.org/wiki/Q5398126",
+   "ficha": "https://opensalamanca.es/barrios/tejares",
+   "ficha_json": "https://opensalamanca.es/barrios/tejares.json",
+   "habitantes": 4242,
+   "centro": [
+    40.95571,
+    -5.68993
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/tenerias",
+   "slug": "tenerias",
+   "nombre": "Tenerias",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/tenerias",
+   "ficha_json": "https://opensalamanca.es/barrios/tenerias.json",
+   "habitantes": 599,
+   "centro": [
+    40.95876,
+    -5.66909
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/teso-de-la-feria",
+   "slug": "teso-de-la-feria",
+   "nombre": "Teso de la Feria",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/teso-de-la-feria",
+   "ficha_json": "https://opensalamanca.es/barrios/teso-de-la-feria.json",
+   "habitantes": 1537,
+   "centro": [
+    40.95264,
+    -5.67213
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/tormes",
+   "slug": "tormes",
+   "nombre": "Tormes",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/tormes",
+   "ficha_json": "https://opensalamanca.es/barrios/tormes.json",
+   "habitantes": 2117,
+   "centro": [
+    40.95302,
+    -5.66518
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/universidad",
+   "slug": "universidad",
+   "nombre": "Universidad",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/universidad",
+   "ficha_json": "https://opensalamanca.es/barrios/universidad.json",
+   "habitantes": 1325,
+   "centro": [
+    40.96197,
+    -5.66857
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/ursulas-san-marcos",
+   "slug": "ursulas-san-marcos",
+   "nombre": "Úrsulas - San Marcos",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/ursulas-san-marcos",
+   "ficha_json": "https://opensalamanca.es/barrios/ursulas-san-marcos.json",
+   "habitantes": 2017,
+   "centro": [
+    40.96696,
+    -5.66641
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/vidal",
+   "slug": "vidal",
+   "nombre": "Vidal",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/vidal",
+   "ficha_json": "https://opensalamanca.es/barrios/vidal.json",
+   "habitantes": 5053,
+   "centro": [
+    40.97455,
+    -5.66733
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/vistahermosa",
+   "slug": "vistahermosa",
+   "nombre": "Vistahermosa",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/vistahermosa",
+   "ficha_json": "https://opensalamanca.es/barrios/vistahermosa.json",
+   "habitantes": 2673,
+   "centro": [
+    40.95147,
+    -5.68054
+   ]
+  },
+  {
+   "id": "https://opensalamanca.es/id/barrio/zurguen",
+   "slug": "zurguen",
+   "nombre": "Zurguén",
+   "wikidata": null,
+   "ficha": "https://opensalamanca.es/barrios/zurguen",
+   "ficha_json": "https://opensalamanca.es/barrios/zurguen.json",
+   "habitantes": 3842,
+   "centro": [
+    40.94307,
+    -5.67555
+   ]
+  }
+ ]
+}

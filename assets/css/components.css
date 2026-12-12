@@ -658,6 +658,20 @@ html.is-embed.embed-ready body > *:not(.embed-wrap) { display: none !important; 
 .datos-pagina-nota { margin: 0; color: #4A5560; font-size: .82rem; }
 .datos-pagina-nota a { color: var(--primary-color); }
 
+/* Tablas estáticas «Ver los datos en tabla» (scripts/estatico/tablas.py) */
+.datos-tabla-sec { margin: var(--spacing-lg, 32px) 0 0; }
+.datos-tabla { border: 1px solid var(--border-color, #E2E8E0); border-radius: 8px; background: #fff; }
+.datos-tabla > summary {
+    padding: 14px 20px; cursor: pointer; font-weight: 600; color: var(--primary-color);
+    list-style-position: inside;
+}
+.datos-tabla > summary:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 2px; }
+.datos-tabla[open] > summary { border-bottom: 1px solid var(--border-color, #E2E8E0); }
+.datos-tabla-h { margin: 20px 20px 8px; font-size: 1rem; color: var(--neutral-color); }
+.datos-tabla-scroll { overflow-x: auto; margin: 0 20px; }
+.datos-tabla .data-table th[scope="row"], .id-tabla th[scope="row"] { font-weight: 500; background: none; color: inherit; padding: var(--spacing-md, 12px); border-bottom: 1px solid var(--border-color, #E2E8E0); text-align: left; }
+.datos-tabla-nota { margin: 8px 20px 20px; color: #4A5560; font-size: .82rem; }
+
 /* Página /periodistas */
 .per-indice { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 28px; }
 .per-indice a {

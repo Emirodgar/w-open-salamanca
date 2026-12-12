@@ -1,0 +1,318 @@
+---
+layout: default
+title: "Fotos antiguas de Salamanca en el mapa"
+description: 85 fotografías de Salamanca entre 1850 y 1967, todas en dominio público o con licencia libre, situadas en el monumento que muestran y filtrables por época, con su autor, su fecha y el enlace al original en Wikimedia Commons
+date: 12-12-2026
+folder: Cultura y Ocio
+permalink: imagenes-antiguas-salamanca
+dataset_source: Wikimedia Commons (fotografías) y Wikidata (coordenadas de los monumentos)
+dataset_source_url: https://commons.wikimedia.org/wiki/Category:Black_and_white_photographs_of_Salamanca
+dataset_files:
+  - imagenes-antiguas-salamanca.json
+---
+
+    <section class="featured dataset" id="datos">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ page.title }}</h1>
+                <p class="section-description">{{ page.description }}</p>
+            </div>
+
+			<div id="section-content">
+
+				<div class="fotos-epocas" id="fotosEpocas" role="group" aria-label="Filtrar por época"></div>
+
+				<div id="mapaFotos" class="bus-map-canvas"></div>
+
+				<div class="fotos-cabecera">
+					<h2 id="fotosTitulo">Todas las fotos</h2>
+					<button type="button" class="fotos-quitar" id="fotosQuitar" hidden>Ver todos los lugares</button>
+				</div>
+				<p class="fotos-resumen" id="fotosResumen"></p>
+				<div class="fotos-rejilla" id="fotosRejilla"></div>
+
+				<h2 id="comparte">Comparte tus fotos antiguas</h2>
+				<p>¿Tienes en casa fotos antiguas de Salamanca? Puedes enviarlas aquí. Las revisamos a mano antes de publicarlas y aparecerán en esta página con el nombre que nos indiques. Solo podemos publicar fotos que hayas hecho tú o tu familia, o cuyos derechos tengas, y lo haremos con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">CC BY 4.0</a>: cualquiera podrá reutilizarlas citando tu nombre.</p>
+
+				<form class="fotos-form" id="fotosForm" novalidate>
+					<p class="fotos-form-aviso" id="fotosFormInactivo" hidden>El envío de fotos estará disponible en breve.</p>
+					<div class="fotos-form-campo">
+						<label for="fFoto">Foto <span class="fotos-form-ayuda">(JPEG, PNG o WebP; la reducimos a 1600 píxeles y le quitamos los datos de ubicación antes de enviarla)</span></label>
+						<input type="file" id="fFoto" accept="image/jpeg,image/png,image/webp" required>
+						<div id="fPrevia"></div>
+					</div>
+					<div class="fotos-form-campo">
+						<label for="fTitulo">Qué se ve</label>
+						<input type="text" id="fTitulo" maxlength="150" required placeholder="Por ejemplo: la plaza del Mercado un día de feria">
+					</div>
+					<div class="fotos-form-fila">
+						<div class="fotos-form-campo">
+							<label for="fFecha">Año o época</label>
+							<input type="text" id="fFecha" maxlength="60" required placeholder="1965, hacia 1950, años 70...">
+						</div>
+						<div class="fotos-form-campo">
+							<label for="fLugar">Lugar</label>
+							<input type="text" id="fLugar" maxlength="200" required placeholder="Calle, plaza o edificio">
+						</div>
+					</div>
+					<div class="fotos-form-campo">
+						<label for="fDescripcion">Lo que sepas de la foto <span class="fotos-form-ayuda">(opcional)</span></label>
+						<textarea id="fDescripcion" maxlength="1000" rows="3" placeholder="Quién la hizo, qué se celebraba, qué ha cambiado desde entonces..."></textarea>
+					</div>
+					<div class="fotos-form-fila">
+						<div class="fotos-form-campo">
+							<label for="fAutor">Nombre con el que publicarla</label>
+							<input type="text" id="fAutor" maxlength="100" required placeholder="Por ejemplo: Familia García Sánchez">
+						</div>
+						<div class="fotos-form-campo">
+							<label for="fEmail">Tu correo <span class="fotos-form-ayuda">(no se publica)</span></label>
+							<input type="email" id="fEmail" maxlength="200" required autocomplete="email">
+						</div>
+					</div>
+					<div class="fotos-form-trampa" aria-hidden="true">
+						<label for="fWeb">Deja este campo vacío</label>
+						<input type="text" id="fWeb" tabindex="-1" autocomplete="off">
+					</div>
+					<label class="capas-check"><input type="checkbox" id="fDerechos" required> <span>La foto la hicimos yo o mi familia, o tengo derecho a compartirla.</span></label>
+					<label class="capas-check"><input type="checkbox" id="fLicencia" required> <span>Acepto que se publique con licencia CC BY 4.0 con el nombre que he indicado.</span></label>
+					<label class="capas-check"><input type="checkbox" id="fPrivacidad" required> <span>He leído que mi correo solo se usará para consultarme sobre esta foto y se borrará al revisarla (<a href="/privacidad">privacidad</a>).</span></label>
+					<button type="submit" class="btn btn-primary fotos-form-enviar" id="fEnviar">Enviar la foto</button>
+					<p class="fotos-form-estado" id="fEstado" role="status" aria-live="polite"></p>
+				</form>
+
+				<h2>Cómo se han elegido</h2>
+				<ul>
+					<li><b>Solo fotos con licencia clara.</b> Todas salen de <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> y están en dominio público o tienen una licencia libre (CC0, CC BY o CC BY-SA). Cada ficha indica el autor y la licencia, y enlaza al original, donde está la información completa. Las imágenes se cargan desde Commons; este portal no guarda copias.</li>
+					<li><b>Solo fotografías.</b> Se han dejado fuera grabados, dibujos, pinturas, mapas y fotos de este siglo.</li>
+					<li><b>El lugar es el del monumento que aparece.</b> Cuando el título o los datos de Commons nombran un edificio concreto, la foto se sitúa en sus coordenadas de <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a>, no en el punto exacto desde el que se tomó. Las fotos de calles, plazas y procesiones que no se pueden identificar con seguridad aparecen en la lista como <i>lugar sin identificar</i> y no tienen punto en el mapa.</li>
+					<li><b>Las fotos de vecinos se revisan una a una.</b> Solo se publican las que encajan en la sección y cuyo remitente declara tener derecho a compartirlas. El lugar y la fecha son los que indica quien la envía, revisados a mano, y se publican con licencia CC BY 4.0 a su nombre. Si eres titular de una foto publicada y quieres retirarla, escríbenos desde <a href="/contacto">contacto</a>.</li>
+					<li><b>Las fechas son las que da cada archivo.</b> Muchas son aproximadas: las de Joaquim Morelló, por ejemplo, solo se pueden fechar entre 1880 y 1926. El filtro por épocas muestra una foto en todas las épocas que abarca su rango de fechas.</li>
+				</ul>
+
+				<p class="bus-map-nota">Fuente: <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>, con fotos que proceden, entre otros, del Arxiu Fotogràfic del Centre Excursionista de Catalunya (Joaquim Morelló), el museo Hallwyl de Estocolmo, el Rijksmuseum, la Biblioteca del Congreso de Estados Unidos (Photoglob Co.) y la Biblioteca Nacional de Francia (Agence Rol); coordenadas de <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a>. <a href="/imagenes-antiguas-salamanca.json" target="_blank" rel="noopener">Descargar los datos en JSON</a>. ¿Reconoces dónde se tomó una foto sin identificar? Escríbenos desde <a href="/contacto">contacto</a>. Si tienes fotos antiguas, puedes <a href="#comparte">enviarlas desde esta página</a>. Para ver cómo ha cambiado la ciudad a vista de pájaro, prueba <a href="/salamanca-desde-el-aire">Salamanca desde el aire</a>, y para el contexto, la <a href="/historia-salamanca">historia de Salamanca</a>.</p>
+
+			</div>
+
+			{% include categories.html %}
+
+        </div>
+    </section>
+
+	<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+	<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>L.Map.addInitHook(function(){var m=this;if(!m.scrollWheelZoom)return;m.scrollWheelZoom.disable();m.on("click",function(){m.scrollWheelZoom.enable()});m.on("mouseout",function(){m.scrollWheelZoom.disable()})});</script>
+	<script>
+	(function () {
+		const EPOCAS = [
+			{ id: 'todas', nombre: 'Todas', desde: 0, hasta: 9999 },
+			{ id: 'e1', nombre: 'Antes de 1880', desde: 0, hasta: 1879 },
+			{ id: 'e2', nombre: '1880-1899', desde: 1880, hasta: 1899 },
+			{ id: 'e3', nombre: '1900-1919', desde: 1900, hasta: 1919 },
+			{ id: 'e4', nombre: '1920-1939', desde: 1920, hasta: 1939 },
+			{ id: 'e5', nombre: '1940 y después', desde: 1940, hasta: 9999 }
+		];
+		const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+		const mapa = L.map('mapaFotos').setView([40.9625, -5.6660], 16);
+		L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}{r}.png?key=cb1_2izw_1_55d93b51ded1dcecfa044181', {
+			attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 19
+		}).addTo(mapa);
+		const capaLugares = L.layerGroup().addTo(mapa);
+
+		let datos = null;
+		let epoca = EPOCAS[0];
+		let lugarSel = null;
+
+		const enEpoca = i => i.desde <= epoca.hasta && i.hasta >= epoca.desde;
+
+		function pintarEpocas() {
+			const cont = document.getElementById('fotosEpocas');
+			cont.innerHTML = '';
+			EPOCAS.forEach(e => {
+				const n = datos.imagenes.filter(i => i.desde <= e.hasta && i.hasta >= e.desde).length;
+				const b = document.createElement('button');
+				b.type = 'button';
+				b.className = 'fotos-epoca' + (e === epoca ? ' activa' : '');
+				b.setAttribute('aria-pressed', e === epoca);
+				b.textContent = `${e.nombre} (${n})`;
+				b.addEventListener('click', () => { epoca = e; actualizar(); });
+				cont.appendChild(b);
+			});
+		}
+
+		function pintarMapa(visibles) {
+			capaLugares.clearLayers();
+			const cuenta = {};
+			visibles.forEach(i => { if (i.lugar) cuenta[i.lugar] = (cuenta[i.lugar] || 0) + 1; });
+			Object.entries(cuenta).forEach(([q, n]) => {
+				const l = datos.lugares[q];
+				const sel = q === lugarSel;
+				const icono = L.divIcon({
+					className: 'fotos-marcador' + (sel ? ' activo' : ''),
+					html: `<span>${n}</span>`,
+					iconSize: [28 + Math.min(n, 12) * 2, 28 + Math.min(n, 12) * 2]
+				});
+				L.marker([l.lat, l.lon], { icon: icono, title: `${l.nombre}: ${n} foto${n > 1 ? 's' : ''}`, keyboard: true })
+					.on('click', () => { lugarSel = q; actualizar(); document.getElementById('fotosTitulo').scrollIntoView({ behavior: 'smooth', block: 'start' }); })
+					.addTo(capaLugares);
+			});
+		}
+
+		function tarjeta(i) {
+			const l = i.lugar ? datos.lugares[i.lugar] : null;
+			const lugar = l
+				? `<button type="button" class="fotos-lugar" data-lugar="${i.lugar}">${esc(l.nombre)}</button>`
+				: '<span class="fotos-sin-lugar">Lugar sin identificar</span>';
+			const licencia = i.licencia_url
+				? `<a href="${esc(i.licencia_url)}" target="_blank" rel="noopener">${esc(i.licencia)}</a>`
+				: esc(i.licencia === 'Public domain' ? 'Dominio público' : i.licencia);
+			const enlace = i.commons || i.original;
+			const origen = i.commons ? 'Commons' : 'Original';
+			const autor = i.aportacion ? `Aportada por ${esc(i.autor)}` : esc(i.autor);
+			const descripcion = i.descripcion ? `<span class="fotos-descripcion">${esc(i.descripcion)}</span>` : '';
+			return `<figure class="fotos-tarjeta">
+				<a href="${esc(enlace)}" target="_blank" rel="noopener" class="fotos-img"><img src="${esc(i.miniatura)}" alt="${esc(i.titulo)}" loading="lazy"></a>
+				<figcaption>
+					<b>${esc(i.titulo)}</b>
+					<span class="fotos-fecha">${esc(i.fecha)}</span>
+					${lugar}
+					${descripcion}
+					<span class="fotos-credito">${autor} · ${licencia} · <a href="${esc(enlace)}" target="_blank" rel="noopener">${origen}</a></span>
+				</figcaption>
+			</figure>`;
+		}
+
+		function actualizar() {
+			pintarEpocas();
+			const visibles = datos.imagenes.filter(enEpoca);
+			pintarMapa(visibles);
+			let lista = visibles;
+			const titulo = document.getElementById('fotosTitulo');
+			const quitar = document.getElementById('fotosQuitar');
+			if (lugarSel) {
+				lista = visibles.filter(i => i.lugar === lugarSel);
+				titulo.textContent = datos.lugares[lugarSel].nombre;
+				quitar.hidden = false;
+			} else {
+				titulo.textContent = epoca.id === 'todas' ? 'Todas las fotos' : `Fotos de ${epoca.nombre.toLowerCase()}`;
+				quitar.hidden = true;
+			}
+			lista = lista.slice().sort((a, b) => a.desde - b.desde || a.hasta - b.hasta || a.titulo.localeCompare(b.titulo, 'es'));
+			const sinLugar = lista.filter(i => !i.lugar).length;
+			document.getElementById('fotosResumen').textContent = lista.length
+				? `${lista.length} foto${lista.length > 1 ? 's' : ''}${sinLugar ? `, ${sinLugar} sin lugar identificado` : ''}, ordenadas por fecha.`
+				: 'No hay fotos de este lugar en la época elegida.';
+			const rejilla = document.getElementById('fotosRejilla');
+			rejilla.innerHTML = lista.map(tarjeta).join('');
+			rejilla.querySelectorAll('.fotos-lugar').forEach(b => b.addEventListener('click', () => {
+				lugarSel = b.dataset.lugar;
+				const l = datos.lugares[lugarSel];
+				mapa.setView([l.lat, l.lon], 17);
+				actualizar();
+				document.getElementById('mapaFotos').scrollIntoView({ behavior: 'smooth', block: 'center' });
+			}));
+		}
+
+		// Envío de fotos de vecinos al Worker fotos-aportaciones (revisión manual).
+		function reducir(bitmap, lado, calidad) {
+			const escala = Math.min(1, lado / Math.max(bitmap.width, bitmap.height));
+			const lienzo = document.createElement('canvas');
+			lienzo.width = Math.round(bitmap.width * escala);
+			lienzo.height = Math.round(bitmap.height * escala);
+			const ctx = lienzo.getContext('2d');
+			ctx.fillStyle = '#fff';
+			ctx.fillRect(0, 0, lienzo.width, lienzo.height);
+			ctx.drawImage(bitmap, 0, 0, lienzo.width, lienzo.height);
+			return new Promise((ok, mal) => lienzo.toBlob(b => b ? ok(b) : mal(new Error('No se pudo convertir la foto')), 'image/jpeg', calidad));
+		}
+
+		function prepararFormulario(workerUrl) {
+			const form = document.getElementById('fotosForm');
+			const estado = document.getElementById('fEstado');
+			const boton = document.getElementById('fEnviar');
+			const $ = id => document.getElementById(id);
+			const activo = workerUrl && !/TU-SUBDOMINIO/.test(workerUrl);
+			if (!activo) {
+				$('fotosFormInactivo').hidden = false;
+				form.querySelectorAll('input, textarea, button').forEach(el => { el.disabled = true; });
+				return;
+			}
+			let fotoUrl = null;
+			$('fFoto').addEventListener('change', () => {
+				const previa = $('fPrevia');
+				previa.innerHTML = '';
+				if (fotoUrl) URL.revokeObjectURL(fotoUrl);
+				const archivo = $('fFoto').files[0];
+				if (!archivo) return;
+				fotoUrl = URL.createObjectURL(archivo);
+				const img = document.createElement('img');
+				img.className = 'fotos-form-previa';
+				img.alt = 'Vista previa de la foto elegida';
+				img.src = fotoUrl;
+				previa.appendChild(img);
+			});
+			form.addEventListener('submit', async e => {
+				e.preventDefault();
+				estado.className = 'fotos-form-estado';
+				const archivo = $('fFoto').files[0];
+				const obligatorios = ['fTitulo', 'fFecha', 'fLugar', 'fAutor', 'fEmail'];
+				const vacio = obligatorios.find(id => !$(id).value.trim());
+				let error = '';
+				if (!archivo) error = 'Elige una foto.';
+				else if (!/^image\/(jpeg|png|webp)$/.test(archivo.type)) error = 'La foto debe ser JPEG, PNG o WebP.';
+				else if (archivo.size > 30 * 1024 * 1024) error = 'La foto pesa más de 30 MB.';
+				else if (vacio) error = `Rellena el campo "${form.querySelector(`label[for="${vacio}"]`).firstChild.textContent.trim()}".`;
+				else if (!$('fEmail').checkValidity()) error = 'El correo no parece válido.';
+				else if (!$('fDerechos').checked || !$('fLicencia').checked || !$('fPrivacidad').checked) error = 'Marca las tres casillas para poder enviarla.';
+				if (error) {
+					estado.textContent = error;
+					estado.classList.add('error');
+					if (vacio && archivo) $(vacio).focus();
+					return;
+				}
+				boton.disabled = true;
+				estado.textContent = 'Preparando la foto...';
+				try {
+					const bitmap = await createImageBitmap(archivo);
+					const foto = await reducir(bitmap, 1600, 0.85);
+					const mini = await reducir(bitmap, 480, 0.8);
+					const datos = new FormData();
+					datos.append('foto', foto, 'foto.jpg');
+					datos.append('mini', mini, 'mini.jpg');
+					datos.append('titulo', $('fTitulo').value.trim());
+					datos.append('fecha', $('fFecha').value.trim());
+					datos.append('lugar', $('fLugar').value.trim());
+					datos.append('descripcion', $('fDescripcion').value.trim());
+					datos.append('autor', $('fAutor').value.trim());
+					datos.append('email', $('fEmail').value.trim());
+					datos.append('web', $('fWeb').value);
+					['derechos', 'licencia', 'privacidad'].forEach(c => datos.append(c, 'si'));
+					estado.textContent = 'Enviando...';
+					const r = await fetch(workerUrl.replace(/\/$/, '') + '/aportar', { method: 'POST', body: datos });
+					const res = await r.json().catch(() => ({}));
+					if (!r.ok) throw new Error(res.error || 'No se pudo enviar la foto.');
+					form.reset();
+					$('fPrevia').innerHTML = '';
+					estado.textContent = '¡Gracias! Hemos recibido la foto. La revisaremos y, si encaja, aparecerá en esta página. Si tenemos dudas, te escribiremos.';
+					estado.classList.add('ok');
+				} catch (err) {
+					estado.textContent = err.message || 'No se pudo enviar la foto. Inténtalo más tarde.';
+					estado.classList.add('error');
+				} finally {
+					boton.disabled = false;
+				}
+			});
+		}
+
+		document.getElementById('fotosQuitar').addEventListener('click', () => { lugarSel = null; actualizar(); });
+
+		fetch('/imagenes-antiguas-salamanca.json').then(r => r.json()).then(d => {
+			datos = d;
+			mapa.fitBounds(Object.values(d.lugares).map(l => [l.lat, l.lon]), { padding: [40, 40] });
+			actualizar();
+			prepararFormulario(d.worker_url);
+		}).catch(err => {
+			document.getElementById('fotosResumen').textContent = 'No se pudieron cargar las fotos.';
+			console.error('No se pudieron cargar las fotos', err);
+		});
+	})();
+	</script>

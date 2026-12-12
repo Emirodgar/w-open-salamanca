@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     {%- assign site_name = "Open Salamanca" -%}
-    {%- assign site_desc_default = "Portal de datos abiertos y colaborativos de la ciudad de Salamanca. Explora, visualiza y contribuye con datos públicos." -%}
+    {%- assign site_slogan = "Conoce tu ciudad. Comprende sus datos. Participa en su futuro." -%}
+    {%- assign site_desc_default = "Plataforma independiente de conocimiento e inteligencia urbana de Salamanca: datos abiertos, análisis e investigaciones sobre la ciudad y su provincia." -%}
     {%- assign canonical = page.canonical_url | default: page.url | replace: "/index.html", "/" | absolute_url -%}
     {%- if page.description and page.description != "" -%}
         {%- assign meta_desc = page.description | strip_html | strip_newlines | strip -%}
@@ -79,6 +80,7 @@
           "name": {{ site_name | jsonify }},
           "url": {{ "/" | absolute_url | jsonify }},
           "description": {{ site_desc_default | jsonify }},
+          "slogan": {{ site_slogan | jsonify }},
           "logo": {
             "@type": "ImageObject",
             "url": {{ logo_url | jsonify }},
@@ -219,7 +221,7 @@
               "@type": "DataDownload",
               "name": {{ f | split: "/" | last | jsonify }},
               "contentUrl": {{ f | prepend: "/" | absolute_url | jsonify }},
-              "encodingFormat": {% if f contains ".xml" %}"application/xml"{% elsif f contains ".csv" %}"text/csv"{% else %}"application/json"{% endif %}
+              "encodingFormat": {% if f contains ".xml" %}"application/xml"{% elsif f contains ".csv" %}"text/csv"{% elsif f contains ".geojson" %}"application/geo+json"{% else %}"application/json"{% endif %}
             }{% unless forloop.last and page_csv.size == 0 %},{% endunless %}
             {%- endfor %}
             {%- for c in page_csv %}
@@ -338,9 +340,8 @@
                 <nav class="nav" id="siteNav">
                     <a href="/" class="nav-link{% if page.url == '/' %} active{% endif %}">Inicio</a>
                     <a href="https://opensalamanca.es/actualidad" class="nav-link{% if page.url == '/actualidad' %} active{% endif %}">Actualidad</a>
-                    <a href="https://opensalamanca.es/hemeroteca" class="nav-link{% if page.url == '/hemeroteca' %} active{% endif %}">Hemeroteca</a>
                     <a href="https://opensalamanca.es/opina" class="nav-link{% if page.url == '/opina' %} active{% endif %}">Opina</a>
-                    <a href="https://opensalamanca.es/elecciones/" class="nav-link{% if page.url == '/elecciones/' %} active{% endif %}">Elecciones</a>
+                    <a href="https://opensalamanca.es/observatorio-compromisos-salamanca" class="nav-link{% if page.url contains '/observatorio-compromisos-salamanca' %} active{% endif %}">Observatorio</a>
                     <a href="https://opensalamanca.es/investigaciones/" class="nav-link{% if page.url contains '/investigaciones/' %} active{% endif %}">Investigaciones</a><!--
                     <a href="#datos" class="nav-link">Datos</a>
                     <a href="#categorias" class="nav-link">Categorías</a>
@@ -401,6 +402,14 @@
 
     {{ content }}
 
+    {%- if page.tabla_estatica %}
+    <div class="container">
+        <section class="datos-tabla-sec" aria-label="Datos de esta página en tabla">
+            {% include estatico/{{ page.tabla_estatica }}.html %}
+        </section>
+    </div>
+    {%- endif %}
+
     {%- if has_dataset %}
     <div class="container">
         <aside class="datos-pagina" aria-label="Descargar los datos de esta página">
@@ -430,7 +439,8 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <h4>Open Salamanca</h4>
-                    <p>Portal de datos abiertos y colaborativos de la ciudad de Salamanca.</p>
+                    <p><strong>{{ site_slogan }}</strong></p>
+                    <p>La plataforma independiente de conocimiento e inteligencia urbana de Salamanca.</p>
                     <p>Open Salamanca es un proyecto independiente creado por <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García (Emirodgar)</a>, consultor SEO y especialista en IA y datos, profesor en la Universidad de Salamanca, Deusto y UNIR.</p>
                     <div class="social-links">
                         <a href="https://x.com/Emirodgar" target="_blank" rel="noopener noreferrer" aria-label="Twitter">

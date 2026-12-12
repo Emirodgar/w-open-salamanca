@@ -174,13 +174,15 @@ layout: default
 {
   "@context": "https://schema.org",
   "@type": "Place",
-  "@id": {{ canon | append: "#place" | jsonify }},
+  "@id": {{ "/id/barrio/" | append: b.slug | absolute_url | jsonify }},
   "name": {{ b.nombre | append: ", Salamanca" | jsonify }},
+  {%- assign b_wd = site.data.wikidata_barrios.barrios[b.slug] %}
+  "sameAs": [{{ canon | jsonify }}{% if b_wd %}, {{ "https://www.wikidata.org/wiki/" | append: b_wd | jsonify }}{% endif %}],
   "description": {{ b.resumen | jsonify }},
   "url": {{ canon | jsonify }},
   "geo": { "@type": "GeoCoordinates", "latitude": {{ b.centro[0] }}, "longitude": {{ b.centro[1] }} },
   "address": { "@type": "PostalAddress", "addressLocality": "Salamanca", "addressRegion": "Castilla y León", "addressCountry": "ES" },
-  "containedInPlace": { "@type": "City", "name": "Salamanca", "url": "https://opensalamanca.es/" },
+  "containedInPlace": { "@type": "City", "@id": "https://opensalamanca.es/id/municipio/37274", "name": "Salamanca", "url": "https://opensalamanca.es/", "sameAs": "https://www.wikidata.org/wiki/Q15695" },
   "containsPlace": [
     {%- for e in s.colegios %}{ "@type": "School", "name": {{ e.nombre | jsonify }} }{% unless forloop.last %},{% endunless %}{% endfor %}
   ]
