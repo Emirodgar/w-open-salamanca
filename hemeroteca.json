@@ -1,7 +1,7 @@
 {
-  "generado_en": "2026-12-12T19:39:54.556Z",
+  "generado_en": "2026-12-13T08:34:50.399Z",
   "dias_ventana": 20,
-  "total": 3526,
+  "total": 3536,
   "medios": [
     "Tribuna Salamanca",
     "Salamanca24Horas",
@@ -10,6 +10,377 @@
   ],
   "noticias": [
     {
+      "url": "https://www.lagacetadesalamanca.es/sucesos/noche-agitada-salamanca-detencion-dos-positivos-alcohol-20261213091257-nt.html",
+      "titulo": "Una noche agitada en Salamanca: una detención, dos positivos por alcohol y un accidente que dañó una marquesina",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T08:24:17.000Z"
+    },
+    {
+      "url": "https://www.salamanca24horas.com/sucesos/nueva-pelea-calle-san-justo-salda-detenido-decomiso-arma-blanca",
+      "titulo": "Una nueva pelea en la calle San Justo se salda con un detenido y el decomiso de un arma blanca",
+      "medio": "Salamanca24Horas",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T08:17:47.000Z"
+    },
+    {
+      "url": "https://www.tribunasalamanca.com/noticias/470200/dos-anos-sin-respuestas-sobre-la-muerte-del-fundador-de-mango-y-todas-las-miradas-puestas-en-su-hijo",
+      "titulo": "Dos años sin respuestas sobre la muerte del fundador de Mango y todas las miradas puestas en su hijo",
+      "medio": "Tribuna Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T07:44:05.000Z"
+    },
+    {
+      "url": "https://www.tribunasalamanca.com/noticias/470199/miranda-de-azan-corre-de-noche-contra-la-violencia-de-genero-en-su-tercer-cross",
+      "titulo": "Miranda de Azán corre de noche contra la violencia de género en su tercer cross",
+      "medio": "Tribuna Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T07:35:16.000Z"
+    },
+    {
+      "url": "https://www.tribunasalamanca.com/noticias/470198/un-segundo-cuarto-para-olvidar-condena-al-recoletas-en-su-visita-a-gijon",
+      "titulo": "Un segundo cuarto para olvidar condena al Recoletas en su visita a Gijón",
+      "medio": "Tribuna Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T07:18:35.000Z"
+    },
+    {
+      "url": "https://www.tribunasalamanca.com/noticias/470197/un-susto-entre-las-llamas-en-una-vivienda-de-casillas-de-flores-por-un-incendio-en-la-chimenea",
+      "titulo": "Un susto entre las llamas en una vivienda de Casillas de Flores por un incendio en la chimenea",
+      "medio": "Tribuna Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T07:14:36.000Z"
+    },
+    {
+      "url": "https://www.salamanca24horas.com/local/convocados-premios-musica-folk-tradicional-castilla-leon",
+      "titulo": "Convocados los Premios de Música Folk y Tradicional de Castilla y León",
+      "medio": "Salamanca24Horas",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T06:30:00.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/salamanca/gustaria-poder-vivir-baile-trabajar-musicales-20261211072000-nt.html",
+      "titulo": "«Me gustaría poder vivir del baile o trabajar en musicales»",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T06:20:04.000Z"
+    },
+    {
+      "url": "https://www.salamanca24horas.com/local/salamanca-segunda-provincia-castilla-leon-accidentes-mortales-vias-urbanas",
+      "titulo": "Salamanca, segunda provincia de Castilla y León con más accidentes mortales en vías urbanas",
+      "medio": "Salamanca24Horas",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T06:20:00.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/deportes/futbol-local/salamancauds/derbi-pucela-remontar-vuelo-20261212071600-nt.html",
+      "titulo": "Un derbi en Pucela para remontar el vuelo",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T06:16:00.000Z"
+    },
+    {
+      "url": "https://www.salamanca24horas.com/castilla-y-leon/castilla-leon-refuerza-promocion-internacional-espanol",
+      "titulo": "Castilla y León refuerza la promoción internacional del español",
+      "medio": "Salamanca24Horas",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T06:15:00.000Z"
+    },
+    {
+      "url": "https://www.salamanca24horas.com/sucesos/guardia-civil-sopesa-crear-grupo-exclusivo-investigacion-incendios-salamanca",
+      "titulo": "La Guardia Civil sopesa crear un grupo exclusivo de investigación de incendios en Salamanca",
+      "medio": "Salamanca24Horas",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T06:10:00.000Z"
+    },
+    {
+      "url": "https://www.salamanca24horas.com/local/niebla-reducira-visibilidad-100-metros-meseta-salamanca-este-domingo",
+      "titulo": "La niebla reducirá la visibilidad a 100 metros en la Meseta de Salamanca este domingo",
+      "medio": "Salamanca24Horas",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T06:10:00.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/deportes/baloncesto-local/meins-avenida/desafio-mayusculo-meins-avenida-20261212070100-nt.html",
+      "titulo": "Un desafío mayúsculo para Meins Avenida",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T06:01:00.000Z"
+    },
+    {
+      "url": "https://www.salamanca24horas.com/local/amor-complica-lejos-capital-193-solteros-cada-100-solteras-pueblos-salamanca",
+      "titulo": "El amor se complica lejos de la capital: 193 solteros por cada 100 solteras en los pueblos de Salamanca",
+      "medio": "Salamanca24Horas",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T06:00:00.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/provincia/paradinas-tordillos-piden-actuaciones-urgentes-ante-deterioro-20261212064500-nt.html",
+      "titulo": "Paradinas y Tordillos piden actuaciones urgentes ante el deterioro de sus torres",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T05:45:00.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/provincia/efecto-ferrero-sigue-dejando-huella-economia-alberca-20261212061500-nt.html",
+      "titulo": "El efecto «Ferrero» sigue dejando su huella en la economía de La Alberca",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T05:15:04.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/salamanca/suelo-pide-reparacion-20261212060700-nt.html",
+      "titulo": "Un suelo que pide reparación",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T05:07:00.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/opinion/firmas/susana-magdaleno-salamanca-navidad-20261212060000-nt.html",
+      "titulo": "Salamanca es Navidad",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T05:00:49.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/salamanca/inmigracion-vivienda-alientan-repoblacion-grandes-pueblos-20261212060000-nt.html",
+      "titulo": "Inmigración y vivienda alientan la repoblación en grandes pueblos",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T05:00:40.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/opinion/humor/vineta-moran-20261212060000-nt.html",
+      "titulo": "La viñeta de Morán",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T05:00:19.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/salamanca/plan-supero-acierto-20261212055500-nt.html",
+      "titulo": "El 'plan B' que superó al 'A': «Ha sido un acierto»",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T04:55:03.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/opinion/firmas/joaquin-leguina-inmigrantes-politica-20261212055500-nt.html",
+      "titulo": "Inmigrantes y política",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T04:55:01.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/opinion/firmas/roman-alvarez-gastronomia-sinestesia-20261212055500-nt.html",
+      "titulo": "Gastronomía y sinestesia",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T04:55:00.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/salamanca/paso-dia-hoy-diciembre-salamanca-20261212055200-nt.html",
+      "titulo": "¿Qué pasó tal día como hoy, 13 de diciembre, en Salamanca?",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T04:52:01.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/salamanca/eleclerc-salamanca-reune-solo-espacio-necesario-disfrutar-20261211050000-nt.html",
+      "titulo": "E.Leclerc Salamanca reúne en un solo espacio todo lo necesario para disfrutar de la Navidad",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T04:00:19.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/salamanca/nox-marca-padel-supo-convertir-tropiezos-oportunidades-20261204050000-nt.html",
+      "titulo": "NOX: la marca de pádel que supo convertir los tropiezos en oportunidades",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T04:00:17.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/salamanca/buscamos-acercar-capacidades-expectativas-cientificas-20261211050000-nt.html",
+      "titulo": "«Buscamos acercar nuestras capacidades a las expectativas científicas»",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T04:00:06.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/salamanca/herbolario-dharma-experiencia-asesoramiento-bienestar-natural-salamanca-20261210050000-nt.html",
+      "titulo": "Herbolario Dharma: experiencia, asesoramiento y bienestar natural en Salamanca",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T04:00:03.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/salamanca/ibericos-salamanca-calidad-tradicion-sello-propio-20261130050000-nt.html",
+      "titulo": "Ibéricos de Salamanca, calidad y tradición con sello propio",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T04:00:01.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/sucesos/cortada-a66-sentido-sur-tras-aparatosa-colision-20261212234238-nt.html",
+      "titulo": "Cortada la A-66 en sentido sur, a la altura de Béjar, tras una aparatosa colisión",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-13",
+      "fecha_hora": "2026-12-13T00:30:57.000Z"
+    },
+    {
+      "url": "https://www.salamanca24horas.com/castilla-y-leon/cuatro-personas-atendidas-inhalacion-gas-vivienda-provincia",
+      "titulo": "Cuatro personas atendidas por inhalación de gas en una vivienda de Zamora",
+      "medio": "Salamanca24Horas",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T23:20:11.000Z"
+    },
+    {
+      "url": "https://www.salamanca24horas.com/sucesos/accidente-obliga-cortar-a-66-bejar-provoca-retenciones",
+      "titulo": "Un accidente obliga a cortar la A-66 en Béjar y provoca retenciones",
+      "medio": "Salamanca24Horas",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T23:04:42.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/deportes/futbol-local/unionistas/claves-empate-unionistas-ponferradina-20261212231948-nt.html",
+      "titulo": "Las claves del empate de Unionistas contra la Ponferradina",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T22:19:53.000Z"
+    },
+    {
+      "url": "https://www.salamanca24horas.com/sucesos/guardia-civil-bomberos-intervienen-incendio-originado-domicilio-casillas-flores",
+      "titulo": "La Guardia Civil y los bomberos intervienen en un incendio originado en un domicilio en Casillas de Flores",
+      "medio": "Salamanca24Horas",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T22:18:13.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/sucesos/herido-motorista-tras-colision-coche-avenida-merced-20261212225706-nt.html",
+      "titulo": "Herido un motorista tras una colisión contra un coche en la avenida de la Merced",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T21:57:25.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/deportes/baloncesto-local/recoletas-salud-salamanca-opciones-frente-lider-cae-20261212222745-nt.html",
+      "titulo": "El Recoletas Salud Salamanca no tiene opciones frente al líder y cae 94-65",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T21:27:46.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/salamanca/noticias-importantes-salamanca-hoy-sabado-diciembre-20261212220824-nt.html",
+      "titulo": "Las noticias más importantes en Salamanca hoy sábado 12 de diciembre",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T21:08:46.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/deportes/futbol-local/unionistas/gilsanz-equipo-necesitaba-partido-trabajo-defensivo-diese-20261212215049-nt.html",
+      "titulo": "Gilsanz: «Este equipo necesitaba un partido en el que el trabajo defensivo le diese puntos»",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T20:51:18.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/provincia/directora-teatral-helena-pimenta-estrena-edificio-multiusos-20261212210445-nt.html",
+      "titulo": "La directora teatral Helena Pimenta estrena el edificio Multiusos de Carrascal",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T20:32:45.000Z"
+    },
+    {
+      "url": "https://www.salamancahoy.es/deportes/unionistas-cf/niebla-tenebrosa-unionistas-ponferradina-despedir-2026-reina-20261212204943-nt.html",
+      "titulo": "Niebla tenebrosa entre Unionistas de Salamanca y Ponferradina para despedir 2026 en el Reina Sofía",
+      "medio": "Salamancahoy",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T20:29:36.000Z"
+    },
+    {
+      "url": "https://www.salamancahoy.es/deportes/unionistas-cf/gilsanz-valora-punto-alguien-haber-ganado-unionistas-20261212212721-nt.html",
+      "titulo": "Gilsanz valora el punto: «Si alguien tenía que haber ganado es Unionistas»",
+      "medio": "Salamancahoy",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T20:28:02.000Z"
+    },
+    {
+      "url": "https://www.tribunasalamanca.com/noticias/470188/oscar-gilsanz-si-alguno-debia-ganar-creo-que-las-acciones-mas-claras-fueron-nuestras",
+      "titulo": "Óscar Gilsanz: \"Si alguno debía ganar creo que las acciones más claras fueron nuestras\"",
+      "medio": "Tribuna Salamanca",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T20:23:17.000Z"
+    },
+    {
+      "url": "https://www.salamanca24horas.com/deportes/unionistas-cf/gilsanz-si-alguno-debio-ganar-ocasiones-claras-fueron-nuestras",
+      "titulo": "Gilsanz: \"Si alguno debió ganar, las ocasiones más claras fueron nuestras\"",
+      "medio": "Salamanca24Horas",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T20:22:13.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/provincia/encuentro-pionero-personas-migrantes-santa-marta-tormes-20261212211319-nt.html",
+      "titulo": "Encuentro pionero de personas migrantes en Santa Marta de Tormes",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T20:13:19.000Z"
+    },
+    {
+      "url": "https://www.salamanca24horas.com/sucesos/motorista-25-anos-herido-chocar-coche-avenida-merced",
+      "titulo": "Un motorista de 25 años, herido al chocar contra un coche en la avenida de la Merced",
+      "medio": "Salamanca24Horas",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T20:10:54.000Z"
+    },
+    {
+      "url": "https://www.salamanca24horas.com/deportes/jornada-x-albense-fs-salamanca-fs",
+      "titulo": "Jornada ‘X’ para el Albense FS y el Salamanca FS",
+      "medio": "Salamanca24Horas",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T20:09:29.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/deportes/futbol-local/unionistas/unionistas-despide-ano-reina-sofia-punto-frente-20261212205644-nt.html",
+      "titulo": "Unionistas despide el año en el Reina Sofía con un punto frente a la Ponferradina (0-0)",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T20:06:10.000Z"
+    },
+    {
+      "url": "https://www.tribunasalamanca.com/noticias/470186/el-barcelona-arrolla-al-malaga-0-6-y-mantiene-su-liderato-con-una-goleada-en-la-rosaleda",
+      "titulo": "El Barcelona arrolla al Málaga (0-6) y mantiene su liderato con una goleada en La Rosaleda",
+      "medio": "Tribuna Salamanca",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T19:55:15.000Z"
+    },
+    {
+      "url": "https://www.lagacetadesalamanca.es/provincia/patrona-modistas-recorre-villa-ducal-20261212205453-nt.html",
+      "titulo": "La patrona de las modistas recorre la villa ducal",
+      "medio": "La Gaceta de Salamanca",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T19:54:54.000Z"
+    },
+    {
+      "url": "https://www.tribunasalamanca.com/noticias/470185/unionistas-se-queda-frio-para-sumar-un-punto-ante-la-ponferradina",
+      "titulo": "Unionistas se queda frío para sumar un punto ante la Ponferradina",
+      "medio": "Tribuna Salamanca",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T19:53:04.000Z"
+    },
+    {
+      "url": "https://www.salamanca24horas.com/deportes/unionistas-cf/0-0-unionistas-ponferradina-empatan-partido-gol",
+      "titulo": "(0-0) Unionistas y Ponferradina empatan en un partido sin gol",
+      "medio": "Salamanca24Horas",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T19:49:04.000Z"
+    },
+    {
+      "url": "https://www.salamancahoy.es/deportes/unionistas-cf/imagenes-partido-unionistas-ponferradina-niebla-20261212204702-ga.html",
+      "titulo": "En imágenes, el partido entre Unionistas y la Ponferradina entre la niebla",
+      "medio": "Salamancahoy",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T19:47:04.000Z"
+    },
+    {
       "url": "https://www.tribunasalamanca.com/noticias/470183/manueco-pide-volcarse-con-ciudad-rodrigo-para-que-ferrero-rocher-ilumine-su-navidad",
       "titulo": "Mañueco pide volcarse con Ciudad Rodrigo para que Ferrero Rocher ilumine su Navidad",
       "medio": "Tribuna Salamanca",
@@ -17,11 +388,25 @@
       "fecha_hora": "2026-12-12T19:34:11.000Z"
     },
     {
+      "url": "https://www.salamancahoy.es/salamanca/noticias-imprescindibles-salamanca-sabado-diciembre-20261212202512-nt.html",
+      "titulo": "Las noticias imprescindibles de Salamanca este sábado 12 de diciembre",
+      "medio": "Salamancahoy",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T19:26:19.000Z"
+    },
+    {
       "url": "https://www.lagacetadesalamanca.es/deportes/futbol-local/unionistas/unionistas-ponferradina-directo-resultado-goles-online-partido-20261211181749-di.html",
       "titulo": "Unionistas - Ponferradina, en directo: resultado y goles online del partido de hoy (0-0)",
       "medio": "La Gaceta de Salamanca",
       "fecha": "2026-12-12",
       "fecha_hora": "2026-12-12T19:16:56.000Z"
+    },
+    {
+      "url": "https://www.salamancahoy.es/deportes/salamanca-cf-uds/fortin-tres-puntos-salamanca-busca-asaltar-valladolid-20261212200357-nt.html",
+      "titulo": "Un fortín y algo más que tres puntos: el Salamanca CF UDS busca asaltar Valladolid",
+      "medio": "Salamancahoy",
+      "fecha": "2026-12-12",
+      "fecha_hora": "2026-12-12T19:10:05.000Z"
     },
     {
       "url": "https://www.tribunasalamanca.com/noticias/470180/la-navidad-resiste-en-cabrerizos-y-santa-claus-vuelve-a-recibir-a-los-ninos-tras-el-robo-de-su-figura",
@@ -983,6 +1368,13 @@
       "fecha_hora": "2026-12-11T18:09:09.000Z"
     },
     {
+      "url": "https://www.tribunasalamanca.com/noticias/470097/la-lista-de-los-31-cruces-semaforicos-de-salamanca-exentos-de-la-nueva-norma-sobre-colores-de-la-dgt",
+      "titulo": "La lista de los 31 cruces semafóricos de Salamanca exentos de la nueva norma sobre colores de la DGT",
+      "medio": "Tribuna Salamanca",
+      "fecha": "2026-12-11",
+      "fecha_hora": "2026-12-11T18:07:58.000Z"
+    },
+    {
       "url": "https://www.lagacetadesalamanca.es/provincia/niebla-cerrada-dificil-20261210190500-nt.html",
       "titulo": "«Cuando la niebla está cerrada se hace todo más difícil»",
       "medio": "La Gaceta de Salamanca",
@@ -1065,6 +1457,13 @@
       "medio": "Tribuna Salamanca",
       "fecha": "2026-12-11",
       "fecha_hora": "2026-12-11T17:19:31.000Z"
+    },
+    {
+      "url": "https://www.tribunasalamanca.com/noticias/470087/y-una-paguita",
+      "titulo": "¿Y una paguita...?",
+      "medio": "Tribuna Salamanca",
+      "fecha": "2026-12-11",
+      "fecha_hora": "2026-12-11T17:19:23.000Z"
     },
     {
       "url": "https://www.tribunasalamanca.com/noticias/470086/fondos-buitre",
@@ -24361,335 +24760,6 @@
       "medio": "La Gaceta de Salamanca",
       "fecha": "2026-11-23",
       "fecha_hora": "2026-11-23T08:40:11.000Z"
-    },
-    {
-      "url": "https://www.salamancahoy.es/salamanca/ciudad/detenido-salamanca-tras-robar-comercio-agredir-vigilante-20261123090223-nt.html",
-      "titulo": "Detenido en Salamanca tras robar en un comercio y agredir al vigilante de seguridad que intentaba retenerlo",
-      "medio": "Salamancahoy",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T08:02:23.000Z"
-    },
-    {
-      "url": "https://www.salamanca24horas.com/sucesos/detenido-reincidente-tras-robar-comercio-salamanca-amenazar-posteriormente-policia-nacional",
-      "titulo": "Detenido un reincidente tras robar en un comercio de Salamanca y amenazar posteriormente a la Policía Nacional",
-      "medio": "Salamanca24Horas",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T07:50:08.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/sucesos/detenido-reincidente-robar-establecimiento-forcejear-vigilante-amenazar-20261123084343-nt.html",
-      "titulo": "Detenido un reincidente por robar en un establecimiento, forcejear con el vigilante y amenazar a los policías",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T07:47:40.000Z"
-    },
-    {
-      "url": "https://www.salamancahoy.es/salamanca/provincia/joven-anos-dado-segunda-oportunidad-farmacia-pequeno-20261118081912-nt.html",
-      "titulo": "El joven de 31 años que ha dado una segunda oportunidad a la farmacia de un pequeño pueblo de Salamanca: «Aquí soy feliz»",
-      "medio": "Salamancahoy",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T07:19:12.000Z"
-    },
-    {
-      "url": "https://www.salamanca24horas.com/fotodenuncias/plaza-barcelona-salamanca/vecinos-plaza-barcelona-denuncian-fiestas-control-suciedad-soportales",
-      "titulo": "Vecinos de la plaza de Barcelona denuncian \"fiestas sin control y suciedad\" en los soportales",
-      "medio": "Salamanca24Horas",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T06:45:00.000Z"
-    },
-    {
-      "url": "https://www.salamanca24horas.com/local/reconocen-ayuntamiento-salamanca-contribucion-crear-oportunidades-empleo-personas-riesgo-exclusion-social",
-      "titulo": "Reconocen al Ayuntamiento de Salamanca por su contribución a crear oportunidades de empleo a personas en riesgo de exclusión social",
-      "medio": "Salamanca24Horas",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T06:40:00.000Z"
-    },
-    {
-      "url": "https://www.salamanca24horas.com/cultura/navidad-ambos-lados-atlantico-protagoniza-certamen-infantil-circulo-hispanoamericano",
-      "titulo": "La Navidad a ambos lados del Atlántico protagoniza el certamen infantil del Círculo Hispanoamericano",
-      "medio": "Salamanca24Horas",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T06:35:00.000Z"
-    },
-    {
-      "url": "https://www.salamanca24horas.com/provincia/denuncian-ante-trabajo-consejo-seguridad-nuclear-exposicion-gas-radon-veinte-colegios-salamanca",
-      "titulo": "Denuncian ante Trabajo y el Consejo de Seguridad Nuclear la exposición al gas radón en más de veinte colegios de Salamanca",
-      "medio": "Salamanca24Horas",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T06:35:00.000Z"
-    },
-    {
-      "url": "https://www.salamanca24horas.com/provincia/vitigudino-arribes-abadengo/homenaje-memoria-reina-urraca-i-leon-900-aniversario-fallecimiento",
-      "titulo": "Homenaje a la memoria de la reina Urraca I de León en el 900 aniversario de su fallecimiento",
-      "medio": "Salamanca24Horas",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T06:30:00.000Z"
-    },
-    {
-      "url": "https://www.salamanca24horas.com/local/duplica-cifra-donantes-medula-osea-castilla-leon",
-      "titulo": "Se duplica la cifra de donantes de médula ósea en Castilla y León",
-      "medio": "Salamanca24Horas",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T06:15:00.000Z"
-    },
-    {
-      "url": "https://www.salamanca24horas.com/local/puente-capilla-casa-patrimonio-salmantino-figura-listas-roja-verde-negra-hispania-nostra-2026",
-      "titulo": "Un puente, una capilla y una casa: el patrimonio salmantino que figura en las listas roja, verde y negra de Hispania Nostra en 2026",
-      "medio": "Salamanca24Horas",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T06:10:00.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/provincia/solidaridad-sobre-dos-ruedas-navidad-20261122071000-nt.html",
-      "titulo": "Solidaridad sobre dos ruedas por Navidad",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T06:10:00.000Z"
-    },
-    {
-      "url": "https://www.salamanca24horas.com/local/lluvia-dara-tregua-salamanca-antes-nuevo-desplome-temperaturas",
-      "titulo": "La lluvia dará una tregua a Salamanca antes de un nuevo desplome de las temperaturas",
-      "medio": "Salamanca24Horas",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T06:05:00.000Z"
-    },
-    {
-      "url": "https://www.salamanca24horas.com/local/salmantino-rompe-esquemas-guardia-civil-cabo-sargento-teniente-apenas-doce-meses",
-      "titulo": "Un salmantino rompe los esquemas en la Guardia Civil: cabo, sargento y teniente en apenas doce meses",
-      "medio": "Salamanca24Horas",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T06:00:00.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/provincia/josefina-landy-efimera-diva-mirobrigense-opera-20261122070000-nt.html",
-      "titulo": "Josefina Landy: la efímera diva mirobrigense de la ópera",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T06:00:00.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/provincia/belenes-vivientes-ponen-pilas-mes-dia-20261122064500-nt.html",
-      "titulo": "Los belenes vivientes se ponen las pilas a un mes del 'día D'",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T05:45:00.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/campo/primeros-precios-iberico-bellota-altos-2025-20261122063000-nt.html",
-      "titulo": "Primeros precios del ibérico de bellota: más altos que en 2025",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T05:30:03.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/salamanca/salamanca-encara-2027-congresos-confirmados-20261122061500-nt.html",
-      "titulo": "Salamanca encara 2027 con 37 congresos ya confirmados",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T05:15:00.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/opinion/firmas/roberto-zamarbide-musica-electoral-20261122060000-nt.html",
-      "titulo": "Música electoral",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T05:00:09.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/salamanca/brexit-enfria-compras-dispara-ventas-salamanca-reino-20261122060000-nt.html",
-      "titulo": "El Brexit enfría las compras y dispara las ventas de Salamanca a Reino Unido",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T05:00:03.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/opinion/firmas/manuel-muinos-fagocitar-20261122055000-nt.html",
-      "titulo": "Fagocitar",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T04:50:01.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/opinion/firmas/isabel-bernardo-fernandez-reina-poeta-20261122055000-nt.html",
-      "titulo": "La reina y el poeta",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T04:50:00.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/salamanca/piedra-suelos-20261122050000-nt.html",
-      "titulo": "La piedra por los suelos",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T04:08:58.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/provincia/villamayor-ninos-ponen-nombre-calles-20261120050000-nt.html",
-      "titulo": "Villamayor, donde los niños ponen nombre a las calles",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T04:08:36.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/salamanca/paso-dia-hoy-noviembre-salamanca-20261122050000-nt.html",
-      "titulo": "¿Qué pasó tal día como hoy, 23 de noviembre, en Salamanca?",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T04:00:10.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/salamanca/tradicion-innovacion-sabor-ciperez-20261117050000-nt.html",
-      "titulo": "Tradición e innovación con sabor a Cipérez",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T04:00:07.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/opinion/humor/vineta-moran-20261122050000-nt.html",
-      "titulo": "La viñeta de Morán",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T04:00:05.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/deportes/futbol-local/campana-vuelve-raices-guijuelo-20261119050000-nt.html",
-      "titulo": "Una campaña que vuelve a las raíces: «Yo soy el Guijuelo»",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-23",
-      "fecha_hora": "2026-11-23T04:00:00.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/deportes/futbol-local/salamancauds/queda-clasificacion-grupo-segunda-federacion-tras-jornada-20261122233757-nt.html",
-      "titulo": "Así queda la clasificación en el Grupo 5 de la Segunda Federación tras la jornada 12",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-22",
-      "fecha_hora": "2026-11-22T22:37:58.000Z"
-    },
-    {
-      "url": "https://www.tribunasalamanca.com/noticias/467675/baena-lidera-la-victoria-del-atletico-en-getafe-con-una-primera-parte-decisiva",
-      "titulo": "Baena lidera la victoria del Atlético en Getafe con una primera parte decisiva",
-      "medio": "Tribuna Salamanca",
-      "fecha": "2026-11-22",
-      "fecha_hora": "2026-11-22T22:06:37.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/deportes/baloncesto-local/meins-avenida/queda-clasificacion-liga-femenina-tras-octava-jornada-20261122230030-nt.html",
-      "titulo": "Así queda la clasificación de la Liga Femenina tras la octava jornada",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-22",
-      "fecha_hora": "2026-11-22T22:00:30.000Z"
-    },
-    {
-      "url": "https://www.salamanca24horas.com/local/restauracion-apartara-temporalmente-cristo-amor-paz-devotos",
-      "titulo": "Una restauración apartará temporalmente al Cristo del Amor y de la Paz de sus devotos",
-      "medio": "Salamanca24Horas",
-      "fecha": "2026-11-22",
-      "fecha_hora": "2026-11-22T21:58:56.000Z"
-    },
-    {
-      "url": "https://www.salamancahoy.es/salamanca/ciudad/sorpresa-navidad-salamanca-lucen-arbol-iluminacion-plaza-20261122222723-nt.html",
-      "titulo": "Sorpresa 'por Navidad' en Salamanca: así lucen el árbol y la iluminación de la Plaza Mayor",
-      "medio": "Salamancahoy",
-      "fecha": "2026-11-22",
-      "fecha_hora": "2026-11-22T21:50:17.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/salamanca/cristo-amor-paz-procesionara-tarde-jueves-santo-20261122222442-nt.html",
-      "titulo": "El Cristo del Amor y la Paz no procesionará en la tarde del Jueves Santo del próximo año",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-22",
-      "fecha_hora": "2026-11-22T21:24:43.000Z"
-    },
-    {
-      "url": "https://www.tribunasalamanca.com/noticias/467672/asi-queda-la-clasificacion-en-la-liga-femenina-con-un-meins-avenida-que-toma-aire",
-      "titulo": "Así queda la clasificación en la Liga Femenina con un Meins Avenida que toma aire",
-      "medio": "Tribuna Salamanca",
-      "fecha": "2026-11-22",
-      "fecha_hora": "2026-11-22T21:20:01.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/encuestas/cree-salamanca-perjudicado-arbitrajes-20261122220852-nt.html",
-      "titulo": "¿Cree que el Salamanca UDS está siendo perjudicado por los arbitrajes?",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-22",
-      "fecha_hora": "2026-11-22T21:08:53.000Z"
-    },
-    {
-      "url": "https://www.salamancahoy.es/salamanca/ciudad/rio-amparado-oscuridad-salamanca-sube-medio-metro-20261122214227-nt.html",
-      "titulo": "El río amparado por la oscuridad en Salamanca que sube medio metro con los millones de litros enviados desde un embalse",
-      "medio": "Salamancahoy",
-      "fecha": "2026-11-22",
-      "fecha_hora": "2026-11-22T20:43:51.000Z"
-    },
-    {
-      "url": "https://www.tribunasalamanca.com/noticias/467671/el-cristo-del-amor-y-de-la-paz-no-procesionara-en-la-semana-santa-de-2027-por-su-restauracion",
-      "titulo": "El Cristo del Amor y de la Paz no procesionará en la Semana Santa de 2027 por su restauración",
-      "medio": "Tribuna Salamanca",
-      "fecha": "2026-11-22",
-      "fecha_hora": "2026-11-22T20:43:40.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/deportes/movember-charro-reune-deporte-solidaridad-zarapicos-20261122214102-nt.html",
-      "titulo": "El V Movember Charro reúne deporte y solidaridad en Zarapicos",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-22",
-      "fecha_hora": "2026-11-22T20:41:03.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/salamanca/noticias-importantes-salamanca-hoy-domingo-noviembre-20261122212527-nt.html",
-      "titulo": "Las noticias más importantes en Salamanca hoy domingo 22 de noviembre",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-22",
-      "fecha_hora": "2026-11-22T20:25:28.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/deportes/futbol-local/unionistas/claves-derrota-unionistas-ante-barakaldo-20261122210857-nt.html",
-      "titulo": "Las claves de la derrota de Unionistas ante el Barakaldo",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-22",
-      "fecha_hora": "2026-11-22T20:09:17.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/deportes/baloncesto-local/meins-avenida/raquel-romo-condicionadas-jugadoras-dado-pista-20261122210126-nt.html",
-      "titulo": "Raquel Romo: «Estábamos muy condicionadas y las jugadoras lo han dado todo en la pista»",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-22",
-      "fecha_hora": "2026-11-22T20:01:27.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/deportes/futbol-local/salamancauds/claves-empate-salamanca-calvo-sotelo-puertollano-20261122204843-nt.html",
-      "titulo": "Las claves del empate del Salamanca UDS con el Calvo Sotelo Puertollano",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-22",
-      "fecha_hora": "2026-11-22T19:48:58.000Z"
-    },
-    {
-      "url": "https://www.tribunasalamanca.com/noticias/467661/raquel-romo-ensalza-la-generosidad-de-su-equipo-ponen-por-delante-al-equipo-antes-que-a-ellas-mismas",
-      "titulo": "Raquel Romo ensalza la generosidad de su equipo: \"Ponen por delante al equipo antes que a ellas mismas\"",
-      "medio": "Tribuna Salamanca",
-      "fecha": "2026-11-22",
-      "fecha_hora": "2026-11-22T19:43:57.000Z"
-    },
-    {
-      "url": "https://www.lagacetadesalamanca.es/deportes/futbol-local/salamancauds/pinchazo-helmantico-20261122191234-nt.html",
-      "titulo": "Otro pinchazo en el Helmántico (2-2)",
-      "medio": "La Gaceta de Salamanca",
-      "fecha": "2026-11-22",
-      "fecha_hora": "2026-11-22T19:40:55.000Z"
-    },
-    {
-      "url": "https://www.salamancahoy.es/salamanca/ciudad/continuas-lluvias-inundan-centro-electrico-salamanca-dejan-20261122185339-nt.html",
-      "titulo": "La inundación de un centro eléctrico en Salamanca deja sin luz casi tres horas a 700 vecinos en San José",
-      "medio": "Salamancahoy",
-      "fecha": "2026-11-22",
-      "fecha_hora": "2026-11-22T19:21:27.000Z"
-    },
-    {
-      "url": "https://www.salamancahoy.es/salamanca/ciudad/hospital-hombre-anos-tras-recibir-botellazo-cabeza-20261122100744-nt.html",
-      "titulo": "Al hospital un hombre de 45 años tras recibir un botellazo en la cabeza de madrugada en Salamanca",
-      "medio": "Salamancahoy",
-      "fecha": "2026-11-22",
-      "fecha_hora": "2026-11-22T09:07:44.000Z"
     }
   ]
 }
