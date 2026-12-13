@@ -1,11 +1,11 @@
 {
   "url_base": "https://www.salamanca24horas.com",
-  "generado_en": "2026-12-12T00:36:43+00:00",
+  "generado_en": "2026-12-13T05:46:03+00:00",
   "periodo_cubierto": {
-    "desde": "2026-12-10",
-    "hasta": "2026-12-11"
+    "desde": "2026-12-11",
+    "hasta": "2026-12-13"
   },
-  "total_urls_analizadas": 62,
+  "total_urls_analizadas": 69,
   "secciones_excluidas": [
     "esquelas",
     "opinion",
@@ -15,44 +15,52 @@
   "por_seccion": [
     [
       "local",
-      24
-    ],
-    [
-      "provincia",
-      18
+      17
     ],
     [
       "deportes",
-      8
+      15
+    ],
+    [
+      "provincia",
+      15
     ],
     [
       "sucesos",
-      7
+      13
     ],
     [
       "cultura",
+      5
+    ],
+    [
+      "castilla-y-leon",
       3
     ],
     [
       "universidad",
       1
-    ],
-    [
-      "campo",
-      1
     ]
   ],
   "por_subseccion": [
     [
-      "provincia/alba-de-tormes",
-      4
-    ],
-    [
-      "provincia/ledesma-campo-charro",
-      2
+      "deportes/unionistas-cf",
+      6
     ],
     [
       "deportes/perfumerias-avenida",
+      3
+    ],
+    [
+      "provincia/comarca-de-salamanca",
+      3
+    ],
+    [
+      "provincia/alba-de-tormes",
+      3
+    ],
+    [
+      "deportes/salamanca-cf-uds",
       2
     ],
     [
@@ -60,112 +68,116 @@
       2
     ],
     [
-      "deportes/unionistas-cf",
-      2
-    ],
-    [
-      "provincia/ciudad-rodrigo",
-      2
-    ],
-    [
-      "provincia/comarca-de-salamanca",
-      2
-    ],
-    [
-      "deportes/salamanca-cf-uds",
+      "provincia/vitigudino-arribes-abadengo",
       1
     ],
     [
-      "provincia/bejar",
+      "provincia/ledesma-campo-charro",
+      1
+    ],
+    [
+      "provincia/ciudad-rodrigo",
       1
     ]
   ],
   "por_tipo_contenido": [
     [
       "noticia",
-      62
+      69
     ]
   ],
   "heatmap_calendario": [
     {
-      "fecha": "2026-12-10",
-      "total": 25,
-      "local": 11,
-      "provincia": 10,
-      "deportes": 0,
-      "sucesos": 1,
-      "cultura": 1,
-      "universidad": 1,
-      "campo": 1
-    },
-    {
       "fecha": "2026-12-11",
       "total": 37,
       "local": 13,
-      "provincia": 8,
       "deportes": 8,
+      "provincia": 8,
       "sucesos": 6,
       "cultura": 2,
-      "universidad": 0,
-      "campo": 0
+      "castilla-y-leon": 0,
+      "universidad": 0
+    },
+    {
+      "fecha": "2026-12-12",
+      "total": 30,
+      "local": 4,
+      "deportes": 7,
+      "provincia": 7,
+      "sucesos": 6,
+      "cultura": 3,
+      "castilla-y-leon": 2,
+      "universidad": 1
+    },
+    {
+      "fecha": "2026-12-13",
+      "total": 2,
+      "local": 0,
+      "deportes": 0,
+      "provincia": 0,
+      "sucesos": 1,
+      "cultura": 0,
+      "castilla-y-leon": 1,
+      "universidad": 0
     }
   ],
   "conceptos_destacados": [
     {
-      "concepto": "Navidad en Guijuelo y la provincia",
+      "concepto": "Navidad en la provincia",
       "piezas": 8,
       "seccion_principal": "provincia",
-      "desde": "2026-12-10",
-      "hasta": "2026-12-11",
+      "desde": "2026-12-11",
+      "hasta": "2026-12-12",
       "ejemplos_redactados": [
-        "El Ayuntamiento de Guijuelo ha presentado su campaña de Navidad destinada a apoyar el comercio local.",
-        "Se han dado a conocer los ganadores del duodécimo concurso solidario de árboles de Navidad en la localidad."
+        "Varios municipios de la provincia como Aldeatejada, Villamayor o Beleña han presentado sus programaciones navideñas que incluyen actividades infantiles, cine y exposiciones de belenes reciclados.",
+        "La Clerecía acoge el concierto de Navidad del Coro Tomás Luis de Victoria."
       ]
     },
     {
-      "concepto": "Gerencia del Hospital de Salamanca",
+      "concepto": "Sucesos e incendios",
+      "piezas": 4,
+      "seccion_principal": "sucesos",
+      "desde": "2026-12-11",
+      "hasta": "2026-12-12",
+      "ejemplos_redactados": [
+        "Los servicios de emergencia y los bomberos han intervenido en varios incendios registrados en domicilios de Casillas de Flores y en un restaurante de la calle Canalejas.",
+        "Un hombre ha resultado intoxicado por humo al intentar apagar el fuego en su propia casa."
+      ]
+    },
+    {
+      "concepto": "Deportes: Unionistas CF",
+      "piezas": 4,
+      "seccion_principal": "deportes",
+      "desde": "2026-12-11",
+      "hasta": "2026-12-12",
+      "ejemplos_redactados": [
+        "Unionistas y la Ponferradina empataron sin goles en un encuentro disputado en el Reina Sofía.",
+        "El grupo Fondo Popular ha anunciado el fin indefinido de su actividad al frente de la grada de animación del club."
+      ]
+    },
+    {
+      "concepto": "Accidentes de tráfico",
+      "piezas": 5,
+      "seccion_principal": "sucesos",
+      "desde": "2026-12-11",
+      "hasta": "2026-12-13",
+      "ejemplos_redactados": [
+        "Un motorista de 25 años resultó herido tras chocar contra un turismo en la avenida de la Merced.",
+        "Un accidente en la autovía A-66 a la altura de Béjar obligó a cortar la vía y provocó retenciones."
+      ]
+    },
+    {
+      "concepto": "Sanidad y listas de espera",
       "piezas": 3,
       "seccion_principal": "local",
-      "desde": "2026-12-10",
-      "hasta": "2026-12-11",
-      "ejemplos_redactados": [
-        "Eloína Núñez Masid ha sido nombrada nueva gerente del Hospital de Salamanca.",
-        "El nombramiento ha generado peticiones de explicaciones por parte de formaciones políticas como el PSOE."
-      ]
-    },
-    {
-      "concepto": "Sucesos y accidentes en Salamanca",
-      "piezas": 3,
-      "seccion_principal": "sucesos",
       "desde": "2026-12-11",
-      "hasta": "2026-12-11",
+      "hasta": "2026-12-12",
       "ejemplos_redactados": [
-        "Una persona ha sido hallada fallecida en una vivienda de la avenida de Portugal tras un posible incidente por gas.",
-        "Se han registrado varios heridos en distintos siniestros viales ocurridos en vías urbanas de la capital."
-      ]
-    },
-    {
-      "concepto": "Inversiones y ayudas de la Junta",
-      "piezas": 5,
-      "seccion_principal": "provincia",
-      "desde": "2026-12-10",
-      "hasta": "2026-12-11",
-      "ejemplos_redactados": [
-        "La Junta asumirá el control de los pequeños aeródromos en la provincia y autorizará nuevas pistas de vuelo.",
-        "Se han aprobado fondos destinados a diecinueve municipios salmantinos para acometer inversiones urgentes en servicios básicos."
-      ]
-    },
-    {
-      "concepto": "Operativa policial y detenciones",
-      "piezas": 3,
-      "seccion_principal": "sucesos",
-      "desde": "2026-12-11",
-      "hasta": "2026-12-11",
-      "ejemplos_redactados": [
-        "La Guardia Civil ha detenido a tres personas y ha esclarecido cinco robos cometidos en varios municipios salmantinos."
+        "La gerencia del hospital de Salamanca afronta retos como la reducción de listas de espera y la mejora de la coordinación asistencial.",
+        "El ministro Óscar Puente cuestionó la movilización ciudadana ante las demoras sanitarias."
       ]
     }
   ],
-  "resumen_borrador": "Se han publicado 62 noticias entre el 2026-12-10 y el 2026-12-11. La actividad se ha concentrado sobre todo en local (24 piezas), provincia (18 piezas), deportes (8 piezas).\n\nLos conceptos con más piezas relacionadas son: Navidad; Junta; Gerente · Hospital; Personas. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
-  "resumen": "Eloína Núñez Masid ha asumido la gerencia del Hospital de Salamanca en un relevo que ha motivado exigencias de explicaciones políticas, mientras los profesionales y responsables sanitarios afrontan retos prioritarios como la reducción de las listas de espera y la gestión del nuevo edificio de consultas.\n\nEn el ámbito municipal y provincial, los ayuntamientos ultiman las programaciones y concursos navideños para dinamizar el comercio de proximidad, destacando iniciativas en localidades como Guijuelo, Alba de Tormes y Santa Marta, y la Junta ha confirmado nuevas partidas económicas para servicios básicos en el medio rural y el control de aeródromos locales."
+  "resumen_borrador": "Se han publicado 69 noticias entre el 2026-12-11 y el 2026-12-13. La actividad se ha concentrado sobre todo en local (17 piezas), deportes (15 piezas), provincia (15 piezas).\n\nLos conceptos con más piezas relacionadas son: Navidad; Avenida; Unionistas; Incendio. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
+  "resumen": "La actividad informativa de la provincia ha estado marcada por diversos incidentes de tráfico y sucesos, destacando la intervención de los bomberos en varios incendios residenciales y la atención a varios heridos en colisiones urbanas e interurbanas. En el ámbito municipal, las localidades salmantinas continúan desgranando sus programaciones de Navidad con actividades culturales y exposiciones.\n\nEn el plano deportivo, Unionistas empató contra la Ponferradina en un partido sin goles en el Reina Sofía, mientras que el Fondo Popular disolvió su grada de animación de forma indefinida. Asimismo, la actualidad institucional ha puesto el foco en la gestión del hospital y los retos de su nueva gerencia frente a las listas de espera."
 }

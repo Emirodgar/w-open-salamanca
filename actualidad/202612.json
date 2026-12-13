@@ -1,7 +1,7 @@
 {
   "mes": "2026-12",
   "titulo_mes": "Diciembre 2026",
-  "resumen_mes": "Diciembre avanza con la activación de programaciones navideñas, el debate sobre la gestión sanitaria en el hospital provincial y diversos incidentes de seguridad y tráfico.",
+  "resumen_mes": "Diciembre avanza con la activación de programaciones navideñas, el debate sobre la gestión sanitaria en el hospital provincial y diversos incidentes de tráfico y sucesos.",
   "hitos": [
     {
       "fecha": "2026-12-01",
@@ -36,22 +36,6 @@
       "destacado": false
     },
     {
-      "fecha": "2026-12-03",
-      "titulo": "Desarticulan una red de explotación sexual",
-      "categoria": "Sucesos",
-      "descripcion": "Las fuerzas de seguridad han desarticulado una red de explotación sexual que hacinaba a ocho mujeres en la provincia.",
-      "fuente": "sin fuente directa",
-      "destacado": false
-    },
-    {
-      "fecha": "2026-12-05",
-      "titulo": "Gran afluencia turística en el puente",
-      "categoria": "Sociedad",
-      "descripcion": "Salamanca recibió a numerosos turistas durante el inicio del puente festivo con mercados navideños y matanzas tradicionales.",
-      "fuente": "https://www.lagacetadesalamanca.es/salamanca/salamanca-repleta-turistas-puente-esperado-ano-20261205104718-ga.html",
-      "destacado": false
-    },
-    {
       "fecha": "2026-12-10",
       "titulo": "Eloína Núñez, nueva gerente del hospital",
       "categoria": "Sociedad",
@@ -65,6 +49,22 @@
       "categoria": "Sucesos",
       "descripcion": "Los servicios de emergencia han localizado a una persona muerta en una vivienda de la avenida de Portugal a raíz de un incidente con gas.",
       "fuente": "https://www.salamanca24horas.com/sucesos/hallan-persona-fallecida-vivienda-avenida-portugal-tras-posible-fuga-gas",
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-12",
+      "titulo": "Empate sin goles entre Unionistas y Ponferradina",
+      "categoria": "Deportes",
+      "descripcion": "Unionistas y la Ponferradina firmaron tablas en un partido sin goles disputado en el estadio Reina Sofía.",
+      "fuente": "https://www.salamanca24horas.com/deportes/unionistas-cf/0-0-unionistas-ponferradina-empatan-partido-gol",
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-13",
+      "titulo": "Un accidente corta la A-66 en Béjar",
+      "categoria": "Sucesos",
+      "descripcion": "Un siniestro vial obligó a cortar la autovía A-66 a su paso por Béjar, generando importantes retenciones de tráfico.",
+      "fuente": "https://www.salamanca24horas.com/sucesos/accidente-obliga-cortar-a-66-bejar-provoca-retenciones",
       "destacado": false
     }
   ]
