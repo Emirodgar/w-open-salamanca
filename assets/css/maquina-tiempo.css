@@ -31,3 +31,7 @@
 	.mt-cifras dd { font-size:1.35em; }
 	.mt-cifras dd.mt-vuelo { font-size:1.1em; }
 }
+.mt-cifras dd.mt-alcalde { font-size:1.05em; line-height:1.25; }
+.mt-pleno { display:flex; height:34px; border-radius:6px; overflow:hidden; margin:.6em 0 .2em; font-size:.85em; font-weight:700; color:#fff; }
+.mt-pleno span { display:flex; align-items:center; justify-content:center; white-space:nowrap; overflow:hidden; border-right:2px solid #fff; text-shadow:0 1px 1px rgba(0,0,0,.35); }
+.mt-pleno span:last-child { border-right:0; }

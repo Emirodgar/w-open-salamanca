@@ -13,6 +13,9 @@ Fuentes
 Fase 2: población de la capital (censos del INE hasta 1991, padrón desde 1996) y
 estructura por edades (padrón 1998-2019, censo anual 2021-2026). Ver poblacion.py.
 
+Fase 3: alcaldes (desde 1947) y composición del Pleno (desde 1979), de fuentes/gobierno.json
+(Wikipedia y Ministerio del Interior; concejales comprobados con la ley D'Hondt).
+
 Uso
   python construir.py <zip_catastro> [<raíz_web>] [<caché_ine>]
 
@@ -107,7 +110,36 @@ def bloque_poblacion(a, P, serie):
     return b
 
 
-def construir_datos(edificios, P):
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
+         "octubre", "noviembre", "diciembre"]
+COLORES = {"PP": "#1D84CE", "AP": "#C99700", "Coalición Popular (AP)": "#C99700", "PSOE": "#E30613", "Vox": "#63BE21",
+           "Cs": "#EB6109", "UCD": "#2F8F4E", "PCE": "#9E1B1B", "CDS": "#3C9C5C", "IU": "#A50021",
+           "Ganemos Salamanca": "#6E2C91", "Podemos-IU-Equo": "#6B2E68", "Podemos-IU-Alianza Verde": "#6B2E68"}
+
+
+def fecha_es(iso):
+    if not iso or len(iso) == 4:
+        return iso or ""
+    a, m, d = iso.split("-")
+    return f"{int(d)} de {MESES[int(m) - 1]} de {a}"
+
+
+def anio_de(iso, defecto):
+    return int(iso[:4]) if iso else defecto
+
+
+def bloque_gobierno(a, G):
+    alc = [x for x in G["alcaldes"] if anio_de(x["desde"], 0) <= a <= anio_de(x["hasta"], 9999)]
+    previas = [e for e in G["elecciones"] if e["anio"] <= a]
+    return {
+        "alcaldes": alc,
+        "pleno": previas[-1] if previas else None,
+        "eleccion_este_anio": bool(previas) and previas[-1]["anio"] == a,
+        "laguna_alcaldia": a in (1968, 1969),
+    }
+
+
+def construir_datos(edificios, P, G):
     serie = serie_poblacion(P)
     con_anio = [e for e in edificios if e["anio"]]
     total_con_anio = len(con_anio)
@@ -143,6 +175,7 @@ def construir_datos(edificios, P):
             },
             "vuelo": vuelo_cercano(a),
             "poblacion": bloque_poblacion(a, P, serie),
+            "gobierno": bloque_gobierno(a, G),
         })
     return {
         "titulo": "Máquina del tiempo de Salamanca",
@@ -153,6 +186,8 @@ def construir_datos(edificios, P):
             "barrios": "Límites aproximados de barrios (OpenStreetMap), los mismos del mapa de capas",
             "censos": "INE, Alteraciones de los municipios en los Censos de Población desde 1842 (municipio 37274)",
             "padron": "INE, cifras oficiales de población de los municipios, tabla 2891 (1996-2026; en 1997 no hubo revisión del padrón)",
+            "alcaldes": G["fuentes"]["alcaldes"],
+            "resultados_municipales": G["fuentes"]["resultados"],
             "edades": "INE, Estadística del Padrón Continuo, población por sexo, municipios y edad en grupos quinquenales (1998-2019), y Censo anual de población, tabla 68543 (2021-2026)",
         },
         "metodo": {
@@ -280,6 +315,80 @@ def texto_poblacion(d, hoy):
     return p
 
 
+def nombre_alcalde(x):
+    n = x["nombre"]
+    return f'<a href="{x["ficha"]}">{n}</a>' if x.get("ficha") else n
+
+
+def texto_gobierno(d):
+    a, g = d["anio"], d["gobierno"]
+    p = []
+    alc = g["alcaldes"]
+    if len(alc) == 1:
+        x = alc[0]
+        partido = f" ({x['partido']})" if x["partido"] else ""
+        frase = f"<b>El alcalde era {nombre_alcalde(x)}</b>{partido}, en el cargo desde el {fecha_es(x['desde'])}"
+        frase += f" hasta el {fecha_es(x['hasta'])}." if x["hasta"] and len(x["hasta"]) > 4 else "."
+        if a == AÑO_FIN and not x["hasta"]:
+            frase = frase.replace("El alcalde era", "El alcalde es")
+        p.append(frase)
+    elif len(alc) > 1:
+        tramos = []
+        for i, x in enumerate(alc):
+            partido = f" ({x['partido']})" if x["partido"] else ""
+            if i == 0 and x["hasta"] and len(x["hasta"]) > 4:
+                cuando = f"hasta el {fecha_es(x['hasta'])}"
+            elif i == len(alc) - 1:
+                cuando = f"desde el {fecha_es(x['desde'])}"
+            else:
+                cuando = f"del {fecha_es(x['desde'])} al {fecha_es(x['hasta'])}"
+            tramos.append(f"{nombre_alcalde(x)}{partido} {cuando}")
+        p.append(f"<b>En {a} hubo {len(alc)} alcaldes</b>: {lista_es(tramos)}.")
+    if g["laguna_alcaldia"]:
+        p.append("La lista de alcaldes que usa esta página no precisa quién ocupó el cargo entre 1968 y mayo de 1969.")
+    if a < 1979:
+        p.append("Hasta las elecciones municipales de 1979 los alcaldes eran nombrados por el Gobierno, no elegidos por los vecinos.")
+    e = g["pleno"]
+    if e:
+        reparto = lista_es([f"{x['partido']} {x['concejales']}" for x in e["partidos"] if x["concejales"]])
+        if g["eleccion_este_anio"]:
+            ganador = e["partidos"][0]
+            p.append(f"En las elecciones municipales del {fecha_es(e['fecha'])} se eligieron los 27 concejales del Pleno: "
+                     f"<b>{reparto}</b>. {ganador['partido']} logró el {coma(ganador['pct'])} % de los votos.")
+            p.append(e["investidura"])
+        else:
+            verbo = "es" if a == AÑO_FIN else "era"
+            p.append(f"El Pleno {verbo} el elegido en las municipales de {e['anio']}: {reparto}.")
+    return p
+
+
+def barra_pleno(e):
+    if not e:
+        return ""
+    trozos = []
+    for x in e["partidos"]:
+        if not x["concejales"]:
+            continue
+        color = COLORES.get(x["partido"], "#888")
+        trozos.append(f'<span style="flex:{x["concejales"]};background:{color}" title="{x["partido"]}: {x["concejales"]} concejales">'
+                      f'{x["partido"] if x["concejales"] >= 3 else ""} {x["concejales"]}</span>')
+    return (f'\t\t\t\t<div class="mt-pleno" role="img" aria-label="Reparto de los 27 concejales elegidos en {e["anio"]}">'
+            + "".join(trozos) + "</div>\n"
+            f'\t\t\t\t<p class="bus-map-nota">Concejales elegidos en las municipales de {e["anio"]}. La mayoría absoluta son 14.</p>\n')
+
+
+def tarjeta_gobierno(g):
+    alc = g["alcaldes"]
+    if not alc:
+        return "Sin dato", "la lista no lo precisa"
+    x = alc[-1]
+    apellido = x["nombre"]
+    nota = x["partido"] or "nombrado por el Gobierno"
+    if len(alc) > 1:
+        nota += f" · {len(alc)} alcaldes ese año"
+    return apellido, nota
+
+
 def tarjeta_poblacion(b):
     if b["padron"]:
         return num(b["padron"]["total"]), "empadronados a 1 de enero"
@@ -292,8 +401,8 @@ def tarjeta_poblacion(b):
 
 PLANTILLA = """---
 layout: default
-title: "Salamanca en {a}: población, edificios y foto aérea"
-description: "Cuántos habitantes tenía Salamanca en {a}, qué edificios de los que siguen en pie ya estaban construidos, dónde se construía y cómo se veía la ciudad en la foto aérea del IGN más cercana a ese año"
+title: "Salamanca en {a}: población, alcalde, edificios y foto aérea"
+description: "Cuántos habitantes tenía Salamanca en {a}, quién era el alcalde, qué edificios de los que siguen en pie ya estaban construidos, dónde se construía y cómo se veía la ciudad en la foto aérea del IGN más cercana a ese año"
 date: {fecha}
 modified: {fecha}
 folder: Cultura y Ocio
@@ -302,7 +411,7 @@ parent_title: Máquina del tiempo de Salamanca
 permalink: maquina-del-tiempo/{a}
 dataset_name: "Salamanca en {a}: población y edificios en pie"
 dataset_temporal: "{a}"
-dataset_source: "INE (censos, padrón y censo anual), Dirección General del Catastro (INSPIRE, {version}) e Instituto Geográfico Nacional (PNOA histórico, CC BY 4.0 scne.es)"
+dataset_source: "INE (censos, padrón y censo anual), Ministerio del Interior y Wikipedia (alcaldes y concejales), Dirección General del Catastro (INSPIRE, {version}) e Instituto Geográfico Nacional (PNOA histórico, CC BY 4.0 scne.es)"
 dataset_files:
   - maquina-del-tiempo.json
 ---
@@ -324,6 +433,7 @@ dataset_files:
 
 				<dl class="mt-cifras">
 					<div><dt>Habitantes</dt><dd>{hab}</dd><span>{hab_nota}</span></div>
+					<div><dt>Alcalde</dt><dd class="mt-alcalde">{alc}</dd><span>{alc_nota}</span></div>
 					<div><dt>Edificios de hoy ya en pie</dt><dd>{en_pie}</dd><span>{pct_en_pie} % de los actuales</span></div>
 					<div><dt>Viviendas en esos edificios</dt><dd>{viviendas}</dd><span>{pct_viv} % de las actuales</span></div>
 					<div><dt>Edificios fechados en {a}</dt><dd>{fechados}</dd><span>{viv_anio} viviendas</span></div>
@@ -335,6 +445,9 @@ dataset_files:
 				<canvas id="mtPoblacionChart" width="800" height="300" data-anio="{a}" data-serie="{serie_json}" aria-label="Población de Salamanca de 1900 a {fin} con el año {a} marcado"></canvas>
 				<p class="bus-map-nota">Hasta 1991, residentes según los censos (uno cada diez años); desde 1996, empadronados a 1 de enero. La línea vertical marca {a}.</p>
 {piramide}
+				<h2>Quién gobernaba</h2>
+{parrafos_gob}
+{barra_pleno}
 				<h2>La ciudad que ya estaba en pie</h2>
 {parrafos}
 
@@ -368,6 +481,7 @@ dataset_files:
 				<h2>Cómo leer estos datos</h2>
 				<ul>
 					<li><b>Población.</b> Hasta 1991 solo hay censos, uno cada diez años: la población de hecho cuenta a quienes estaban en la ciudad el día del censo y la de derecho, a quienes residían en ella. Desde 1996 la cifra es la del padrón a 1 de enero. Los años sin recuento no se estiman.</li>
+					<li><b>Alcaldes y concejales.</b> La lista de alcaldes es la de Wikipedia, basada en el blog Salamanca en el ayer, y sus fechas coinciden con Wikidata donde esta las tiene. Los concejales de 1979 a 2015 son los de Wikipedia y se han comprobado recalculando el reparto con la ley D'Hondt; los votos de 2019 y 2023 son los oficiales del Ministerio del Interior.</li>
 					<li><b>Edades.</b> De 1998 a 2019 salen del padrón; desde 2021, del censo anual del INE, que da cifras algo distintas del padrón (unos cientos de personas). En 2020 no hay datos de edades por municipio en esa serie.</li>
 					<li><b>Solo cuentan los edificios que siguen en pie.</b> Lo que se derribó no está en el Catastro, así que la ciudad de {a} que dibuja el mapa es más pequeña que la real. La foto aérea sirve para ver lo que falta.</li>
 {aviso_redondeo}					<li><b>El año es el que figura en el Catastro.</b> En edificios rehabilitados por completo puede ser el de la rehabilitación, no el de la obra original.</li>
@@ -375,9 +489,9 @@ dataset_files:
 					<li><b>Barrios</b> con los límites aproximados del <a href="/mapa-capas">mapa de capas</a>, que no son oficiales.</li>
 				</ul>
 
-				<p>Todos los años están en la <a href="/maquina-del-tiempo-salamanca">máquina del tiempo de Salamanca</a>. Para comparar dos vuelos cualesquiera, usa <a href="/salamanca-desde-el-aire">Salamanca desde el aire</a>; para la edad y la altura de cada edificio, <a href="/edificios-salamanca">edificios de Salamanca</a>; y para la ciudad a pie de calle, las <a href="/imagenes-antiguas-salamanca">fotos antiguas de Salamanca</a>.</p>
+				<p>Todos los años están en la <a href="/maquina-del-tiempo-salamanca">máquina del tiempo de Salamanca</a>. La historia de la alcaldía está en <a href="/alcaldes-salamanca">alcaldes de Salamanca</a> y el Pleno actual, en <a href="/concejales-ayuntamiento-salamanca">concejales del Ayuntamiento</a>. Para comparar dos vuelos cualesquiera, usa <a href="/salamanca-desde-el-aire">Salamanca desde el aire</a>; para la edad y la altura de cada edificio, <a href="/edificios-salamanca">edificios de Salamanca</a>; y para la ciudad a pie de calle, las <a href="/imagenes-antiguas-salamanca">fotos antiguas de Salamanca</a>.</p>
 
-				<p class="bus-map-nota">Fuentes: INE, <a href="https://www.ine.es/intercensal/" target="_blank" rel="noopener">alteraciones de los municipios en los censos de población desde 1842</a>, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=2891" target="_blank" rel="noopener">cifras oficiales del padrón</a>, estadística del padrón continuo y <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=68543" target="_blank" rel="noopener">censo anual de población</a>; Dirección General del Catastro, conjunto INSPIRE de edificios del municipio 37900 (versión de {version}); Instituto Geográfico Nacional, <a href="https://www.ign.es/wms/pnoa-historico?service=WMS&amp;request=GetCapabilities" target="_blank" rel="noopener">PNOA histórico</a> y <a href="https://www.ign.es/wms-inspire/pnoa-ma?service=WMS&amp;request=GetCapabilities" target="_blank" rel="noopener">PNOA máxima actualidad</a>, CC BY 4.0 scne.es. Cálculos de Open Salamanca con <a href="https://github.com/Emirodgar/w-open-salamanca/tree/main/scripts/maquina">este script</a>; los datos de todos los años se pueden <a href="/maquina-del-tiempo.json">descargar en JSON</a>.</p>
+				<p class="bus-map-nota">Fuentes: Wikipedia, <a href="https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Salamanca" target="_blank" rel="noopener">alcaldes de Salamanca</a> y <a href="https://es.wikipedia.org/wiki/Ayuntamiento_de_Salamanca" target="_blank" rel="noopener">Ayuntamiento de Salamanca</a> (CC BY-SA); Ministerio del Interior, resultados municipales de 2019 y 2023; INE, <a href="https://www.ine.es/intercensal/" target="_blank" rel="noopener">alteraciones de los municipios en los censos de población desde 1842</a>, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=2891" target="_blank" rel="noopener">cifras oficiales del padrón</a>, estadística del padrón continuo y <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=68543" target="_blank" rel="noopener">censo anual de población</a>; Dirección General del Catastro, conjunto INSPIRE de edificios del municipio 37900 (versión de {version}); Instituto Geográfico Nacional, <a href="https://www.ign.es/wms/pnoa-historico?service=WMS&amp;request=GetCapabilities" target="_blank" rel="noopener">PNOA histórico</a> y <a href="https://www.ign.es/wms-inspire/pnoa-ma?service=WMS&amp;request=GetCapabilities" target="_blank" rel="noopener">PNOA máxima actualidad</a>, CC BY 4.0 scne.es. Cálculos de Open Salamanca con <a href="https://github.com/Emirodgar/w-open-salamanca/tree/main/scripts/maquina">este script</a>; los datos de todos los años se pueden <a href="/maquina-del-tiempo.json">descargar en JSON</a>.</p>
 
 			</div>
 
@@ -409,6 +523,8 @@ def pagina(d, datos):
     hoy = datos["anios"][-1]["poblacion"]["edades"]
     parrafos_pob = "\n".join(f"\t\t\t\t<p>{t}</p>" for t in texto_poblacion(d, hoy["resumen"] if hoy else None))
     hab, hab_nota = tarjeta_poblacion(d["poblacion"])
+    alc, alc_nota = tarjeta_gobierno(d["gobierno"])
+    parrafos_gob = "\n".join(f"\t\t\t\t<p>{t}</p>" for t in texto_gobierno(d))
     serie_json = html.escape(json.dumps([[x["anio"], x["valor"]] for x in datos["serie_poblacion"]]), quote=True)
     ed = d["poblacion"]["edades"]
     piramide = ""
@@ -432,6 +548,7 @@ def pagina(d, datos):
         fechados=num(e["fechados_ese_anio"]), viv_anio=num(e["viviendas_ese_anio"]),
         vuelo_corto=vuelo_corto(v), vuelo_dif=dif, parrafos=parrafos, desde=e["ventana_desde"],
         capa=v["capa"], servicio=v["servicio"], aviso_redondeo=aviso,
+        alc=alc, alc_nota=alc_nota, parrafos_gob=parrafos_gob, barra_pleno=barra_pleno(d["gobierno"]["pleno"]),
         hab=hab, hab_nota=hab_nota, parrafos_pob=parrafos_pob, serie_json=serie_json, fin=AÑO_FIN, piramide=piramide,
     )
 
@@ -439,6 +556,7 @@ def pagina(d, datos):
 def main(zip_catastro, raiz, cache):
     raiz = Path(raiz)
     P = pob.cargar(cache)
+    G = json.loads((Path(__file__).resolve().parent / "fuentes" / "gobierno.json").read_text(encoding="utf-8"))
     with zipfile.ZipFile(zip_catastro) as z, z.open("A.ES.SDGC.BU.37900.building.gml") as f:
         edificios = leer_edificios(f, {})
     barrios = json.loads((raiz / "barrios-salamanca.json").read_text(encoding="utf-8"))["barrios"]
@@ -448,7 +566,7 @@ def main(zip_catastro, raiz, cache):
         lat, lng = utm30_a_latlng(c.x, c.y)
         e["barrio"] = next((n for n, bp in barrios_poly if bp.contains(Point(lng, lat))), None)
 
-    datos = construir_datos(edificios, P)
+    datos = construir_datos(edificios, P, G)
     (raiz / "maquina-del-tiempo.json").write_text(json.dumps(datos, ensure_ascii=False, indent=1), encoding="utf-8")
     carpeta = raiz / "maquina-del-tiempo"
     carpeta.mkdir(exist_ok=True)

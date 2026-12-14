@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Salamanca en 2004: población, edificios y foto aérea"
-description: "Cuántos habitantes tenía Salamanca en 2004, qué edificios de los que siguen en pie ya estaban construidos, dónde se construía y cómo se veía la ciudad en la foto aérea del IGN más cercana a ese año"
+title: "Salamanca en 2004: población, alcalde, edificios y foto aérea"
+description: "Cuántos habitantes tenía Salamanca en 2004, quién era el alcalde, qué edificios de los que siguen en pie ya estaban construidos, dónde se construía y cómo se veía la ciudad en la foto aérea del IGN más cercana a ese año"
 date: 14-12-2026
 modified: 14-12-2026
 folder: Cultura y Ocio
@@ -10,7 +10,7 @@ parent_title: Máquina del tiempo de Salamanca
 permalink: maquina-del-tiempo/2004
 dataset_name: "Salamanca en 2004: población y edificios en pie"
 dataset_temporal: "2004"
-dataset_source: "INE (censos, padrón y censo anual), Dirección General del Catastro (INSPIRE, agosto de 2026) e Instituto Geográfico Nacional (PNOA histórico, CC BY 4.0 scne.es)"
+dataset_source: "INE (censos, padrón y censo anual), Ministerio del Interior y Wikipedia (alcaldes y concejales), Dirección General del Catastro (INSPIRE, agosto de 2026) e Instituto Geográfico Nacional (PNOA histórico, CC BY 4.0 scne.es)"
 dataset_files:
   - maquina-del-tiempo.json
 ---
@@ -32,6 +32,7 @@ dataset_files:
 
 				<dl class="mt-cifras">
 					<div><dt>Habitantes</dt><dd>160.415</dd><span>empadronados a 1 de enero</span></div>
+					<div><dt>Alcalde</dt><dd class="mt-alcalde">Julián Lanzarote Sastre</dd><span>PP</span></div>
 					<div><dt>Edificios de hoy ya en pie</dt><dd>8.657</dd><span>91,9 % de los actuales</span></div>
 					<div><dt>Viviendas en esos edificios</dt><dd>83.762</dd><span>90,7 % de las actuales</span></div>
 					<div><dt>Edificios fechados en 2004</dt><dd>201</dd><span>1.432 viviendas</span></div>
@@ -46,6 +47,12 @@ dataset_files:
 				<h3>Pirámide de edades en 2004</h3>
 				<canvas id="mtPiramideChart" width="800" height="420" data-piramide="{&quot;grupos&quot;: [&quot;0-4&quot;, &quot;5-9&quot;, &quot;10-14&quot;, &quot;15-19&quot;, &quot;20-24&quot;, &quot;25-29&quot;, &quot;30-34&quot;, &quot;35-39&quot;, &quot;40-44&quot;, &quot;45-49&quot;, &quot;50-54&quot;, &quot;55-59&quot;, &quot;60-64&quot;, &quot;65-69&quot;, &quot;70-74&quot;, &quot;75-79&quot;, &quot;80-84&quot;, &quot;85+&quot;], &quot;hombres&quot;: [3075, 3097, 3629, 4398, 6010, 6535, 5940, 5643, 5496, 5215, 4606, 4441, 3747, 3645, 3456, 2807, 1776, 1240], &quot;mujeres&quot;: [2973, 2955, 3462, 4202, 5756, 6513, 6227, 6317, 6346, 6110, 5339, 5256, 4500, 4542, 4821, 4181, 3168, 2991]}" aria-label="Pirámide de edades de Salamanca en 2004"></canvas>
 				<p class="bus-map-nota">Habitantes por sexo y grupos de cinco años, según el padrón a 1 de enero (INE).</p>
+
+				<h2>Quién gobernaba</h2>
+				<p><b>El alcalde era Julián Lanzarote Sastre</b> (PP), en el cargo desde el 17 de junio de 1995 hasta el 10 de junio de 2011.</p>
+				<p>El Pleno era el elegido en las municipales de 2003: PP 15 y PSOE 12.</p>
+				<div class="mt-pleno" role="img" aria-label="Reparto de los 27 concejales elegidos en 2003"><span style="flex:15;background:#1D84CE" title="PP: 15 concejales">PP 15</span><span style="flex:12;background:#E30613" title="PSOE: 12 concejales">PSOE 12</span></div>
+				<p class="bus-map-nota">Concejales elegidos en las municipales de 2003. La mayoría absoluta son 14.</p>
 
 				<h2>La ciudad que ya estaba en pie</h2>
 				<p>De los 9.424 edificios con año de construcción que siguen hoy en pie en Salamanca, <b>8.657 ya estaban construidos en 2004</b> (91,9 %). Reúnen 83.762 viviendas, el 90,7 % de las que hay en esos edificios hoy.</p>
@@ -83,6 +90,7 @@ dataset_files:
 				<h2>Cómo leer estos datos</h2>
 				<ul>
 					<li><b>Población.</b> Hasta 1991 solo hay censos, uno cada diez años: la población de hecho cuenta a quienes estaban en la ciudad el día del censo y la de derecho, a quienes residían en ella. Desde 1996 la cifra es la del padrón a 1 de enero. Los años sin recuento no se estiman.</li>
+					<li><b>Alcaldes y concejales.</b> La lista de alcaldes es la de Wikipedia, basada en el blog Salamanca en el ayer, y sus fechas coinciden con Wikidata donde esta las tiene. Los concejales de 1979 a 2015 son los de Wikipedia y se han comprobado recalculando el reparto con la ley D'Hondt; los votos de 2019 y 2023 son los oficiales del Ministerio del Interior.</li>
 					<li><b>Edades.</b> De 1998 a 2019 salen del padrón; desde 2021, del censo anual del INE, que da cifras algo distintas del padrón (unos cientos de personas). En 2020 no hay datos de edades por municipio en esa serie.</li>
 					<li><b>Solo cuentan los edificios que siguen en pie.</b> Lo que se derribó no está en el Catastro, así que la ciudad de 2004 que dibuja el mapa es más pequeña que la real. La foto aérea sirve para ver lo que falta.</li>
 					<li><b>El año es el que figura en el Catastro.</b> En edificios rehabilitados por completo puede ser el de la rehabilitación, no el de la obra original.</li>
@@ -90,9 +98,9 @@ dataset_files:
 					<li><b>Barrios</b> con los límites aproximados del <a href="/mapa-capas">mapa de capas</a>, que no son oficiales.</li>
 				</ul>
 
-				<p>Todos los años están en la <a href="/maquina-del-tiempo-salamanca">máquina del tiempo de Salamanca</a>. Para comparar dos vuelos cualesquiera, usa <a href="/salamanca-desde-el-aire">Salamanca desde el aire</a>; para la edad y la altura de cada edificio, <a href="/edificios-salamanca">edificios de Salamanca</a>; y para la ciudad a pie de calle, las <a href="/imagenes-antiguas-salamanca">fotos antiguas de Salamanca</a>.</p>
+				<p>Todos los años están en la <a href="/maquina-del-tiempo-salamanca">máquina del tiempo de Salamanca</a>. La historia de la alcaldía está en <a href="/alcaldes-salamanca">alcaldes de Salamanca</a> y el Pleno actual, en <a href="/concejales-ayuntamiento-salamanca">concejales del Ayuntamiento</a>. Para comparar dos vuelos cualesquiera, usa <a href="/salamanca-desde-el-aire">Salamanca desde el aire</a>; para la edad y la altura de cada edificio, <a href="/edificios-salamanca">edificios de Salamanca</a>; y para la ciudad a pie de calle, las <a href="/imagenes-antiguas-salamanca">fotos antiguas de Salamanca</a>.</p>
 
-				<p class="bus-map-nota">Fuentes: INE, <a href="https://www.ine.es/intercensal/" target="_blank" rel="noopener">alteraciones de los municipios en los censos de población desde 1842</a>, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=2891" target="_blank" rel="noopener">cifras oficiales del padrón</a>, estadística del padrón continuo y <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=68543" target="_blank" rel="noopener">censo anual de población</a>; Dirección General del Catastro, conjunto INSPIRE de edificios del municipio 37900 (versión de agosto de 2026); Instituto Geográfico Nacional, <a href="https://www.ign.es/wms/pnoa-historico?service=WMS&amp;request=GetCapabilities" target="_blank" rel="noopener">PNOA histórico</a> y <a href="https://www.ign.es/wms-inspire/pnoa-ma?service=WMS&amp;request=GetCapabilities" target="_blank" rel="noopener">PNOA máxima actualidad</a>, CC BY 4.0 scne.es. Cálculos de Open Salamanca con <a href="https://github.com/Emirodgar/w-open-salamanca/tree/main/scripts/maquina">este script</a>; los datos de todos los años se pueden <a href="/maquina-del-tiempo.json">descargar en JSON</a>.</p>
+				<p class="bus-map-nota">Fuentes: Wikipedia, <a href="https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Salamanca" target="_blank" rel="noopener">alcaldes de Salamanca</a> y <a href="https://es.wikipedia.org/wiki/Ayuntamiento_de_Salamanca" target="_blank" rel="noopener">Ayuntamiento de Salamanca</a> (CC BY-SA); Ministerio del Interior, resultados municipales de 2019 y 2023; INE, <a href="https://www.ine.es/intercensal/" target="_blank" rel="noopener">alteraciones de los municipios en los censos de población desde 1842</a>, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=2891" target="_blank" rel="noopener">cifras oficiales del padrón</a>, estadística del padrón continuo y <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=68543" target="_blank" rel="noopener">censo anual de población</a>; Dirección General del Catastro, conjunto INSPIRE de edificios del municipio 37900 (versión de agosto de 2026); Instituto Geográfico Nacional, <a href="https://www.ign.es/wms/pnoa-historico?service=WMS&amp;request=GetCapabilities" target="_blank" rel="noopener">PNOA histórico</a> y <a href="https://www.ign.es/wms-inspire/pnoa-ma?service=WMS&amp;request=GetCapabilities" target="_blank" rel="noopener">PNOA máxima actualidad</a>, CC BY 4.0 scne.es. Cálculos de Open Salamanca con <a href="https://github.com/Emirodgar/w-open-salamanca/tree/main/scripts/maquina">este script</a>; los datos de todos los años se pueden <a href="/maquina-del-tiempo.json">descargar en JSON</a>.</p>
 
 			</div>
 

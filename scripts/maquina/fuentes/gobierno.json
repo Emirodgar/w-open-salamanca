@@ -1,0 +1,506 @@
+{
+ "fuentes": {
+  "alcaldes": "Wikipedia, «Anexo:Alcaldes de Salamanca», basado en Salamanca en el ayer (salamancaenelayer.com, 2017); fechas contrastadas con Wikidata (Q26691752) donde existen",
+  "resultados": "Wikipedia, «Ayuntamiento de Salamanca» (1979-2015); Ministerio del Interior (votos de 2019 y 2023). Concejales comprobados recalculando el reparto D'Hondt con 27 concejales y umbral del 5 %",
+  "investiduras": "Wikipedia, «Ayuntamiento de Salamanca», sección Pleno"
+ },
+ "notas": [
+  "Durante la dictadura los alcaldes eran nombrados por el Gobierno, no elegidos.",
+  "La lista no precisa quién ocupó la alcaldía entre 1968 y mayo de 1969.",
+  "Los votos de 1979 a 2015 son los de Wikipedia; en 2023 difieren en unas decenas de los oficiales del Interior, por eso para 2019 y 2023 se usan los del Interior.",
+  "Fernández de Trocóniz encabezó la lista de AP, que en 1989 se refundó como PP."
+ ],
+ "alcaldes": [
+  {
+   "nombre": "Luis Fernández Alonso",
+   "desde": "1947-05-05",
+   "hasta": "1953-07-13",
+   "partido": null,
+   "wikidata": null
+  },
+  {
+   "nombre": "Carlos Gutiérrez de Ceballos",
+   "desde": "1953-07-16",
+   "hasta": "1957-11-06",
+   "partido": null,
+   "wikidata": null
+  },
+  {
+   "nombre": "Antonio Estella y Bermúdez de Castro",
+   "desde": "1957-11-06",
+   "hasta": "1959-12-17",
+   "partido": null,
+   "wikidata": null
+  },
+  {
+   "nombre": "Miguel Cruz Hernández",
+   "desde": "1959-12-17",
+   "hasta": "1962-11-02",
+   "partido": null,
+   "wikidata": "Q30150291"
+  },
+  {
+   "nombre": "Julio Gutiérrez Rubio",
+   "desde": "1962-11-15",
+   "hasta": "1966-12-27",
+   "partido": null,
+   "wikidata": "Q12391302"
+  },
+  {
+   "nombre": "Alberto Navarro González",
+   "desde": "1966-12-27",
+   "hasta": "1968",
+   "partido": null,
+   "wikidata": "Q5663362"
+  },
+  {
+   "nombre": "Marcelo Fernández Nieto",
+   "desde": "1969-05-02",
+   "hasta": "1971-05-31",
+   "partido": null,
+   "wikidata": "Q5995798"
+  },
+  {
+   "nombre": "Pablo Beltrán de Heredia y Onís",
+   "desde": "1971-05-31",
+   "hasta": "1979-04-19",
+   "partido": null,
+   "wikidata": null
+  },
+  {
+   "nombre": "Jesús Málaga Guerrero",
+   "desde": "1979-04-19",
+   "hasta": "1987-06-29",
+   "partido": "PSOE",
+   "wikidata": null
+  },
+  {
+   "nombre": "Fernando Fernández de Trocóniz",
+   "desde": "1987-06-30",
+   "hasta": "1991-05-14",
+   "partido": "AP-PP",
+   "wikidata": null
+  },
+  {
+   "nombre": "Jesús Málaga Guerrero",
+   "desde": "1991-06-15",
+   "hasta": "1995-06-16",
+   "partido": "PSOE",
+   "wikidata": null
+  },
+  {
+   "nombre": "Julián Lanzarote Sastre",
+   "desde": "1995-06-17",
+   "hasta": "2011-06-10",
+   "partido": "PP",
+   "wikidata": "Q9016612"
+  },
+  {
+   "nombre": "Alfonso Fernández Mañueco",
+   "desde": "2011-06-11",
+   "hasta": "2018-12-19",
+   "partido": "PP",
+   "wikidata": "Q5666820"
+  },
+  {
+   "nombre": "Carlos García Carbayo",
+   "desde": "2018-12-20",
+   "hasta": null,
+   "partido": "PP",
+   "wikidata": "Q61855150",
+   "ficha": "/elecciones/politicos/carlos-garcia-carbayo"
+  }
+ ],
+ "elecciones": [
+  {
+   "anio": 1979,
+   "fecha": "1979-04-03",
+   "concejales_total": 27,
+   "partidos": [
+    {
+     "partido": "UCD",
+     "votos": 28158,
+     "pct": 43.96,
+     "concejales": 13
+    },
+    {
+     "partido": "PSOE",
+     "votos": 23122,
+     "pct": 36.1,
+     "concejales": 11
+    },
+    {
+     "partido": "PCE",
+     "votos": 7439,
+     "pct": 11.61,
+     "concejales": 3
+    },
+    {
+     "partido": "Coalición Democrática (CD)",
+     "votos": 2892,
+     "pct": 4.52,
+     "concejales": 0
+    }
+   ],
+   "investidura": "La UCD fue la lista con más concejales (13), pero PSOE y PCE sumaron 14 votos e invistieron a Jesús Málaga en la segunda votación.",
+   "fuente_resultados": "Wikipedia, «Ayuntamiento de Salamanca», tabla de resultados municipales (cita a elecciones.eldiario.es)"
+  },
+  {
+   "anio": 1983,
+   "fecha": "1983-05-08",
+   "concejales_total": 27,
+   "partidos": [
+    {
+     "partido": "PSOE",
+     "votos": 45573,
+     "pct": 56.66,
+     "concejales": 17
+    },
+    {
+     "partido": "Coalición Popular (AP)",
+     "votos": 27470,
+     "pct": 34.16,
+     "concejales": 10
+    },
+    {
+     "partido": "CDS",
+     "votos": 3648,
+     "pct": 4.54,
+     "concejales": 0
+    }
+   ],
+   "investidura": "El PSOE logró mayoría absoluta y Jesús Málaga fue investido en la primera votación con sus 17 concejales.",
+   "fuente_resultados": "Wikipedia, «Ayuntamiento de Salamanca», tabla de resultados municipales (cita a elecciones.eldiario.es)"
+  },
+  {
+   "anio": 1987,
+   "fecha": "1987-06-10",
+   "concejales_total": 27,
+   "partidos": [
+    {
+     "partido": "AP",
+     "votos": 28950,
+     "pct": 34.39,
+     "concejales": 10
+    },
+    {
+     "partido": "PSOE",
+     "votos": 28599,
+     "pct": 33.97,
+     "concejales": 10
+    },
+    {
+     "partido": "CDS",
+     "votos": 19170,
+     "pct": 22.77,
+     "concejales": 7
+    },
+    {
+     "partido": "IU",
+     "votos": 3254,
+     "pct": 3.87,
+     "concejales": 0
+    }
+   ],
+   "investidura": "AP y PSOE empataron a 10 concejales y el CDS se abstuvo. Ningún candidato logró mayoría, así que fue alcalde Fernando Fernández de Trocóniz, cabeza de la lista más votada.",
+   "fuente_resultados": "Wikipedia, «Ayuntamiento de Salamanca», tabla de resultados municipales (cita a elecciones.eldiario.es)"
+  },
+  {
+   "anio": 1991,
+   "fecha": "1991-05-26",
+   "concejales_total": 27,
+   "partidos": [
+    {
+     "partido": "PP",
+     "votos": 34375,
+     "pct": 44.47,
+     "concejales": 13
+    },
+    {
+     "partido": "PSOE",
+     "votos": 31426,
+     "pct": 40.65,
+     "concejales": 12
+    },
+    {
+     "partido": "CDS",
+     "votos": 4650,
+     "pct": 6.02,
+     "concejales": 1
+    },
+    {
+     "partido": "IU",
+     "votos": 4081,
+     "pct": 5.28,
+     "concejales": 1
+    }
+   ],
+   "investidura": "El PP ganó con 13 concejales, pero Jesús Málaga recuperó la alcaldía en la segunda votación con los 14 votos de PSOE, IU y CDS.",
+   "fuente_resultados": "Wikipedia, «Ayuntamiento de Salamanca», tabla de resultados municipales (cita a elecciones.eldiario.es)"
+  },
+  {
+   "anio": 1995,
+   "fecha": "1995-05-28",
+   "concejales_total": 27,
+   "partidos": [
+    {
+     "partido": "PP",
+     "votos": 51212,
+     "pct": 55.07,
+     "concejales": 16
+    },
+    {
+     "partido": "PSOE",
+     "votos": 31431,
+     "pct": 33.8,
+     "concejales": 9
+    },
+    {
+     "partido": "IU",
+     "votos": 8170,
+     "pct": 8.79,
+     "concejales": 2
+    }
+   ],
+   "investidura": "El PP logró mayoría absoluta y Julián Lanzarote fue investido en la primera votación.",
+   "fuente_resultados": "Wikipedia, «Ayuntamiento de Salamanca», tabla de resultados municipales (cita a elecciones.eldiario.es)"
+  },
+  {
+   "anio": 1999,
+   "fecha": "1999-06-13",
+   "concejales_total": 27,
+   "partidos": [
+    {
+     "partido": "PP",
+     "votos": 43049,
+     "pct": 56.08,
+     "concejales": 17
+    },
+    {
+     "partido": "PSOE",
+     "votos": 25722,
+     "pct": 33.51,
+     "concejales": 10
+    },
+    {
+     "partido": "IU",
+     "votos": 3704,
+     "pct": 4.82,
+     "concejales": 0
+    }
+   ],
+   "investidura": "Julián Lanzarote repitió investidura con la mayoría absoluta del PP (17 concejales).",
+   "fuente_resultados": "Wikipedia, «Ayuntamiento de Salamanca», tabla de resultados municipales (cita a elecciones.eldiario.es)"
+  },
+  {
+   "anio": 2003,
+   "fecha": "2003-05-25",
+   "concejales_total": 27,
+   "partidos": [
+    {
+     "partido": "PP",
+     "votos": 42110,
+     "pct": 48.49,
+     "concejales": 15
+    },
+    {
+     "partido": "PSOE",
+     "votos": 32880,
+     "pct": 37.86,
+     "concejales": 12
+    },
+    {
+     "partido": "Los Verdes-Foro de Izquierdas (LVFI)",
+     "votos": 2945,
+     "pct": 3.39,
+     "concejales": 0
+    }
+   ],
+   "investidura": "Julián Lanzarote fue investido por tercera vez con los 15 concejales del PP.",
+   "fuente_resultados": "Wikipedia, «Ayuntamiento de Salamanca», tabla de resultados municipales (cita a elecciones.eldiario.es)"
+  },
+  {
+   "anio": 2007,
+   "fecha": "2007-05-27",
+   "concejales_total": 27,
+   "partidos": [
+    {
+     "partido": "PP",
+     "votos": 41118,
+     "pct": 50.46,
+     "concejales": 16
+    },
+    {
+     "partido": "PSOE",
+     "votos": 29744,
+     "pct": 36.5,
+     "concejales": 11
+    },
+    {
+     "partido": "Unión del Pueblo Salmantino (UPSa)",
+     "votos": 3293,
+     "pct": 4.04,
+     "concejales": 0
+    },
+    {
+     "partido": "IU",
+     "votos": 2917,
+     "pct": 3.58,
+     "concejales": 0
+    }
+   ],
+   "investidura": "Julián Lanzarote fue investido por cuarta vez con los 16 concejales del PP.",
+   "fuente_resultados": "Wikipedia, «Ayuntamiento de Salamanca», tabla de resultados municipales (cita a elecciones.eldiario.es)"
+  },
+  {
+   "anio": 2011,
+   "fecha": "2011-05-22",
+   "concejales_total": 27,
+   "partidos": [
+    {
+     "partido": "PP",
+     "votos": 40340,
+     "pct": 52.93,
+     "concejales": 18
+    },
+    {
+     "partido": "PSOE",
+     "votos": 22018,
+     "pct": 28.89,
+     "concejales": 9
+    },
+    {
+     "partido": "Unión Progreso y Democracia (UPyD)",
+     "votos": 3246,
+     "pct": 4.26,
+     "concejales": 0
+    },
+    {
+     "partido": "IU",
+     "votos": 2506,
+     "pct": 3.29,
+     "concejales": 0
+    }
+   ],
+   "investidura": "Alfonso Fernández Mañueco fue elegido alcalde con la mayoría absoluta del PP (18 concejales).",
+   "fuente_resultados": "Wikipedia, «Ayuntamiento de Salamanca», tabla de resultados municipales (cita a elecciones.eldiario.es)"
+  },
+  {
+   "anio": 2015,
+   "fecha": "2015-05-24",
+   "concejales_total": 27,
+   "partidos": [
+    {
+     "partido": "PP",
+     "votos": 28673,
+     "pct": 39.17,
+     "concejales": 12
+    },
+    {
+     "partido": "PSOE",
+     "votos": 17481,
+     "pct": 23.88,
+     "concejales": 7
+    },
+    {
+     "partido": "Cs",
+     "votos": 10051,
+     "pct": 13.73,
+     "concejales": 4
+    },
+    {
+     "partido": "Ganemos Salamanca",
+     "votos": 9990,
+     "pct": 13.65,
+     "concejales": 4
+    },
+    {
+     "partido": "Vecinos por Salamanca (VxSAL)",
+     "votos": 3045,
+     "pct": 4.16,
+     "concejales": 0
+    }
+   ],
+   "investidura": "El PP perdió la mayoría absoluta. Ningún candidato logró 14 votos y Alfonso Fernández Mañueco siguió como alcalde por encabezar la lista más votada, con la abstención de Ciudadanos.",
+   "fuente_resultados": "Wikipedia, «Ayuntamiento de Salamanca», tabla de resultados municipales (cita a elecciones.eldiario.es)"
+  },
+  {
+   "anio": 2019,
+   "fecha": "2019-05-26",
+   "concejales_total": 27,
+   "partidos": [
+    {
+     "partido": "PP",
+     "votos": 26922,
+     "pct": 36.08,
+     "concejales": 11
+    },
+    {
+     "partido": "PSOE",
+     "votos": 25365,
+     "pct": 33.99,
+     "concejales": 10
+    },
+    {
+     "partido": "Cs",
+     "votos": 11553,
+     "pct": 15.48,
+     "concejales": 4
+    },
+    {
+     "partido": "Podemos-IU-Equo",
+     "votos": 5704,
+     "pct": 7.64,
+     "concejales": 2
+    },
+    {
+     "partido": "Vox",
+     "votos": 3392,
+     "pct": 4.55,
+     "concejales": 0
+    }
+   ],
+   "investidura": "PP y Ciudadanos firmaron un acuerdo de gobierno y Carlos García Carbayo fue investido por mayoría absoluta.",
+   "fuente_resultados": "Ministerio del Interior, resultados oficiales por municipio (votos); concejales según Wikipedia y comprobados con la ley D'Hondt"
+  },
+  {
+   "anio": 2023,
+   "fecha": "2023-05-28",
+   "concejales_total": 27,
+   "partidos": [
+    {
+     "partido": "PP",
+     "votos": 30273,
+     "pct": 43.92,
+     "concejales": 14
+    },
+    {
+     "partido": "PSOE",
+     "votos": 20771,
+     "pct": 30.14,
+     "concejales": 10
+    },
+    {
+     "partido": "Vox",
+     "votos": 7587,
+     "pct": 11.01,
+     "concejales": 3
+    },
+    {
+     "partido": "Podemos-IU-Alianza Verde",
+     "votos": 3332,
+     "pct": 4.83,
+     "concejales": 0
+    },
+    {
+     "partido": "Cs",
+     "votos": 2464,
+     "pct": 3.58,
+     "concejales": 0
+    }
+   ],
+   "investidura": "El PP recuperó la mayoría absoluta y Carlos García Carbayo fue investido con sus 14 concejales.",
+   "fuente_resultados": "Ministerio del Interior, resultados oficiales por municipio (votos); concejales según Wikipedia y comprobados con la ley D'Hondt"
+  }
+ ]
+}
