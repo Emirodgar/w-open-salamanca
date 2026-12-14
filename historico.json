@@ -1247,6 +1247,45 @@
         "No, su impacto en la localidad es escaso": 1
       },
       "total_votos": 1
+    },
+    {
+      "id": "congelacion-impuestos-2026",
+      "pregunta": "El Ayuntamiento de Salamanca mantiene la congelación de impuestos por decimotercer año. ¿Considera que esta política fiscal es beneficiosa para la economía local y los ciudadanos?",
+      "opciones": [
+        "Sí, alivia la carga económica de los ciudadanos",
+        "No, limita la capacidad de inversión municipal",
+        "Es una medida necesaria en la situación actual",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-10-10",
+      "fecha_archivado": "2026-12-14",
+      "resultados": {
+        "Sí, alivia la carga económica de los ciudadanos": 3,
+        "No, limita la capacidad de inversión municipal": 2,
+        "Es una medida necesaria en la situación actual": 4,
+        "No tengo suficiente información": 1
+      },
+      "total_votos": 10
+    },
+    {
+      "id": "presidencia-diputacion-mingo-2026",
+      "pregunta": "David Mingo ha sido elegido presidente de la Diputación de Salamanca. ¿Qué expectativas tiene sobre su gestión al frente de la institución provincial?",
+      "opciones": [
+        "Espero un impulso al desarrollo rural y provincial",
+        "Confío en la continuidad de las políticas actuales",
+        "No creo que haya cambios significativos",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-10-12",
+      "fecha_archivado": "2026-12-14",
+      "resultados": {
+        "No creo que haya cambios significativos": 2,
+        "Confío en la continuidad de las políticas actuales": 7,
+        "Espero un impulso al desarrollo rural y provincial": 2
+      },
+      "total_votos": 11
     }
   ]
 }
