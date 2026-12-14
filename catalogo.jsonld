@@ -11292,6 +11292,59 @@
   },
   {
    "@type": "Dataset",
+   "@id": "https://opensalamanca.es/imagenes-antiguas-salamanca#dataset",
+   "name": "Fotos antiguas de Salamanca en el mapa",
+   "description": "Fotografías de Salamanca desde 1850 situadas en el mapa y filtrables por época, con su autor, su fecha y el enlace al original: las de Wikimedia Commons, en dominio público o con licencia libre, y las que envían los vecinos, con licencia CC BY 4.0",
+   "url": "https://opensalamanca.es/imagenes-antiguas-salamanca",
+   "inLanguage": "es",
+   "isAccessibleForFree": true,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "creator": {
+    "@id": "https://opensalamanca.es/#organization"
+   },
+   "publisher": {
+    "@id": "https://opensalamanca.es/#organization"
+   },
+   "includedInDataCatalog": {
+    "@id": "https://opensalamanca.es/#datacatalog"
+   },
+   "keywords": [
+    "Cultura y Ocio",
+    "Salamanca",
+    "datos abiertos"
+   ],
+   "spatialCoverage": {
+    "@type": "City",
+    "name": "Salamanca (municipio), España",
+    "sameAs": "https://www.wikidata.org/wiki/Q15695",
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": 40.9701,
+     "longitude": -5.6635
+    }
+   },
+   "creditText": "Open Salamanca (https://opensalamanca.es), CC BY 4.0",
+   "usageInfo": "https://opensalamanca.es/periodistas",
+   "measurementTechnique": "Datos de fuentes oficiales recopilados, depurados y verificados según la metodología pública: https://opensalamanca.es/metodologia",
+   "isBasedOn": {
+    "@type": "CreativeWork",
+    "name": "Wikimedia Commons (fotografías) y Wikidata (coordenadas de los monumentos)",
+    "url": "https://commons.wikimedia.org/wiki/Category:Black_and_white_photographs_of_Salamanca"
+   },
+   "datePublished": "2026-12-12",
+   "dateModified": "2026-12-12",
+   "version": "2026-12-12",
+   "distribution": [
+    {
+     "@type": "DataDownload",
+     "name": "imagenes-antiguas-salamanca.json (JSON)",
+     "contentUrl": "https://opensalamanca.es/imagenes-antiguas-salamanca.json",
+     "encodingFormat": "application/json"
+    }
+   ]
+  },
+  {
+   "@type": "Dataset",
    "@id": "https://opensalamanca.es/impuestos-municipales-salamanca#dataset",
    "name": "Impuestos municipales de Salamanca: tipos vigentes",
    "description": "Los 5 impuestos que cobra el Ayuntamiento de Salamanca (IBI, IAE, IVTM, ICIO e IIVTNU), con sus tipos impositivos, bonificaciones y plazos de pago vigentes",
