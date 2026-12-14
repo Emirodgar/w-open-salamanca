@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Salamanca en 2024: población, alcalde, edificios y foto aérea"
-description: "Cuántos habitantes tenía Salamanca en 2024, quién era el alcalde, qué edificios de los que siguen en pie ya estaban construidos, dónde se construía y cómo se veía la ciudad en la foto aérea del IGN más cercana a ese año"
+title: "Salamanca en 2024: población, alcalde, precios, edificios y foto aérea"
+description: "Cuántos habitantes tenía Salamanca en 2024, quién era el alcalde, cuánto costaban la vivienda y el dinero de entonces en euros de hoy, qué edificios de los que siguen en pie ya estaban construidos, dónde se construía y cómo se veía la ciudad en la foto aérea del IGN más cercana a ese año"
 date: 14-12-2026
 modified: 14-12-2026
 folder: Cultura y Ocio
@@ -10,7 +10,7 @@ parent_title: Máquina del tiempo de Salamanca
 permalink: maquina-del-tiempo/2024
 dataset_name: "Salamanca en 2024: población y edificios en pie"
 dataset_temporal: "2024"
-dataset_source: "INE (censos, padrón y censo anual), Ministerio del Interior y Wikipedia (alcaldes y concejales), Dirección General del Catastro (INSPIRE, agosto de 2026) e Instituto Geográfico Nacional (PNOA histórico, CC BY 4.0 scne.es)"
+dataset_source: "INE (censos, padrón y censo anual), Ministerio del Interior y Wikipedia (alcaldes y concejales), INE (IPC y renta), Ministerio de Vivienda (valor tasado), Dirección General del Catastro (INSPIRE, agosto de 2026) e Instituto Geográfico Nacional (PNOA histórico, CC BY 4.0 scne.es)"
 dataset_files:
   - maquina-del-tiempo.json
 ---
@@ -33,6 +33,8 @@ dataset_files:
 				<dl class="mt-cifras">
 					<div><dt>Habitantes</dt><dd>144.866</dd><span>empadronados a 1 de enero</span></div>
 					<div><dt>Alcalde</dt><dd class="mt-alcalde">Carlos García Carbayo</dd><span>PP</span></div>
+					<div><dt>Vivienda</dt><dd>1.674 €/m²</dd><span>valor tasado medio</span></div>
+					<div><dt>Dinero de entonces</dt><dd>108 €</dd><span>de hoy valen 100 euros</span></div>
 					<div><dt>Edificios de hoy ya en pie</dt><dd>9.403</dd><span>99,8 % de los actuales</span></div>
 					<div><dt>Viviendas en esos edificios</dt><dd>92.213</dd><span>99,9 % de las actuales</span></div>
 					<div><dt>Edificios fechados en 2024</dt><dd>14</dd><span>156 viviendas</span></div>
@@ -53,6 +55,20 @@ dataset_files:
 				<p>El Pleno era el elegido en las municipales de 2023: PP 14, PSOE 10 y Vox 3.</p>
 				<div class="mt-pleno" role="img" aria-label="Reparto de los 27 concejales elegidos en 2023"><span style="flex:14;background:#1D84CE" title="PP: 14 concejales">PP 14</span><span style="flex:10;background:#E30613" title="PSOE: 10 concejales">PSOE 10</span><span style="flex:3;background:#63BE21" title="Vox: 3 concejales">Vox 3</span></div>
 				<p class="bus-map-nota">Concejales elegidos en las municipales de 2023. La mayoría absoluta son 14.</p>
+
+				<h2>Lo que costaban las cosas</h2>
+				<p><b>100 euros de 2024 equivalen a unos 108 euros de hoy</b> (precios de octubre de 2026): los precios han subido un 8,5 % desde entonces.</p>
+				<p>El valor tasado medio de la vivienda libre en Salamanca fue de <b>1.674 euros el metro cuadrado</b> (la media de los cuatro trimestres, 1.655 tasaciones). Un piso de 90 m² se tasaba en unos 150.700 euros, que con la subida de los precios equivalen a 163.400 euros de hoy.</p>
+				<p>La renta neta media fue de 16.150 euros por persona y 35.126 euros por hogar. Comprar un piso de 90 m² al valor de tasación costaba 4,3 años de la renta completa de un hogar medio.</p>
+				<form class="mt-calc" id="mtCalc" data-factor="1.0848" data-moneda="euros" onsubmit="return false">
+					<label for="mtCalcCant">¿Cuánto serían hoy</label>
+					<input id="mtCalcCant" type="number" min="0" step="any" value="100" inputmode="decimal">
+					<span>euros de 2024?</span>
+					<output for="mtCalcCant" id="mtCalcRes" aria-live="polite"></output>
+				</form>
+				<p class="bus-map-nota">Euros de octubre de 2026 según el IPC general nacional del INE.</p>
+				<canvas id="mtViviendaChart" width="800" height="280" data-anio="2024" data-serie="[[2005, 1957.1, 3138.2], [2006, 2179.8, 3376.6], [2007, 2361.8, 3559.3], [2008, 2326.9, 3369.4], [2009, 2102.7, 3053.5], [2010, 1980.2, 2824.8], [2011, 1910.3, 2640.7], [2012, 1846.8, 2492.0], [2013, 1630.5, 2169.5], [2014, 1508.6, 2010.4], [2015, 1501.9, 2011.5], [2016, 1501.0, 2014.4], [2017, 1500.8, 1975.5], [2018, 1443.4, 1868.6], [2019, 1516.6, 1949.8], [2020, 1543.2, 1990.4], [2021, 1540.9, 1927.8], [2022, 1611.4, 1859.9], [2023, 1638.2, 1826.3], [2024, 1674.1, 1816.0], [2025, 1907.0, 2014.8], [2026, 2150.1, 2150.1]]" aria-label="Valor tasado de la vivienda en Salamanca desde 2005 con el año 2024 marcado"></canvas>
+				<p class="bus-map-nota">Euros por metro cuadrado, media anual del valor tasado de la vivienda libre (Ministerio de Vivienda). La línea discontinua pasa cada año a euros de octubre de 2026 con el IPC.</p>
 
 				<h2>La ciudad que ya estaba en pie</h2>
 				<p>De los 9.424 edificios con año de construcción que siguen hoy en pie en Salamanca, <b>9.403 ya estaban construidos en 2024</b> (99,8 %). Reúnen 92.213 viviendas, el 99,9 % de las que hay en esos edificios hoy.</p>
@@ -91,6 +107,7 @@ dataset_files:
 				<ul>
 					<li><b>Población.</b> Hasta 1991 solo hay censos, uno cada diez años: la población de hecho cuenta a quienes estaban en la ciudad el día del censo y la de derecho, a quienes residían en ella. Desde 1996 la cifra es la del padrón a 1 de enero. Los años sin recuento no se estiman.</li>
 					<li><b>Alcaldes y concejales.</b> La lista de alcaldes es la de Wikipedia, basada en el blog Salamanca en el ayer, y sus fechas coinciden con Wikidata donde esta las tiene. Los concejales de 1979 a 2015 son los de Wikipedia y se han comprobado recalculando el reparto con la ley D'Hondt; los votos de 2019 y 2023 son los oficiales del Ministerio del Interior.</li>
+					<li><b>Precios.</b> La equivalencia en euros de hoy usa el IPC general nacional del INE, porque no hay una serie tan larga para la provincia. Antes de 2002 el índice se reconstruye con las tasas de variación publicadas y puede desviarse un 1 %. El precio de la vivienda es el valor de tasación que publica el Ministerio de Vivienda, no el precio de compraventa.</li>
 					<li><b>Edades.</b> De 1998 a 2019 salen del padrón; desde 2021, del censo anual del INE, que da cifras algo distintas del padrón (unos cientos de personas). En 2020 no hay datos de edades por municipio en esa serie.</li>
 					<li><b>Solo cuentan los edificios que siguen en pie.</b> Lo que se derribó no está en el Catastro, así que la ciudad de 2024 que dibuja el mapa es más pequeña que la real. La foto aérea sirve para ver lo que falta.</li>
 					<li><b>El año es el que figura en el Catastro.</b> En edificios rehabilitados por completo puede ser el de la rehabilitación, no el de la obra original.</li>
@@ -100,7 +117,7 @@ dataset_files:
 
 				<p>Todos los años están en la <a href="/maquina-del-tiempo-salamanca">máquina del tiempo de Salamanca</a>. La historia de la alcaldía está en <a href="/alcaldes-salamanca">alcaldes de Salamanca</a> y el Pleno actual, en <a href="/concejales-ayuntamiento-salamanca">concejales del Ayuntamiento</a>. Para comparar dos vuelos cualesquiera, usa <a href="/salamanca-desde-el-aire">Salamanca desde el aire</a>; para la edad y la altura de cada edificio, <a href="/edificios-salamanca">edificios de Salamanca</a>; y para la ciudad a pie de calle, las <a href="/imagenes-antiguas-salamanca">fotos antiguas de Salamanca</a>.</p>
 
-				<p class="bus-map-nota">Fuentes: Wikipedia, <a href="https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Salamanca" target="_blank" rel="noopener">alcaldes de Salamanca</a> y <a href="https://es.wikipedia.org/wiki/Ayuntamiento_de_Salamanca" target="_blank" rel="noopener">Ayuntamiento de Salamanca</a> (CC BY-SA); Ministerio del Interior, resultados municipales de 2019 y 2023; INE, <a href="https://www.ine.es/intercensal/" target="_blank" rel="noopener">alteraciones de los municipios en los censos de población desde 1842</a>, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=2891" target="_blank" rel="noopener">cifras oficiales del padrón</a>, estadística del padrón continuo y <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=68543" target="_blank" rel="noopener">censo anual de población</a>; Dirección General del Catastro, conjunto INSPIRE de edificios del municipio 37900 (versión de agosto de 2026); Instituto Geográfico Nacional, <a href="https://www.ign.es/wms/pnoa-historico?service=WMS&amp;request=GetCapabilities" target="_blank" rel="noopener">PNOA histórico</a> y <a href="https://www.ign.es/wms-inspire/pnoa-ma?service=WMS&amp;request=GetCapabilities" target="_blank" rel="noopener">PNOA máxima actualidad</a>, CC BY 4.0 scne.es. Cálculos de Open Salamanca con <a href="https://github.com/Emirodgar/w-open-salamanca/tree/main/scripts/maquina">este script</a>; los datos de todos los años se pueden <a href="/maquina-del-tiempo.json">descargar en JSON</a>.</p>
+				<p class="bus-map-nota">Fuentes: Wikipedia, <a href="https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Salamanca" target="_blank" rel="noopener">alcaldes de Salamanca</a> y <a href="https://es.wikipedia.org/wiki/Ayuntamiento_de_Salamanca" target="_blank" rel="noopener">Ayuntamiento de Salamanca</a> (CC BY-SA); Ministerio del Interior, resultados municipales de 2019 y 2023; Ministerio de Vivienda y Agenda Urbana, <a href="https://cdn.transportes.gob.es/estadistica/BoletinOnline2/35103500.xls" target="_blank" rel="noopener">valor tasado medio de la vivienda libre</a>; INE, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=24077" target="_blank" rel="noopener">IPC desde 1961</a>, <a href="/renta-per-capita">atlas de distribución de renta de los hogares</a>, <a href="https://www.ine.es/intercensal/" target="_blank" rel="noopener">alteraciones de los municipios en los censos de población desde 1842</a>, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=2891" target="_blank" rel="noopener">cifras oficiales del padrón</a>, estadística del padrón continuo y <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=68543" target="_blank" rel="noopener">censo anual de población</a>; Dirección General del Catastro, conjunto INSPIRE de edificios del municipio 37900 (versión de agosto de 2026); Instituto Geográfico Nacional, <a href="https://www.ign.es/wms/pnoa-historico?service=WMS&amp;request=GetCapabilities" target="_blank" rel="noopener">PNOA histórico</a> y <a href="https://www.ign.es/wms-inspire/pnoa-ma?service=WMS&amp;request=GetCapabilities" target="_blank" rel="noopener">PNOA máxima actualidad</a>, CC BY 4.0 scne.es. Cálculos de Open Salamanca con <a href="https://github.com/Emirodgar/w-open-salamanca/tree/main/scripts/maquina">este script</a>; los datos de todos los años se pueden <a href="/maquina-del-tiempo.json">descargar en JSON</a>.</p>
 
 			</div>
 

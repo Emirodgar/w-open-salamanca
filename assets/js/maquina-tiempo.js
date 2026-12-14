@@ -35,6 +35,27 @@
 			plugins: [marca]
 		});
 	}
+	const cViv = document.getElementById('mtViviendaChart');
+	if (cViv) {
+		const anio = +cViv.dataset.anio;
+		const serie = JSON.parse(cViv.dataset.serie);
+		const color = (p, base) => p[0] === anio ? '#E63946' : base;
+		new Chart(cViv.getContext('2d'), {
+			type: 'line',
+			data: { datasets: [
+				{ label: 'Euros de cada año', data: serie.map(p => ({ x: p[0], y: p[1] })), borderColor: '#2C5F2D',
+					pointRadius: serie.map(p => p[0] === anio ? 5 : 2), pointBackgroundColor: serie.map(p => color(p, '#2C5F2D')) },
+				{ label: 'En euros de hoy', data: serie.filter(p => p[2]).map(p => ({ x: p[0], y: p[2] })), borderColor: '#7A9A7B',
+					borderDash: [6, 4], pointRadius: 0 }
+			] },
+			options: {
+				responsive: true,
+				plugins: { tooltip: { callbacks: { title: i => String(i[0].parsed.x), label: i => `${i.dataset.label}: ${fmt(Math.round(i.parsed.y))} €/m²` } } },
+				scales: { x: { type: 'linear', min: serie[0][0], max: serie[serie.length - 1][0], ticks: { stepSize: 2, callback: v => String(v) } },
+					y: { beginAtZero: true, ticks: { callback: v => fmt(v) + ' €' } } }
+			}
+		});
+	}
 	const cPir = document.getElementById('mtPiramideChart');
 	if (cPir) {
 		const d = JSON.parse(cPir.dataset.piramide);
@@ -52,6 +73,22 @@
 			}
 		});
 	}
+})();
+
+// --- Calculadora: dinero de un año en euros de hoy (factor del IPC calculado en construir.py) ---
+(function () {
+	const f = document.getElementById('mtCalc');
+	if (!f) return;
+	const factor = +f.dataset.factor, pesetas = f.dataset.moneda === 'pesetas';
+	const ent = document.getElementById('mtCalcCant'), sal = document.getElementById('mtCalcRes');
+	const calc = () => {
+		const v = parseFloat(String(ent.value).replace(',', '.'));
+		if (!(v >= 0)) { sal.textContent = ''; return; }
+		const e = (pesetas ? v / 166.386 : v) * factor;
+		sal.textContent = '= ' + e.toLocaleString('es-ES', { maximumFractionDigits: e < 100 ? 2 : 0 }) + ' euros de hoy';
+	};
+	ent.addEventListener('input', calc);
+	calc();
 })();
 
 (function () {

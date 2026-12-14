@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Salamanca en 1991: población, alcalde, edificios y foto aérea"
-description: "Cuántos habitantes tenía Salamanca en 1991, quién era el alcalde, qué edificios de los que siguen en pie ya estaban construidos, dónde se construía y cómo se veía la ciudad en la foto aérea del IGN más cercana a ese año"
+title: "Salamanca en 1991: población, alcalde, precios, edificios y foto aérea"
+description: "Cuántos habitantes tenía Salamanca en 1991, quién era el alcalde, cuánto costaban la vivienda y el dinero de entonces en euros de hoy, qué edificios de los que siguen en pie ya estaban construidos, dónde se construía y cómo se veía la ciudad en la foto aérea del IGN más cercana a ese año"
 date: 14-12-2026
 modified: 14-12-2026
 folder: Cultura y Ocio
@@ -10,7 +10,7 @@ parent_title: Máquina del tiempo de Salamanca
 permalink: maquina-del-tiempo/1991
 dataset_name: "Salamanca en 1991: población y edificios en pie"
 dataset_temporal: "1991"
-dataset_source: "INE (censos, padrón y censo anual), Ministerio del Interior y Wikipedia (alcaldes y concejales), Dirección General del Catastro (INSPIRE, agosto de 2026) e Instituto Geográfico Nacional (PNOA histórico, CC BY 4.0 scne.es)"
+dataset_source: "INE (censos, padrón y censo anual), Ministerio del Interior y Wikipedia (alcaldes y concejales), INE (IPC y renta), Ministerio de Vivienda (valor tasado), Dirección General del Catastro (INSPIRE, agosto de 2026) e Instituto Geográfico Nacional (PNOA histórico, CC BY 4.0 scne.es)"
 dataset_files:
   - maquina-del-tiempo.json
 ---
@@ -33,6 +33,8 @@ dataset_files:
 				<dl class="mt-cifras">
 					<div><dt>Habitantes</dt><dd>162.888</dd><span>residentes según el censo</span></div>
 					<div><dt>Alcalde</dt><dd class="mt-alcalde">Jesús Málaga Guerrero</dd><span>PSOE · 2 alcaldes ese año</span></div>
+					<div><dt>Vivienda</dt><dd>Sin dato</dd><span>el Ministerio la publica desde 2005</span></div>
+					<div><dt>Dinero de entonces</dt><dd>16 €</dd><span>de hoy valen 1.000 pesetas</span></div>
 					<div><dt>Edificios de hoy ya en pie</dt><dd>6.319</dd><span>67,1 % de los actuales</span></div>
 					<div><dt>Viviendas en esos edificios</dt><dd>62.773</dd><span>68,0 % de las actuales</span></div>
 					<div><dt>Edificios fechados en 1991</dt><dd>124</dd><span>1.682 viviendas</span></div>
@@ -51,6 +53,18 @@ dataset_files:
 				<p>El PP ganó con 13 concejales, pero Jesús Málaga recuperó la alcaldía en la segunda votación con los 14 votos de PSOE, IU y CDS.</p>
 				<div class="mt-pleno" role="img" aria-label="Reparto de los 27 concejales elegidos en 1991"><span style="flex:13;background:#1D84CE" title="PP: 13 concejales">PP 13</span><span style="flex:12;background:#E30613" title="PSOE: 12 concejales">PSOE 12</span><span style="flex:1;background:#3C9C5C" title="CDS: 1 concejales"> 1</span><span style="flex:1;background:#A50021" title="IU: 1 concejales"> 1</span></div>
 				<p class="bus-map-nota">Concejales elegidos en las municipales de 1991. La mayoría absoluta son 14.</p>
+
+				<h2>Lo que costaban las cosas</h2>
+				<p><b>1.000 pesetas de 1991 equivalen a unos 16 euros de hoy</b> (precios de octubre de 2026). Al cambio fijo, 1.000 pesetas son 6,01 euros: desde 1991, los precios se han multiplicado por 2,6.</p>
+				<p>El Ministerio de Vivienda publica el valor tasado de la vivienda por municipio desde 2005: para 1991 no hay un precio oficial de la vivienda en Salamanca.</p>
+				<p>El INE publica la renta media de los hogares por municipio desde 2015.</p>
+				<form class="mt-calc" id="mtCalc" data-factor="2.6081" data-moneda="pesetas" onsubmit="return false">
+					<label for="mtCalcCant">¿Cuánto serían hoy</label>
+					<input id="mtCalcCant" type="number" min="0" step="any" value="1000" inputmode="decimal">
+					<span>pesetas de 1991?</span>
+					<output for="mtCalcCant" id="mtCalcRes" aria-live="polite"></output>
+				</form>
+				<p class="bus-map-nota">Euros de octubre de 2026 según el IPC general nacional del INE.</p>
 
 				<h2>La ciudad que ya estaba en pie</h2>
 				<p>De los 9.424 edificios con año de construcción que siguen hoy en pie en Salamanca, <b>6.319 ya estaban construidos en 1991</b> (67,1 %). Reúnen 62.773 viviendas, el 68,0 % de las que hay en esos edificios hoy.</p>
@@ -89,6 +103,7 @@ dataset_files:
 				<ul>
 					<li><b>Población.</b> Hasta 1991 solo hay censos, uno cada diez años: la población de hecho cuenta a quienes estaban en la ciudad el día del censo y la de derecho, a quienes residían en ella. Desde 1996 la cifra es la del padrón a 1 de enero. Los años sin recuento no se estiman.</li>
 					<li><b>Alcaldes y concejales.</b> La lista de alcaldes es la de Wikipedia, basada en el blog Salamanca en el ayer, y sus fechas coinciden con Wikidata donde esta las tiene. Los concejales de 1979 a 2015 son los de Wikipedia y se han comprobado recalculando el reparto con la ley D'Hondt; los votos de 2019 y 2023 son los oficiales del Ministerio del Interior.</li>
+					<li><b>Precios.</b> La equivalencia en euros de hoy usa el IPC general nacional del INE, porque no hay una serie tan larga para la provincia. Antes de 2002 el índice se reconstruye con las tasas de variación publicadas y puede desviarse un 1 %. El precio de la vivienda es el valor de tasación que publica el Ministerio de Vivienda, no el precio de compraventa.</li>
 					<li><b>Edades.</b> De 1998 a 2019 salen del padrón; desde 2021, del censo anual del INE, que da cifras algo distintas del padrón (unos cientos de personas). En 2020 no hay datos de edades por municipio en esa serie.</li>
 					<li><b>Solo cuentan los edificios que siguen en pie.</b> Lo que se derribó no está en el Catastro, así que la ciudad de 1991 que dibuja el mapa es más pequeña que la real. La foto aérea sirve para ver lo que falta.</li>
 					<li><b>El año es el que figura en el Catastro.</b> En edificios rehabilitados por completo puede ser el de la rehabilitación, no el de la obra original.</li>
@@ -98,7 +113,7 @@ dataset_files:
 
 				<p>Todos los años están en la <a href="/maquina-del-tiempo-salamanca">máquina del tiempo de Salamanca</a>. La historia de la alcaldía está en <a href="/alcaldes-salamanca">alcaldes de Salamanca</a> y el Pleno actual, en <a href="/concejales-ayuntamiento-salamanca">concejales del Ayuntamiento</a>. Para comparar dos vuelos cualesquiera, usa <a href="/salamanca-desde-el-aire">Salamanca desde el aire</a>; para la edad y la altura de cada edificio, <a href="/edificios-salamanca">edificios de Salamanca</a>; y para la ciudad a pie de calle, las <a href="/imagenes-antiguas-salamanca">fotos antiguas de Salamanca</a>.</p>
 
-				<p class="bus-map-nota">Fuentes: Wikipedia, <a href="https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Salamanca" target="_blank" rel="noopener">alcaldes de Salamanca</a> y <a href="https://es.wikipedia.org/wiki/Ayuntamiento_de_Salamanca" target="_blank" rel="noopener">Ayuntamiento de Salamanca</a> (CC BY-SA); Ministerio del Interior, resultados municipales de 2019 y 2023; INE, <a href="https://www.ine.es/intercensal/" target="_blank" rel="noopener">alteraciones de los municipios en los censos de población desde 1842</a>, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=2891" target="_blank" rel="noopener">cifras oficiales del padrón</a>, estadística del padrón continuo y <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=68543" target="_blank" rel="noopener">censo anual de población</a>; Dirección General del Catastro, conjunto INSPIRE de edificios del municipio 37900 (versión de agosto de 2026); Instituto Geográfico Nacional, <a href="https://www.ign.es/wms/pnoa-historico?service=WMS&amp;request=GetCapabilities" target="_blank" rel="noopener">PNOA histórico</a> y <a href="https://www.ign.es/wms-inspire/pnoa-ma?service=WMS&amp;request=GetCapabilities" target="_blank" rel="noopener">PNOA máxima actualidad</a>, CC BY 4.0 scne.es. Cálculos de Open Salamanca con <a href="https://github.com/Emirodgar/w-open-salamanca/tree/main/scripts/maquina">este script</a>; los datos de todos los años se pueden <a href="/maquina-del-tiempo.json">descargar en JSON</a>.</p>
+				<p class="bus-map-nota">Fuentes: Wikipedia, <a href="https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Salamanca" target="_blank" rel="noopener">alcaldes de Salamanca</a> y <a href="https://es.wikipedia.org/wiki/Ayuntamiento_de_Salamanca" target="_blank" rel="noopener">Ayuntamiento de Salamanca</a> (CC BY-SA); Ministerio del Interior, resultados municipales de 2019 y 2023; Ministerio de Vivienda y Agenda Urbana, <a href="https://cdn.transportes.gob.es/estadistica/BoletinOnline2/35103500.xls" target="_blank" rel="noopener">valor tasado medio de la vivienda libre</a>; INE, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=24077" target="_blank" rel="noopener">IPC desde 1961</a>, <a href="/renta-per-capita">atlas de distribución de renta de los hogares</a>, <a href="https://www.ine.es/intercensal/" target="_blank" rel="noopener">alteraciones de los municipios en los censos de población desde 1842</a>, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=2891" target="_blank" rel="noopener">cifras oficiales del padrón</a>, estadística del padrón continuo y <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=68543" target="_blank" rel="noopener">censo anual de población</a>; Dirección General del Catastro, conjunto INSPIRE de edificios del municipio 37900 (versión de agosto de 2026); Instituto Geográfico Nacional, <a href="https://www.ign.es/wms/pnoa-historico?service=WMS&amp;request=GetCapabilities" target="_blank" rel="noopener">PNOA histórico</a> y <a href="https://www.ign.es/wms-inspire/pnoa-ma?service=WMS&amp;request=GetCapabilities" target="_blank" rel="noopener">PNOA máxima actualidad</a>, CC BY 4.0 scne.es. Cálculos de Open Salamanca con <a href="https://github.com/Emirodgar/w-open-salamanca/tree/main/scripts/maquina">este script</a>; los datos de todos los años se pueden <a href="/maquina-del-tiempo.json">descargar en JSON</a>.</p>
 
 			</div>
 

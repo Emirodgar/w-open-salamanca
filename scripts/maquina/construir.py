@@ -16,6 +16,9 @@ estructura por edades (padrón 1998-2019, censo anual 2021-2026). Ver poblacion.
 Fase 3: alcaldes (desde 1947) y composición del Pleno (desde 1979), de fuentes/gobierno.json
 (Wikipedia y Ministerio del Interior; concejales comprobados con la ley D'Hondt).
 
+Fase 4: dinero. IPC del INE desde 1961 (calculadora a euros de hoy), valor tasado de la vivienda
+del Ministerio de Vivienda desde 2005 y renta media del INE (ADRH) desde 2015. Ver dinero.py.
+
 Uso
   python construir.py <zip_catastro> [<raíz_web>] [<caché_ine>]
 
@@ -38,7 +41,8 @@ RAIZ_SCRIPTS = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ_SCRIPTS / "edificios"))
 from procesar_edificios import leer_edificios, utm30_a_latlng  # noqa: E402
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import poblacion as pob  # noqa: E402
+import poblacion as pob
+import dinero as din  # noqa: E402
 
 AÑO_INICIO, AÑO_FIN = 1950, 2026
 FECHA = "14-12-2026"
@@ -139,7 +143,54 @@ def bloque_gobierno(a, G):
     }
 
 
-def construir_datos(edificios, P, G):
+M2_PISO = 90
+PESETAS_POR_EURO = 166.386
+
+
+def bloque_dinero(a, D):
+    I = D["ipc"]
+    ref = I["ultimo"][2]
+    factor = None
+    if a == AÑO_FIN:
+        factor = 1.0
+    elif a in I["anual"]:
+        factor = ref / I["anual"][a]
+    out = {
+        "moneda": "pesetas" if a < 2002 else "euros",
+        "ipc_factor": round(factor, 4) if factor else None,
+        "ipc_reconstruido": a < I["reconstruido_antes_de"],
+        "vivienda": None,
+        "renta": None,
+    }
+    v = D["vivienda"].get(a)
+    if v and v["media"]:
+        out["vivienda"] = {
+            "euros_m2": v["media"], "trimestres_con_dato": v["trimestres_con_dato"], "tasaciones": v["tasaciones_total"],
+            "piso_90m2": round(v["media"] * M2_PISO, -2),
+            "piso_90m2_euros_hoy": round(v["media"] * M2_PISO * factor, -2) if factor else None,
+        }
+    r = D["renta"].get(a)
+    if r:
+        out["renta"] = dict(r)
+        if out["vivienda"] and r.get("hogar"):
+            out["renta"]["anios_renta_piso"] = round(out["vivienda"]["piso_90m2"] / r["hogar"], 1)
+    return out
+
+
+def serie_vivienda(D):
+    I = D["ipc"]
+    ref = I["ultimo"][2]
+    s = []
+    for a in sorted(D["vivienda"]):
+        m = D["vivienda"][a]["media"]
+        if not m:
+            continue
+        f = 1.0 if a == AÑO_FIN else (ref / I["anual"][a] if a in I["anual"] else None)
+        s.append([a, m, round(m * f, 1) if f else None])
+    return s
+
+
+def construir_datos(edificios, P, G, D):
     serie = serie_poblacion(P)
     con_anio = [e for e in edificios if e["anio"]]
     total_con_anio = len(con_anio)
@@ -176,6 +227,7 @@ def construir_datos(edificios, P, G):
             "vuelo": vuelo_cercano(a),
             "poblacion": bloque_poblacion(a, P, serie),
             "gobierno": bloque_gobierno(a, G),
+            "dinero": bloque_dinero(a, D),
         })
     return {
         "titulo": "Máquina del tiempo de Salamanca",
@@ -188,6 +240,9 @@ def construir_datos(edificios, P, G):
             "padron": "INE, cifras oficiales de población de los municipios, tabla 2891 (1996-2026; en 1997 no hubo revisión del padrón)",
             "alcaldes": G["fuentes"]["alcaldes"],
             "resultados_municipales": G["fuentes"]["resultados"],
+            "ipc": "INE, Índice de Precios de Consumo, índice general nacional: tabla 24077 (índice desde 2002) y tabla 76134 (tasas de variación desde 1961)",
+            "vivienda": "Ministerio de Vivienda y Agenda Urbana, valor tasado medio de la vivienda libre en municipios de más de 25.000 habitantes (desde 2005)",
+            "renta": "INE, Atlas de distribución de renta de los hogares (ADRH), renta neta media por persona y por hogar (desde 2015)",
             "edades": "INE, Estadística del Padrón Continuo, población por sexo, municipios y edad en grupos quinquenales (1998-2019), y Censo anual de población, tabla 68543 (2021-2026)",
         },
         "metodo": {
@@ -196,6 +251,8 @@ def construir_datos(edificios, P, G):
             "ventana": f"Edificios fechados en los {VENTANA_DECADA} años que terminan en el año elegido, por barrio (ordenados por viviendas).",
             "vuelo": "Vuelo del IGN que cubre la capital con la fecha más cercana al año elegido.",
             "poblacion": "Hasta 1991, censos decenales (población de hecho: presentes el día del censo; de derecho: residentes). Desde 1996, padrón a 1 de enero. Los años sin recuento no se estiman.",
+            "ipc": "Equivalencia en euros de hoy = cantidad × IPC del último mes publicado / IPC medio del año (las pesetas se pasan a euros a 166,386). Antes de 2002 el índice se reconstruye hacia atrás con la variación anual de cada mes publicada por el INE; el resultado puede desviarse un 1 % en los años sesenta. Es el IPC nacional: el INE no publica una serie provincial tan larga.",
+            "vivienda": f"Media simple de los trimestres publicados del año, columna Total (vivienda libre). Piso de referencia de {M2_PISO} m². Es valor de tasación, no precio de compraventa.",
             "edades": "Grupos de cinco años; 85+ agrupa a partir de 85. En 2020 no hay fichero de edades por municipio publicado en la misma serie. Desde 2021 el censo anual da cifras algo distintas del padrón (unos cientos de personas).",
         },
         "totales": {
@@ -204,6 +261,8 @@ def construir_datos(edificios, P, G):
             "viviendas_con_anio": viv_total,
         },
         "serie_poblacion": serie,
+        "serie_vivienda": serie_vivienda(D),
+        "ipc_referencia": {"anio": D["ipc"]["ultimo"][0], "mes": D["ipc"]["ultimo"][1], "indice": D["ipc"]["ultimo"][2]},
         "censos": {str(k): v for k, v in sorted(P["censos"].items())},
         "nota_censos": P["nota_censos"],
         "anios": anios,
@@ -389,6 +448,109 @@ def tarjeta_gobierno(g):
     return apellido, nota
 
 
+def euros(x, dec=0):
+    if dec:
+        return f"{x:,.{dec}f}".replace(",", "X").replace(".", ",").replace("X", ".")
+    return num(round(x))
+
+
+def ref_ipc(datos):
+    r = datos["ipc_referencia"]
+    return f"{MESES[r['mes'] - 1]} de {r['anio']}"
+
+
+def texto_dinero(d, datos):
+    a, m = d["anio"], d["dinero"]
+    p = []
+    f = m["ipc_factor"]
+    cuando = ref_ipc(datos)
+    if a == AÑO_FIN:
+        pass
+    elif not f:
+        p.append(f"El INE no publica el índice de precios de consumo antes de 1961, así que para {a} no se puede calcular "
+                 "cuánto valdría hoy lo que entonces costaba algo.")
+    elif m["moneda"] == "pesetas":
+        e = 1000 / PESETAS_POR_EURO * f
+        p.append(f"<b>1.000 pesetas de {a} equivalen a unos {euros(e)} euros de hoy</b> (precios de {cuando}). "
+                 f"Al cambio fijo, 1.000 pesetas son 6,01 euros: desde {a}, los precios se han multiplicado por {coma(round(f, 1))}.")
+    else:
+        p.append(f"<b>100 euros de {a} equivalen a unos {euros(100 * f)} euros de hoy</b> (precios de {cuando}): "
+                 f"los precios han subido un {coma(round(100 * (f - 1), 1))} % desde entonces.")
+    v = m["vivienda"]
+    if v:
+        n = v["trimestres_con_dato"]
+        base = "la media de los cuatro trimestres" if n == 4 else f"la media de los {n} trimestres publicados"
+        verbo = "es" if a == AÑO_FIN else "fue"
+        frase = (f"El valor tasado medio de la vivienda libre en Salamanca {verbo} de <b>{euros(v['euros_m2'])} euros el metro cuadrado</b> "
+                 f"({base}, {num(v['tasaciones'])} tasaciones). Un piso de {M2_PISO} m² se {'tasa' if a == AÑO_FIN else 'tasaba'} en unos {euros(v['piso_90m2'])} euros")
+        if a != AÑO_FIN and v["piso_90m2_euros_hoy"]:
+            frase += f", que con la subida de los precios equivalen a {euros(v['piso_90m2_euros_hoy'])} euros de hoy"
+        p.append(frase + ".")
+    elif a < 2005:
+        p.append(f"El Ministerio de Vivienda publica el valor tasado de la vivienda por municipio desde 2005: para {a} no hay "
+                 "un precio oficial de la vivienda en Salamanca.")
+    r = m["renta"]
+    if r:
+        frase = (f"La renta neta media fue de {euros(r['persona'])} euros por persona y {euros(r['hogar'])} euros por hogar.")
+        if r.get("anios_renta_piso"):
+            frase += (f" Comprar un piso de {M2_PISO} m² al valor de tasación costaba {coma(r['anios_renta_piso'])} años "
+                      "de la renta completa de un hogar medio.")
+        p.append(frase)
+    elif a < 2015:
+        p.append("El INE publica la renta media de los hogares por municipio desde 2015.")
+    else:
+        ult = max(datos_renta_anios(datos))
+        p.append(f"La renta de los hogares de {a} aún no está publicada: el último dato del INE es de {ult}.")
+    return p
+
+
+def datos_renta_anios(datos):
+    return [x["anio"] for x in datos["anios"] if x["dinero"]["renta"]]
+
+
+def calculadora(d, datos):
+    m = d["dinero"]
+    if d["anio"] == AÑO_FIN or not m["ipc_factor"]:
+        return ""
+    mon = m["moneda"]
+    defecto = 1000 if mon == "pesetas" else 100
+    return (f'\t\t\t\t<form class="mt-calc" id="mtCalc" data-factor="{m["ipc_factor"]}" data-moneda="{mon}" onsubmit="return false">\n'
+            f'\t\t\t\t\t<label for="mtCalcCant">¿Cuánto serían hoy</label>\n'
+            f'\t\t\t\t\t<input id="mtCalcCant" type="number" min="0" step="any" value="{defecto}" inputmode="decimal">\n'
+            f'\t\t\t\t\t<span>{mon} de {d["anio"]}?</span>\n'
+            f'\t\t\t\t\t<output for="mtCalcCant" id="mtCalcRes" aria-live="polite"></output>\n'
+            f'\t\t\t\t</form>\n'
+            f'\t\t\t\t<p class="bus-map-nota">Euros de {ref_ipc(datos)} según el IPC general nacional del INE.</p>\n')
+
+
+def grafico_vivienda(d, datos):
+    if d["anio"] < 2005:
+        return ""
+    sj = html.escape(json.dumps(datos["serie_vivienda"]), quote=True)
+    return (f'\t\t\t\t<canvas id="mtViviendaChart" width="800" height="280" data-anio="{d["anio"]}" data-serie="{sj}" '
+            f'aria-label="Valor tasado de la vivienda en Salamanca desde 2005 con el año {d["anio"]} marcado"></canvas>\n'
+            f'\t\t\t\t<p class="bus-map-nota">Euros por metro cuadrado, media anual del valor tasado de la vivienda libre (Ministerio de Vivienda). '
+            f'La línea discontinua pasa cada año a euros de {ref_ipc(datos)} con el IPC.</p>\n')
+
+
+def tarjeta_vivienda(m):
+    v = m["vivienda"]
+    if not v:
+        return "Sin dato", "el Ministerio la publica desde 2005"
+    return f"{euros(v['euros_m2'])} €/m²", "valor tasado medio"
+
+
+def tarjeta_ipc(d, datos):
+    m, a = d["dinero"], d["anio"]
+    if a == AÑO_FIN:
+        return "Referencia", "los demás años se pasan a precios de hoy"
+    if not m["ipc_factor"]:
+        return "Sin dato", "el IPC empieza en 1961"
+    if m["moneda"] == "pesetas":
+        return f"{euros(1000 / PESETAS_POR_EURO * m['ipc_factor'])} €", "de hoy valen 1.000 pesetas"
+    return f"{euros(100 * m['ipc_factor'])} €", "de hoy valen 100 euros"
+
+
 def tarjeta_poblacion(b):
     if b["padron"]:
         return num(b["padron"]["total"]), "empadronados a 1 de enero"
@@ -401,8 +563,8 @@ def tarjeta_poblacion(b):
 
 PLANTILLA = """---
 layout: default
-title: "Salamanca en {a}: población, alcalde, edificios y foto aérea"
-description: "Cuántos habitantes tenía Salamanca en {a}, quién era el alcalde, qué edificios de los que siguen en pie ya estaban construidos, dónde se construía y cómo se veía la ciudad en la foto aérea del IGN más cercana a ese año"
+title: "Salamanca en {a}: población, alcalde, precios, edificios y foto aérea"
+description: "Cuántos habitantes tenía Salamanca en {a}, quién era el alcalde, cuánto costaban la vivienda y el dinero de entonces en euros de hoy, qué edificios de los que siguen en pie ya estaban construidos, dónde se construía y cómo se veía la ciudad en la foto aérea del IGN más cercana a ese año"
 date: {fecha}
 modified: {fecha}
 folder: Cultura y Ocio
@@ -411,7 +573,7 @@ parent_title: Máquina del tiempo de Salamanca
 permalink: maquina-del-tiempo/{a}
 dataset_name: "Salamanca en {a}: población y edificios en pie"
 dataset_temporal: "{a}"
-dataset_source: "INE (censos, padrón y censo anual), Ministerio del Interior y Wikipedia (alcaldes y concejales), Dirección General del Catastro (INSPIRE, {version}) e Instituto Geográfico Nacional (PNOA histórico, CC BY 4.0 scne.es)"
+dataset_source: "INE (censos, padrón y censo anual), Ministerio del Interior y Wikipedia (alcaldes y concejales), INE (IPC y renta), Ministerio de Vivienda (valor tasado), Dirección General del Catastro (INSPIRE, {version}) e Instituto Geográfico Nacional (PNOA histórico, CC BY 4.0 scne.es)"
 dataset_files:
   - maquina-del-tiempo.json
 ---
@@ -434,6 +596,8 @@ dataset_files:
 				<dl class="mt-cifras">
 					<div><dt>Habitantes</dt><dd>{hab}</dd><span>{hab_nota}</span></div>
 					<div><dt>Alcalde</dt><dd class="mt-alcalde">{alc}</dd><span>{alc_nota}</span></div>
+					<div><dt>Vivienda</dt><dd>{viv_m2}</dd><span>{viv_m2_nota}</span></div>
+					<div><dt>{ipc_dt}</dt><dd>{ipc_val}</dd><span>{ipc_nota}</span></div>
 					<div><dt>Edificios de hoy ya en pie</dt><dd>{en_pie}</dd><span>{pct_en_pie} % de los actuales</span></div>
 					<div><dt>Viviendas en esos edificios</dt><dd>{viviendas}</dd><span>{pct_viv} % de las actuales</span></div>
 					<div><dt>Edificios fechados en {a}</dt><dd>{fechados}</dd><span>{viv_anio} viviendas</span></div>
@@ -448,6 +612,9 @@ dataset_files:
 				<h2>Quién gobernaba</h2>
 {parrafos_gob}
 {barra_pleno}
+				<h2>Lo que costaban las cosas</h2>
+{parrafos_din}
+{calculadora}{grafico_viv}
 				<h2>La ciudad que ya estaba en pie</h2>
 {parrafos}
 
@@ -482,6 +649,7 @@ dataset_files:
 				<ul>
 					<li><b>Población.</b> Hasta 1991 solo hay censos, uno cada diez años: la población de hecho cuenta a quienes estaban en la ciudad el día del censo y la de derecho, a quienes residían en ella. Desde 1996 la cifra es la del padrón a 1 de enero. Los años sin recuento no se estiman.</li>
 					<li><b>Alcaldes y concejales.</b> La lista de alcaldes es la de Wikipedia, basada en el blog Salamanca en el ayer, y sus fechas coinciden con Wikidata donde esta las tiene. Los concejales de 1979 a 2015 son los de Wikipedia y se han comprobado recalculando el reparto con la ley D'Hondt; los votos de 2019 y 2023 son los oficiales del Ministerio del Interior.</li>
+					<li><b>Precios.</b> La equivalencia en euros de hoy usa el IPC general nacional del INE, porque no hay una serie tan larga para la provincia. Antes de 2002 el índice se reconstruye con las tasas de variación publicadas y puede desviarse un 1 %. El precio de la vivienda es el valor de tasación que publica el Ministerio de Vivienda, no el precio de compraventa.</li>
 					<li><b>Edades.</b> De 1998 a 2019 salen del padrón; desde 2021, del censo anual del INE, que da cifras algo distintas del padrón (unos cientos de personas). En 2020 no hay datos de edades por municipio en esa serie.</li>
 					<li><b>Solo cuentan los edificios que siguen en pie.</b> Lo que se derribó no está en el Catastro, así que la ciudad de {a} que dibuja el mapa es más pequeña que la real. La foto aérea sirve para ver lo que falta.</li>
 {aviso_redondeo}					<li><b>El año es el que figura en el Catastro.</b> En edificios rehabilitados por completo puede ser el de la rehabilitación, no el de la obra original.</li>
@@ -491,7 +659,7 @@ dataset_files:
 
 				<p>Todos los años están en la <a href="/maquina-del-tiempo-salamanca">máquina del tiempo de Salamanca</a>. La historia de la alcaldía está en <a href="/alcaldes-salamanca">alcaldes de Salamanca</a> y el Pleno actual, en <a href="/concejales-ayuntamiento-salamanca">concejales del Ayuntamiento</a>. Para comparar dos vuelos cualesquiera, usa <a href="/salamanca-desde-el-aire">Salamanca desde el aire</a>; para la edad y la altura de cada edificio, <a href="/edificios-salamanca">edificios de Salamanca</a>; y para la ciudad a pie de calle, las <a href="/imagenes-antiguas-salamanca">fotos antiguas de Salamanca</a>.</p>
 
-				<p class="bus-map-nota">Fuentes: Wikipedia, <a href="https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Salamanca" target="_blank" rel="noopener">alcaldes de Salamanca</a> y <a href="https://es.wikipedia.org/wiki/Ayuntamiento_de_Salamanca" target="_blank" rel="noopener">Ayuntamiento de Salamanca</a> (CC BY-SA); Ministerio del Interior, resultados municipales de 2019 y 2023; INE, <a href="https://www.ine.es/intercensal/" target="_blank" rel="noopener">alteraciones de los municipios en los censos de población desde 1842</a>, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=2891" target="_blank" rel="noopener">cifras oficiales del padrón</a>, estadística del padrón continuo y <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=68543" target="_blank" rel="noopener">censo anual de población</a>; Dirección General del Catastro, conjunto INSPIRE de edificios del municipio 37900 (versión de {version}); Instituto Geográfico Nacional, <a href="https://www.ign.es/wms/pnoa-historico?service=WMS&amp;request=GetCapabilities" target="_blank" rel="noopener">PNOA histórico</a> y <a href="https://www.ign.es/wms-inspire/pnoa-ma?service=WMS&amp;request=GetCapabilities" target="_blank" rel="noopener">PNOA máxima actualidad</a>, CC BY 4.0 scne.es. Cálculos de Open Salamanca con <a href="https://github.com/Emirodgar/w-open-salamanca/tree/main/scripts/maquina">este script</a>; los datos de todos los años se pueden <a href="/maquina-del-tiempo.json">descargar en JSON</a>.</p>
+				<p class="bus-map-nota">Fuentes: Wikipedia, <a href="https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Salamanca" target="_blank" rel="noopener">alcaldes de Salamanca</a> y <a href="https://es.wikipedia.org/wiki/Ayuntamiento_de_Salamanca" target="_blank" rel="noopener">Ayuntamiento de Salamanca</a> (CC BY-SA); Ministerio del Interior, resultados municipales de 2019 y 2023; Ministerio de Vivienda y Agenda Urbana, <a href="https://cdn.transportes.gob.es/estadistica/BoletinOnline2/35103500.xls" target="_blank" rel="noopener">valor tasado medio de la vivienda libre</a>; INE, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=24077" target="_blank" rel="noopener">IPC desde 1961</a>, <a href="/renta-per-capita">atlas de distribución de renta de los hogares</a>, <a href="https://www.ine.es/intercensal/" target="_blank" rel="noopener">alteraciones de los municipios en los censos de población desde 1842</a>, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=2891" target="_blank" rel="noopener">cifras oficiales del padrón</a>, estadística del padrón continuo y <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=68543" target="_blank" rel="noopener">censo anual de población</a>; Dirección General del Catastro, conjunto INSPIRE de edificios del municipio 37900 (versión de {version}); Instituto Geográfico Nacional, <a href="https://www.ign.es/wms/pnoa-historico?service=WMS&amp;request=GetCapabilities" target="_blank" rel="noopener">PNOA histórico</a> y <a href="https://www.ign.es/wms-inspire/pnoa-ma?service=WMS&amp;request=GetCapabilities" target="_blank" rel="noopener">PNOA máxima actualidad</a>, CC BY 4.0 scne.es. Cálculos de Open Salamanca con <a href="https://github.com/Emirodgar/w-open-salamanca/tree/main/scripts/maquina">este script</a>; los datos de todos los años se pueden <a href="/maquina-del-tiempo.json">descargar en JSON</a>.</p>
 
 			</div>
 
@@ -525,6 +693,10 @@ def pagina(d, datos):
     hab, hab_nota = tarjeta_poblacion(d["poblacion"])
     alc, alc_nota = tarjeta_gobierno(d["gobierno"])
     parrafos_gob = "\n".join(f"\t\t\t\t<p>{t}</p>" for t in texto_gobierno(d))
+    parrafos_din = "\n".join(f"\t\t\t\t<p>{t}</p>" for t in texto_dinero(d, datos))
+    viv_m2, viv_m2_nota = tarjeta_vivienda(d["dinero"])
+    ipc_val, ipc_nota = tarjeta_ipc(d, datos)
+    ipc_dt = "Dinero de entonces" if a != AÑO_FIN else "Precios"
     serie_json = html.escape(json.dumps([[x["anio"], x["valor"]] for x in datos["serie_poblacion"]]), quote=True)
     ed = d["poblacion"]["edades"]
     piramide = ""
@@ -548,6 +720,8 @@ def pagina(d, datos):
         fechados=num(e["fechados_ese_anio"]), viv_anio=num(e["viviendas_ese_anio"]),
         vuelo_corto=vuelo_corto(v), vuelo_dif=dif, parrafos=parrafos, desde=e["ventana_desde"],
         capa=v["capa"], servicio=v["servicio"], aviso_redondeo=aviso,
+        parrafos_din=parrafos_din, calculadora=calculadora(d, datos), grafico_viv=grafico_vivienda(d, datos),
+        viv_m2=viv_m2, viv_m2_nota=viv_m2_nota, ipc_dt=ipc_dt, ipc_val=ipc_val, ipc_nota=ipc_nota,
         alc=alc, alc_nota=alc_nota, parrafos_gob=parrafos_gob, barra_pleno=barra_pleno(d["gobierno"]["pleno"]),
         hab=hab, hab_nota=hab_nota, parrafos_pob=parrafos_pob, serie_json=serie_json, fin=AÑO_FIN, piramide=piramide,
     )
@@ -556,6 +730,7 @@ def pagina(d, datos):
 def main(zip_catastro, raiz, cache):
     raiz = Path(raiz)
     P = pob.cargar(cache)
+    D = din.cargar(cache, raiz)
     G = json.loads((Path(__file__).resolve().parent / "fuentes" / "gobierno.json").read_text(encoding="utf-8"))
     with zipfile.ZipFile(zip_catastro) as z, z.open("A.ES.SDGC.BU.37900.building.gml") as f:
         edificios = leer_edificios(f, {})
@@ -566,7 +741,7 @@ def main(zip_catastro, raiz, cache):
         lat, lng = utm30_a_latlng(c.x, c.y)
         e["barrio"] = next((n for n, bp in barrios_poly if bp.contains(Point(lng, lat))), None)
 
-    datos = construir_datos(edificios, P, G)
+    datos = construir_datos(edificios, P, G, D)
     (raiz / "maquina-del-tiempo.json").write_text(json.dumps(datos, ensure_ascii=False, indent=1), encoding="utf-8")
     carpeta = raiz / "maquina-del-tiempo"
     carpeta.mkdir(exist_ok=True)
