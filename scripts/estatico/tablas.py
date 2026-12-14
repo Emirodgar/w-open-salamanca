@@ -303,9 +303,34 @@ def coste_vida():
     return [guardar("coste-vida-salamanca", [t1, t2], len(filas) + len(g["por_persona"]))]
 
 
+def contratacion():
+    d = leer("contratacion-salamanca.json")
+    fuente = e(d["fuente"])
+    filas = []
+    for y, a in d["anios"].items():
+        o, p = a["ofertas"], a["pyme"]
+        filas.append([y, n(a["adjudicaciones"]), n(a["importe_sin_iva"] / 1e6, 2),
+                      n(100 * o["una"] / o["con_dato"], 1) if o["con_dato"] else "", n(o["media"], 1) if o["media"] else "",
+                      n(100 * p["n"] / p["con_dato"], 1) if p["con_dato"] else ""])
+    t1 = tabla("Contratos adjudicados por el Ayuntamiento de Salamanca por año",
+               ["Año", "Adjudicaciones", "Importe (M€, sin IVA)", "Con una sola oferta (%)", "Ofertas por adjudicación (media)", "A pymes (%)"],
+               filas, numericas=(1, 2, 3, 4, 5),
+               nota=f"Sin contratos menores. Cada adjudicación es un contrato o un lote. Fuente: {fuente}")
+    adj = [[f'<a href="{e(a["ficha"])}">{e(a["nombre"])}</a>' if a["ficha"] else e(a["nombre"]), n(a["contratos"]),
+            n(a["importe_sin_iva"]), n(a["con_una_oferta"])] for a in d["adjudicatarios"][:25]]
+    t2 = tabla("Empresas con mayor importe adjudicado", ["Empresa", "Contratos", "Importe (€, sin IVA)", "Con una sola oferta"],
+               adj, numericas=(1, 2, 3))
+    ult = [[e(c["fecha"]), f'<a href="{e(c["url"])}">{e(c["objeto"])}</a>', e(c["adjudicatario"]), e(c["procedimiento"]),
+            n(c["ofertas"]) if c["ofertas"] else "", n(c["importe_sin_iva"]) if c["importe_sin_iva"] else ""]
+           for c in d["contratos"][:100]]
+    t3 = tabla("Últimas 100 adjudicaciones", ["Fecha", "Objeto", "Adjudicatario", "Procedimiento", "Ofertas", "Importe (€, sin IVA)"],
+               ult, numericas=(4, 5), nota="La lista completa está en el CSV y el JSON de esta página.")
+    return [guardar("contratacion-licitaciones-publicas", [t1, t2, t3], len(filas) + len(adj) + len(ult))]
+
+
 def main():
     hechas = []
-    for f in (presupuestos, elecciones, equipamientos, concejales, edificios, salamanca_2050, coste_vida):
+    for f in (presupuestos, elecciones, equipamientos, concejales, edificios, salamanca_2050, coste_vida, contratacion):
         hechas += f()
     print(f"{len(hechas)} tablas estáticas: " + ", ".join(hechas))
 

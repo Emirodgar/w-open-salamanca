@@ -537,6 +537,35 @@
    "actualizado": "2026-12-12"
   },
   {
+   "archivo": "contratos-ayuntamiento-salamanca",
+   "url": "/datos/contratos-ayuntamiento-salamanca.csv",
+   "tema": "Hacienda local",
+   "titulo": "Contratos adjudicados por el Ayuntamiento de Salamanca desde 2021",
+   "descripcion": "Cada adjudicación (contrato o lote) publicada en la Plataforma de Contratación del Sector Público por el Ayuntamiento de Salamanca y sus entidades: fecha, expediente, objeto, tipo, procedimiento, adjudicatario, importe sin IVA, número de ofertas, si es pyme y enlace a la Plataforma. Sin contratos menores; las personas físicas figuran como «Persona física».",
+   "pagina": "/contratacion-licitaciones-publicas",
+   "fuente": "Ministerio de Hacienda, datos abiertos de la Plataforma de Contratación del Sector Público",
+   "filas": 895,
+   "columnas": [
+    "fecha",
+    "expediente",
+    "objeto",
+    "lote",
+    "tipo",
+    "procedimiento",
+    "organo",
+    "adjudicatario",
+    "ute",
+    "importe_sin_iva",
+    "importe_tipo",
+    "licitacion_sin_iva",
+    "ofertas",
+    "pyme",
+    "url",
+    "ficha"
+   ],
+   "actualizado": "2026-12-14"
+  },
+  {
    "archivo": "concejales-retribuciones",
    "url": "/datos/concejales-retribuciones.csv",
    "tema": "Política",

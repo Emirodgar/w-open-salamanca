@@ -5,9 +5,18 @@
   <link rel="self" type="application/atom+xml" href="https://opensalamanca.es/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://opensalamanca.es/"/>
   <id>https://opensalamanca.es/feed.xml</id>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-14T00:00:00Z</updated>
   <author><name>Open Salamanca</name><uri>https://opensalamanca.es/acerca-de</uri></author>
   <rights>CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/</rights>
+  <entry>
+    <title>Nuevo: Contratos del Ayuntamiento de Salamanca: quién los gana y con cuánta competencia (2023-2026)</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/contratacion-licitaciones-publicas"/>
+    <id>tag:opensalamanca.es,2026-12-14:/contratacion-licitaciones-publicas</id>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Hacienda local"/>
+    <summary>Los 895 contratos y lotes que el Ayuntamiento de Salamanca y sus entidades adjudicaron entre 2023 y noviembre de 2026, con importe, procedimiento, número de ofertas y empresa. Casi la mitad tuvo una sola oferta. Fuente: Plataforma de Contratación del Sector Público (Ministerio de Hacienda), datos abiertos de licitaciones.</summary>
+  </entry>
   <entry>
     <title>Actualizado: Trámites del Ayuntamiento de Salamanca: qué documentación necesitas</title>
     <link rel="alternate" type="text/html" href="https://opensalamanca.es/tramites-salamanca"/>
@@ -538,14 +547,5 @@
     <updated>2026-12-10T00:00:00Z</updated>
     <category term="Demografía"/>
     <summary>Ficha del barrio Delicias de Salamanca: 4.794 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
-  </entry>
-  <entry>
-    <title>Nuevo: Ciudad Jardín (Salamanca): población, renta y servicios del barrio</title>
-    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/ciudad-jardin"/>
-    <id>tag:opensalamanca.es,2026-12-10:/barrios/ciudad-jardin</id>
-    <published>2026-12-10T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <category term="Demografía"/>
-    <summary>Ficha del barrio Ciudad Jardín de Salamanca: 977 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
   </entry>
 </feed>
