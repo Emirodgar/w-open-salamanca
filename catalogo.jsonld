@@ -7,7 +7,7 @@
  "url": "https://opensalamanca.es/",
  "inLanguage": "es",
  "license": "https://creativecommons.org/licenses/by/4.0/",
- "dateModified": "2026-12-12",
+ "dateModified": "2026-12-14",
  "publisher": {
   "@type": "Organization",
   "@id": "https://opensalamanca.es/#organization",
@@ -3271,6 +3271,132 @@
      "contentUrl": "https://opensalamanca.es/datos/concejales-retribuciones.csv",
      "encodingFormat": "text/csv",
      "description": "Nombre, grupo municipal, cargo y retribución bruta percibida en 2025 por cada miembro de la Corporación, y si el documento oficial le marca dedicación. El documento no detalla pagas, retenciones ni si incluye dietas."
+    }
+   ]
+  },
+  {
+   "@type": "Dataset",
+   "@id": "https://opensalamanca.es/contratacion-licitaciones-publicas#dataset",
+   "name": "Contratos del Ayuntamiento de Salamanca: quién los gana y con cuánta competencia (2023-2026)",
+   "description": "Los 895 contratos y lotes que el Ayuntamiento de Salamanca y sus entidades adjudicaron entre 2023 y noviembre de 2026, con importe, procedimiento, número de ofertas y empresa. Casi la mitad tuvo una sola oferta",
+   "url": "https://opensalamanca.es/contratacion-licitaciones-publicas",
+   "inLanguage": "es",
+   "isAccessibleForFree": true,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "creator": {
+    "@id": "https://opensalamanca.es/#organization"
+   },
+   "publisher": {
+    "@id": "https://opensalamanca.es/#organization"
+   },
+   "includedInDataCatalog": {
+    "@id": "https://opensalamanca.es/#datacatalog"
+   },
+   "keywords": [
+    "Hacienda local",
+    "Salamanca",
+    "datos abiertos"
+   ],
+   "spatialCoverage": {
+    "@type": "City",
+    "name": "Salamanca (municipio), España",
+    "sameAs": "https://www.wikidata.org/wiki/Q15695",
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": 40.9701,
+     "longitude": -5.6635
+    }
+   },
+   "creditText": "Open Salamanca (https://opensalamanca.es), CC BY 4.0",
+   "usageInfo": "https://opensalamanca.es/periodistas",
+   "measurementTechnique": "Datos de fuentes oficiales recopilados, depurados y verificados según la metodología pública: https://opensalamanca.es/metodologia",
+   "isBasedOn": {
+    "@type": "CreativeWork",
+    "name": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), datos abiertos de licitaciones",
+    "url": "https://www.hacienda.gob.es/es-ES/GobiernoAbierto/Datos%20Abiertos/Paginas/LicitacionesContratante.aspx"
+   },
+   "datePublished": "2026-12-14",
+   "dateModified": "2026-12-14",
+   "version": "2026-12-14",
+   "variableMeasured": [
+    {
+     "@type": "PropertyValue",
+     "name": "fecha"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "expediente"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "objeto"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "lote"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "tipo"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "procedimiento"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "organo"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "adjudicatario"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "ute"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "importe_sin_iva"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "importe_tipo"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "licitacion_sin_iva"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "ofertas"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "pyme"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "url"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "ficha"
+    }
+   ],
+   "distribution": [
+    {
+     "@type": "DataDownload",
+     "name": "contratacion-salamanca.json (JSON)",
+     "contentUrl": "https://opensalamanca.es/contratacion-salamanca.json",
+     "encodingFormat": "application/json"
+    },
+    {
+     "@type": "DataDownload",
+     "name": "Contratos adjudicados por el Ayuntamiento de Salamanca desde 2021",
+     "contentUrl": "https://opensalamanca.es/datos/contratos-ayuntamiento-salamanca.csv",
+     "encodingFormat": "text/csv",
+     "description": "Cada adjudicación (contrato o lote) publicada en la Plataforma de Contratación del Sector Público por el Ayuntamiento de Salamanca y sus entidades: fecha, expediente, objeto, tipo, procedimiento, adjudicatario, importe sin IVA, número de ofertas, si es pyme y enlace a la Plataforma. Sin contratos menores; las personas físicas figuran como «Persona física»."
     }
    ]
   },

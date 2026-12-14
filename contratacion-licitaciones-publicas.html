@@ -1,117 +1,211 @@
 ---
 layout: default
-title: Contratación pública y licitaciones en Salamanca
-description: Adjudicación de contratos, volumen de licitación, procedimientos y concurrencia de PYMEs en Salamanca
-date: 30-08-2026
+title: "Contratos del Ayuntamiento de Salamanca: quién los gana y con cuánta competencia (2023-2026)"
+description: Los 895 contratos y lotes que el Ayuntamiento de Salamanca y sus entidades adjudicaron entre 2023 y noviembre de 2026, con importe, procedimiento, número de ofertas y empresa. Casi la mitad tuvo una sola oferta
+date: 14-12-2026
 folder: Hacienda Local
 permalink: contratacion-licitaciones-publicas
+dataset_files:
+  - contratacion-salamanca.json
+dataset_source: "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), datos abiertos de licitaciones"
+dataset_source_url: https://www.hacienda.gob.es/es-ES/GobiernoAbierto/Datos%20Abiertos/Paginas/LicitacionesContratante.aspx
+tabla_estatica: contratacion-licitaciones-publicas
 ---
 
-    <!-- Featured Datasets Section -->
     <section class="featured dataset" id="datos">
         <div class="container">
             <div class="section-header">
                 <h1 class="section-title">{{ page.title }}</h1>
                 <p class="section-description">{{ page.description }}</p>
             </div>
-			
-			<div id="section-content">
-						
-  <canvas id="volumenLicitacionesChart" width="800" height="400"></canvas>
 
- 
-			<h2>Análisis de la transparencia, concurrencia y contratación responsable</h2>
-			
-				<p>
-El portal de contratación pública del Ayuntamiento de Salamanca proporciona acceso abierto a la <b>gestión de licitaciones, pliegos técnicos y expedientes de adjudicación</b>, un capítulo estrechamente ligado a la ejecución del <a href="/presupuesto-inversion-municipal">presupuesto de inversión</a> municipal. La estrategia de contratación municipal fomenta la participación de pequeñas y medianas empresas (PYMEs) locales e incorpora cláusulas sociales y medioambientales en los criterios de adjudicación.</p>
+            <div id="section-content">
 
-<h3>Indicadores de gestión contractual y libre concurrencia</h3>
+<p>Cuando el Ayuntamiento de Salamanca contrata una obra, un servicio o un suministro por encima de los importes de un contrato menor, tiene que publicarlo en la <a href="https://contrataciondelestado.es/" rel="noopener">Plataforma de Contratación del Sector Público</a>. Esta página reúne <b>cada adjudicación publicada allí desde enero de 2023</b> (el Ayuntamiento empezó a usar la Plataforma en octubre de 2022) <b>hasta el 30 de noviembre de 2026</b>: qué se contrató, por cuánto, por qué procedimiento, cuántas empresas se presentaron y quién se lo llevó. Los datos salen de los ficheros abiertos que publica el Ministerio de Hacienda cada mes.</p>
+
+<h2>Lo esencial en cinco datos</h2>
 <ul>
-<li><b>Predominio del procedimiento abierto</b>: Más del 85% del volumen económico adjudicado se canaliza mediante licitaciones abiertas con publicidad oficial, maximizando la competencia y transparencia.</li>
-<li><b>Participación del tejido empresarial regional</b>: Cerca del 62% de los contratos adjudicados recaen en PYMEs con domicilio social o delegación operativa en Salamanca y Castilla y León.</li>
+<li><b>895 adjudicaciones y unos 198 M€ en cuatro años.</b> Corresponden a casi 600 expedientes del Ayuntamiento, la Fundación Salamanca Ciudad de Cultura y Saberes, el Patronato Municipal de la Vivienda, el OAGER y la ZAL. El año más alto es 2023 (76,4 M€), por el contrato del autobús urbano y la plataforma intermodal ferroviaria.</li>
+<li><b>Casi la mitad de los contratos tuvo una sola oferta.</b> Fueron 421 de 895 (el 47%), que suman el 37% del importe. Incluso en los procedimientos abiertos, en los que se puede presentar cualquier empresa, el 43% recibió una única oferta. En 2026 la proporción sube al 57%.</li>
+<li><b>El procedimiento abierto domina en dinero.</b> Se adjudica así el 79% del importe. El negociado sin publicidad, en el que el Ayuntamiento invita directamente a empresas, son 145 adjudicaciones pequeñas que suman el 5,5% (10,9 M€).</li>
+<li><b>Muchas empresas, pero el dinero se concentra.</b> Hay 450 adjudicatarios distintos, y los diez primeros se llevan el 48% del importe. Construcciones Martobar es la que más adjudicaciones acumula: 20 en solitario (8,9 M€) y otros dos en unión temporal con otras constructoras.</li>
+<li><b>Siete de cada diez adjudicaciones van a pymes</b> según lo que declara el Ayuntamiento, pero solo el 60% del importe, porque los contratos más grandes los ganan empresas mayores.</li>
+</ul>
+<p class="ctr-nota">Un aviso sobre los importes: en 303 adjudicaciones el Ayuntamiento publicó 0 como importe adjudicado (entre ellas, el autobús urbano y la ayuda a domicilio). En esas se usa el presupuesto de licitación, que es el máximo posible, y van marcadas con un asterisco. Por eso los totales son una estimación por arriba: los importes adjudicados que sí están publicados suman 122,1 M€.</p>
+
+<h2>Explora los datos</h2>
+
+<h3>Importe adjudicado cada año</h3>
+<p>Suma de lo adjudicado, sin IVA, por año de adjudicación (con el presupuesto de licitación cuando no se publicó el importe adjudicado). Un contrato de varios años cuenta entero en el año en que se adjudica, por eso un solo contrato grande (el autobús urbano en 2023, por ejemplo) puede disparar un año.</p>
+<div class="ctr-chart"><canvas id="chImporte" aria-label="Importe adjudicado y número de adjudicaciones por año"></canvas></div>
+
+<h3>¿Cuánta competencia hay?</h3>
+<p>Porcentaje de adjudicaciones según el número de ofertas que recibió cada contrato o lote. Con una sola oferta no hay competencia real en precio.</p>
+<div class="ctr-chart"><canvas id="chOfertas" aria-label="Adjudicaciones por número de ofertas recibidas"></canvas></div>
+
+<h3>¿Por qué procedimiento?</h3>
+<p>Importe adjudicado según el procedimiento, sumando todo el periodo. El abierto permite presentarse a cualquier empresa; en el negociado sin publicidad el Ayuntamiento invita directamente a una o varias.</p>
+<div class="ctr-chart ctr-chart-bajo"><canvas id="chProcedimiento" aria-label="Importe adjudicado por procedimiento"></canvas></div>
+
+<h3>Las empresas que más contratos se llevan</h3>
+<p>Adjudicatarios con mayor importe sumado en todo el periodo. Solo se incluyen empresas y otras personas jurídicas; las uniones temporales (UTE) cuentan como un adjudicatario propio. Cuando la empresa tiene ficha en Open Salamanca, el nombre enlaza a ella.</p>
+<div id="ctrAdjudicatarios" class="ctr-tabla"></div>
+
+<h3>Busca un contrato</h3>
+<p>Escribe parte del objeto, el nombre de una empresa o el número de expediente. Cada fila enlaza a su ficha en la Plataforma, donde están los pliegos y las actas.</p>
+<div class="ctr-controles">
+  <label for="ctrBuscar" class="ctr-etiqueta">Buscar:</label>
+  <input type="search" id="ctrBuscar" placeholder="Ej.: alumbrado, Martobar, 690B/2025" autocomplete="off">
+  <label for="ctrAnio" class="ctr-etiqueta">Año:</label>
+  <select id="ctrAnio"><option value="">Todos</option></select>
+  <label for="ctrTipo" class="ctr-etiqueta">Tipo:</label>
+  <select id="ctrTipo"><option value="">Todos</option></select>
+</div>
+<p class="ctr-nota" id="ctrResumen" aria-live="polite"></p>
+<div id="ctrContratos" class="ctr-tabla"></div>
+<button type="button" id="ctrMas" class="ctr-btn" hidden>Ver más</button>
+
+<h2>Cómo leer estas cifras</h2>
+<ul>
+<li><b>Los años anteriores a 2023 no están</b> porque el Ayuntamiento no publicaba en la Plataforma. Por eso no aparece, por ejemplo, el contrato de limpieza viaria y recogida de basuras, adjudicado en diciembre de 2021.</li>
+<li><b>No están los contratos menores.</b> Los de menos de 15.000 € (servicios y suministros) o 40.000 € (obras) se pueden adjudicar sin licitación, y el Ayuntamiento de Salamanca no los publica en la Plataforma. Por eso el total aquí es menor que todo lo que el Ayuntamiento compra a empresas.</li>
+<li><b>Una fila es una adjudicación, no un expediente.</b> Si un contrato se divide en lotes, cada lote adjudicado es una fila con su empresa y su importe.</li>
+<li><b>Importes sin IVA</b> y por todo el periodo del contrato. No es lo que se paga cada año.</li>
+<li><b>Importes con asterisco (*).</b> Cuando el Ayuntamiento no publicó el importe adjudicado (o publicó 0), se usa el presupuesto de licitación del contrato o del lote. Es el tope: la empresa ofertó esa cifra o menos. Si un mismo lote tiene varios adjudicatarios sin importe, el reparto no se conoce y aparece «—».</li>
+<li><b>«Pyme»</b> es lo que declara el Ayuntamiento en la Plataforma para cada adjudicación; no siempre lo rellena.</li>
+<li><b>Personas físicas.</b> Cuando el adjudicatario es una persona (un autónomo, por ejemplo), aparece como «Persona física» y no entra en el ranking de empresas.</li>
+<li><b>Qué órganos se incluyen.</b> Todos los órganos de contratación que la Plataforma sitúa en el municipio de Salamanca (Alcaldía y Junta de Gobierno) y las entidades municipales que publican allí con perfil propio, como la Fundación Salamanca Ciudad de Cultura y Saberes, el Patronato Municipal de la Vivienda y Urbanismo, el Organismo Autónomo de Gestión Económica y Recaudación (OAGER) y la Zona de Actividades Logísticas (ZAL).</li>
 </ul>
 
-  <h2>Distribución del número de expedientes por tipología de procedimiento</h2>
-  <canvas id="contratacionProcedimientosChart" width="800" height="400"></canvas>
+<p>Para ver de dónde sale el dinero de estos contratos, consulta los <a href="/presupuestos-salamanca">presupuestos del Ayuntamiento</a> y su <a href="/presupuestos-salamanca-ejecucion">ejecución</a>, la <a href="/presupuesto-inversion-municipal">inversión municipal</a> y las <a href="/obras-publicas-terminadas-salamanca">obras públicas terminadas</a>. Sobre las empresas, el <a href="/ranking-empresas-facturacion">ranking de empresas por facturación</a>.</p>
 
-			<p>El volumen de licitación guarda una relación directa con la salud de las <a href="/deuda-impuestos">cuentas municipales y la recaudación de impuestos</a>, así como con las prioridades de gasto recogidas en el <a href="/presupuesto-municipal">presupuesto municipal</a> por áreas y barrios.</p>
+<p class="ctr-nota" id="ctrFuente">Fuente: Ministerio de Hacienda, <a href="https://www.hacienda.gob.es/es-ES/GobiernoAbierto/Datos%20Abiertos/Paginas/LicitacionesContratante.aspx" rel="noopener">datos abiertos de la Plataforma de Contratación del Sector Público</a> (licitaciones publicadas en los perfiles del contratante). Datos descargables en <a href="/contratacion-salamanca.json">formato JSON</a> y <a href="/datos/contratos-ayuntamiento-salamanca.csv">CSV</a>.</p>
 
-			</div>
-			
-			<div id="section-table">
-			<table border="1" cellpadding="5" cellspacing="0">
-			  <thead>
-				<tr>
-				  <th>Área Licitadora / Unidad</th>
-				  <th>Contratos Adjudicados</th>
-				  <th>Importe Total (€)</th>
-				  <th>Procedimiento Mayoritario</th>
-				  <th>Adjudicaciones PYME (%)</th>
-				</tr>
-			  </thead>
-			  <tbody>
-				<tr><td>Fomento, Obras y Medio Ambiente</td><td>42</td><td>18.400.000 €</td><td>Abierto Simplificado / Abierto</td><td>58.5%</td></tr>
-				<tr><td>Servicios Sociales y Mayores</td><td>28</td><td>12.100.000 €</td><td>Abierto Sujeto a Regulación Armonizada</td><td>64.2%</td></tr>
-				<tr><td>Nuevas Tecnologías y Smart City</td><td>19</td><td>6.800.000 €</td><td>Abierto / Negociado</td><td>72.0%</td></tr>
-				<tr><td>Cultura y Turismo (Fundación)</td><td>35</td><td>4.200.000 €</td><td>Abierto Simplificado</td><td>68.5%</td></tr>
-				<tr><td>Mantenimiento de Instalaciones y Deportes</td><td>24</td><td>3.600.000 €</td><td>Abierto Simplificado</td><td>75.0%</td></tr>
-				<tr><td>Régimen Interior y Contratación Menor</td><td>145</td><td>1.850.000 €</td><td>Contrato Menor (LCS)</td><td>88.2%</td></tr>
-			  </tbody>
-			</table>
+            </div>
 
-			</div>
-			
-			{% include categories.html %}
-            
+            {% include categories.html %}
+
         </div>
     </section>
 
-	<script>
-    // Gráfico 1: Evolución del Volumen Anual Licitado (2018-2025)
-    const ctxVol = document.getElementById('volumenLicitacionesChart').getContext('2d');
-    const volumenLicitacionesChart = new Chart(ctxVol, {
-      type: 'line',
-      data: {
-        labels: ['2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025'],
-        datasets: [{
-          label: 'Volumen Total Licitado (Millones de €)',
-          data: [28.4, 32.1, 24.5, 36.8, 42.5, 45.1, 48.2, 46.95],
-          borderColor: '#2C5F2D',
-          backgroundColor: 'rgba(44, 95, 45, 0.1)',
-          borderWidth: 2,
-          tension: 0.2,
-          fill: true
-        }]
-      },
-      options: {
-        responsive: true,
-        scales: {
-          y: { title: { display: true, text: 'Millones de Euros (€)' }, beginAtZero: true },
-          x: { title: { display: true, text: 'Año' } }
-        }
-      }
-    });
+<style>
+.ctr-chart{position:relative;height:360px;margin:.5rem 0 1.5rem}
+.ctr-chart-bajo{height:320px}
+.ctr-controles{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:1rem 0 .5rem}
+.ctr-etiqueta{font-weight:600}
+#ctrBuscar{flex:1 1 16rem;min-width:12rem}
+#ctrBuscar,#ctrAnio,#ctrTipo{padding:.45rem .7rem;font:inherit;border:1px solid var(--border-color);border-radius:6px}
+#ctrBuscar:focus-visible,#ctrAnio:focus-visible,#ctrTipo:focus-visible,.ctr-btn:focus-visible{outline:3px solid var(--accent-color);outline-offset:2px}
+.ctr-btn{padding:.5rem .9rem;border:1px solid var(--border-color);background:#fff;border-radius:6px;cursor:pointer;font:inherit;margin:.5rem 0 1.5rem}
+.ctr-tabla{overflow-x:auto}
+.ctr-tabla table{width:100%;border-collapse:collapse;margin:.5rem 0 1rem;font-size:.95em}
+.ctr-tabla th,.ctr-tabla td{padding:.45rem .6rem;border-bottom:1px solid var(--border-color);text-align:left;vertical-align:top}
+.ctr-tabla .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ctr-tabla .lote{display:block;font-size:.88em;color:#555}
+.ctr-nota{font-size:.9em;color:#555}
+@media (max-width:768px){.ctr-chart{height:300px}}
+</style>
 
-    // Gráfico 2: Barras de Procedimientos de Contratación
-    const ctxProc = document.getElementById('contratacionProcedimientosChart').getContext('2d');
-    const contratacionProcedimientosChart = new Chart(ctxProc, {
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var D = null, filtrados = [], mostrados = 0, PAGINA = 50;
+  var fmt = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 0 });
+  var fmt1 = new Intl.NumberFormat('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  function eur(x, lic) { return x == null ? '—' : fmt.format(x) + ' €' + (lic ? '*' : ''); }
+  function mill(x) { return fmt1.format(x / 1e6) + ' M€'; }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function sinTildes(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+  var css = getComputedStyle(document.documentElement);
+  var C1 = (css.getPropertyValue('--primary-color') || '#1E56A0').trim();
+  var C2 = (css.getPropertyValue('--accent-color') || '#E8A33D').trim();
+
+  function graficos() {
+    var anios = Object.keys(D.anios);
+    new Chart(document.getElementById('chImporte'), {
       type: 'bar',
-      data: {
-        labels: ['Abierto', 'Abierto Simplificado', 'Contrato Menor', 'Negociado sin Publicidad', 'SARA'],
-        datasets: [{
-          label: 'Número de Expedientes',
-          data: [38, 62, 145, 12, 15],
-          backgroundColor: '#1E56A0',
-          borderRadius: 4
-        }]
-      },
-      options: {
-        responsive: true,
-        plugins: { legend: { display: false } },
-        scales: {
-          y: { title: { display: true, text: 'Número de Expedientes Adjudicados' }, beginAtZero: true },
-          x: { title: { display: true, text: 'Tipo de Procedimiento' } }
-        }
-      }
+      data: { labels: anios, datasets: [
+        { label: 'Importe (M€, sin IVA)', data: anios.map(function (y) { return +(D.anios[y].importe_sin_iva / 1e6).toFixed(2); }), backgroundColor: C1, yAxisID: 'y' },
+        { label: 'Adjudicaciones', data: anios.map(function (y) { return D.anios[y].adjudicaciones; }), type: 'line', borderColor: C2, backgroundColor: C2, yAxisID: 'y1', tension: .2 }
+      ] },
+      options: { responsive: true, maintainAspectRatio: false, interaction: { mode: 'index', intersect: false },
+        scales: { y: { beginAtZero: true, title: { display: true, text: 'Millones de euros' } },
+                  y1: { beginAtZero: true, position: 'right', grid: { drawOnChartArea: false }, title: { display: true, text: 'Adjudicaciones' } } } }
     });
-  </script>
+    var grupos = [['una', '1 oferta', '#B23A48'], ['dos_tres', '2 o 3 ofertas', '#E8A33D'], ['cuatro_mas', '4 o más ofertas', '#2C5F2D']];
+    new Chart(document.getElementById('chOfertas'), {
+      type: 'bar',
+      data: { labels: anios, datasets: grupos.map(function (g) {
+        return { label: g[1], backgroundColor: g[2], data: anios.map(function (y) {
+          var o = D.anios[y].ofertas; return o.con_dato ? +(100 * o[g[0]] / o.con_dato).toFixed(1) : null; }) };
+      }) },
+      options: { responsive: true, maintainAspectRatio: false,
+        plugins: { tooltip: { callbacks: { label: function (c) { return c.dataset.label + ': ' + fmt1.format(c.raw) + ' %'; } } } },
+        scales: { x: { stacked: true }, y: { stacked: true, max: 100, title: { display: true, text: '% de adjudicaciones' } } } }
+    });
+    var proc = {};
+    anios.forEach(function (y) { Object.keys(D.anios[y].procedimiento).forEach(function (p) { proc[p] = (proc[p] || 0) + D.anios[y].procedimiento[p].importe; }); });
+    var ps = Object.keys(proc).sort(function (a, b) { return proc[b] - proc[a]; });
+    new Chart(document.getElementById('chProcedimiento'), {
+      type: 'bar',
+      data: { labels: ps, datasets: [{ label: 'Importe adjudicado (M€)', data: ps.map(function (p) { return +(proc[p] / 1e6).toFixed(2); }), backgroundColor: C1 }] },
+      options: { indexAxis: 'y', responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } },
+        scales: { x: { beginAtZero: true, title: { display: true, text: 'Millones de euros, sin IVA' } } } }
+    });
+  }
+
+  function adjudicatarios() {
+    var h = '<table><thead><tr><th>Empresa</th><th class="num">Contratos</th><th class="num">Importe (sin IVA)</th><th class="num">Con una sola oferta</th><th class="num">Con importe de licitación*</th><th>Años</th></tr></thead><tbody>';
+    D.adjudicatarios.slice(0, 25).forEach(function (a) {
+      var n = a.ficha ? '<a href="' + esc(a.ficha) + '">' + esc(a.nombre) + '</a>' : esc(a.nombre);
+      var an = a.anios.length > 1 ? a.anios[0] + '-' + a.anios[a.anios.length - 1] : a.anios[0];
+      h += '<tr><td>' + n + '</td><td class="num">' + a.contratos + '</td><td class="num">' + eur(a.importe_sin_iva) + '</td><td class="num">' + a.con_una_oferta + '</td><td class="num">' + a.con_importe_licitacion + '</td><td>' + an + '</td></tr>';
+    });
+    document.getElementById('ctrAdjudicatarios').innerHTML = h + '</tbody></table>';
+  }
+
+  function filtrar() {
+    var q = sinTildes(document.getElementById('ctrBuscar').value.trim());
+    var y = document.getElementById('ctrAnio').value, t = document.getElementById('ctrTipo').value;
+    filtrados = D.contratos.filter(function (c) {
+      if (y && c.fecha.slice(0, 4) !== y) return false;
+      if (t && c.tipo !== t) return false;
+      return !q || c._q.indexOf(q) >= 0;
+    });
+    var tot = filtrados.reduce(function (s, c) { return s + (c.importe_sin_iva || 0); }, 0);
+    document.getElementById('ctrResumen').textContent = fmt.format(filtrados.length) + ' adjudicaciones · ' + mill(tot) + ' sin IVA';
+    mostrados = 0;
+    document.getElementById('ctrContratos').innerHTML = '<table><thead><tr><th>Fecha</th><th>Objeto</th><th>Adjudicatario</th><th>Procedimiento</th><th class="num">Ofertas</th><th class="num">Importe (sin IVA)</th></tr></thead><tbody id="ctrFilas"></tbody></table>';
+    mas();
+  }
+
+  function mas() {
+    var h = '';
+    filtrados.slice(mostrados, mostrados + PAGINA).forEach(function (c) {
+      var obj = '<a href="' + esc(c.url) + '" rel="noopener">' + esc(c.objeto) + '</a>' + (c.lote ? '<span class="lote">' + esc(c.lote) + '</span>' : '') + '<span class="lote">Exp. ' + esc(c.expediente) + ' · ' + esc(c.tipo) + '</span>';
+      var adj = c.ficha ? '<a href="' + esc(c.ficha) + '">' + esc(c.adjudicatario) + '</a>' : esc(c.adjudicatario);
+      var f = c.fecha.split('-').reverse().join('/');
+      h += '<tr><td class="num">' + f + '</td><td>' + obj + '</td><td>' + adj + (c.pyme ? '<span class="lote">pyme</span>' : '') + '</td><td>' + esc(c.procedimiento) + '</td><td class="num">' + (c.ofertas || '—') + '</td><td class="num">' + eur(c.importe_sin_iva, c.importe_tipo === 'licitacion') + '</td></tr>';
+    });
+    document.getElementById('ctrFilas').insertAdjacentHTML('beforeend', h);
+    mostrados += PAGINA;
+    document.getElementById('ctrMas').hidden = mostrados >= filtrados.length;
+  }
+
+  fetch('/contratacion-salamanca.json').then(function (r) { return r.json(); }).then(function (d) {
+    D = d;
+    D.contratos.forEach(function (c) { c._q = sinTildes([c.objeto, c.lote, c.adjudicatario, c.expediente].join(' ')); });
+    var sa = document.getElementById('ctrAnio');
+    Object.keys(d.anios).reverse().forEach(function (y) { sa.insertAdjacentHTML('beforeend', '<option>' + y + '</option>'); });
+    var tipos = {}; d.contratos.forEach(function (c) { tipos[c.tipo] = 1; });
+    var st = document.getElementById('ctrTipo');
+    Object.keys(tipos).sort().forEach(function (t) { st.insertAdjacentHTML('beforeend', '<option>' + esc(t) + '</option>'); });
+    graficos(); adjudicatarios(); filtrar();
+    var tm;
+    document.getElementById('ctrBuscar').addEventListener('input', function () { clearTimeout(tm); tm = setTimeout(filtrar, 200); });
+    sa.addEventListener('change', filtrar); st.addEventListener('change', filtrar);
+    document.getElementById('ctrMas').addEventListener('click', mas);
+  }).catch(function () {
+    document.getElementById('ctrResumen').textContent = 'No se han podido cargar los datos. Inténtalo de nuevo más tarde.';
+  });
+});
+</script>

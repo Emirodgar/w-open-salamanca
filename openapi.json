@@ -2,7 +2,7 @@
  "openapi": "3.1.0",
  "info": {
   "title": "API de datos abiertos de Open Salamanca",
-  "version": "2026-12-12",
+  "version": "2026-12-14",
   "summary": "Ficheros estáticos JSON, CSV y RDF sobre la ciudad y la provincia de Salamanca.",
   "description": "Solo lectura, sin registro ni clave. Todas las rutas son ficheros estáticos con CORS abierto según el alojamiento. Licencia de los datos: CC BY 4.0, citando «Open Salamanca» y enlazando la página de origen.",
   "license": {
@@ -82,6 +82,7 @@
         "centros-salud-capital",
         "compromisos-gobierno-municipal",
         "concejales-retribuciones",
+        "contratos-ayuntamiento-salamanca",
         "elecciones-autonomicas-2019-05",
         "elecciones-autonomicas-2022-02",
         "elecciones-europeas-2024-06",

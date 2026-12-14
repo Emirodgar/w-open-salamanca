@@ -225,6 +225,15 @@ CATALOGO = [
         "filas": presupuestos,
     },
     {
+        "archivo": "contratos-ayuntamiento-salamanca",
+        "tema": "Hacienda local",
+        "titulo": "Contratos adjudicados por el Ayuntamiento de Salamanca desde 2021",
+        "descripcion": "Cada adjudicación (contrato o lote) publicada en la Plataforma de Contratación del Sector Público por el Ayuntamiento de Salamanca y sus entidades: fecha, expediente, objeto, tipo, procedimiento, adjudicatario, importe sin IVA, número de ofertas, si es pyme y enlace a la Plataforma. Sin contratos menores; las personas físicas figuran como «Persona física».",
+        "pagina": "/contratacion-licitaciones-publicas",
+        "fuente": "Ministerio de Hacienda, datos abiertos de la Plataforma de Contratación del Sector Público",
+        "filas": lista("contratacion-salamanca.json", "contratos"),
+    },
+    {
         "archivo": "concejales-retribuciones",
         "tema": "Política",
         "titulo": "Concejales del Ayuntamiento de Salamanca y sus retribuciones de 2025",
