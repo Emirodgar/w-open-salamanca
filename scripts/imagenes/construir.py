@@ -11,7 +11,9 @@ Las fotos sin lugar quedan en el JSON sin coordenadas.
 También añade las fotos de vecinos aprobadas con moderar.py (aportaciones.json),
 que se sirven desde el Worker fotos-aportaciones. Su lugar puede ser un
 elemento de Wikidata ("lugar") o unas coordenadas propias ("coordenadas" y
-"lugar_nombre"); las que aún no tienen "desde" y "hasta" se omiten.
+"lugar_nombre"); las que aún no tienen "desde" y "hasta" se omiten. Las que
+lleva el propio portal en vez del Worker tienen "archivo": el nombre base de
+assets/img/fotos-antiguas/<archivo>.jpg y <archivo>-mini.jpg.
 
 Uso (desde la raíz del repo):
     python3 scripts/imagenes/construir.py
@@ -149,8 +151,10 @@ def main():
             "autor": f["autor"],
             "licencia": "CC BY 4.0",
             "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
-            "miniatura": f"{worker}/mini/{f['id']}",
-            "original": f"{worker}/foto/{f['id']}",
+            "miniatura": (f"/assets/img/fotos-antiguas/{f['archivo']}-mini.jpg" if f.get("archivo")
+                          else f"{worker}/mini/{f['id']}"),
+            "original": (f"/assets/img/fotos-antiguas/{f['archivo']}.jpg" if f.get("archivo")
+                         else f"{worker}/foto/{f['id']}"),
             "commons": None,
             "aportacion": True,
             "descripcion": f.get("descripcion") or None,

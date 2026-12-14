@@ -1,7 +1,7 @@
 {
  "nota": "Fotografías antiguas de Salamanca con licencia libre o en dominio público, seleccionadas a mano en Wikimedia Commons, y fotos enviadas por vecinos con licencia CC BY 4.0. El lugar de cada foto de Commons es el del monumento que muestra, con coordenadas de Wikidata; las fotos sin lugar seguro no tienen coordenadas.",
  "fuente": "Wikimedia Commons, Wikidata y aportaciones de vecinos",
- "generado": "2026-12-12",
+ "generado": "2026-12-14",
  "worker_url": "https://fotos-aportaciones.emirodgar.workers.dev",
  "lugares": {
   "Q1025650": {
@@ -87,6 +87,12 @@
    "lat": 40.96556,
    "lon": -5.67028,
    "wikidata": "https://www.wikidata.org/wiki/Q5142855"
+  },
+  "Q5740905": {
+   "nombre": "Calle de la Compañía",
+   "lat": 40.96415,
+   "lon": -5.6664,
+   "wikidata": "https://www.wikidata.org/wiki/Q5740905"
   },
   "Q5748395": {
    "nombre": "Capilla de la Vera Cruz",
@@ -1157,6 +1163,21 @@
    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
    "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Salamanque-Porche_de_la_Catedral_Nueva-19670807.jpg/500px-Salamanque-Porche_de_la_Catedral_Nueva-19670807.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "commons": "https://commons.wikimedia.org/wiki/File:Salamanque-Porche_de_la_Catedral_Nueva-19670807.jpg"
+  },
+  {
+   "titulo": "Calle de la Compañía con un coche de la Policía Local",
+   "fecha": "2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "lugar": "Q5740905",
+   "autor": "Jose Luís",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
+   "miniatura": "/assets/img/fotos-antiguas/2005-calle-compania-policia-local-mini.jpg",
+   "original": "/assets/img/fotos-antiguas/2005-calle-compania-policia-local.jpg",
+   "commons": null,
+   "aportacion": true,
+   "descripcion": null
   }
  ]
 }
