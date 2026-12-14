@@ -5283,32 +5283,6 @@
       <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
     </dcat:Distribution></dcat:distribution>
   </dcat:Dataset></dcat:dataset>
-  <dcat:dataset><dcat:Dataset rdf:about="https://opensalamanca.es/imagenes-antiguas-salamanca#dataset">
-    <dct:identifier>https://opensalamanca.es/imagenes-antiguas-salamanca#dataset</dct:identifier>
-    <dct:title xml:lang="es">Fotos antiguas de Salamanca en el mapa</dct:title>
-    <dct:description xml:lang="es">85 fotografías de Salamanca entre 1850 y 1967, todas en dominio público o con licencia libre, situadas en el monumento que muestran y filtrables por época, con su autor, su fecha y el enlace al original en Wikimedia Commons</dct:description>
-    <dcat:theme rdf:resource="http://datos.gob.es/kos/sector-publico/sector/cultura-ocio"/>
-    <dcat:keyword xml:lang="es">Cultura y Ocio</dcat:keyword>
-    <dcat:keyword xml:lang="es">Salamanca</dcat:keyword>
-    <dcat:keyword xml:lang="es">datos abiertos</dcat:keyword>
-    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-12</dct:issued>
-    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-12</dct:modified>
-    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/SPA"/>
-    <dct:publisher rdf:resource="https://opensalamanca.es/#organization"/>
-    <dct:spatial rdf:resource="http://datos.gob.es/recurso/sector-publico/territorio/Provincia/Salamanca"/>
-    <dct:spatial rdf:resource="http://www.wikidata.org/entity/Q15695"/>
-    <dct:source rdf:resource="https://commons.wikimedia.org/wiki/Category:Black_and_white_photographs_of_Salamanca"/>
-    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <dcat:landingPage rdf:resource="https://opensalamanca.es/imagenes-antiguas-salamanca"/>
-    <dcat:distribution><dcat:Distribution rdf:about="https://opensalamanca.es/imagenes-antiguas-salamanca.json">
-      <dct:title xml:lang="es">imagenes-antiguas-salamanca.json (JSON)</dct:title>
-      <dcat:accessURL rdf:resource="https://opensalamanca.es/imagenes-antiguas-salamanca"/>
-      <dcat:downloadURL rdf:resource="https://opensalamanca.es/imagenes-antiguas-salamanca.json"/>
-      <dcat:mediaType rdf:resource="http://www.iana.org/assignments/media-types/application/json"/>
-      <dct:format><dct:IMT><rdf:value>application/json</rdf:value><rdfs:label>JSON</rdfs:label></dct:IMT></dct:format>
-      <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    </dcat:Distribution></dcat:distribution>
-  </dcat:Dataset></dcat:dataset>
   <dcat:dataset><dcat:Dataset rdf:about="https://opensalamanca.es/impuestos-municipales-salamanca#dataset">
     <dct:identifier>https://opensalamanca.es/impuestos-municipales-salamanca#dataset</dct:identifier>
     <dct:title xml:lang="es">Impuestos municipales de Salamanca: tipos vigentes</dct:title>
