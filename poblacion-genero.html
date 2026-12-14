@@ -1,12 +1,15 @@
 ---
 layout: default
 title: Población de Salamanca por edad y género
-description: "Población de Salamanca por edad y género: cuántos hombres y mujeres hay en cada tramo de edad"
+description: "Mujeres y hombres empadronados en Salamanca capital desde 1996 y población por tramos de edad en 2026, con las cifras oficiales del INE"
 date: 03-09-2025
+modified: 14-12-2026
 folder: Demografia
 permalink: poblacion-genero-edad
+dataset_source: "INE, cifras oficiales del padrón (tabla 2891) y Censo anual de población (tabla 68543)"
+dataset_source_url: https://www.ine.es/jaxiT3/Tabla.htm?t=2891
+dataset_temporal: "1996/2026"
 ---
-
 
     <!-- Featured Datasets Section -->
     <section class="featured dataset" id="datos">
@@ -15,270 +18,133 @@ permalink: poblacion-genero-edad
                 <h1 class="section-title">{{ page.title }}</h1>
                 <p class="section-description">{{ page.description }}</p>
             </div>
-			
+
 			<div id="section-content">
-						
-  <canvas id="sexoChart" width="900" height="500"></canvas>
 
-  <script>
-    const ctx2 = document.getElementById('sexoChart').getContext('2d');
-    const sexoChart = new Chart(ctx2, {
-      type: 'line',
-      data: {
-        labels: [
-          '2015','2016','2017','2018','2019',
-          '2020','2021','2022','2023','2024','2025'
-        ],
-        datasets: [
-          {
-            label: 'Población Total',
-            data: [147146,146286,145266,144436,144248,144825,143549,142412,143954,144866,146094],
-            borderColor: 'rgba(75, 192, 192, 1)',
-            backgroundColor: 'rgba(75, 192, 192, 0.2)',
-            borderWidth: 2,
-            tension: 0.2,
-            fill: false,
-            pointRadius: 4
-          },
-          {
-            label: 'Mujeres',
-            data: [80489,80018,79461,79006,78904,79219,78532,77899,78743,79242,79913],
-            borderColor: 'rgba(255, 99, 132, 1)',
-            backgroundColor: 'rgba(255, 99, 132, 0.2)',
-            borderWidth: 2,
-            tension: 0.2,
-            fill: false,
-            pointRadius: 4
-          },
-          {
-            label: 'Hombres',
-            data: [66657,66268,65805,65430,65344,65606,65017,64513,65211,65624,66181],
-            borderColor: 'rgba(54, 162, 235, 1)',
-            backgroundColor: 'rgba(54, 162, 235, 0.2)',
-            borderWidth: 2,
-            tension: 0.2,
-            fill: false,
-            pointRadius: 4
-          }
-        ]
-      },
-      options: {
-        responsive: true,
-        interaction: {
-          mode: 'index',
-          intersect: false
-        },
-        plugins: {
-          tooltip: {
-            callbacks: {
-              label: function(context) {
-                return context.dataset.label + ': ' + context.raw.toLocaleString('es-ES');
-              }
-            }
-          }
-        },
-        scales: {
-          y: {
-            beginAtZero: false,
-            title: {
-              display: true,
-              text: 'Población'
-            }
-          },
-          x: {
-            title: {
-              display: true,
-              text: 'Año'
-            }
-          }
-        }
-      }
-    });
-  </script>
+				<canvas id="sexoChart" width="900" height="460"></canvas>
 
- 
-			<h2>Análisis por género</h2>
-			
-				<p>
-La <a href="/poblacion">población salmantina</a> presenta un claro predominio femenino que se mantiene estable en el tiempo. En 2021, las mujeres representaban el 54.7% (78.532 habitantes) frente al 45.3% de hombres (65.017 habitantes). Esta proporción se mantiene en 2025, con aproximadamente 79.913 mujeres y 66.181 hombres.
-</p>
+				<h2>Análisis por género</h2>
 
-<h3>Cambios netos (2015-2025):</h3>
-<ul>
-  <li>Población total: -1.052 habitantes (-0,7%)</li>
-  <li>Mujeres: -576 habitantes (-0,7%)</li>
-  <li>Hombres: -476 habitantes (-0,7%)</li>
-</ul>
+				<p>Salamanca tiene más vecinas que vecinos. El 1 de enero de 2026 había <b>80.695 mujeres y 66.289 hombres empadronados</b>: ellas son el 54,9 % de la población, 14.406 más que ellos, o 122 mujeres por cada 100 hombres. En 1996 eran el 53,0 % (113 por cada 100 hombres).</p>
 
-<h3>Períodos críticos:</h3>
-<ul>
-  <li>Mayor crecimiento anual: +1.542 habitantes en 2023 (+844 mujeres, +698 hombres)</li>
-  <li>Mayor descenso anual: -1.276 habitantes en 2021 (-687 mujeres, -589 hombres)</li>
-</ul>
+				<h3>Claves de la serie</h3>
+				<ul>
+					<li><b>Desde 1996 la ciudad ha perdido 12.241 habitantes</b>: 3.680 mujeres y 8.561 hombres. Al perder más hombres que mujeres, el peso femenino ha subido.</li>
+					<li><b>La diferencia crece con la edad.</b> En 2026 hay 26.230 mujeres de 65 años o más frente a 17.086 hombres; por debajo de 25 años hay casi tantos hombres como mujeres (15.280 y 14.897).</li>
+					<li><b>Desde 2022 crecen los dos sexos</b>: entre 2022 y 2026 se han sumado 2.735 mujeres y 1.837 hombres.</li>
+				</ul>
 
-<h3>Estabilidad estructural:</h3>
-<p>
-  La <strong>proporción por género</strong>se ha mantenido <strong>extraordinariamente estable</strong> durante toda la década, con variaciones menores al 0,1%, lo que evidencia que los factores demográficos (migraciones, <a href="/evolucion-demografica">natalidad</a>, mortalidad) han afectado por igual a ambos sexos.
-</p>
-<p>
-  La <strong>recuperación demográfica actual</strong> (2023-2025) sugiere una <strong>normalización</strong> de las dinámicas poblacionales tras el impacto excepcional de la pandemia, con ambos grupos recuperando gradualmente los niveles pre-crisis y manteniendo la estructura de género característica de la ciudad.
-</p>
+				<div id="section-table">
+				<table border="1" cellpadding="5" cellspacing="0">
+				  <thead>
+					<tr><th>Año</th><th>Población total</th><th>Mujeres</th><th>Hombres</th><th>% mujeres</th><th>% hombres</th><th>Var. total</th><th>Var. mujeres</th><th>Var. hombres</th></tr>
+				  </thead>
+				  <tbody>
+    <tr><td>1996</td><td>159.225</td><td>84.375</td><td>74.850</td><td>53,0 %</td><td>47,0 %</td><td>-</td><td>-</td><td>-</td></tr>
+    <tr><td>1998</td><td>158.457</td><td>84.053</td><td>74.404</td><td>53,0 %</td><td>47,0 %</td><td>-768</td><td>-322</td><td>-446</td></tr>
+    <tr><td>1999</td><td>158.720</td><td>84.237</td><td>74.483</td><td>53,1 %</td><td>46,9 %</td><td>+263</td><td>+184</td><td>+79</td></tr>
+    <tr><td>2000</td><td>158.556</td><td>84.253</td><td>74.303</td><td>53,1 %</td><td>46,9 %</td><td>-164</td><td>+16</td><td>-180</td></tr>
+    <tr><td>2001</td><td>158.523</td><td>84.340</td><td>74.183</td><td>53,2 %</td><td>46,8 %</td><td>-33</td><td>+87</td><td>-120</td></tr>
+    <tr><td>2002</td><td>156.006</td><td>83.139</td><td>72.867</td><td>53,3 %</td><td>46,7 %</td><td>-2.517</td><td>-1.201</td><td>-1.316</td></tr>
+    <tr><td>2003</td><td>157.906</td><td>84.106</td><td>73.800</td><td>53,3 %</td><td>46,7 %</td><td>+1.900</td><td>+967</td><td>+933</td></tr>
+    <tr><td>2004</td><td>160.415</td><td>85.659</td><td>74.756</td><td>53,4 %</td><td>46,6 %</td><td>+2.509</td><td>+1.553</td><td>+956</td></tr>
+    <tr><td>2005</td><td>160.331</td><td>85.576</td><td>74.755</td><td>53,4 %</td><td>46,6 %</td><td>-84</td><td>-83</td><td>-1</td></tr>
+    <tr><td>2006</td><td>159.754</td><td>85.405</td><td>74.349</td><td>53,5 %</td><td>46,5 %</td><td>-577</td><td>-171</td><td>-406</td></tr>
+    <tr><td>2007</td><td>155.921</td><td>83.600</td><td>72.321</td><td>53,6 %</td><td>46,4 %</td><td>-3.833</td><td>-1.805</td><td>-2.028</td></tr>
+    <tr><td>2008</td><td>155.740</td><td>83.586</td><td>72.154</td><td>53,7 %</td><td>46,3 %</td><td>-181</td><td>-14</td><td>-167</td></tr>
+    <tr><td>2009</td><td>155.619</td><td>83.571</td><td>72.048</td><td>53,7 %</td><td>46,3 %</td><td>-121</td><td>-15</td><td>-106</td></tr>
+    <tr><td>2010</td><td>154.462</td><td>83.148</td><td>71.314</td><td>53,8 %</td><td>46,2 %</td><td>-1.157</td><td>-423</td><td>-734</td></tr>
+    <tr><td>2011</td><td>153.472</td><td>82.732</td><td>70.740</td><td>53,9 %</td><td>46,1 %</td><td>-990</td><td>-416</td><td>-574</td></tr>
+    <tr><td>2012</td><td>152.048</td><td>82.013</td><td>70.035</td><td>53,9 %</td><td>46,1 %</td><td>-1.424</td><td>-719</td><td>-705</td></tr>
+    <tr><td>2013</td><td>149.528</td><td>80.841</td><td>68.687</td><td>54,1 %</td><td>45,9 %</td><td>-2.520</td><td>-1.172</td><td>-1.348</td></tr>
+    <tr><td>2014</td><td>148.042</td><td>80.257</td><td>67.785</td><td>54,2 %</td><td>45,8 %</td><td>-1.486</td><td>-584</td><td>-902</td></tr>
+    <tr><td>2015</td><td>146.438</td><td>79.580</td><td>66.858</td><td>54,3 %</td><td>45,7 %</td><td>-1.604</td><td>-677</td><td>-927</td></tr>
+    <tr><td>2016</td><td>144.949</td><td>78.932</td><td>66.017</td><td>54,5 %</td><td>45,5 %</td><td>-1.489</td><td>-648</td><td>-841</td></tr>
+    <tr><td>2017</td><td>144.436</td><td>78.734</td><td>65.702</td><td>54,5 %</td><td>45,5 %</td><td>-513</td><td>-198</td><td>-315</td></tr>
+    <tr><td>2018</td><td>143.978</td><td>78.700</td><td>65.278</td><td>54,7 %</td><td>45,3 %</td><td>-458</td><td>-34</td><td>-424</td></tr>
+    <tr><td>2019</td><td>144.228</td><td>78.869</td><td>65.359</td><td>54,7 %</td><td>45,3 %</td><td>+250</td><td>+169</td><td>+81</td></tr>
+    <tr><td>2020</td><td>144.825</td><td>79.164</td><td>65.661</td><td>54,7 %</td><td>45,3 %</td><td>+597</td><td>+295</td><td>+302</td></tr>
+    <tr><td>2021</td><td>143.269</td><td>78.402</td><td>64.867</td><td>54,7 %</td><td>45,3 %</td><td>-1.556</td><td>-762</td><td>-794</td></tr>
+    <tr><td>2022</td><td>142.412</td><td>77.960</td><td>64.452</td><td>54,7 %</td><td>45,3 %</td><td>-857</td><td>-442</td><td>-415</td></tr>
+    <tr><td>2023</td><td>143.954</td><td>78.919</td><td>65.035</td><td>54,8 %</td><td>45,2 %</td><td>+1.542</td><td>+959</td><td>+583</td></tr>
+    <tr><td>2024</td><td>144.866</td><td>79.580</td><td>65.286</td><td>54,9 %</td><td>45,1 %</td><td>+912</td><td>+661</td><td>+251</td></tr>
+    <tr><td>2025</td><td>146.110</td><td>80.257</td><td>65.853</td><td>54,9 %</td><td>45,1 %</td><td>+1.244</td><td>+677</td><td>+567</td></tr>
+    <tr><td>2026</td><td>146.984</td><td>80.695</td><td>66.289</td><td>54,9 %</td><td>45,1 %</td><td>+874</td><td>+438</td><td>+436</td></tr>
+				  </tbody>
+				</table>
+				<p><small>Fuente: INE, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=2891" target="_blank" rel="noopener">cifras oficiales del padrón, tabla 2891</a>, a 1 de enero. En 1997 no hubo revisión del padrón; la variación de 1998 se mide desde 1996.</small></p>
+				</div>
 
-<div id="section-table">
-<table border="1" cellpadding="5" cellspacing="0">
-  <thead>
-    <tr>
-      <th>Año</th>
-      <th>Población Total</th>
-      <th>Mujeres</th>
-      <th>Hombres</th>
-      <th>% Mujeres</th>
-      <th>% Hombres</th>
-      <th>Var. Anual Total</th>
-      <th>Var. Anual Mujeres</th>
-      <th>Var. Anual Hombres</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td>2015</td><td>147.146</td><td>80.489</td><td>66.657</td><td>54,7%</td><td>45,3%</td><td>-</td><td>-</td><td>-</td></tr>
-    <tr><td>2016</td><td>146.286</td><td>80.018</td><td>66.268</td><td>54,7%</td><td>45,3%</td><td>-860</td><td>-471</td><td>-389</td></tr>
-    <tr><td>2017</td><td>145.266</td><td>79.461</td><td>65.805</td><td>54,7%</td><td>45,3%</td><td>-1.020</td><td>-557</td><td>-463</td></tr>
-    <tr><td>2018</td><td>144.436</td><td>79.006</td><td>65.430</td><td>54,7%</td><td>45,3%</td><td>-830</td><td>-455</td><td>-375</td></tr>
-    <tr><td>2019</td><td>144.248</td><td>78.904</td><td>65.344</td><td>54,7%</td><td>45,3%</td><td>-188</td><td>-102</td><td>-86</td></tr>
-    <tr><td>2020</td><td>144.825</td><td>79.219</td><td>65.606</td><td>54,7%</td><td>45,3%</td><td>+577</td><td>+315</td><td>+262</td></tr>
-    <tr><td>2021</td><td>143.549</td><td>78.532</td><td>65.017</td><td>54,7%</td><td>45,3%</td><td>-1.276</td><td>-687</td><td>-589</td></tr>
-    <tr><td>2022</td><td>142.412</td><td>77.899</td><td>64.513</td><td>54,7%</td><td>45,3%</td><td>-1.137</td><td>-633</td><td>-504</td></tr>
-    <tr><td>2023</td><td>143.954</td><td>78.743</td><td>65.211</td><td>54,7%</td><td>45,3%</td><td>+1.542</td><td>+844</td><td>+698</td></tr>
-    <tr><td>2024</td><td>144.866</td><td>79.242</td><td>65.624</td><td>54,7%</td><td>45,3%</td><td>+912</td><td>+499</td><td>+413</td></tr>
-    <tr><td>2025</td><td>146.094</td><td>79.913</td><td>66.181</td><td>54,7%</td><td>45,3%</td><td>+1.228</td><td>+671</td><td>+557</td></tr>
-  </tbody>
-</table>
-</div>
+				<h2>Análisis por edad</h2>
 
+				<p>La población de Salamanca está envejecida. Según el censo anual del INE a 1 de enero de 2026, el <b>29,5 % de los vecinos tiene 65 años o más</b> (43.316 personas), mientras que el 20,6 % tiene menos de 25 (30.177). Hay 1,4 mayores por cada menor de 25 años; en 2021 eran 1,3.</p>
 
-<h2>Análisis por edad</h2>
+				<h3>Indicadores demográficos de 2026</h3>
+				<ul>
+					<li>Menores de 25 años: 30.177 habitantes (20,6 %)</li>
+					<li>De 25 a 64 años: 73.329 habitantes (49,9 %)</li>
+					<li>65 años o más: 43.316 habitantes (29,5 %)</li>
+					<li>Mayores por cada menor de 25 años: 1,4</li>
+					<li>Tasa de dependencia (menores de 16 y mayores de 64 por cada 100 personas de 16 a 64): 68,5 %</li>
+				</ul>
 
-<p>
-El análisis por franjas de edad revela una <a href="/poblacion-demografia">estructura poblacional envejecida</a>. Los datos de 2021 muestran que el 27.6% de la población tiene 65 años o más (39.668 habitantes), mientras que solo el 20.7% tiene menos de 25 años (29.706 habitantes). Esta distribución evidencia un índice de envejecimiento de 1.3, lo que significa que hay 1.3 personas mayores por cada joven.
-</p>
+				<canvas id="edadChart" width="900" height="460"></canvas>
 
-<h3>Indicadores demográficos clave</h3>
+				<p>La evolución de las edades año a año, con la pirámide de cada año desde 1998, está en la <a href="/maquina-del-tiempo-salamanca">máquina del tiempo de Salamanca</a>. Para la evolución del total de habitantes, consulta la <a href="/poblacion">población de Salamanca desde 1996</a>, y para el reparto por barrios, la <a href="/poblacion-demografia">estructura demográfica por barrios</a>.</p>
 
-<ul>
-  <li>Jóvenes (0-24 años): 29.706 habitantes (20.7%)</li>
-  <li>Adultos (25-64 años): 74.175 habitantes (51.7%)</li>
-  <li>Mayores (65+ años): 39.668 habitantes (27.6%)</li>
-  <li>Índice de envejecimiento: 1.3 mayores por cada joven</li>
-  <li>Dependencia demográfica: 93.5%</li>
-</ul>
+				<div id="section-table">
+				<table border="1" cellpadding="5" cellspacing="0">
+				  <thead>
+					<tr><th>Franja de edad</th><th>Total</th><th>Mujeres</th><th>Hombres</th><th>% del total</th></tr>
+				  </thead>
+				  <tbody>
+    <tr><td>Menos de 12 años</td><td>11.568</td><td>5.674</td><td>5.894</td><td>7,9 %</td></tr>
+    <tr><td>12 a 17 años</td><td>7.488</td><td>3.612</td><td>3.876</td><td>5,1 %</td></tr>
+    <tr><td>18 a 24 años</td><td>11.121</td><td>5.611</td><td>5.510</td><td>7,6 %</td></tr>
+    <tr><td>25 a 29 años</td><td>8.218</td><td>4.143</td><td>4.075</td><td>5,6 %</td></tr>
+    <tr><td>30 a 34 años</td><td>7.709</td><td>3.911</td><td>3.798</td><td>5,3 %</td></tr>
+    <tr><td>35 a 39 años</td><td>7.755</td><td>4.089</td><td>3.666</td><td>5,3 %</td></tr>
+    <tr><td>40 a 44 años</td><td>8.556</td><td>4.516</td><td>4.040</td><td>5,8 %</td></tr>
+    <tr><td>45 a 49 años</td><td>9.719</td><td>5.260</td><td>4.459</td><td>6,6 %</td></tr>
+    <tr><td>50 a 54 años</td><td>10.047</td><td>5.530</td><td>4.517</td><td>6,8 %</td></tr>
+    <tr><td>55 a 59 años</td><td>10.573</td><td>5.971</td><td>4.602</td><td>7,2 %</td></tr>
+    <tr><td>60 a 64 años</td><td>10.752</td><td>6.030</td><td>4.722</td><td>7,3 %</td></tr>
+    <tr><td>65 años o más</td><td>43.316</td><td>26.230</td><td>17.086</td><td>29,5 %</td></tr>
+				  </tbody>
+				</table>
+				<p><small>Fuente: INE, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=68543" target="_blank" rel="noopener">Censo anual de población, tabla 68543</a>, a 1 de enero de 2026. El censo anual da 146.822 habitantes, algo distinto de los 146.984 del padrón, porque son estadísticas diferentes.</small></p>
+				</div>
 
+				<p class="bus-map-nota">Una versión anterior de esta página tenía una serie por sexo de 2015 a 2025 que no coincidía con la del INE (el porcentaje de mujeres era exactamente el mismo todos los años). Se sustituyó por las cifras oficiales en diciembre de 2026. La tabla de edades de 2021 que había antes sí coincidía con el censo anual y se ha actualizado a 2026.</p>
 
-<canvas id="edadChart" width="900" height="500"></canvas>
-
-  <script>
-    const ctx = document.getElementById('edadChart').getContext('2d');
-    const edadChart = new Chart(ctx, {
-      type: 'bar',
-      data: {
-        labels: [
-          'Menos de 12 años', '12 a 17 años', '18 a 24 años',
-          '25 a 29 años', '30 a 34 años', '35 a 39 años',
-          '40 a 44 años', '45 a 49 años', '50 a 54 años',
-          '55 a 59 años', '60 a 64 años', '65 años o más'
-        ],
-        datasets: [
-          {
-            label: 'Mujeres',
-            data: [6106, 3790, 4725, 3672, 3768, 4327, 5022, 5351, 5841, 5994, 5997, 23939],
-            backgroundColor: 'rgba(255, 99, 132, 0.7)'
-          },
-          {
-            label: 'Hombres',
-            data: [6463, 3881, 4741, 3464, 3550, 3945, 4390, 4507, 4716, 4903, 4728, 15729],
-            backgroundColor: 'rgba(54, 162, 235, 0.7)'
-          }
-        ]
-      },
-      options: {
-        responsive: true,
-        plugins: {
-          tooltip: {
-            callbacks: {
-              label: function(context) {
-                return context.dataset.label + ': ' + context.raw.toLocaleString('es-ES');
-              }
-            }
-          }
-        },
-        scales: {
-          x: {
-            stacked: true,
-            title: {
-              display: true,
-              text: 'Franja de edad'
-            }
-          },
-          y: {
-            stacked: true,
-            beginAtZero: true,
-            title: {
-              display: true,
-              text: 'Población'
-            }
-          }
-        }
-      }
-    });
-  </script>
-
-
-
-<ul>
-<li><b>Período de descenso (2015-2022)</b>: Salamanca perdió aproximadamente 4.734 habitantes, con el punto más bajo en 2022 con 142.412 residentes. Este descenso se intensificó durante la pandemia de COVID-19, que tuvo un impacto significativo en la dinámica poblacional.</li>
-
-<li><b>Recuperación reciente (2023-2025)</b>: La ciudad ha experimentado un crecimiento sostenido por tercer año consecutivo, sumando 3.682 habitantes en este período. El incremento de 1.228 personas en 2025 representa el mejor dato del padrón desde 2015.</li>
-</ul>
-
-<div id="section-table">
-
-<table border="1" cellpadding="5" cellspacing="0">
-  <thead>
-    <tr>
-      <th>Franja de Edad</th>
-      <th>Total</th>
-      <th>Mujeres</th>
-      <th>Hombres</th>
-      <th>% del Total</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td>Menos de 12 años</td><td>12.569</td><td>6.106</td><td>6.463</td><td>8.8%</td></tr>
-    <tr><td>12 a 17 años</td><td>7.671</td><td>3.790</td><td>3.881</td><td>5.3%</td></tr>
-    <tr><td>18 a 24 años</td><td>9.466</td><td>4.725</td><td>4.741</td><td>6.6%</td></tr>
-    <tr><td>25 a 29 años</td><td>7.136</td><td>3.672</td><td>3.464</td><td>5.0%</td></tr>
-    <tr><td>30 a 34 años</td><td>7.318</td><td>3.768</td><td>3.550</td><td>5.1%</td></tr>
-    <tr><td>35 a 39 años</td><td>8.272</td><td>4.327</td><td>3.945</td><td>5.8%</td></tr>
-    <tr><td>40 a 44 años</td><td>9.412</td><td>5.022</td><td>4.390</td><td>6.6%</td></tr>
-    <tr><td>45 a 49 años</td><td>9.858</td><td>5.351</td><td>4.507</td><td>6.9%</td></tr>
-    <tr><td>50 a 54 años</td><td>10.557</td><td>5.841</td><td>4.716</td><td>7.4%</td></tr>
-    <tr><td>55 a 59 años</td><td>10.897</td><td>5.994</td><td>4.903</td><td>7.6%</td></tr>
-    <tr><td>60 a 64 años</td><td>10.725</td><td>5.997</td><td>4.728</td><td>7.5%</td></tr>
-    <tr><td>65 años o más</td><td>39.668</td><td>23.939</td><td>15.729</td><td>27.6%</td></tr>
-  </tbody>
-</table>
-
-</div>
-
-
-			
 			</div>
-			
-			
-			
+
 			{% include categories.html %}
-            
+
         </div>
     </section>
 
-
-
+	<script>
+	(function () {
+		const fmt = v => v.toLocaleString('es-ES');
+		new Chart(document.getElementById('sexoChart').getContext('2d'), {
+			type: 'line',
+			data: { labels: [1996, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026], datasets: [
+				{ label: 'Mujeres', data: [84375, 84053, 84237, 84253, 84340, 83139, 84106, 85659, 85576, 85405, 83600, 83586, 83571, 83148, 82732, 82013, 80841, 80257, 79580, 78932, 78734, 78700, 78869, 79164, 78402, 77960, 78919, 79580, 80257, 80695], borderColor: '#E76F51', backgroundColor: 'rgba(231,111,81,0.15)', borderWidth: 2, tension: 0.2, pointRadius: 3 },
+				{ label: 'Hombres', data: [74850, 74404, 74483, 74303, 74183, 72867, 73800, 74756, 74755, 74349, 72321, 72154, 72048, 71314, 70740, 70035, 68687, 67785, 66858, 66017, 65702, 65278, 65359, 65661, 64867, 64452, 65035, 65286, 65853, 66289], borderColor: '#2B8CBE', backgroundColor: 'rgba(43,140,190,0.15)', borderWidth: 2, tension: 0.2, pointRadius: 3 }
+			] },
+			options: { responsive: true, interaction: { mode: 'index', intersect: false },
+				plugins: { tooltip: { callbacks: { label: c => c.dataset.label + ': ' + fmt(c.raw) } } },
+				scales: { y: { beginAtZero: false, title: { display: true, text: 'Empadronados' }, ticks: { callback: fmt } }, x: { title: { display: true, text: 'Año (1 de enero)' } } } }
+		});
+		new Chart(document.getElementById('edadChart').getContext('2d'), {
+			type: 'bar',
+			data: { labels: ["Menos de 12 años", "12 a 17 años", "18 a 24 años", "25 a 29 años", "30 a 34 años", "35 a 39 años", "40 a 44 años", "45 a 49 años", "50 a 54 años", "55 a 59 años", "60 a 64 años", "65 años o más"], datasets: [
+				{ label: 'Mujeres', data: [5674, 3612, 5611, 4143, 3911, 4089, 4516, 5260, 5530, 5971, 6030, 26230], backgroundColor: 'rgba(231,111,81,0.8)' },
+				{ label: 'Hombres', data: [5894, 3876, 5510, 4075, 3798, 3666, 4040, 4459, 4517, 4602, 4722, 17086], backgroundColor: 'rgba(43,140,190,0.8)' }
+			] },
+			options: { responsive: true, plugins: { tooltip: { callbacks: { label: c => c.dataset.label + ': ' + fmt(c.raw) } } },
+				scales: { x: { stacked: true, title: { display: true, text: 'Franja de edad (2026)' } }, y: { stacked: true, beginAtZero: true, title: { display: true, text: 'Habitantes' }, ticks: { callback: fmt } } } }
+		});
+	})();
+	</script>

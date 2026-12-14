@@ -1,0 +1,33 @@
+/* Máquina del tiempo de Salamanca: /maquina-del-tiempo-salamanca y /maquina-del-tiempo/<año> */
+.mt-nav { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin:0 0 1.2em; }
+.mt-nav-paso { min-width:5em; font-weight:700; }
+.mt-nav-paso[rel="next"] { text-align:right; }
+.mt-nav-sel { display:flex; align-items:center; gap:8px; }
+.mt-nav-sel select { width:auto; }
+.mt-cifras { display:grid; grid-template-columns:repeat(auto-fit, minmax(170px, 1fr)); gap:12px; margin:0 0 1.4em; }
+.mt-cifras > div { border:1px solid #d9dee6; border-radius:6px; padding:12px 14px; background:#fafbfc; }
+.mt-cifras dt { font-size:.85em; color:#5b6778; }
+.mt-cifras dd { margin:4px 0 2px; font-size:1.7em; font-weight:700; color:var(--primary-color, #2C5F2D); line-height:1.1; }
+.mt-cifras dd.mt-vuelo { font-size:1.3em; }
+.mt-cifras span { font-size:.8em; color:#5b6778; }
+.edif-leyenda { display:flex; flex-wrap:wrap; gap:6px 12px; margin-top:8px; font-size:0.85em; }
+.edif-leyenda span { display:inline-flex; align-items:center; gap:4px; }
+.edif-leyenda i { width:12px; height:12px; border-radius:2px; display:inline-block; }
+.edif-boton { margin-top:8px; padding:4px 10px; border:1px solid var(--primary-color, #2C5F2D); background:#fff; color:var(--primary-color, #2C5F2D); border-radius:4px; cursor:pointer; }
+/* Portada */
+.mt-entrada { display:flex; flex-wrap:wrap; align-items:center; gap:10px; background:#eef6ff; border:1px solid #c9dcf3; border-radius:6px; padding:14px 16px; margin:0 0 1.4em; font-size:1.08em; }
+.mt-entrada input { width:6em; padding:6px 8px; font-size:1em; border:1px solid #b9c4d2; border-radius:4px; }
+.mt-entrada button { padding:6px 14px; font-size:1em; border:0; border-radius:4px; background:var(--primary-color, #2C5F2D); color:#fff; cursor:pointer; }
+.mt-entrada small { flex-basis:100%; color:#5b6778; font-size:.8em; }
+.mt-decadas h3 { margin:1em 0 .4em; }
+.mt-anios { display:flex; flex-wrap:wrap; gap:6px; list-style:none; padding:0; margin:0; }
+.mt-anios a { display:inline-block; min-width:3.6em; text-align:center; padding:4px 6px; border:1px solid #d9dee6; border-radius:4px; text-decoration:none; }
+.mt-anios a:hover, .mt-anios a:focus { background:var(--primary-color, #2C5F2D); color:#fff; }
+@media (max-width:600px) {
+	.mt-nav { display:grid; grid-template-columns:1fr 1fr; }
+	.mt-nav-sel { grid-column:1 / -1; order:-1; justify-content:center; }
+	.mt-cifras { grid-template-columns:1fr 1fr; gap:8px; }
+	.mt-cifras > div { padding:10px; }
+	.mt-cifras dd { font-size:1.35em; }
+	.mt-cifras dd.mt-vuelo { font-size:1.1em; }
+}

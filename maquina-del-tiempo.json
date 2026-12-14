@@ -1,0 +1,6441 @@
+{
+ "titulo": "Máquina del tiempo de Salamanca",
+ "fecha_proceso": "14-12-2026",
+ "fuente": {
+  "edificios": "Catastro (Dirección General del Catastro), conjunto INSPIRE de edificios del municipio 37900, versión de agosto de 2026",
+  "fotos_aereas": "Instituto Geográfico Nacional, PNOA histórico y PNOA máxima actualidad (CC BY 4.0 scne.es)",
+  "barrios": "Límites aproximados de barrios (OpenStreetMap), los mismos del mapa de capas",
+  "censos": "INE, Alteraciones de los municipios en los Censos de Población desde 1842 (municipio 37274)",
+  "padron": "INE, cifras oficiales de población de los municipios, tabla 2891 (1996-2026; en 1997 no hubo revisión del padrón)",
+  "edades": "INE, Estadística del Padrón Continuo, población por sexo, municipios y edad en grupos quinquenales (1998-2019), y Censo anual de población, tabla 68543 (2021-2026)"
+ },
+ "metodo": {
+  "en_pie": "Edificios que figuran hoy en el Catastro con año de construcción igual o anterior al año elegido. Los edificios derribados no están en el Catastro, así que no cuentan.",
+  "anio": "Año de construcción del Catastro. En edificios rehabilitados por completo puede ser el de la rehabilitación. Antes de 1960 muchos años están redondeados a la década.",
+  "ventana": "Edificios fechados en los 10 años que terminan en el año elegido, por barrio (ordenados por viviendas).",
+  "vuelo": "Vuelo del IGN que cubre la capital con la fecha más cercana al año elegido.",
+  "poblacion": "Hasta 1991, censos decenales (población de hecho: presentes el día del censo; de derecho: residentes). Desde 1996, padrón a 1 de enero. Los años sin recuento no se estiman.",
+  "edades": "Grupos de cinco años; 85+ agrupa a partir de 85. En 2020 no hay fichero de edades por municipio publicado en la misma serie. Desde 2021 el censo anual da cifras algo distintas del padrón (unos cientos de personas)."
+ },
+ "totales": {
+  "edificios_con_anio": 9424,
+  "edificios_sin_anio": 92,
+  "viviendas_con_anio": 92317
+ },
+ "serie_poblacion": [
+  {
+   "anio": 1900,
+   "valor": 25019,
+   "tipo": "censo"
+  },
+  {
+   "anio": 1910,
+   "valor": 30021,
+   "tipo": "censo"
+  },
+  {
+   "anio": 1920,
+   "valor": 32005,
+   "tipo": "censo"
+  },
+  {
+   "anio": 1930,
+   "valor": 43953,
+   "tipo": "censo"
+  },
+  {
+   "anio": 1940,
+   "valor": 64775,
+   "tipo": "censo"
+  },
+  {
+   "anio": 1950,
+   "valor": 74223,
+   "tipo": "censo"
+  },
+  {
+   "anio": 1960,
+   "valor": 87338,
+   "tipo": "censo"
+  },
+  {
+   "anio": 1970,
+   "valor": 122241,
+   "tipo": "censo"
+  },
+  {
+   "anio": 1981,
+   "valor": 153981,
+   "tipo": "censo"
+  },
+  {
+   "anio": 1991,
+   "valor": 162888,
+   "tipo": "censo"
+  },
+  {
+   "anio": 1996,
+   "valor": 159225,
+   "tipo": "padron"
+  },
+  {
+   "anio": 1998,
+   "valor": 158457,
+   "tipo": "padron"
+  },
+  {
+   "anio": 1999,
+   "valor": 158720,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2000,
+   "valor": 158556,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2001,
+   "valor": 158523,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2002,
+   "valor": 156006,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2003,
+   "valor": 157906,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2004,
+   "valor": 160415,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2005,
+   "valor": 160331,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2006,
+   "valor": 159754,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2007,
+   "valor": 155921,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2008,
+   "valor": 155740,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2009,
+   "valor": 155619,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2010,
+   "valor": 154462,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2011,
+   "valor": 153472,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2012,
+   "valor": 152048,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2013,
+   "valor": 149528,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2014,
+   "valor": 148042,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2015,
+   "valor": 146438,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2016,
+   "valor": 144949,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2017,
+   "valor": 144436,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2018,
+   "valor": 143978,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2019,
+   "valor": 144228,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2020,
+   "valor": 144825,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2021,
+   "valor": 143269,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2022,
+   "valor": 142412,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2023,
+   "valor": 143954,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2024,
+   "valor": 144866,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2025,
+   "valor": 146110,
+   "tipo": "padron"
+  },
+  {
+   "anio": 2026,
+   "valor": 146984,
+   "tipo": "padron"
+  }
+ ],
+ "censos": {
+  "1842": {
+   "hecho": null,
+   "derecho": 13786,
+   "hogares": 2867
+  },
+  "1857": {
+   "hecho": 15213,
+   "derecho": null,
+   "hogares": 3408
+  },
+  "1860": {
+   "hecho": 15906,
+   "derecho": null,
+   "hogares": 3789
+  },
+  "1877": {
+   "hecho": 18007,
+   "derecho": 19491,
+   "hogares": 4361
+  },
+  "1887": {
+   "hecho": 22199,
+   "derecho": 23041,
+   "hogares": 5181
+  },
+  "1897": {
+   "hecho": 24156,
+   "derecho": 23749,
+   "hogares": 5503
+  },
+  "1900": {
+   "hecho": 25690,
+   "derecho": 25019,
+   "hogares": 5823
+  },
+  "1910": {
+   "hecho": 29830,
+   "derecho": 30021,
+   "hogares": 6745
+  },
+  "1920": {
+   "hecho": 32414,
+   "derecho": 32005,
+   "hogares": 6989
+  },
+  "1930": {
+   "hecho": 46867,
+   "derecho": 43953,
+   "hogares": 10031
+  },
+  "1940": {
+   "hecho": 71872,
+   "derecho": 64775,
+   "hogares": 14939
+  },
+  "1950": {
+   "hecho": 80239,
+   "derecho": 74223,
+   "hogares": 19592
+  },
+  "1960": {
+   "hecho": 90498,
+   "derecho": 87338,
+   "hogares": 21575
+  },
+  "1970": {
+   "hecho": 125220,
+   "derecho": 122241,
+   "hogares": 35408
+  },
+  "1981": {
+   "hecho": 167131,
+   "derecho": 153981,
+   "hogares": 45563
+  },
+  "1991": {
+   "hecho": 186322,
+   "derecho": 162888,
+   "hogares": 50275
+  },
+  "2001": {
+   "hecho": null,
+   "derecho": 156368,
+   "hogares": 56320
+  },
+  "2011": {
+   "hecho": null,
+   "derecho": 151658,
+   "hogares": 64590
+  },
+  "2021": {
+   "hecho": null,
+   "derecho": 143549,
+   "hogares": 63989
+  }
+ },
+ "nota_censos": "Entre el Censo de 1970 y el anterior, crece el término del municipio porque incorpora a 37507 (Tejares)",
+ "anios": [
+  {
+   "anio": 1950,
+   "edificios": {
+    "en_pie": 1331,
+    "pct_en_pie": 14.1,
+    "viviendas": 2705,
+    "pct_viviendas": 2.9,
+    "fechados_ese_anio": 340,
+    "viviendas_ese_anio": 949,
+    "ventana_desde": 1941,
+    "edificios_ventana": 478,
+    "viviendas_ventana": 1430,
+    "barrios_ventana": [
+     {
+      "barrio": "Centro",
+      "edificios": 80,
+      "viviendas": 352
+     },
+     {
+      "barrio": "Vidal",
+      "edificios": 44,
+      "viviendas": 241
+     },
+     {
+      "barrio": "Carmen",
+      "edificios": 54,
+      "viviendas": 209
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "AMS_1956-1957",
+    "nombre": "vuelo americano de 1956-1957",
+    "desde": 1956,
+    "hasta": 1957,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 6
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": {
+     "hecho": 80239,
+     "derecho": 74223,
+     "hogares": 19592
+    },
+    "edades": null,
+    "sin_tejares": true
+   }
+  },
+  {
+   "anio": 1951,
+   "edificios": {
+    "en_pie": 1367,
+    "pct_en_pie": 14.5,
+    "viviendas": 2867,
+    "pct_viviendas": 3.1,
+    "fechados_ese_anio": 36,
+    "viviendas_ese_anio": 162,
+    "ventana_desde": 1942,
+    "edificios_ventana": 511,
+    "viviendas_ventana": 1586,
+    "barrios_ventana": [
+     {
+      "barrio": "Centro",
+      "edificios": 85,
+      "viviendas": 373
+     },
+     {
+      "barrio": "Vidal",
+      "edificios": 45,
+      "viviendas": 247
+     },
+     {
+      "barrio": "Carmen",
+      "edificios": 54,
+      "viviendas": 209
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "AMS_1956-1957",
+    "nombre": "vuelo americano de 1956-1957",
+    "desde": 1956,
+    "hasta": 1957,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 5
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1950,
+     "valor": 74223,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1960,
+     "valor": 87338,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": true
+   }
+  },
+  {
+   "anio": 1952,
+   "edificios": {
+    "en_pie": 1395,
+    "pct_en_pie": 14.8,
+    "viviendas": 2944,
+    "pct_viviendas": 3.2,
+    "fechados_ese_anio": 28,
+    "viviendas_ese_anio": 77,
+    "ventana_desde": 1943,
+    "edificios_ventana": 535,
+    "viviendas_ventana": 1655,
+    "barrios_ventana": [
+     {
+      "barrio": "Centro",
+      "edificios": 88,
+      "viviendas": 402
+     },
+     {
+      "barrio": "Vidal",
+      "edificios": 49,
+      "viviendas": 270
+     },
+     {
+      "barrio": "Carmen",
+      "edificios": 54,
+      "viviendas": 209
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "AMS_1956-1957",
+    "nombre": "vuelo americano de 1956-1957",
+    "desde": 1956,
+    "hasta": 1957,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 4
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1950,
+     "valor": 74223,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1960,
+     "valor": 87338,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": true
+   }
+  },
+  {
+   "anio": 1953,
+   "edificios": {
+    "en_pie": 1721,
+    "pct_en_pie": 18.3,
+    "viviendas": 3601,
+    "pct_viviendas": 3.9,
+    "fechados_ese_anio": 326,
+    "viviendas_ese_anio": 657,
+    "ventana_desde": 1944,
+    "edificios_ventana": 857,
+    "viviendas_ventana": 2305,
+    "barrios_ventana": [
+     {
+      "barrio": "La Vega",
+      "edificios": 300,
+      "viviendas": 484
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 89,
+      "viviendas": 411
+     },
+     {
+      "barrio": "Vidal",
+      "edificios": 49,
+      "viviendas": 270
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "AMS_1956-1957",
+    "nombre": "vuelo americano de 1956-1957",
+    "desde": 1956,
+    "hasta": 1957,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 3
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1950,
+     "valor": 74223,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1960,
+     "valor": 87338,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": true
+   }
+  },
+  {
+   "anio": 1954,
+   "edificios": {
+    "en_pie": 1823,
+    "pct_en_pie": 19.3,
+    "viviendas": 3917,
+    "pct_viviendas": 4.2,
+    "fechados_ese_anio": 102,
+    "viviendas_ese_anio": 316,
+    "ventana_desde": 1945,
+    "edificios_ventana": 947,
+    "viviendas_ventana": 2563,
+    "barrios_ventana": [
+     {
+      "barrio": "La Vega",
+      "edificios": 348,
+      "viviendas": 547
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 91,
+      "viviendas": 460
+     },
+     {
+      "barrio": "Vidal",
+      "edificios": 64,
+      "viviendas": 357
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "AMS_1956-1957",
+    "nombre": "vuelo americano de 1956-1957",
+    "desde": 1956,
+    "hasta": 1957,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 2
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1950,
+     "valor": 74223,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1960,
+     "valor": 87338,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": true
+   }
+  },
+  {
+   "anio": 1955,
+   "edificios": {
+    "en_pie": 1937,
+    "pct_en_pie": 20.6,
+    "viviendas": 4105,
+    "pct_viviendas": 4.4,
+    "fechados_ese_anio": 114,
+    "viviendas_ese_anio": 188,
+    "ventana_desde": 1946,
+    "edificios_ventana": 1026,
+    "viviendas_ventana": 2664,
+    "barrios_ventana": [
+     {
+      "barrio": "La Vega",
+      "edificios": 423,
+      "viviendas": 621
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 82,
+      "viviendas": 436
+     },
+     {
+      "barrio": "Vidal",
+      "edificios": 65,
+      "viviendas": 359
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "AMS_1956-1957",
+    "nombre": "vuelo americano de 1956-1957",
+    "desde": 1956,
+    "hasta": 1957,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 1
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1950,
+     "valor": 74223,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1960,
+     "valor": 87338,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": true
+   }
+  },
+  {
+   "anio": 1956,
+   "edificios": {
+    "en_pie": 2006,
+    "pct_en_pie": 21.3,
+    "viviendas": 4293,
+    "pct_viviendas": 4.7,
+    "fechados_ese_anio": 69,
+    "viviendas_ese_anio": 188,
+    "ventana_desde": 1947,
+    "edificios_ventana": 1089,
+    "viviendas_ventana": 2814,
+    "barrios_ventana": [
+     {
+      "barrio": "La Vega",
+      "edificios": 423,
+      "viviendas": 621
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 88,
+      "viviendas": 449
+     },
+     {
+      "barrio": "Vidal",
+      "edificios": 65,
+      "viviendas": 359
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "AMS_1956-1957",
+    "nombre": "vuelo americano de 1956-1957",
+    "desde": 1956,
+    "hasta": 1957,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1950,
+     "valor": 74223,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1960,
+     "valor": 87338,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": true
+   }
+  },
+  {
+   "anio": 1957,
+   "edificios": {
+    "en_pie": 2039,
+    "pct_en_pie": 21.6,
+    "viviendas": 4488,
+    "pct_viviendas": 4.9,
+    "fechados_ese_anio": 33,
+    "viviendas_ese_anio": 195,
+    "ventana_desde": 1948,
+    "edificios_ventana": 1110,
+    "viviendas_ventana": 2979,
+    "barrios_ventana": [
+     {
+      "barrio": "La Vega",
+      "edificios": 423,
+      "viviendas": 621
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 89,
+      "viviendas": 470
+     },
+     {
+      "barrio": "Vidal",
+      "edificios": 69,
+      "viviendas": 401
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "AMS_1956-1957",
+    "nombre": "vuelo americano de 1956-1957",
+    "desde": 1956,
+    "hasta": 1957,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1950,
+     "valor": 74223,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1960,
+     "valor": 87338,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": true
+   }
+  },
+  {
+   "anio": 1958,
+   "edificios": {
+    "en_pie": 2119,
+    "pct_en_pie": 22.5,
+    "viviendas": 5065,
+    "pct_viviendas": 5.5,
+    "fechados_ese_anio": 80,
+    "viviendas_ese_anio": 577,
+    "ventana_desde": 1949,
+    "edificios_ventana": 1168,
+    "viviendas_ventana": 3472,
+    "barrios_ventana": [
+     {
+      "barrio": "La Vega",
+      "edificios": 423,
+      "viviendas": 621
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 93,
+      "viviendas": 530
+     },
+     {
+      "barrio": "Vidal",
+      "edificios": 79,
+      "viviendas": 462
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "AMS_1956-1957",
+    "nombre": "vuelo americano de 1956-1957",
+    "desde": 1956,
+    "hasta": 1957,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 1
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1950,
+     "valor": 74223,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1960,
+     "valor": 87338,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": true
+   }
+  },
+  {
+   "anio": 1959,
+   "edificios": {
+    "en_pie": 2263,
+    "pct_en_pie": 24.0,
+    "viviendas": 6101,
+    "pct_viviendas": 6.6,
+    "fechados_ese_anio": 144,
+    "viviendas_ese_anio": 1036,
+    "ventana_desde": 1950,
+    "edificios_ventana": 1272,
+    "viviendas_ventana": 4345,
+    "barrios_ventana": [
+     {
+      "barrio": "La Vega",
+      "edificios": 423,
+      "viviendas": 621
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 99,
+      "viviendas": 580
+     },
+     {
+      "barrio": "San Bernardo",
+      "edificios": 96,
+      "viviendas": 536
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "AMS_1956-1957",
+    "nombre": "vuelo americano de 1956-1957",
+    "desde": 1956,
+    "hasta": 1957,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 2
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1950,
+     "valor": 74223,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1960,
+     "valor": 87338,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": true
+   }
+  },
+  {
+   "anio": 1960,
+   "edificios": {
+    "en_pie": 2619,
+    "pct_en_pie": 27.8,
+    "viviendas": 7583,
+    "pct_viviendas": 8.2,
+    "fechados_ese_anio": 356,
+    "viviendas_ese_anio": 1482,
+    "ventana_desde": 1951,
+    "edificios_ventana": 1288,
+    "viviendas_ventana": 4878,
+    "barrios_ventana": [
+     {
+      "barrio": "La Vega",
+      "edificios": 423,
+      "viviendas": 621
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 81,
+      "viviendas": 614
+     },
+     {
+      "barrio": "San Bernardo",
+      "edificios": 97,
+      "viviendas": 584
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "AMS_1956-1957",
+    "nombre": "vuelo americano de 1956-1957",
+    "desde": 1956,
+    "hasta": 1957,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 3
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": {
+     "hecho": 90498,
+     "derecho": 87338,
+     "hogares": 21575
+    },
+    "edades": null,
+    "sin_tejares": true
+   }
+  },
+  {
+   "anio": 1961,
+   "edificios": {
+    "en_pie": 2724,
+    "pct_en_pie": 28.9,
+    "viviendas": 8269,
+    "pct_viviendas": 9.0,
+    "fechados_ese_anio": 105,
+    "viviendas_ese_anio": 686,
+    "ventana_desde": 1952,
+    "edificios_ventana": 1357,
+    "viviendas_ventana": 5402,
+    "barrios_ventana": [
+     {
+      "barrio": "Centro",
+      "edificios": 83,
+      "viviendas": 689
+     },
+     {
+      "barrio": "San Bernardo",
+      "edificios": 107,
+      "viviendas": 629
+     },
+     {
+      "barrio": "La Vega",
+      "edificios": 423,
+      "viviendas": 621
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "AMS_1956-1957",
+    "nombre": "vuelo americano de 1956-1957",
+    "desde": 1956,
+    "hasta": 1957,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 4
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1960,
+     "valor": 87338,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1970,
+     "valor": 122241,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": true
+   }
+  },
+  {
+   "anio": 1962,
+   "edificios": {
+    "en_pie": 2842,
+    "pct_en_pie": 30.2,
+    "viviendas": 9303,
+    "pct_viviendas": 10.1,
+    "fechados_ese_anio": 118,
+    "viviendas_ese_anio": 1034,
+    "ventana_desde": 1953,
+    "edificios_ventana": 1447,
+    "viviendas_ventana": 6359,
+    "barrios_ventana": [
+     {
+      "barrio": "Centro",
+      "edificios": 92,
+      "viviendas": 776
+     },
+     {
+      "barrio": "Vidal",
+      "edificios": 97,
+      "viviendas": 769
+     },
+     {
+      "barrio": "San Bernardo",
+      "edificios": 116,
+      "viviendas": 722
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "AMS_1956-1957",
+    "nombre": "vuelo americano de 1956-1957",
+    "desde": 1956,
+    "hasta": 1957,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 5
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1960,
+     "valor": 87338,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1970,
+     "valor": 122241,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": true
+   }
+  },
+  {
+   "anio": 1963,
+   "edificios": {
+    "en_pie": 3021,
+    "pct_en_pie": 32.1,
+    "viviendas": 11029,
+    "pct_viviendas": 11.9,
+    "fechados_ese_anio": 179,
+    "viviendas_ese_anio": 1726,
+    "ventana_desde": 1954,
+    "edificios_ventana": 1300,
+    "viviendas_ventana": 7428,
+    "barrios_ventana": [
+     {
+      "barrio": "San Bernardo",
+      "edificios": 160,
+      "viviendas": 1174
+     },
+     {
+      "barrio": "Vidal",
+      "edificios": 113,
+      "viviendas": 947
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 100,
+      "viviendas": 861
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "AMS_1956-1957",
+    "nombre": "vuelo americano de 1956-1957",
+    "desde": 1956,
+    "hasta": 1957,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 6
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1960,
+     "valor": 87338,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1970,
+     "valor": 122241,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": true
+   }
+  },
+  {
+   "anio": 1964,
+   "edificios": {
+    "en_pie": 3186,
+    "pct_en_pie": 33.8,
+    "viviendas": 12965,
+    "pct_viviendas": 14.0,
+    "fechados_ese_anio": 165,
+    "viviendas_ese_anio": 1936,
+    "ventana_desde": 1955,
+    "edificios_ventana": 1363,
+    "viviendas_ventana": 9048,
+    "barrios_ventana": [
+     {
+      "barrio": "San Bernardo",
+      "edificios": 190,
+      "viviendas": 1437
+     },
+     {
+      "barrio": "Vidal",
+      "edificios": 126,
+      "viviendas": 1286
+     },
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 69,
+      "viviendas": 1021
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "AMS_1956-1957",
+    "nombre": "vuelo americano de 1956-1957",
+    "desde": 1956,
+    "hasta": 1957,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 7
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1960,
+     "valor": 87338,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1970,
+     "valor": 122241,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": true
+   }
+  },
+  {
+   "anio": 1965,
+   "edificios": {
+    "en_pie": 3369,
+    "pct_en_pie": 35.7,
+    "viviendas": 14616,
+    "pct_viviendas": 15.8,
+    "fechados_ese_anio": 183,
+    "viviendas_ese_anio": 1651,
+    "ventana_desde": 1956,
+    "edificios_ventana": 1432,
+    "viviendas_ventana": 10511,
+    "barrios_ventana": [
+     {
+      "barrio": "San Bernardo",
+      "edificios": 208,
+      "viviendas": 1594
+     },
+     {
+      "barrio": "Vidal",
+      "edificios": 146,
+      "viviendas": 1554
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 132,
+      "viviendas": 1216
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "AMS_1956-1957",
+    "nombre": "vuelo americano de 1956-1957",
+    "desde": 1956,
+    "hasta": 1957,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 8
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1960,
+     "valor": 87338,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1970,
+     "valor": 122241,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": true
+   }
+  },
+  {
+   "anio": 1966,
+   "edificios": {
+    "en_pie": 3481,
+    "pct_en_pie": 36.9,
+    "viviendas": 16693,
+    "pct_viviendas": 18.1,
+    "fechados_ese_anio": 112,
+    "viviendas_ese_anio": 2077,
+    "ventana_desde": 1957,
+    "edificios_ventana": 1475,
+    "viviendas_ventana": 12400,
+    "barrios_ventana": [
+     {
+      "barrio": "San Bernardo",
+      "edificios": 185,
+      "viviendas": 1716
+     },
+     {
+      "barrio": "Vidal",
+      "edificios": 153,
+      "viviendas": 1673
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 137,
+      "viviendas": 1470
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 7
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1960,
+     "valor": 87338,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1970,
+     "valor": 122241,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": true
+   }
+  },
+  {
+   "anio": 1967,
+   "edificios": {
+    "en_pie": 3653,
+    "pct_en_pie": 38.8,
+    "viviendas": 18867,
+    "pct_viviendas": 20.4,
+    "fechados_ese_anio": 172,
+    "viviendas_ese_anio": 2174,
+    "ventana_desde": 1958,
+    "edificios_ventana": 1614,
+    "viviendas_ventana": 14379,
+    "barrios_ventana": [
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 99,
+      "viviendas": 2024
+     },
+     {
+      "barrio": "San Bernardo",
+      "edificios": 186,
+      "viviendas": 1745
+     },
+     {
+      "barrio": "Vidal",
+      "edificios": 151,
+      "viviendas": 1651
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 6
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1960,
+     "valor": 87338,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1970,
+     "valor": 122241,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": true
+   }
+  },
+  {
+   "anio": 1968,
+   "edificios": {
+    "en_pie": 3828,
+    "pct_en_pie": 40.6,
+    "viviendas": 21601,
+    "pct_viviendas": 23.4,
+    "fechados_ese_anio": 175,
+    "viviendas_ese_anio": 2734,
+    "ventana_desde": 1959,
+    "edificios_ventana": 1709,
+    "viviendas_ventana": 16536,
+    "barrios_ventana": [
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 101,
+      "viviendas": 2164
+     },
+     {
+      "barrio": "San Bernardo",
+      "edificios": 197,
+      "viviendas": 1966
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 161,
+      "viviendas": 1930
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 5
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1960,
+     "valor": 87338,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1970,
+     "valor": 122241,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": true
+   }
+  },
+  {
+   "anio": 1969,
+   "edificios": {
+    "en_pie": 3957,
+    "pct_en_pie": 42.0,
+    "viviendas": 23929,
+    "pct_viviendas": 25.9,
+    "fechados_ese_anio": 129,
+    "viviendas_ese_anio": 2328,
+    "ventana_desde": 1960,
+    "edificios_ventana": 1694,
+    "viviendas_ventana": 17828,
+    "barrios_ventana": [
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 80,
+      "viviendas": 2340
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 175,
+      "viviendas": 2210
+     },
+     {
+      "barrio": "San Bernardo",
+      "edificios": 173,
+      "viviendas": 1844
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 4
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1960,
+     "valor": 87338,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1970,
+     "valor": 122241,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": true
+   }
+  },
+  {
+   "anio": 1970,
+   "edificios": {
+    "en_pie": 4153,
+    "pct_en_pie": 44.1,
+    "viviendas": 26420,
+    "pct_viviendas": 28.6,
+    "fechados_ese_anio": 196,
+    "viviendas_ese_anio": 2491,
+    "ventana_desde": 1961,
+    "edificios_ventana": 1534,
+    "viviendas_ventana": 18837,
+    "barrios_ventana": [
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 77,
+      "viviendas": 2414
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 166,
+      "viviendas": 2359
+     },
+     {
+      "barrio": "San Bernardo",
+      "edificios": 152,
+      "viviendas": 1748
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 3
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": {
+     "hecho": 125220,
+     "derecho": 122241,
+     "hogares": 35408
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1971,
+   "edificios": {
+    "en_pie": 4263,
+    "pct_en_pie": 45.2,
+    "viviendas": 29557,
+    "pct_viviendas": 32.0,
+    "fechados_ese_anio": 110,
+    "viviendas_ese_anio": 3137,
+    "ventana_desde": 1962,
+    "edificios_ventana": 1539,
+    "viviendas_ventana": 21288,
+    "barrios_ventana": [
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 84,
+      "viviendas": 2843
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 172,
+      "viviendas": 2653
+     },
+     {
+      "barrio": "Garrido Sur",
+      "edificios": 113,
+      "viviendas": 2193
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 2
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1970,
+     "valor": 122241,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1981,
+     "valor": 153981,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1972,
+   "edificios": {
+    "en_pie": 4353,
+    "pct_en_pie": 46.2,
+    "viviendas": 31841,
+    "pct_viviendas": 34.5,
+    "fechados_ese_anio": 90,
+    "viviendas_ese_anio": 2284,
+    "ventana_desde": 1963,
+    "edificios_ventana": 1511,
+    "viviendas_ventana": 22538,
+    "barrios_ventana": [
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 91,
+      "viviendas": 3214
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 180,
+      "viviendas": 2926
+     },
+     {
+      "barrio": "Garrido Sur",
+      "edificios": 119,
+      "viviendas": 2409
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 1
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1970,
+     "valor": 122241,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1981,
+     "valor": 153981,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1973,
+   "edificios": {
+    "en_pie": 4452,
+    "pct_en_pie": 47.2,
+    "viviendas": 33916,
+    "pct_viviendas": 36.7,
+    "fechados_ese_anio": 99,
+    "viviendas_ese_anio": 2075,
+    "ventana_desde": 1964,
+    "edificios_ventana": 1431,
+    "viviendas_ventana": 22887,
+    "barrios_ventana": [
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 86,
+      "viviendas": 3370
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 182,
+      "viviendas": 3096
+     },
+     {
+      "barrio": "Garrido Sur",
+      "edificios": 120,
+      "viviendas": 2428
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1970,
+     "valor": 122241,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1981,
+     "valor": 153981,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1974,
+   "edificios": {
+    "en_pie": 4533,
+    "pct_en_pie": 48.1,
+    "viviendas": 36024,
+    "pct_viviendas": 39.0,
+    "fechados_ese_anio": 81,
+    "viviendas_ese_anio": 2108,
+    "ventana_desde": 1965,
+    "edificios_ventana": 1347,
+    "viviendas_ventana": 23059,
+    "barrios_ventana": [
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 83,
+      "viviendas": 3383
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 180,
+      "viviendas": 3289
+     },
+     {
+      "barrio": "Garrido Sur",
+      "edificios": 126,
+      "viviendas": 2624
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1970,
+     "valor": 122241,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1981,
+     "valor": 153981,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1975,
+   "edificios": {
+    "en_pie": 4630,
+    "pct_en_pie": 49.1,
+    "viviendas": 38050,
+    "pct_viviendas": 41.2,
+    "fechados_ese_anio": 97,
+    "viviendas_ese_anio": 2026,
+    "ventana_desde": 1966,
+    "edificios_ventana": 1261,
+    "viviendas_ventana": 23434,
+    "barrios_ventana": [
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 82,
+      "viviendas": 3386
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 167,
+      "viviendas": 3142
+     },
+     {
+      "barrio": "Garrido Sur",
+      "edificios": 128,
+      "viviendas": 2788
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1970,
+     "valor": 122241,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1981,
+     "valor": 153981,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1976,
+   "edificios": {
+    "en_pie": 4719,
+    "pct_en_pie": 50.1,
+    "viviendas": 39967,
+    "pct_viviendas": 43.3,
+    "fechados_ese_anio": 89,
+    "viviendas_ese_anio": 1917,
+    "ventana_desde": 1967,
+    "edificios_ventana": 1238,
+    "viviendas_ventana": 23274,
+    "barrios_ventana": [
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 71,
+      "viviendas": 3431
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 167,
+      "viviendas": 3087
+     },
+     {
+      "barrio": "Garrido Sur",
+      "edificios": 122,
+      "viviendas": 2602
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1970,
+     "valor": 122241,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1981,
+     "valor": 153981,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1977,
+   "edificios": {
+    "en_pie": 4820,
+    "pct_en_pie": 51.1,
+    "viviendas": 42397,
+    "pct_viviendas": 45.9,
+    "fechados_ese_anio": 101,
+    "viviendas_ese_anio": 2430,
+    "ventana_desde": 1968,
+    "edificios_ventana": 1167,
+    "viviendas_ventana": 23530,
+    "barrios_ventana": [
+     {
+      "barrio": "Centro",
+      "edificios": 162,
+      "viviendas": 3128
+     },
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 67,
+      "viviendas": 3126
+     },
+     {
+      "barrio": "Oeste",
+      "edificios": 141,
+      "viviendas": 2810
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1970,
+     "valor": 122241,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1981,
+     "valor": 153981,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1978,
+   "edificios": {
+    "en_pie": 4926,
+    "pct_en_pie": 52.3,
+    "viviendas": 44727,
+    "pct_viviendas": 48.4,
+    "fechados_ese_anio": 106,
+    "viviendas_ese_anio": 2330,
+    "ventana_desde": 1969,
+    "edificios_ventana": 1098,
+    "viviendas_ventana": 23126,
+    "barrios_ventana": [
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 65,
+      "viviendas": 3043
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 166,
+      "viviendas": 2999
+     },
+     {
+      "barrio": "Oeste",
+      "edificios": 127,
+      "viviendas": 2752
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1970,
+     "valor": 122241,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1981,
+     "valor": 153981,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1979,
+   "edificios": {
+    "en_pie": 5008,
+    "pct_en_pie": 53.1,
+    "viviendas": 46804,
+    "pct_viviendas": 50.7,
+    "fechados_ese_anio": 82,
+    "viviendas_ese_anio": 2077,
+    "ventana_desde": 1970,
+    "edificios_ventana": 1051,
+    "viviendas_ventana": 22875,
+    "barrios_ventana": [
+     {
+      "barrio": "Oeste",
+      "edificios": 125,
+      "viviendas": 3035
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 158,
+      "viviendas": 2941
+     },
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 59,
+      "viviendas": 2804
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1970,
+     "valor": 122241,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1981,
+     "valor": 153981,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1980,
+   "edificios": {
+    "en_pie": 5173,
+    "pct_en_pie": 54.9,
+    "viviendas": 49410,
+    "pct_viviendas": 53.5,
+    "fechados_ese_anio": 165,
+    "viviendas_ese_anio": 2606,
+    "ventana_desde": 1971,
+    "edificios_ventana": 1020,
+    "viviendas_ventana": 22990,
+    "barrios_ventana": [
+     {
+      "barrio": "Oeste",
+      "edificios": 123,
+      "viviendas": 3009
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 161,
+      "viviendas": 2970
+     },
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 54,
+      "viviendas": 2730
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1970,
+     "valor": 122241,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1981,
+     "valor": 153981,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1981,
+   "edificios": {
+    "en_pie": 5269,
+    "pct_en_pie": 55.9,
+    "viviendas": 51587,
+    "pct_viviendas": 55.9,
+    "fechados_ese_anio": 96,
+    "viviendas_ese_anio": 2177,
+    "ventana_desde": 1972,
+    "edificios_ventana": 1006,
+    "viviendas_ventana": 22030,
+    "barrios_ventana": [
+     {
+      "barrio": "Oeste",
+      "edificios": 120,
+      "viviendas": 2866
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 158,
+      "viviendas": 2864
+     },
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 57,
+      "viviendas": 2825
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": {
+     "hecho": 167131,
+     "derecho": 153981,
+     "hogares": 45563
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1982,
+   "edificios": {
+    "en_pie": 5355,
+    "pct_en_pie": 56.8,
+    "viviendas": 53462,
+    "pct_viviendas": 57.9,
+    "fechados_ese_anio": 86,
+    "viviendas_ese_anio": 1875,
+    "ventana_desde": 1973,
+    "edificios_ventana": 1002,
+    "viviendas_ventana": 21621,
+    "barrios_ventana": [
+     {
+      "barrio": "Oeste",
+      "edificios": 119,
+      "viviendas": 2996
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 158,
+      "viviendas": 2931
+     },
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 55,
+      "viviendas": 2667
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1981,
+     "valor": 153981,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1991,
+     "valor": 162888,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1983,
+   "edificios": {
+    "en_pie": 5454,
+    "pct_en_pie": 57.9,
+    "viviendas": 55293,
+    "pct_viviendas": 59.9,
+    "fechados_ese_anio": 99,
+    "viviendas_ese_anio": 1831,
+    "ventana_desde": 1974,
+    "edificios_ventana": 1002,
+    "viviendas_ventana": 21377,
+    "barrios_ventana": [
+     {
+      "barrio": "Oeste",
+      "edificios": 119,
+      "viviendas": 3067
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 158,
+      "viviendas": 2913
+     },
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 55,
+      "viviendas": 2612
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1981,
+     "valor": 153981,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1991,
+     "valor": 162888,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1984,
+   "edificios": {
+    "en_pie": 5508,
+    "pct_en_pie": 58.4,
+    "viviendas": 56403,
+    "pct_viviendas": 61.1,
+    "fechados_ese_anio": 54,
+    "viviendas_ese_anio": 1110,
+    "ventana_desde": 1975,
+    "edificios_ventana": 975,
+    "viviendas_ventana": 20379,
+    "barrios_ventana": [
+     {
+      "barrio": "Centro",
+      "edificios": 160,
+      "viviendas": 2873
+     },
+     {
+      "barrio": "Oeste",
+      "edificios": 112,
+      "viviendas": 2871
+     },
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 53,
+      "viviendas": 2373
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1981,
+     "valor": 153981,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1991,
+     "valor": 162888,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1985,
+   "edificios": {
+    "en_pie": 5550,
+    "pct_en_pie": 58.9,
+    "viviendas": 56908,
+    "pct_viviendas": 61.6,
+    "fechados_ese_anio": 42,
+    "viviendas_ese_anio": 505,
+    "ventana_desde": 1976,
+    "edificios_ventana": 920,
+    "viviendas_ventana": 18858,
+    "barrios_ventana": [
+     {
+      "barrio": "Centro",
+      "edificios": 149,
+      "viviendas": 2704
+     },
+     {
+      "barrio": "Oeste",
+      "edificios": 102,
+      "viviendas": 2618
+     },
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 55,
+      "viviendas": 2383
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1981,
+     "valor": 153981,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1991,
+     "valor": 162888,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1986,
+   "edificios": {
+    "en_pie": 5592,
+    "pct_en_pie": 59.3,
+    "viviendas": 57340,
+    "pct_viviendas": 62.1,
+    "fechados_ese_anio": 42,
+    "viviendas_ese_anio": 432,
+    "ventana_desde": 1977,
+    "edificios_ventana": 873,
+    "viviendas_ventana": 17373,
+    "barrios_ventana": [
+     {
+      "barrio": "Centro",
+      "edificios": 148,
+      "viviendas": 2569
+     },
+     {
+      "barrio": "Oeste",
+      "edificios": 89,
+      "viviendas": 2356
+     },
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 49,
+      "viviendas": 1919
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1981,
+     "valor": 153981,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1991,
+     "valor": 162888,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1987,
+   "edificios": {
+    "en_pie": 5747,
+    "pct_en_pie": 61.0,
+    "viviendas": 57789,
+    "pct_viviendas": 62.6,
+    "fechados_ese_anio": 155,
+    "viviendas_ese_anio": 449,
+    "ventana_desde": 1978,
+    "edificios_ventana": 927,
+    "viviendas_ventana": 15392,
+    "barrios_ventana": [
+     {
+      "barrio": "Centro",
+      "edificios": 145,
+      "viviendas": 2423
+     },
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 49,
+      "viviendas": 1740
+     },
+     {
+      "barrio": "Oeste",
+      "edificios": 65,
+      "viviendas": 1703
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 1
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1981,
+     "valor": 153981,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1991,
+     "valor": 162888,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1988,
+   "edificios": {
+    "en_pie": 5873,
+    "pct_en_pie": 62.3,
+    "viviendas": 58442,
+    "pct_viviendas": 63.3,
+    "fechados_ese_anio": 126,
+    "viviendas_ese_anio": 653,
+    "ventana_desde": 1979,
+    "edificios_ventana": 947,
+    "viviendas_ventana": 13715,
+    "barrios_ventana": [
+     {
+      "barrio": "Centro",
+      "edificios": 139,
+      "viviendas": 2268
+     },
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 45,
+      "viviendas": 1603
+     },
+     {
+      "barrio": "Oeste",
+      "edificios": 60,
+      "viviendas": 1501
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 2
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1981,
+     "valor": 153981,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1991,
+     "valor": 162888,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1989,
+   "edificios": {
+    "en_pie": 6052,
+    "pct_en_pie": 64.2,
+    "viviendas": 59538,
+    "pct_viviendas": 64.5,
+    "fechados_ese_anio": 179,
+    "viviendas_ese_anio": 1096,
+    "ventana_desde": 1980,
+    "edificios_ventana": 1044,
+    "viviendas_ventana": 12734,
+    "barrios_ventana": [
+     {
+      "barrio": "Centro",
+      "edificios": 155,
+      "viviendas": 2216
+     },
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 43,
+      "viviendas": 1364
+     },
+     {
+      "barrio": "Oeste",
+      "edificios": 56,
+      "viviendas": 1143
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 3
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1981,
+     "valor": 153981,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1991,
+     "valor": 162888,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1990,
+   "edificios": {
+    "en_pie": 6195,
+    "pct_en_pie": 65.7,
+    "viviendas": 61091,
+    "pct_viviendas": 66.2,
+    "fechados_ese_anio": 143,
+    "viviendas_ese_anio": 1553,
+    "ventana_desde": 1981,
+    "edificios_ventana": 1022,
+    "viviendas_ventana": 11681,
+    "barrios_ventana": [
+     {
+      "barrio": "Centro",
+      "edificios": 144,
+      "viviendas": 1921
+     },
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 41,
+      "viviendas": 1293
+     },
+     {
+      "barrio": "Oeste",
+      "edificios": 49,
+      "viviendas": 939
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 4
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1981,
+     "valor": 153981,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1991,
+     "valor": 162888,
+     "tipo": "censo"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1991,
+   "edificios": {
+    "en_pie": 6319,
+    "pct_en_pie": 67.1,
+    "viviendas": 62773,
+    "pct_viviendas": 68.0,
+    "fechados_ese_anio": 124,
+    "viviendas_ese_anio": 1682,
+    "ventana_desde": 1982,
+    "edificios_ventana": 1050,
+    "viviendas_ventana": 11186,
+    "barrios_ventana": [
+     {
+      "barrio": "Centro",
+      "edificios": 157,
+      "viviendas": 1802
+     },
+     {
+      "barrio": "Garrido Norte",
+      "edificios": 31,
+      "viviendas": 896
+     },
+     {
+      "barrio": "Rollo",
+      "edificios": 80,
+      "viviendas": 777
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 5
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": {
+     "hecho": 186322,
+     "derecho": 162888,
+     "hogares": 50275
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1992,
+   "edificios": {
+    "en_pie": 6423,
+    "pct_en_pie": 68.2,
+    "viviendas": 64240,
+    "pct_viviendas": 69.6,
+    "fechados_ese_anio": 104,
+    "viviendas_ese_anio": 1467,
+    "ventana_desde": 1983,
+    "edificios_ventana": 1068,
+    "viviendas_ventana": 10778,
+    "barrios_ventana": [
+     {
+      "barrio": "Centro",
+      "edificios": 155,
+      "viviendas": 1502
+     },
+     {
+      "barrio": "Prosperidad",
+      "edificios": 127,
+      "viviendas": 958
+     },
+     {
+      "barrio": "Puente Ladrillo",
+      "edificios": 61,
+      "viviendas": 941
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "Interministerial_1973-1986",
+    "nombre": "vuelo interministerial de 1973-1986",
+    "desde": 1973,
+    "hasta": 1986,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 6
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1991,
+     "valor": 162888,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1996,
+     "valor": 159225,
+     "tipo": "padron"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1993,
+   "edificios": {
+    "en_pie": 6551,
+    "pct_en_pie": 69.5,
+    "viviendas": 65758,
+    "pct_viviendas": 71.2,
+    "fechados_ese_anio": 128,
+    "viviendas_ese_anio": 1518,
+    "ventana_desde": 1984,
+    "edificios_ventana": 1097,
+    "viviendas_ventana": 10465,
+    "barrios_ventana": [
+     {
+      "barrio": "Centro",
+      "edificios": 166,
+      "viviendas": 1432
+     },
+     {
+      "barrio": "Prosperidad",
+      "edificios": 139,
+      "viviendas": 1143
+     },
+     {
+      "barrio": "Puente Ladrillo",
+      "edificios": 62,
+      "viviendas": 1011
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "OLISTAT",
+    "nombre": "vuelo OLISTAT de 1998",
+    "desde": 1998,
+    "hasta": 1998,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 5
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1991,
+     "valor": 162888,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1996,
+     "valor": 159225,
+     "tipo": "padron"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1994,
+   "edificios": {
+    "en_pie": 6629,
+    "pct_en_pie": 70.3,
+    "viviendas": 66972,
+    "pct_viviendas": 72.5,
+    "fechados_ese_anio": 78,
+    "viviendas_ese_anio": 1214,
+    "ventana_desde": 1985,
+    "edificios_ventana": 1121,
+    "viviendas_ventana": 10569,
+    "barrios_ventana": [
+     {
+      "barrio": "Centro",
+      "edificios": 167,
+      "viviendas": 1316
+     },
+     {
+      "barrio": "Prosperidad",
+      "edificios": 148,
+      "viviendas": 1231
+     },
+     {
+      "barrio": "Chinchibarra",
+      "edificios": 21,
+      "viviendas": 1033
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "OLISTAT",
+    "nombre": "vuelo OLISTAT de 1998",
+    "desde": 1998,
+    "hasta": 1998,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 4
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1991,
+     "valor": 162888,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1996,
+     "valor": 159225,
+     "tipo": "padron"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1995,
+   "edificios": {
+    "en_pie": 6796,
+    "pct_en_pie": 72.1,
+    "viviendas": 68396,
+    "pct_viviendas": 74.1,
+    "fechados_ese_anio": 167,
+    "viviendas_ese_anio": 1424,
+    "ventana_desde": 1986,
+    "edificios_ventana": 1246,
+    "viviendas_ventana": 11488,
+    "barrios_ventana": [
+     {
+      "barrio": "Prosperidad",
+      "edificios": 161,
+      "viviendas": 1577
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 176,
+      "viviendas": 1435
+     },
+     {
+      "barrio": "Chinchibarra",
+      "edificios": 22,
+      "viviendas": 1033
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "OLISTAT",
+    "nombre": "vuelo OLISTAT de 1998",
+    "desde": 1998,
+    "hasta": 1998,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 3
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1991,
+     "valor": 162888,
+     "tipo": "censo"
+    },
+    "recuento_siguiente": {
+     "anio": 1996,
+     "valor": 159225,
+     "tipo": "padron"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1996,
+   "edificios": {
+    "en_pie": 7023,
+    "pct_en_pie": 74.5,
+    "viviendas": 70537,
+    "pct_viviendas": 76.4,
+    "fechados_ese_anio": 227,
+    "viviendas_ese_anio": 2141,
+    "ventana_desde": 1987,
+    "edificios_ventana": 1431,
+    "viviendas_ventana": 13197,
+    "barrios_ventana": [
+     {
+      "barrio": "Prosperidad",
+      "edificios": 164,
+      "viviendas": 1834
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 183,
+      "viviendas": 1499
+     },
+     {
+      "barrio": "Puente Ladrillo",
+      "edificios": 62,
+      "viviendas": 1034
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "OLISTAT",
+    "nombre": "vuelo OLISTAT de 1998",
+    "desde": 1998,
+    "hasta": 1998,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 2
+   },
+   "poblacion": {
+    "padron": {
+     "total": 159225,
+     "hombres": 74850,
+     "mujeres": 84375
+    },
+    "censo": null,
+    "padron_anterior": null,
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1997,
+   "edificios": {
+    "en_pie": 7195,
+    "pct_en_pie": 76.3,
+    "viviendas": 72743,
+    "pct_viviendas": 78.8,
+    "fechados_ese_anio": 172,
+    "viviendas_ese_anio": 2206,
+    "ventana_desde": 1988,
+    "edificios_ventana": 1448,
+    "viviendas_ventana": 14954,
+    "barrios_ventana": [
+     {
+      "barrio": "Prosperidad",
+      "edificios": 148,
+      "viviendas": 2097
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 191,
+      "viviendas": 1482
+     },
+     {
+      "barrio": "Chinchibarra",
+      "edificios": 26,
+      "viviendas": 1230
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "OLISTAT",
+    "nombre": "vuelo OLISTAT de 1998",
+    "desde": 1998,
+    "hasta": 1998,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 1
+   },
+   "poblacion": {
+    "padron": null,
+    "censo": null,
+    "recuento_anterior": {
+     "anio": 1996,
+     "valor": 159225,
+     "tipo": "padron"
+    },
+    "recuento_siguiente": {
+     "anio": 1998,
+     "valor": 158457,
+     "tipo": "padron"
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1998,
+   "edificios": {
+    "en_pie": 7368,
+    "pct_en_pie": 78.2,
+    "viviendas": 74008,
+    "pct_viviendas": 80.2,
+    "fechados_ese_anio": 173,
+    "viviendas_ese_anio": 1265,
+    "ventana_desde": 1989,
+    "edificios_ventana": 1495,
+    "viviendas_ventana": 15566,
+    "barrios_ventana": [
+     {
+      "barrio": "Prosperidad",
+      "edificios": 127,
+      "viviendas": 2201
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 199,
+      "viviendas": 1527
+     },
+     {
+      "barrio": "Chinchibarra",
+      "edificios": 27,
+      "viviendas": 1292
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "OLISTAT",
+    "nombre": "vuelo OLISTAT de 1998",
+    "desde": 1998,
+    "hasta": 1998,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": {
+     "total": 158457,
+     "hombres": 74404,
+     "mujeres": 84053
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 1996,
+     "total": 159225
+    },
+    "edades": {
+     "fuente": "padron",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      2778,
+      3514,
+      4445,
+      6063,
+      6831,
+      6426,
+      5544,
+      5431,
+      5063,
+      4714,
+      4432,
+      3737,
+      3961,
+      3789,
+      3163,
+      2201,
+      1310,
+      1002
+     ],
+     "mujeres": [
+      2648,
+      3275,
+      4173,
+      5728,
+      6751,
+      6570,
+      6090,
+      6139,
+      5775,
+      5423,
+      5225,
+      4257,
+      4793,
+      4874,
+      4310,
+      3446,
+      2485,
+      2091
+     ],
+     "resumen": {
+      "total": 158457,
+      "pct_menores_15": 13.1,
+      "pct_20_29": 16.8,
+      "pct_65_y_mas": 18.1,
+      "pct_85_y_mas": 2.0,
+      "mayores_por_cada_100_menores": 138
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 1999,
+   "edificios": {
+    "en_pie": 7532,
+    "pct_en_pie": 79.9,
+    "viviendas": 75617,
+    "pct_viviendas": 81.9,
+    "fechados_ese_anio": 164,
+    "viviendas_ese_anio": 1609,
+    "ventana_desde": 1990,
+    "edificios_ventana": 1480,
+    "viviendas_ventana": 16079,
+    "barrios_ventana": [
+     {
+      "barrio": "Prosperidad",
+      "edificios": 120,
+      "viviendas": 2232
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 184,
+      "viviendas": 1362
+     },
+     {
+      "barrio": "Capuchinos",
+      "edificios": 54,
+      "viviendas": 1312
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "OLISTAT",
+    "nombre": "vuelo OLISTAT de 1998",
+    "desde": 1998,
+    "hasta": 1998,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 1
+   },
+   "poblacion": {
+    "padron": {
+     "total": 158720,
+     "hombres": 74483,
+     "mujeres": 84237
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 1998,
+     "total": 158457
+    },
+    "edades": {
+     "fuente": "padron",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      2681,
+      3409,
+      4266,
+      5767,
+      6785,
+      6464,
+      5630,
+      5421,
+      5166,
+      4673,
+      4635,
+      3920,
+      3815,
+      3814,
+      3304,
+      2336,
+      1300,
+      1097
+     ],
+     "mujeres": [
+      2537,
+      3251,
+      3934,
+      5455,
+      6665,
+      6546,
+      6070,
+      6106,
+      5926,
+      5367,
+      5352,
+      4513,
+      4633,
+      4918,
+      4470,
+      3663,
+      2543,
+      2289
+     ],
+     "resumen": {
+      "total": 158721,
+      "pct_menores_15": 12.6,
+      "pct_20_29": 16.7,
+      "pct_65_y_mas": 18.7,
+      "pct_85_y_mas": 2.1,
+      "mayores_por_cada_100_menores": 148
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2000,
+   "edificios": {
+    "en_pie": 7804,
+    "pct_en_pie": 82.8,
+    "viviendas": 77344,
+    "pct_viviendas": 83.8,
+    "fechados_ese_anio": 272,
+    "viviendas_ese_anio": 1727,
+    "ventana_desde": 1991,
+    "edificios_ventana": 1609,
+    "viviendas_ventana": 16253,
+    "barrios_ventana": [
+     {
+      "barrio": "Prosperidad",
+      "edificios": 101,
+      "viviendas": 2042
+     },
+     {
+      "barrio": "Capuchinos",
+      "edificios": 60,
+      "viviendas": 1621
+     },
+     {
+      "barrio": "Chinchibarra",
+      "edificios": 31,
+      "viviendas": 1411
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "SIGPAC",
+    "nombre": "vuelo SIGPAC de 2001",
+    "desde": 2001,
+    "hasta": 2001,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 1
+   },
+   "poblacion": {
+    "padron": {
+     "total": 158556,
+     "hombres": 74303,
+     "mujeres": 84253
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 1999,
+     "total": 158720
+    },
+    "edades": {
+     "fuente": "padron",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      2703,
+      3316,
+      4132,
+      5419,
+      6641,
+      6455,
+      5707,
+      5480,
+      5290,
+      4757,
+      4560,
+      4148,
+      3616,
+      3858,
+      3322,
+      2478,
+      1288,
+      1131
+     ],
+     "mujeres": [
+      2479,
+      3176,
+      3777,
+      5197,
+      6508,
+      6578,
+      6143,
+      6201,
+      6047,
+      5347,
+      5381,
+      4807,
+      4329,
+      4934,
+      4513,
+      3797,
+      2564,
+      2477
+     ],
+     "resumen": {
+      "total": 158556,
+      "pct_menores_15": 12.4,
+      "pct_20_29": 16.5,
+      "pct_65_y_mas": 19.1,
+      "pct_85_y_mas": 2.3,
+      "mayores_por_cada_100_menores": 155
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2001,
+   "edificios": {
+    "en_pie": 8035,
+    "pct_en_pie": 85.3,
+    "viviendas": 78870,
+    "pct_viviendas": 85.4,
+    "fechados_ese_anio": 231,
+    "viviendas_ese_anio": 1526,
+    "ventana_desde": 1992,
+    "edificios_ventana": 1716,
+    "viviendas_ventana": 16097,
+    "barrios_ventana": [
+     {
+      "barrio": "Prosperidad",
+      "edificios": 88,
+      "viviendas": 1789
+     },
+     {
+      "barrio": "Capuchinos",
+      "edificios": 62,
+      "viviendas": 1647
+     },
+     {
+      "barrio": "Chinchibarra",
+      "edificios": 30,
+      "viviendas": 1327
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "SIGPAC",
+    "nombre": "vuelo SIGPAC de 2001",
+    "desde": 2001,
+    "hasta": 2001,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": {
+     "total": 158523,
+     "hombres": 74183,
+     "mujeres": 84340
+    },
+    "censo": {
+     "hecho": null,
+     "derecho": 156368,
+     "hogares": 56320
+    },
+    "padron_anterior": {
+     "anio": 2000,
+     "total": 158556
+    },
+    "edades": {
+     "fuente": "padron",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      2709,
+      3204,
+      3912,
+      5153,
+      6473,
+      6517,
+      5772,
+      5496,
+      5406,
+      4846,
+      4521,
+      4148,
+      3626,
+      3845,
+      3431,
+      2573,
+      1396,
+      1157
+     ],
+     "mujeres": [
+      2465,
+      3150,
+      3605,
+      4929,
+      6257,
+      6604,
+      6182,
+      6176,
+      6256,
+      5436,
+      5313,
+      4882,
+      4369,
+      4907,
+      4540,
+      3963,
+      2680,
+      2624
+     ],
+     "resumen": {
+      "total": 158523,
+      "pct_menores_15": 12.0,
+      "pct_20_29": 16.3,
+      "pct_65_y_mas": 19.6,
+      "pct_85_y_mas": 2.4,
+      "mayores_por_cada_100_menores": 163
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2002,
+   "edificios": {
+    "en_pie": 8225,
+    "pct_en_pie": 87.3,
+    "viviendas": 80834,
+    "pct_viviendas": 87.6,
+    "fechados_ese_anio": 190,
+    "viviendas_ese_anio": 1964,
+    "ventana_desde": 1993,
+    "edificios_ventana": 1802,
+    "viviendas_ventana": 16594,
+    "barrios_ventana": [
+     {
+      "barrio": "Capuchinos",
+      "edificios": 61,
+      "viviendas": 1621
+     },
+     {
+      "barrio": "Prosperidad",
+      "edificios": 78,
+      "viviendas": 1598
+     },
+     {
+      "barrio": "Chinchibarra",
+      "edificios": 31,
+      "viviendas": 1329
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "SIGPAC",
+    "nombre": "vuelo SIGPAC de 2001",
+    "desde": 2001,
+    "hasta": 2001,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 1
+   },
+   "poblacion": {
+    "padron": {
+     "total": 156006,
+     "hombres": 72867,
+     "mujeres": 83139
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2001,
+     "total": 158523
+    },
+    "edades": {
+     "fuente": "padron",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      2565,
+      2995,
+      3738,
+      4794,
+      6198,
+      6376,
+      5711,
+      5452,
+      5391,
+      4874,
+      4502,
+      4194,
+      3532,
+      3837,
+      3378,
+      2663,
+      1488,
+      1179
+     ],
+     "mujeres": [
+      2325,
+      2958,
+      3470,
+      4613,
+      5940,
+      6400,
+      6088,
+      6181,
+      6185,
+      5579,
+      5265,
+      5002,
+      4178,
+      4878,
+      4601,
+      3991,
+      2765,
+      2720
+     ],
+     "resumen": {
+      "total": 156006,
+      "pct_menores_15": 11.6,
+      "pct_20_29": 16.0,
+      "pct_65_y_mas": 20.2,
+      "pct_85_y_mas": 2.5,
+      "mayores_por_cada_100_menores": 175
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2003,
+   "edificios": {
+    "en_pie": 8456,
+    "pct_en_pie": 89.7,
+    "viviendas": 82330,
+    "pct_viviendas": 89.2,
+    "fechados_ese_anio": 231,
+    "viviendas_ese_anio": 1496,
+    "ventana_desde": 1994,
+    "edificios_ventana": 1905,
+    "viviendas_ventana": 16572,
+    "barrios_ventana": [
+     {
+      "barrio": "Capuchinos",
+      "edificios": 81,
+      "viviendas": 1641
+     },
+     {
+      "barrio": "Prosperidad",
+      "edificios": 70,
+      "viviendas": 1447
+     },
+     {
+      "barrio": "Pizarrales",
+      "edificios": 138,
+      "viviendas": 1261
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "SIGPAC",
+    "nombre": "vuelo SIGPAC de 2001",
+    "desde": 2001,
+    "hasta": 2001,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 2
+   },
+   "poblacion": {
+    "padron": {
+     "total": 157906,
+     "hombres": 73800,
+     "mujeres": 84106
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2002,
+     "total": 156006
+    },
+    "edades": {
+     "fuente": "padron",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      2697,
+      3021,
+      3672,
+      4602,
+      6141,
+      6464,
+      5828,
+      5507,
+      5485,
+      5065,
+      4618,
+      4300,
+      3578,
+      3764,
+      3441,
+      2727,
+      1663,
+      1227
+     ],
+     "mujeres": [
+      2526,
+      2884,
+      3435,
+      4444,
+      5907,
+      6383,
+      6151,
+      6240,
+      6272,
+      5813,
+      5347,
+      5148,
+      4211,
+      4746,
+      4755,
+      4048,
+      2948,
+      2848
+     ],
+     "resumen": {
+      "total": 157906,
+      "pct_menores_15": 11.5,
+      "pct_20_29": 15.8,
+      "pct_65_y_mas": 20.4,
+      "pct_85_y_mas": 2.6,
+      "mayores_por_cada_100_menores": 176
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2004,
+   "edificios": {
+    "en_pie": 8657,
+    "pct_en_pie": 91.9,
+    "viviendas": 83762,
+    "pct_viviendas": 90.7,
+    "fechados_ese_anio": 201,
+    "viviendas_ese_anio": 1432,
+    "ventana_desde": 1995,
+    "edificios_ventana": 2028,
+    "viviendas_ventana": 16790,
+    "barrios_ventana": [
+     {
+      "barrio": "Capuchinos",
+      "edificios": 87,
+      "viviendas": 1741
+     },
+     {
+      "barrio": "Pizarrales",
+      "edificios": 145,
+      "viviendas": 1610
+     },
+     {
+      "barrio": "Prosperidad",
+      "edificios": 62,
+      "viviendas": 1369
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2005",
+    "nombre": "PNOA de 2005",
+    "desde": 2005,
+    "hasta": 2005,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 1
+   },
+   "poblacion": {
+    "padron": {
+     "total": 160415,
+     "hombres": 74756,
+     "mujeres": 85659
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2003,
+     "total": 157906
+    },
+    "edades": {
+     "fuente": "padron",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      3075,
+      3097,
+      3629,
+      4398,
+      6010,
+      6535,
+      5940,
+      5643,
+      5496,
+      5215,
+      4606,
+      4441,
+      3747,
+      3645,
+      3456,
+      2807,
+      1776,
+      1240
+     ],
+     "mujeres": [
+      2973,
+      2955,
+      3462,
+      4202,
+      5756,
+      6513,
+      6227,
+      6317,
+      6346,
+      6110,
+      5339,
+      5256,
+      4500,
+      4542,
+      4821,
+      4181,
+      3168,
+      2991
+     ],
+     "resumen": {
+      "total": 160415,
+      "pct_menores_15": 12.0,
+      "pct_20_29": 15.5,
+      "pct_65_y_mas": 20.3,
+      "pct_85_y_mas": 2.6,
+      "mayores_por_cada_100_menores": 170
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2005,
+   "edificios": {
+    "en_pie": 8803,
+    "pct_en_pie": 93.4,
+    "viviendas": 85540,
+    "pct_viviendas": 92.7,
+    "fechados_ese_anio": 146,
+    "viviendas_ese_anio": 1778,
+    "ventana_desde": 1996,
+    "edificios_ventana": 2007,
+    "viviendas_ventana": 17144,
+    "barrios_ventana": [
+     {
+      "barrio": "Pizarrales",
+      "edificios": 169,
+      "viviendas": 2037
+     },
+     {
+      "barrio": "Capuchinos",
+      "edificios": 84,
+      "viviendas": 1659
+     },
+     {
+      "barrio": "Puente Ladrillo",
+      "edificios": 154,
+      "viviendas": 1092
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2005",
+    "nombre": "PNOA de 2005",
+    "desde": 2005,
+    "hasta": 2005,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": {
+     "total": 160331,
+     "hombres": 74755,
+     "mujeres": 85576
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2004,
+     "total": 160415
+    },
+    "edades": {
+     "fuente": "padron",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      3148,
+      3055,
+      3549,
+      4243,
+      5718,
+      6510,
+      6018,
+      5610,
+      5552,
+      5300,
+      4691,
+      4369,
+      4027,
+      3450,
+      3486,
+      2877,
+      1900,
+      1252
+     ],
+     "mujeres": [
+      3110,
+      2867,
+      3361,
+      4036,
+      5530,
+      6345,
+      6265,
+      6264,
+      6406,
+      6185,
+      5351,
+      5300,
+      4795,
+      4279,
+      4838,
+      4231,
+      3313,
+      3100
+     ],
+     "resumen": {
+      "total": 160331,
+      "pct_menores_15": 11.9,
+      "pct_20_29": 15.0,
+      "pct_65_y_mas": 20.4,
+      "pct_85_y_mas": 2.7,
+      "mayores_por_cada_100_menores": 171
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2006,
+   "edificios": {
+    "en_pie": 8927,
+    "pct_en_pie": 94.7,
+    "viviendas": 87281,
+    "pct_viviendas": 94.5,
+    "fechados_ese_anio": 124,
+    "viviendas_ese_anio": 1741,
+    "ventana_desde": 1997,
+    "edificios_ventana": 1904,
+    "viviendas_ventana": 16744,
+    "barrios_ventana": [
+     {
+      "barrio": "Pizarrales",
+      "edificios": 177,
+      "viviendas": 2172
+     },
+     {
+      "barrio": "Platina",
+      "edificios": 66,
+      "viviendas": 1435
+     },
+     {
+      "barrio": "Puente Ladrillo",
+      "edificios": 157,
+      "viviendas": 1253
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2005",
+    "nombre": "PNOA de 2005",
+    "desde": 2005,
+    "hasta": 2005,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 1
+   },
+   "poblacion": {
+    "padron": {
+     "total": 159754,
+     "hombres": 74349,
+     "mujeres": 85405
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2005,
+     "total": 160331
+    },
+    "edades": {
+     "fuente": "padron",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      3183,
+      3136,
+      3410,
+      4045,
+      5390,
+      6290,
+      5993,
+      5521,
+      5589,
+      5433,
+      4763,
+      4334,
+      4048,
+      3446,
+      3495,
+      2932,
+      1986,
+      1355
+     ],
+     "mujeres": [
+      3079,
+      2863,
+      3291,
+      3863,
+      5272,
+      6158,
+      6205,
+      6264,
+      6375,
+      6357,
+      5441,
+      5239,
+      4871,
+      4336,
+      4807,
+      4301,
+      3436,
+      3247
+     ],
+     "resumen": {
+      "total": 159754,
+      "pct_menores_15": 11.9,
+      "pct_20_29": 14.5,
+      "pct_65_y_mas": 20.9,
+      "pct_85_y_mas": 2.9,
+      "mayores_por_cada_100_menores": 176
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2007,
+   "edificios": {
+    "en_pie": 9037,
+    "pct_en_pie": 95.9,
+    "viviendas": 88577,
+    "pct_viviendas": 95.9,
+    "fechados_ese_anio": 110,
+    "viviendas_ese_anio": 1296,
+    "ventana_desde": 1998,
+    "edificios_ventana": 1842,
+    "viviendas_ventana": 15834,
+    "barrios_ventana": [
+     {
+      "barrio": "Pizarrales",
+      "edificios": 178,
+      "viviendas": 2417
+     },
+     {
+      "barrio": "Platina",
+      "edificios": 69,
+      "viviendas": 1446
+     },
+     {
+      "barrio": "Puente Ladrillo",
+      "edificios": 161,
+      "viviendas": 1305
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2007",
+    "nombre": "PNOA de 2007",
+    "desde": 2007,
+    "hasta": 2007,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": {
+     "total": 155921,
+     "hombres": 72321,
+     "mujeres": 83600
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2006,
+     "total": 159754
+    },
+    "edades": {
+     "fuente": "padron",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      3139,
+      3125,
+      3198,
+      3866,
+      4944,
+      5868,
+      5566,
+      5295,
+      5417,
+      5393,
+      4834,
+      4303,
+      4094,
+      3338,
+      3526,
+      2903,
+      2062,
+      1450
+     ],
+     "mujeres": [
+      3008,
+      2873,
+      3093,
+      3698,
+      4893,
+      5700,
+      5780,
+      6069,
+      6218,
+      6288,
+      5565,
+      5145,
+      5003,
+      4211,
+      4774,
+      4381,
+      3503,
+      3398
+     ],
+     "resumen": {
+      "total": 155921,
+      "pct_menores_15": 11.8,
+      "pct_20_29": 13.7,
+      "pct_65_y_mas": 21.5,
+      "pct_85_y_mas": 3.1,
+      "mayores_por_cada_100_menores": 182
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2008,
+   "edificios": {
+    "en_pie": 9113,
+    "pct_en_pie": 96.7,
+    "viviendas": 89282,
+    "pct_viviendas": 96.7,
+    "fechados_ese_anio": 76,
+    "viviendas_ese_anio": 705,
+    "ventana_desde": 1999,
+    "edificios_ventana": 1745,
+    "viviendas_ventana": 15274,
+    "barrios_ventana": [
+     {
+      "barrio": "Pizarrales",
+      "edificios": 171,
+      "viviendas": 2291
+     },
+     {
+      "barrio": "Platina",
+      "edificios": 72,
+      "viviendas": 1508
+     },
+     {
+      "barrio": "Puente Ladrillo",
+      "edificios": 160,
+      "viviendas": 1307
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2007",
+    "nombre": "PNOA de 2007",
+    "desde": 2007,
+    "hasta": 2007,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 1
+   },
+   "poblacion": {
+    "padron": {
+     "total": 155740,
+     "hombres": 72154,
+     "mujeres": 83586
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2007,
+     "total": 155921
+    },
+    "edades": {
+     "fuente": "padron",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      3207,
+      3083,
+      3196,
+      3804,
+      4744,
+      5684,
+      5523,
+      5231,
+      5431,
+      5330,
+      4947,
+      4374,
+      4123,
+      3392,
+      3456,
+      2963,
+      2105,
+      1561
+     ],
+     "mujeres": [
+      3016,
+      2958,
+      3012,
+      3614,
+      4699,
+      5586,
+      5608,
+      5992,
+      6212,
+      6262,
+      5746,
+      5237,
+      5114,
+      4208,
+      4664,
+      4508,
+      3532,
+      3618
+     ],
+     "resumen": {
+      "total": 155740,
+      "pct_menores_15": 11.9,
+      "pct_20_29": 13.3,
+      "pct_65_y_mas": 21.8,
+      "pct_85_y_mas": 3.3,
+      "mayores_por_cada_100_menores": 184
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2009,
+   "edificios": {
+    "en_pie": 9160,
+    "pct_en_pie": 97.2,
+    "viviendas": 90150,
+    "pct_viviendas": 97.7,
+    "fechados_ese_anio": 47,
+    "viviendas_ese_anio": 868,
+    "ventana_desde": 2000,
+    "edificios_ventana": 1628,
+    "viviendas_ventana": 14533,
+    "barrios_ventana": [
+     {
+      "barrio": "Pizarrales",
+      "edificios": 163,
+      "viviendas": 2293
+     },
+     {
+      "barrio": "Platina",
+      "edificios": 75,
+      "viviendas": 1689
+     },
+     {
+      "barrio": "Puente Ladrillo",
+      "edificios": 157,
+      "viviendas": 1275
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2007",
+    "nombre": "PNOA de 2007",
+    "desde": 2007,
+    "hasta": 2007,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 2
+   },
+   "poblacion": {
+    "padron": {
+     "total": 155619,
+     "hombres": 72048,
+     "mujeres": 83571
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2008,
+     "total": 155740
+    },
+    "edades": {
+     "fuente": "padron",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      3283,
+      3148,
+      3142,
+      3712,
+      4580,
+      5537,
+      5477,
+      5298,
+      5298,
+      5286,
+      5042,
+      4369,
+      4194,
+      3523,
+      3329,
+      2967,
+      2211,
+      1652
+     ],
+     "mujeres": [
+      3077,
+      2978,
+      2966,
+      3600,
+      4535,
+      5434,
+      5549,
+      5926,
+      6143,
+      6193,
+      5962,
+      5174,
+      5173,
+      4413,
+      4466,
+      4511,
+      3684,
+      3787
+     ],
+     "resumen": {
+      "total": 155619,
+      "pct_menores_15": 11.9,
+      "pct_20_29": 12.9,
+      "pct_65_y_mas": 22.2,
+      "pct_85_y_mas": 3.5,
+      "mayores_por_cada_100_menores": 186
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2010,
+   "edificios": {
+    "en_pie": 9200,
+    "pct_en_pie": 97.6,
+    "viviendas": 90608,
+    "pct_viviendas": 98.1,
+    "fechados_ese_anio": 40,
+    "viviendas_ese_anio": 458,
+    "ventana_desde": 2001,
+    "edificios_ventana": 1396,
+    "viviendas_ventana": 13264,
+    "barrios_ventana": [
+     {
+      "barrio": "Pizarrales",
+      "edificios": 160,
+      "viviendas": 2260
+     },
+     {
+      "barrio": "Platina",
+      "edificios": 78,
+      "viviendas": 1760
+     },
+     {
+      "barrio": "Los Alcaldes",
+      "edificios": 79,
+      "viviendas": 1124
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2011",
+    "nombre": "PNOA de 2011",
+    "desde": 2011,
+    "hasta": 2011,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 1
+   },
+   "poblacion": {
+    "padron": {
+     "total": 154462,
+     "hombres": 71314,
+     "mujeres": 83148
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2009,
+     "total": 155619
+    },
+    "edades": {
+     "fuente": "padron",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      3307,
+      3139,
+      3149,
+      3583,
+      4376,
+      5125,
+      5420,
+      5184,
+      5150,
+      5270,
+      5081,
+      4437,
+      4092,
+      3791,
+      3155,
+      3029,
+      2247,
+      1779
+     ],
+     "mujeres": [
+      3017,
+      3056,
+      2942,
+      3424,
+      4314,
+      5216,
+      5480,
+      5802,
+      6028,
+      6240,
+      6010,
+      5159,
+      5221,
+      4718,
+      4203,
+      4551,
+      3778,
+      3989
+     ],
+     "resumen": {
+      "total": 154462,
+      "pct_menores_15": 12.0,
+      "pct_20_29": 12.3,
+      "pct_65_y_mas": 22.8,
+      "pct_85_y_mas": 3.7,
+      "mayores_por_cada_100_menores": 189
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2011,
+   "edificios": {
+    "en_pie": 9228,
+    "pct_en_pie": 97.9,
+    "viviendas": 90836,
+    "pct_viviendas": 98.4,
+    "fechados_ese_anio": 28,
+    "viviendas_ese_anio": 228,
+    "ventana_desde": 2002,
+    "edificios_ventana": 1193,
+    "viviendas_ventana": 11966,
+    "barrios_ventana": [
+     {
+      "barrio": "Pizarrales",
+      "edificios": 146,
+      "viviendas": 2199
+     },
+     {
+      "barrio": "Platina",
+      "edificios": 71,
+      "viviendas": 1528
+     },
+     {
+      "barrio": "Los Alcaldes",
+      "edificios": 79,
+      "viviendas": 1124
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2011",
+    "nombre": "PNOA de 2011",
+    "desde": 2011,
+    "hasta": 2011,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": {
+     "total": 153472,
+     "hombres": 70740,
+     "mujeres": 82732
+    },
+    "censo": {
+     "hecho": null,
+     "derecho": 151658,
+     "hogares": 64590
+    },
+    "padron_anterior": {
+     "anio": 2010,
+     "total": 154462
+    },
+    "edades": {
+     "fuente": "padron",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      3312,
+      3166,
+      3177,
+      3489,
+      4170,
+      4962,
+      5270,
+      5100,
+      5027,
+      5261,
+      5101,
+      4490,
+      4038,
+      3788,
+      3149,
+      3062,
+      2311,
+      1867
+     ],
+     "mujeres": [
+      3035,
+      3101,
+      2941,
+      3375,
+      4036,
+      5069,
+      5416,
+      5626,
+      5954,
+      6138,
+      6122,
+      5219,
+      5121,
+      4789,
+      4218,
+      4509,
+      3852,
+      4211
+     ],
+     "resumen": {
+      "total": 153472,
+      "pct_menores_15": 12.2,
+      "pct_20_29": 11.9,
+      "pct_65_y_mas": 23.3,
+      "pct_85_y_mas": 4.0,
+      "mayores_por_cada_100_menores": 191
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2012,
+   "edificios": {
+    "en_pie": 9253,
+    "pct_en_pie": 98.2,
+    "viviendas": 91124,
+    "pct_viviendas": 98.7,
+    "fechados_ese_anio": 25,
+    "viviendas_ese_anio": 288,
+    "ventana_desde": 2003,
+    "edificios_ventana": 1028,
+    "viviendas_ventana": 10290,
+    "barrios_ventana": [
+     {
+      "barrio": "Pizarrales",
+      "edificios": 130,
+      "viviendas": 2084
+     },
+     {
+      "barrio": "Platina",
+      "edificios": 47,
+      "viviendas": 1323
+     },
+     {
+      "barrio": "Los Alcaldes",
+      "edificios": 76,
+      "viviendas": 883
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2011",
+    "nombre": "PNOA de 2011",
+    "desde": 2011,
+    "hasta": 2011,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 1
+   },
+   "poblacion": {
+    "padron": {
+     "total": 152048,
+     "hombres": 70035,
+     "mujeres": 82013
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2011,
+     "total": 153472
+    },
+    "edades": {
+     "fuente": "padron",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      3224,
+      3203,
+      3242,
+      3289,
+      3965,
+      4685,
+      5099,
+      5042,
+      5002,
+      5171,
+      5123,
+      4584,
+      4038,
+      3811,
+      3095,
+      3122,
+      2357,
+      1983
+     ],
+     "mujeres": [
+      3016,
+      3109,
+      2952,
+      3202,
+      3841,
+      4708,
+      5240,
+      5501,
+      5913,
+      6140,
+      6063,
+      5388,
+      5061,
+      4923,
+      4095,
+      4538,
+      3916,
+      4407
+     ],
+     "resumen": {
+      "total": 152048,
+      "pct_menores_15": 12.3,
+      "pct_20_29": 11.3,
+      "pct_65_y_mas": 23.8,
+      "pct_85_y_mas": 4.2,
+      "mayores_por_cada_100_menores": 193
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2013,
+   "edificios": {
+    "en_pie": 9270,
+    "pct_en_pie": 98.4,
+    "viviendas": 91210,
+    "pct_viviendas": 98.8,
+    "fechados_ese_anio": 17,
+    "viviendas_ese_anio": 86,
+    "ventana_desde": 2004,
+    "edificios_ventana": 814,
+    "viviendas_ventana": 8880,
+    "barrios_ventana": [
+     {
+      "barrio": "Pizarrales",
+      "edificios": 113,
+      "viviendas": 1832
+     },
+     {
+      "barrio": "Platina",
+      "edificios": 33,
+      "viviendas": 1077
+     },
+     {
+      "barrio": "Los Alcaldes",
+      "edificios": 22,
+      "viviendas": 829
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2014",
+    "nombre": "PNOA de 2014",
+    "desde": 2014,
+    "hasta": 2014,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 1
+   },
+   "poblacion": {
+    "padron": {
+     "total": 149528,
+     "hombres": 68687,
+     "mujeres": 80841
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2012,
+     "total": 152048
+    },
+    "edades": {
+     "fuente": "padron",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      3136,
+      3233,
+      3120,
+      3203,
+      3774,
+      4288,
+      4858,
+      4840,
+      4868,
+      5100,
+      4999,
+      4680,
+      4104,
+      3810,
+      3119,
+      3093,
+      2386,
+      2076
+     ],
+     "mujeres": [
+      2946,
+      3104,
+      2963,
+      3042,
+      3587,
+      4402,
+      4950,
+      5294,
+      5795,
+      6021,
+      6049,
+      5525,
+      5103,
+      5008,
+      4060,
+      4439,
+      4009,
+      4544
+     ],
+     "resumen": {
+      "total": 149528,
+      "pct_menores_15": 12.4,
+      "pct_20_29": 10.7,
+      "pct_65_y_mas": 24.4,
+      "pct_85_y_mas": 4.4,
+      "mayores_por_cada_100_menores": 198
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2014,
+   "edificios": {
+    "en_pie": 9286,
+    "pct_en_pie": 98.5,
+    "viviendas": 91310,
+    "pct_viviendas": 98.9,
+    "fechados_ese_anio": 16,
+    "viviendas_ese_anio": 100,
+    "ventana_desde": 2005,
+    "edificios_ventana": 629,
+    "viviendas_ventana": 7548,
+    "barrios_ventana": [
+     {
+      "barrio": "Pizarrales",
+      "edificios": 95,
+      "viviendas": 1401
+     },
+     {
+      "barrio": "Platina",
+      "edificios": 29,
+      "viviendas": 969
+     },
+     {
+      "barrio": "Los Alcaldes",
+      "edificios": 17,
+      "viviendas": 805
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2014",
+    "nombre": "PNOA de 2014",
+    "desde": 2014,
+    "hasta": 2014,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": {
+     "total": 148042,
+     "hombres": 67785,
+     "mujeres": 80257
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2013,
+     "total": 149528
+    },
+    "edades": {
+     "fuente": "padron",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      2952,
+      3241,
+      3102,
+      3140,
+      3639,
+      4100,
+      4551,
+      4805,
+      4810,
+      5010,
+      4917,
+      4753,
+      4087,
+      3894,
+      3253,
+      2938,
+      2413,
+      2180
+     ],
+     "mujeres": [
+      2782,
+      3100,
+      2980,
+      2954,
+      3546,
+      4170,
+      4698,
+      5247,
+      5669,
+      5955,
+      5999,
+      5740,
+      5015,
+      5063,
+      4285,
+      4237,
+      4043,
+      4774
+     ],
+     "resumen": {
+      "total": 148042,
+      "pct_menores_15": 12.3,
+      "pct_20_29": 10.4,
+      "pct_65_y_mas": 25.0,
+      "pct_85_y_mas": 4.7,
+      "mayores_por_cada_100_menores": 204
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2015,
+   "edificios": {
+    "en_pie": 9300,
+    "pct_en_pie": 98.7,
+    "viviendas": 91347,
+    "pct_viviendas": 98.9,
+    "fechados_ese_anio": 14,
+    "viviendas_ese_anio": 37,
+    "ventana_desde": 2006,
+    "edificios_ventana": 497,
+    "viviendas_ventana": 5807,
+    "barrios_ventana": [
+     {
+      "barrio": "Pizarrales",
+      "edificios": 66,
+      "viviendas": 953
+     },
+     {
+      "barrio": "Platina",
+      "edificios": 25,
+      "viviendas": 825
+     },
+     {
+      "barrio": "Zurguén",
+      "edificios": 16,
+      "viviendas": 776
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2014",
+    "nombre": "PNOA de 2014",
+    "desde": 2014,
+    "hasta": 2014,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 1
+   },
+   "poblacion": {
+    "padron": {
+     "total": 146438,
+     "hombres": 66858,
+     "mujeres": 79580
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2014,
+     "total": 148042
+    },
+    "edades": {
+     "fuente": "padron",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      2871,
+      3231,
+      3080,
+      3065,
+      3420,
+      3909,
+      4286,
+      4720,
+      4673,
+      4877,
+      4970,
+      4785,
+      4160,
+      3817,
+      3473,
+      2812,
+      2441,
+      2268
+     ],
+     "mujeres": [
+      2687,
+      2985,
+      3073,
+      2902,
+      3377,
+      3960,
+      4537,
+      5116,
+      5568,
+      5842,
+      6031,
+      5783,
+      5052,
+      5076,
+      4573,
+      3984,
+      4068,
+      4966
+     ],
+     "resumen": {
+      "total": 146438,
+      "pct_menores_15": 12.2,
+      "pct_20_29": 10.0,
+      "pct_65_y_mas": 25.6,
+      "pct_85_y_mas": 4.9,
+      "mayores_por_cada_100_menores": 209
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2016,
+   "edificios": {
+    "en_pie": 9308,
+    "pct_en_pie": 98.8,
+    "viviendas": 91384,
+    "pct_viviendas": 99.0,
+    "fechados_ese_anio": 8,
+    "viviendas_ese_anio": 37,
+    "ventana_desde": 2007,
+    "edificios_ventana": 381,
+    "viviendas_ventana": 4103,
+    "barrios_ventana": [
+     {
+      "barrio": "Pizarrales",
+      "edificios": 45,
+      "viviendas": 690
+     },
+     {
+      "barrio": "Zurguén",
+      "edificios": 13,
+      "viviendas": 643
+     },
+     {
+      "barrio": "Platina",
+      "edificios": 17,
+      "viviendas": 480
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2017",
+    "nombre": "PNOA de 2017",
+    "desde": 2017,
+    "hasta": 2017,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 1
+   },
+   "poblacion": {
+    "padron": {
+     "total": 144949,
+     "hombres": 66017,
+     "mujeres": 78932
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2015,
+     "total": 146438
+    },
+    "edades": {
+     "fuente": "padron",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      2838,
+      3177,
+      3100,
+      3066,
+      3298,
+      3651,
+      4074,
+      4552,
+      4566,
+      4747,
+      4995,
+      4851,
+      4231,
+      3800,
+      3457,
+      2810,
+      2470,
+      2334
+     ],
+     "mujeres": [
+      2626,
+      2920,
+      3065,
+      2898,
+      3386,
+      3673,
+      4250,
+      5012,
+      5363,
+      5787,
+      5971,
+      5976,
+      5084,
+      5038,
+      4674,
+      4024,
+      4066,
+      5119
+     ],
+     "resumen": {
+      "total": 144949,
+      "pct_menores_15": 12.2,
+      "pct_20_29": 9.7,
+      "pct_65_y_mas": 26.1,
+      "pct_85_y_mas": 5.1,
+      "mayores_por_cada_100_menores": 213
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2017,
+   "edificios": {
+    "en_pie": 9315,
+    "pct_en_pie": 98.8,
+    "viviendas": 91419,
+    "pct_viviendas": 99.0,
+    "fechados_ese_anio": 7,
+    "viviendas_ese_anio": 35,
+    "ventana_desde": 2008,
+    "edificios_ventana": 278,
+    "viviendas_ventana": 2842,
+    "barrios_ventana": [
+     {
+      "barrio": "Zurguén",
+      "edificios": 10,
+      "viviendas": 483
+     },
+     {
+      "barrio": "Platina",
+      "edificios": 14,
+      "viviendas": 469
+     },
+     {
+      "barrio": "Pizarrales",
+      "edificios": 29,
+      "viviendas": 305
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2017",
+    "nombre": "PNOA de 2017",
+    "desde": 2017,
+    "hasta": 2017,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": {
+     "total": 144436,
+     "hombres": 65702,
+     "mujeres": 78734
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2016,
+     "total": 144949
+    },
+    "edades": {
+     "fuente": "padron",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      2768,
+      3146,
+      3114,
+      3073,
+      3196,
+      3619,
+      3841,
+      4420,
+      4535,
+      4719,
+      4935,
+      4886,
+      4360,
+      3851,
+      3503,
+      2751,
+      2539,
+      2446
+     ],
+     "mujeres": [
+      2571,
+      2892,
+      3094,
+      2925,
+      3299,
+      3580,
+      4135,
+      4774,
+      5281,
+      5750,
+      6007,
+      5975,
+      5295,
+      5029,
+      4808,
+      3905,
+      4141,
+      5273
+     ],
+     "resumen": {
+      "total": 144436,
+      "pct_menores_15": 12.2,
+      "pct_20_29": 9.5,
+      "pct_65_y_mas": 26.5,
+      "pct_85_y_mas": 5.3,
+      "mayores_por_cada_100_menores": 217
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2018,
+   "edificios": {
+    "en_pie": 9323,
+    "pct_en_pie": 98.9,
+    "viviendas": 91492,
+    "pct_viviendas": 99.1,
+    "fechados_ese_anio": 8,
+    "viviendas_ese_anio": 73,
+    "ventana_desde": 2009,
+    "edificios_ventana": 210,
+    "viviendas_ventana": 2210,
+    "barrios_ventana": [
+     {
+      "barrio": "Platina",
+      "edificios": 10,
+      "viviendas": 407
+     },
+     {
+      "barrio": "Zurguén",
+      "edificios": 7,
+      "viviendas": 322
+     },
+     {
+      "barrio": "Pizarrales",
+      "edificios": 18,
+      "viviendas": 265
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2017",
+    "nombre": "PNOA de 2017",
+    "desde": 2017,
+    "hasta": 2017,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 1
+   },
+   "poblacion": {
+    "padron": {
+     "total": 143978,
+     "hombres": 65278,
+     "mujeres": 78700
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2017,
+     "total": 144436
+    },
+    "edades": {
+     "fuente": "padron",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      2685,
+      3086,
+      3172,
+      3055,
+      3196,
+      3518,
+      3675,
+      4311,
+      4490,
+      4627,
+      4890,
+      4840,
+      4467,
+      3939,
+      3531,
+      2783,
+      2475,
+      2538
+     ],
+     "mujeres": [
+      2516,
+      2827,
+      3086,
+      2973,
+      3303,
+      3598,
+      4023,
+      4664,
+      5104,
+      5686,
+      5967,
+      5988,
+      5494,
+      5107,
+      4940,
+      3909,
+      4062,
+      5453
+     ],
+     "resumen": {
+      "total": 143978,
+      "pct_menores_15": 12.1,
+      "pct_20_29": 9.5,
+      "pct_65_y_mas": 26.9,
+      "pct_85_y_mas": 5.6,
+      "mayores_por_cada_100_menores": 223
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2019,
+   "edificios": {
+    "en_pie": 9336,
+    "pct_en_pie": 99.1,
+    "viviendas": 91617,
+    "pct_viviendas": 99.2,
+    "fechados_ese_anio": 13,
+    "viviendas_ese_anio": 125,
+    "ventana_desde": 2010,
+    "edificios_ventana": 176,
+    "viviendas_ventana": 1467,
+    "barrios_ventana": [
+     {
+      "barrio": "Platina",
+      "edificios": 8,
+      "viviendas": 234
+     },
+     {
+      "barrio": "Pizarrales",
+      "edificios": 13,
+      "viviendas": 155
+     },
+     {
+      "barrio": "Centro",
+      "edificios": 23,
+      "viviendas": 120
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2020",
+    "nombre": "PNOA de 2020",
+    "desde": 2020,
+    "hasta": 2020,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 1
+   },
+   "poblacion": {
+    "padron": {
+     "total": 144228,
+     "hombres": 65359,
+     "mujeres": 78869
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2018,
+     "total": 143978
+    },
+    "edades": {
+     "fuente": "padron",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      2635,
+      2932,
+      3222,
+      3123,
+      3256,
+      3465,
+      3662,
+      4142,
+      4524,
+      4614,
+      4860,
+      4788,
+      4607,
+      3952,
+      3634,
+      2923,
+      2400,
+      2620
+     ],
+     "mujeres": [
+      2494,
+      2750,
+      3093,
+      2997,
+      3342,
+      3693,
+      3931,
+      4512,
+      5068,
+      5613,
+      5965,
+      5956,
+      5722,
+      5050,
+      5001,
+      4149,
+      3901,
+      5632
+     ],
+     "resumen": {
+      "total": 144228,
+      "pct_menores_15": 11.9,
+      "pct_20_29": 9.5,
+      "pct_65_y_mas": 27.2,
+      "pct_85_y_mas": 5.7,
+      "mayores_por_cada_100_menores": 229
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2020,
+   "edificios": {
+    "en_pie": 9348,
+    "pct_en_pie": 99.2,
+    "viviendas": 91794,
+    "pct_viviendas": 99.4,
+    "fechados_ese_anio": 12,
+    "viviendas_ese_anio": 177,
+    "ventana_desde": 2011,
+    "edificios_ventana": 148,
+    "viviendas_ventana": 1186,
+    "barrios_ventana": [
+     {
+      "barrio": "Platina",
+      "edificios": 5,
+      "viviendas": 168
+     },
+     {
+      "barrio": "Marín",
+      "edificios": 5,
+      "viviendas": 123
+     },
+     {
+      "barrio": "Ciudad Jardín",
+      "edificios": 6,
+      "viviendas": 115
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2020",
+    "nombre": "PNOA de 2020",
+    "desde": 2020,
+    "hasta": 2020,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": {
+     "total": 144825,
+     "hombres": 65661,
+     "mujeres": 79164
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2019,
+     "total": 144228
+    },
+    "edades": null,
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2021,
+   "edificios": {
+    "en_pie": 9359,
+    "pct_en_pie": 99.3,
+    "viviendas": 91884,
+    "pct_viviendas": 99.5,
+    "fechados_ese_anio": 11,
+    "viviendas_ese_anio": 90,
+    "ventana_desde": 2012,
+    "edificios_ventana": 131,
+    "viviendas_ventana": 1048,
+    "barrios_ventana": [
+     {
+      "barrio": "Platina",
+      "edificios": 6,
+      "viviendas": 168
+     },
+     {
+      "barrio": "Marín",
+      "edificios": 5,
+      "viviendas": 123
+     },
+     {
+      "barrio": "Ciudad Jardín",
+      "edificios": 5,
+      "viviendas": 100
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2020",
+    "nombre": "PNOA de 2020",
+    "desde": 2020,
+    "hasta": 2020,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 1
+   },
+   "poblacion": {
+    "padron": {
+     "total": 143269,
+     "hombres": 64867,
+     "mujeres": 78402
+    },
+    "censo": {
+     "hecho": null,
+     "derecho": 143549,
+     "hogares": 63989
+    },
+    "padron_anterior": {
+     "anio": 2020,
+     "total": 144825
+    },
+    "edades": {
+     "fuente": "censo_anual",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      2455,
+      2804,
+      3193,
+      3239,
+      3394,
+      3464,
+      3550,
+      3945,
+      4390,
+      4507,
+      4716,
+      4903,
+      4728,
+      4062,
+      3591,
+      3133,
+      2283,
+      2660
+     ],
+     "mujeres": [
+      2319,
+      2653,
+      2960,
+      3249,
+      3440,
+      3672,
+      3768,
+      4327,
+      5022,
+      5351,
+      5841,
+      5994,
+      5997,
+      5113,
+      4973,
+      4528,
+      3662,
+      5663
+     ],
+     "resumen": {
+      "total": 143549,
+      "pct_menores_15": 11.4,
+      "pct_20_29": 9.7,
+      "pct_65_y_mas": 27.6,
+      "pct_85_y_mas": 5.8,
+      "mayores_por_cada_100_menores": 242
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2022,
+   "edificios": {
+    "en_pie": 9373,
+    "pct_en_pie": 99.5,
+    "viviendas": 91957,
+    "pct_viviendas": 99.6,
+    "fechados_ese_anio": 14,
+    "viviendas_ese_anio": 73,
+    "ventana_desde": 2013,
+    "edificios_ventana": 120,
+    "viviendas_ventana": 833,
+    "barrios_ventana": [
+     {
+      "barrio": "Ciudad Jardín",
+      "edificios": 6,
+      "viviendas": 136
+     },
+     {
+      "barrio": "Marín",
+      "edificios": 5,
+      "viviendas": 123
+     },
+     {
+      "barrio": "Vistahermosa",
+      "edificios": 3,
+      "viviendas": 74
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2023",
+    "nombre": "PNOA de 2023",
+    "desde": 2023,
+    "hasta": 2023,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 1
+   },
+   "poblacion": {
+    "padron": {
+     "total": 142412,
+     "hombres": 64452,
+     "mujeres": 77960
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2021,
+     "total": 143269
+    },
+    "edades": {
+     "fuente": "censo_anual",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      2305,
+      2741,
+      3150,
+      3275,
+      3499,
+      3420,
+      3510,
+      3754,
+      4242,
+      4483,
+      4687,
+      4780,
+      4752,
+      4156,
+      3618,
+      3146,
+      2263,
+      2768
+     ],
+     "mujeres": [
+      2204,
+      2589,
+      2866,
+      3302,
+      3464,
+      3544,
+      3651,
+      4177,
+      4813,
+      5277,
+      5785,
+      6026,
+      5970,
+      5321,
+      4948,
+      4670,
+      3554,
+      5876
+     ],
+     "resumen": {
+      "total": 142586,
+      "pct_menores_15": 11.1,
+      "pct_20_29": 9.8,
+      "pct_65_y_mas": 28.3,
+      "pct_85_y_mas": 6.1,
+      "mayores_por_cada_100_menores": 254
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2023,
+   "edificios": {
+    "en_pie": 9389,
+    "pct_en_pie": 99.6,
+    "viviendas": 92057,
+    "pct_viviendas": 99.7,
+    "fechados_ese_anio": 16,
+    "viviendas_ese_anio": 100,
+    "ventana_desde": 2014,
+    "edificios_ventana": 119,
+    "viviendas_ventana": 847,
+    "barrios_ventana": [
+     {
+      "barrio": "Ciudad Jardín",
+      "edificios": 6,
+      "viviendas": 136
+     },
+     {
+      "barrio": "Marín",
+      "edificios": 4,
+      "viviendas": 123
+     },
+     {
+      "barrio": "Blanco",
+      "edificios": 23,
+      "viviendas": 77
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2023",
+    "nombre": "PNOA de 2023",
+    "desde": 2023,
+    "hasta": 2023,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 0
+   },
+   "poblacion": {
+    "padron": {
+     "total": 143954,
+     "hombres": 65035,
+     "mujeres": 78919
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2022,
+     "total": 142412
+    },
+    "edades": {
+     "fuente": "censo_anual",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      2291,
+      2690,
+      3159,
+      3350,
+      3714,
+      3605,
+      3621,
+      3638,
+      4245,
+      4440,
+      4587,
+      4772,
+      4705,
+      4207,
+      3678,
+      3191,
+      2309,
+      2734
+     ],
+     "mujeres": [
+      2136,
+      2592,
+      2899,
+      3283,
+      3733,
+      3807,
+      3695,
+      4117,
+      4792,
+      5161,
+      5770,
+      6009,
+      5995,
+      5516,
+      5009,
+      4783,
+      3579,
+      5854
+     ],
+     "resumen": {
+      "total": 143666,
+      "pct_menores_15": 11.0,
+      "pct_20_29": 10.3,
+      "pct_65_y_mas": 28.4,
+      "pct_85_y_mas": 6.0,
+      "mayores_por_cada_100_menores": 259
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2024,
+   "edificios": {
+    "en_pie": 9403,
+    "pct_en_pie": 99.8,
+    "viviendas": 92213,
+    "pct_viviendas": 99.9,
+    "fechados_ese_anio": 14,
+    "viviendas_ese_anio": 156,
+    "ventana_desde": 2015,
+    "edificios_ventana": 117,
+    "viviendas_ventana": 903,
+    "barrios_ventana": [
+     {
+      "barrio": "Ciudad Jardín",
+      "edificios": 6,
+      "viviendas": 136
+     },
+     {
+      "barrio": "Marín",
+      "edificios": 4,
+      "viviendas": 123
+     },
+     {
+      "barrio": "Platina",
+      "edificios": 9,
+      "viviendas": 94
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2023",
+    "nombre": "PNOA de 2023",
+    "desde": 2023,
+    "hasta": 2023,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 1
+   },
+   "poblacion": {
+    "padron": {
+     "total": 144866,
+     "hombres": 65286,
+     "mujeres": 79580
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2023,
+     "total": 143954
+    },
+    "edades": {
+     "fuente": "censo_anual",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      2235,
+      2705,
+      3021,
+      3433,
+      3698,
+      3655,
+      3665,
+      3646,
+      4083,
+      4521,
+      4555,
+      4759,
+      4631,
+      4363,
+      3694,
+      3295,
+      2407,
+      2743
+     ],
+     "mujeres": [
+      2101,
+      2616,
+      2820,
+      3353,
+      3850,
+      3905,
+      3810,
+      4066,
+      4725,
+      5158,
+      5743,
+      5942,
+      5980,
+      5718,
+      4985,
+      4826,
+      3850,
+      5901
+     ],
+     "resumen": {
+      "total": 144458,
+      "pct_menores_15": 10.7,
+      "pct_20_29": 10.5,
+      "pct_65_y_mas": 28.9,
+      "pct_85_y_mas": 6.0,
+      "mayores_por_cada_100_menores": 270
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2025,
+   "edificios": {
+    "en_pie": 9420,
+    "pct_en_pie": 100.0,
+    "viviendas": 92277,
+    "pct_viviendas": 100.0,
+    "fechados_ese_anio": 17,
+    "viviendas_ese_anio": 64,
+    "ventana_desde": 2016,
+    "edificios_ventana": 120,
+    "viviendas_ventana": 930,
+    "barrios_ventana": [
+     {
+      "barrio": "Ciudad Jardín",
+      "edificios": 6,
+      "viviendas": 136
+     },
+     {
+      "barrio": "Marín",
+      "edificios": 4,
+      "viviendas": 123
+     },
+     {
+      "barrio": "Platina",
+      "edificios": 9,
+      "viviendas": 94
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2023",
+    "nombre": "PNOA de 2023",
+    "desde": 2023,
+    "hasta": 2023,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 2
+   },
+   "poblacion": {
+    "padron": {
+     "total": 146110,
+     "hombres": 65853,
+     "mujeres": 80257
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2024,
+     "total": 144866
+    },
+    "edades": {
+     "fuente": "censo_anual",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      2144,
+      2681,
+      2993,
+      3589,
+      3808,
+      3770,
+      3758,
+      3583,
+      4077,
+      4494,
+      4524,
+      4667,
+      4739,
+      4473,
+      3739,
+      3262,
+      2616,
+      2694
+     ],
+     "mujeres": [
+      2077,
+      2563,
+      2803,
+      3338,
+      3989,
+      4041,
+      3813,
+      4057,
+      4685,
+      5196,
+      5728,
+      5870,
+      6071,
+      5872,
+      4976,
+      4886,
+      4157,
+      5850
+     ],
+     "resumen": {
+      "total": 145583,
+      "pct_menores_15": 10.5,
+      "pct_20_29": 10.7,
+      "pct_65_y_mas": 29.2,
+      "pct_85_y_mas": 5.9,
+      "mayores_por_cada_100_menores": 279
+     }
+    },
+    "sin_tejares": false
+   }
+  },
+  {
+   "anio": 2026,
+   "edificios": {
+    "en_pie": 9424,
+    "pct_en_pie": 100.0,
+    "viviendas": 92317,
+    "pct_viviendas": 100.0,
+    "fechados_ese_anio": 4,
+    "viviendas_ese_anio": 40,
+    "ventana_desde": 2017,
+    "edificios_ventana": 116,
+    "viviendas_ventana": 933,
+    "barrios_ventana": [
+     {
+      "barrio": "Marín",
+      "edificios": 5,
+      "viviendas": 156
+     },
+     {
+      "barrio": "Ciudad Jardín",
+      "edificios": 6,
+      "viviendas": 136
+     },
+     {
+      "barrio": "Platina",
+      "edificios": 9,
+      "viviendas": 94
+     }
+    ]
+   },
+   "vuelo": {
+    "capa": "PNOA2023",
+    "nombre": "PNOA de 2023",
+    "desde": 2023,
+    "hasta": 2023,
+    "servicio": "https://www.ign.es/wms/pnoa-historico",
+    "distancia_anios": 3
+   },
+   "poblacion": {
+    "padron": {
+     "total": 146984,
+     "hombres": 66289,
+     "mujeres": 80695
+    },
+    "censo": null,
+    "padron_anterior": {
+     "anio": 2025,
+     "total": 146110
+    },
+    "edades": {
+     "fuente": "censo_anual",
+     "grupos": [
+      "0-4",
+      "5-9",
+      "10-14",
+      "15-19",
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64",
+      "65-69",
+      "70-74",
+      "75-79",
+      "80-84",
+      "85+"
+     ],
+     "hombres": [
+      2096,
+      2623,
+      3024,
+      3596,
+      3941,
+      4075,
+      3798,
+      3666,
+      4040,
+      4459,
+      4517,
+      4602,
+      4722,
+      4565,
+      3843,
+      3270,
+      2642,
+      2766
+     ],
+     "mujeres": [
+      2062,
+      2465,
+      2841,
+      3347,
+      4182,
+      4143,
+      3911,
+      4089,
+      4516,
+      5260,
+      5530,
+      5971,
+      6030,
+      6095,
+      5063,
+      4801,
+      4221,
+      6050
+     ],
+     "resumen": {
+      "total": 146822,
+      "pct_menores_15": 10.3,
+      "pct_20_29": 11.1,
+      "pct_65_y_mas": 29.5,
+      "pct_85_y_mas": 6.0,
+      "mayores_por_cada_100_menores": 287
+     }
+    },
+    "sin_tejares": false
+   }
+  }
+ ]
+}

@@ -1,10 +1,14 @@
 ---
 layout: default
-title: Evolución de la población de Salamanca (2015-2025)
-description: "Evolución de la población de Salamanca entre 2015 y 2025: habitantes censados cada año y variación anual"
+title: Evolución de la población de Salamanca (1996-2026)
+description: "Habitantes empadronados en Salamanca capital cada 1 de enero desde 1996 según las cifras oficiales del INE, con la variación de cada año"
 date: 13-08-2025
+modified: 14-12-2026
 folder: Demografia
 permalink: poblacion
+dataset_source: "INE, cifras oficiales de población de los municipios españoles (revisión del padrón municipal), tabla 2891"
+dataset_source_url: https://www.ine.es/jaxiT3/Tabla.htm?t=2891
+dataset_temporal: "1996/2026"
 ---
 
     <!-- Featured Datasets Section -->
@@ -14,187 +18,94 @@ permalink: poblacion
                 <h1 class="section-title">{{ page.title }}</h1>
                 <p class="section-description">{{ page.description }}</p>
             </div>
-			
+
 			<div id="section-content">
-						
-  <canvas id="poblacionChart" width="800" height="400"></canvas>
 
- 
-			<h2>Evolución de la población en Salamanca</h2>
-			
-				<p>
-La evolución demográfica de Salamanca ciudad en los últimos años muestra un <b>patrón de descenso seguido de recuperación reciente</b>. Tras experimentar una reducción poblacional sostenida entre 2015 y 2022, la ciudad ha iniciado una tendencia de crecimiento que se consolida en 2025 con 146.094 habitantes, prácticamente recuperando los niveles de 2015.</p>
+				<canvas id="poblacionChart" width="800" height="400"></canvas>
 
-<h3>Tendencias demográficas clave</h3>
-<ul>
-<li><b>Período de descenso (2015-2022)</b>: Salamanca perdió aproximadamente 4.734 habitantes, con el punto más bajo en 2022 con 142.412 residentes. Este descenso se intensificó durante la <a href="/fallecimientos">pandemia de COVID-19</a>, que tuvo un impacto significativo en la dinámica poblacional.</li>
+				<h2>Salamanca tiene 146.984 habitantes empadronados</h2>
 
-<li><b>Recuperación reciente (2023-2025)</b>: La ciudad ha experimentado un crecimiento sostenido por tercer año consecutivo, sumando 3.682 habitantes en este período. El incremento de 1.228 personas en 2025 representa el mejor dato del padrón desde 2015.</li>
-</ul>
+				<p>Según las cifras oficiales del padrón, Salamanca capital tenía <b>146.984 habitantes el 1 de enero de 2026</b>, 874 más que un año antes. Es la cuarta subida anual seguida: desde el mínimo de 2022 (142.412) la ciudad ha ganado 4.572 vecinos.</p>
 
+				<h3>Claves de la serie</h3>
+				<ul>
+					<li><b>El máximo del padrón es de 2004</b>, con 160.415 habitantes. Hoy hay 13.431 menos.</li>
+					<li><b>De 2004 a 2022 la ciudad perdió 18.003 habitantes</b>, un 11,2 %. En ese periodo solo creció en 2019 (250 habitantes) y 2020 (597).</li>
+					<li><b>Desde 2022 vuelve a crecer</b>: 1.542 en 2023, 912 en 2024, 1.244 en 2025 y 874 en 2026.</li>
+					<li><b>Antes del padrón, los censos.</b> El censo de 1991 contó 162.888 residentes y 186.322 personas presentes el día del censo. La serie desde 1900 está en la <a href="/maquina-del-tiempo-salamanca">máquina del tiempo de Salamanca</a>, que muestra cada año con su población, sus edades y la ciudad construida.</li>
+				</ul>
 
+				<h2>Variación anual de la población</h2>
+				<canvas id="poblacionChart2" width="800" height="360"></canvas>
 
-  <h2>Evolución de la población y variación anual (2015-2025)</h2>
-  <canvas id="poblacionChart2" width="800" height="400"></canvas>
+				<p>Detrás de estas cifras globales hay cambios internos en la composición de la ciudad: la <a href="/poblacion-demografia">estructura demográfica y el envejecimiento por barrios</a> explican buena parte de la inercia del padrón, mientras que el desglose de la <a href="/poblacion-genero-edad">población por edad y género</a> permite ver qué grupos concretos han crecido o menguado en cada etapa.</p>
 
-<p>Detrás de estas cifras globales hay cambios internos en la composición de la ciudad: la <a href="/poblacion-demografia">estructura demográfica y el envejecimiento por barrios</a> explican buena parte de la inercia del padrón, mientras que el desglose de la <a href="/poblacion-genero-edad">población por edad y género</a> permite ver qué grupos concretos han crecido o menguado en cada etapa.</p>
+				<p class="bus-map-nota">Fuente: INE, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=2891" target="_blank" rel="noopener">cifras oficiales de población de los municipios españoles, tabla 2891</a> (revisión del padrón municipal a 1 de enero). En 1997 no hubo revisión del padrón, por eso falta ese año. Una versión anterior de esta página tenía varias cifras de 2015 a 2025 que no coincidían con las del INE; se han sustituido por las oficiales en diciembre de 2026.</p>
 
 			</div>
-			
-			
+
 			<div id="section-table">
-			<table border="1" cellpadding="5" cellspacing="0">
-			  <thead>
-				<tr>
-				  <th>Año</th>
-				  <th>Población Total</th>
-				  <th>Variación Anual</th>
-				  <th>Variación %</th>
-				</tr>
-			  </thead>
-			  <tbody>
-				<tr><td>2015</td><td>147.146</td><td>-</td><td>-</td></tr>
-				<tr><td>2016</td><td>146.286</td><td>-860</td><td>-0.58%</td></tr>
-				<tr><td>2017</td><td>145.266</td><td>-1.020</td><td>-0.70%</td></tr>
-				<tr><td>2018</td><td>144.436</td><td>-830</td><td>-0.57%</td></tr>
-				<tr><td>2019</td><td>144.248</td><td>-188</td><td>-0.13%</td></tr>
-				<tr><td>2020</td><td>144.825</td><td>+577</td><td>+0.40%</td></tr>
-				<tr><td>2021</td><td>143.549</td><td>-1.276</td><td>-0.88%</td></tr>
-				<tr><td>2022</td><td>142.412</td><td>-1.137</td><td>-0.79%</td></tr>
-				<tr><td>2023</td><td>143.954</td><td>+1.542</td><td>+1.08%</td></tr>
-				<tr><td>2024</td><td>144.866</td><td>+912</td><td>+0.63%</td></tr>
-				<tr><td>2025</td><td>146.094</td><td>+1.228</td><td>+0.85%</td></tr>
-			  </tbody>
-			</table>
-
+				<table border="1" cellpadding="5" cellspacing="0">
+				  <thead>
+					<tr><th>Año</th><th>Población total</th><th>Variación</th><th>Variación %</th></tr>
+				  </thead>
+				  <tbody>
+					<tr><td>1996</td><td>159.225</td><td>-</td><td>-</td></tr>
+					<tr><td>1998</td><td>158.457</td><td>-768 (desde 1996)</td><td>-0,48 %</td></tr>
+					<tr><td>1999</td><td>158.720</td><td>+263</td><td>+0,17 %</td></tr>
+					<tr><td>2000</td><td>158.556</td><td>-164</td><td>-0,10 %</td></tr>
+					<tr><td>2001</td><td>158.523</td><td>-33</td><td>-0,02 %</td></tr>
+					<tr><td>2002</td><td>156.006</td><td>-2.517</td><td>-1,59 %</td></tr>
+					<tr><td>2003</td><td>157.906</td><td>+1.900</td><td>+1,22 %</td></tr>
+					<tr><td>2004</td><td>160.415</td><td>+2.509</td><td>+1,59 %</td></tr>
+					<tr><td>2005</td><td>160.331</td><td>-84</td><td>-0,05 %</td></tr>
+					<tr><td>2006</td><td>159.754</td><td>-577</td><td>-0,36 %</td></tr>
+					<tr><td>2007</td><td>155.921</td><td>-3.833</td><td>-2,40 %</td></tr>
+					<tr><td>2008</td><td>155.740</td><td>-181</td><td>-0,12 %</td></tr>
+					<tr><td>2009</td><td>155.619</td><td>-121</td><td>-0,08 %</td></tr>
+					<tr><td>2010</td><td>154.462</td><td>-1.157</td><td>-0,74 %</td></tr>
+					<tr><td>2011</td><td>153.472</td><td>-990</td><td>-0,64 %</td></tr>
+					<tr><td>2012</td><td>152.048</td><td>-1.424</td><td>-0,93 %</td></tr>
+					<tr><td>2013</td><td>149.528</td><td>-2.520</td><td>-1,66 %</td></tr>
+					<tr><td>2014</td><td>148.042</td><td>-1.486</td><td>-0,99 %</td></tr>
+					<tr><td>2015</td><td>146.438</td><td>-1.604</td><td>-1,08 %</td></tr>
+					<tr><td>2016</td><td>144.949</td><td>-1.489</td><td>-1,02 %</td></tr>
+					<tr><td>2017</td><td>144.436</td><td>-513</td><td>-0,35 %</td></tr>
+					<tr><td>2018</td><td>143.978</td><td>-458</td><td>-0,32 %</td></tr>
+					<tr><td>2019</td><td>144.228</td><td>+250</td><td>+0,17 %</td></tr>
+					<tr><td>2020</td><td>144.825</td><td>+597</td><td>+0,41 %</td></tr>
+					<tr><td>2021</td><td>143.269</td><td>-1.556</td><td>-1,07 %</td></tr>
+					<tr><td>2022</td><td>142.412</td><td>-857</td><td>-0,60 %</td></tr>
+					<tr><td>2023</td><td>143.954</td><td>+1.542</td><td>+1,08 %</td></tr>
+					<tr><td>2024</td><td>144.866</td><td>+912</td><td>+0,63 %</td></tr>
+					<tr><td>2025</td><td>146.110</td><td>+1.244</td><td>+0,86 %</td></tr>
+					<tr><td>2026</td><td>146.984</td><td>+874</td><td>+0,60 %</td></tr>
+				  </tbody>
+				</table>
+				<p><small>Fuente: INE, tabla 2891. Habitantes empadronados a 1 de enero.</small></p>
 			</div>
-			
-			
-			
+
 			{% include categories.html %}
-            
+
         </div>
     </section>
 
-
-	 <script>
-    const ctx = document.getElementById('poblacionChart').getContext('2d');
-    const poblacionChart = new Chart(ctx, {
-      type: 'line',
-      data: {
-        labels: [
-          '2015', '2016', '2017', '2018', '2019', 
-          '2020', '2021', '2022', '2023', '2024', '2025'
-        ],
-        datasets: [{
-          label: 'Población Total',
-          data: [
-            147146, 146286, 145266, 144436, 144248,
-            144825, 143549, 142412, 143954, 144866, 146094
-          ],
-          borderColor: '#2C5F2D',
-          backgroundColor: 'rgba(196, 209, 196, 0.2)',
-          borderWidth: 2,
-          tension: 0.2,
-          fill: true,
-          pointRadius: 4
-        }]
-      },
-      options: {
-        responsive: true,
-        scales: {
-          y: {
-            beginAtZero: false,
-            title: {
-              display: true,
-              text: 'Población'
-            }
-          },
-          x: {
-            title: {
-              display: true,
-              text: 'Año'
-            }
-          }
-        }
-      }
-    });
-	
-	
-	const ctx2 = document.getElementById('poblacionChart2').getContext('2d');
-    const poblacionChart2 = new Chart(ctx2, {
-      type: 'line',
-      data: {
-        labels: [
-          '2015', '2016', '2017', '2018', '2019', 
-          '2020', '2021', '2022', '2023', '2024', '2025'
-        ],
-        datasets: [
-          {
-            label: 'Población Total',
-            data: [
-              147146, 146286, 145266, 144436, 144248,
-              144825, 143549, 142412, 143954, 144866, 146094
-            ],
-            borderColor: '#2C5F2D',
-          backgroundColor: 'rgba(196, 209, 196, 0.2)',
-            borderWidth: 2,
-            tension: 0.2,
-            fill: true,
-            yAxisID: 'y1',
-            pointRadius: 4
-          },
-          {
-            label: 'Variación % Anual',
-            data: [
-              null, -0.58, -0.70, -0.57, -0.13,
-              0.40, -0.88, -0.79, 1.08, 0.63, 0.85
-            ],
-            borderColor: 'rgba(255, 99, 132, 1)',
-            backgroundColor: 'rgba(255, 99, 132, 0.2)',
-            borderWidth: 2,
-            tension: 0.2,
-            fill: false,
-            yAxisID: 'y2',
-            pointRadius: 4
-          }
-        ]
-      },
-      options: {
-        responsive: true,
-        interaction: {
-          mode: 'index',
-          intersect: false
-        },
-        scales: {
-          y1: {
-            type: 'linear',
-            position: 'left',
-            title: {
-              display: true,
-              text: 'Población'
-            }
-          },
-          y2: {
-            type: 'linear',
-            position: 'right',
-            title: {
-              display: true,
-              text: 'Variación %'
-            },
-            grid: {
-              drawOnChartArea: false
-            }
-          },
-          x: {
-            title: {
-              display: true,
-              text: 'Año'
-            }
-          }
-        }
-      }
-    });
-
-  </script>
-
+	<script>
+	(function () {
+		const anios = [1996, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026];
+		const pob = [159225, 158457, 158720, 158556, 158523, 156006, 157906, 160415, 160331, 159754, 155921, 155740, 155619, 154462, 153472, 152048, 149528, 148042, 146438, 144949, 144436, 143978, 144228, 144825, 143269, 142412, 143954, 144866, 146110, 146984];
+		const varPct = pob.map((v, i) => i === 0 ? null : +(100 * (v - pob[i - 1]) / pob[i - 1]).toFixed(2));
+		const fmt = v => v.toLocaleString('es-ES');
+		new Chart(document.getElementById('poblacionChart').getContext('2d'), {
+			type: 'line',
+			data: { labels: anios, datasets: [{ label: 'Habitantes empadronados', data: pob, borderColor: '#2C5F2D', backgroundColor: 'rgba(196,209,196,0.2)', borderWidth: 2, tension: 0.2, fill: true, pointRadius: 3 }] },
+			options: { responsive: true, plugins: { tooltip: { callbacks: { label: i => fmt(i.parsed.y) + ' habitantes' } } },
+				scales: { y: { beginAtZero: false, title: { display: true, text: 'Habitantes' }, ticks: { callback: fmt } }, x: { title: { display: true, text: 'Año (1 de enero)' } } } }
+		});
+		new Chart(document.getElementById('poblacionChart2').getContext('2d'), {
+			type: 'bar',
+			data: { labels: anios, datasets: [{ label: 'Variación % respecto al dato anterior', data: varPct, backgroundColor: varPct.map(v => v === null ? '#ccc' : v >= 0 ? '#2C5F2D' : '#E63946') }] },
+			options: { responsive: true, plugins: { legend: { display: false } }, scales: { y: { title: { display: true, text: 'Variación %' } } } }
+		});
+	})();
+	</script>
