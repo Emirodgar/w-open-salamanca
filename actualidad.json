@@ -1,11 +1,11 @@
 {
   "url_base": "https://www.salamanca24horas.com",
-  "generado_en": "2026-12-14T05:46:04+00:00",
+  "generado_en": "2026-12-15T05:46:04+00:00",
   "periodo_cubierto": {
-    "desde": "2026-12-12",
-    "hasta": "2026-12-13"
+    "desde": "2026-12-13",
+    "hasta": "2026-12-14"
   },
-  "total_urls_analizadas": 59,
+  "total_urls_analizadas": 68,
   "secciones_excluidas": [
     "esquelas",
     "opinion",
@@ -14,19 +14,19 @@
   "nota_cobertura": "El análisis cubre únicamente las URLs presentes en el sitemap en el momento de la consulta (excluyendo, si se indicó, las secciones filtradas). Si el sitemap es incremental o 'rolling', el periodo real puede ser más corto que el solicitado — revisa 'periodo_cubierto' para confirmarlo.",
   "por_seccion": [
     [
-      "deportes",
-      14
+      "local",
+      22
     ],
     [
       "sucesos",
-      13
-    ],
-    [
-      "local",
-      11
+      12
     ],
     [
       "provincia",
+      10
+    ],
+    [
+      "deportes",
       10
     ],
     [
@@ -34,33 +34,25 @@
       5
     ],
     [
-      "cultura",
-      3
+      "campo",
+      4
     ],
     [
       "universidad",
-      2
+      4
     ],
     [
-      "campo",
+      "cultura",
       1
     ]
   ],
   "por_subseccion": [
     [
-      "deportes/unionistas-cf",
-      5
-    ],
-    [
-      "deportes/perfumerias-avenida",
-      4
-    ],
-    [
-      "deportes/salamanca-cf-uds",
+      "provincia/ciudad-rodrigo",
       3
     ],
     [
-      "provincia/comarca-de-salamanca",
+      "deportes/perfumerias-avenida",
       3
     ],
     [
@@ -68,140 +60,130 @@
       2
     ],
     [
-      "provincia/ledesma-campo-charro",
-      1
+      "deportes/salamanca-cf-uds",
+      2
     ],
     [
-      "provincia/ciudad-rodrigo",
+      "provincia/comarca-de-salamanca",
       1
     ],
     [
       "provincia/vitigudino-arribes-abadengo",
+      1
+    ],
+    [
+      "provincia/bejar",
+      1
+    ],
+    [
+      "provincia/ledesma-campo-charro",
+      1
+    ],
+    [
+      "deportes/unionistas-cf",
       1
     ]
   ],
   "por_tipo_contenido": [
     [
       "noticia",
-      59
+      68
     ]
   ],
   "heatmap_calendario": [
     {
-      "fecha": "2026-12-12",
-      "total": 30,
-      "deportes": 7,
+      "fecha": "2026-12-13",
+      "total": 27,
+      "local": 7,
       "sucesos": 6,
-      "local": 4,
-      "provincia": 7,
+      "provincia": 3,
+      "deportes": 7,
       "castilla-y-leon": 2,
-      "cultura": 3,
+      "campo": 1,
       "universidad": 1,
-      "campo": 0
+      "cultura": 0
     },
     {
-      "fecha": "2026-12-13",
-      "total": 29,
-      "deportes": 7,
-      "sucesos": 7,
-      "local": 7,
-      "provincia": 3,
+      "fecha": "2026-12-14",
+      "total": 41,
+      "local": 15,
+      "sucesos": 6,
+      "provincia": 7,
+      "deportes": 3,
       "castilla-y-leon": 3,
-      "cultura": 0,
-      "universidad": 1,
-      "campo": 1
+      "campo": 3,
+      "universidad": 3,
+      "cultura": 1
     }
   ],
   "conceptos_destacados": [
     {
-      "concepto": "Avenida cae en la clasificación",
-      "piezas": 4,
-      "seccion_principal": "deportes",
-      "desde": "2026-12-12",
-      "hasta": "2026-12-13",
-      "ejemplos_redactados": [
-        "El Perfumerías Avenida descendió al decimoprimer puesto de la Liga Femenina tras caer con contundencia frente al Azulmarino Mallorca Palma por 62-91.",
-        "El club salmantino organizó una tradicional lluvia de juguetes sobre el parqué del Würzburg con la presencia de Silvia Domínguez."
-      ]
-    },
-    {
-      "concepto": "Unionistas empata y hay cambios en la grada",
-      "piezas": 4,
-      "seccion_principal": "deportes",
-      "desde": "2026-12-12",
-      "hasta": "2026-12-13",
-      "ejemplos_redactados": [
-        "Unionistas y la Ponferradina firmaron un empate sin goles en el estadio Reina Sofía, un resultado que deja a los salmantinos cerca de la zona de salvación.",
-        "El grupo de animación Fondo Popular anunció el cese indefinido de su actividad al frente de la grada."
-      ]
-    },
-    {
-      "concepto": "Sucesos violentos y agresiones en Salamanca",
-      "piezas": 3,
-      "seccion_principal": "sucesos",
-      "desde": "2026-12-12",
-      "hasta": "2026-12-13",
-      "ejemplos_redactados": [
-        "Un hombre de 35 años fue trasladado al hospital tras sufrir una agresión a puñetazos en la plaza de Monterrey.",
-        "Una mujer resultó herida por arma blanca en el cuello durante una pelea registrada en el barrio de Pizarrales."
-      ]
-    },
-    {
-      "concepto": "Accidentes de tráfico en la provincia",
-      "piezas": 3,
-      "seccion_principal": "sucesos",
-      "desde": "2026-12-12",
-      "hasta": "2026-12-13",
-      "ejemplos_redactados": [
-        "El vuelco de un camión portacoches obligó a cortar la autovía A-66 a su paso por Béjar y generó importantes retenciones.",
-        "Un niño de 8 años resultó herido en una salida de vía junto al Puente de la Salud y un motorista sufrió lesiones en un brazo tras caerse en Muñoz."
-      ]
-    },
-    {
-      "concepto": "Jornadas micológicas en Alba de Tormes",
+      "concepto": "Navidad en Ciudad Rodrigo y la provincia",
       "piezas": 3,
       "seccion_principal": "provincia",
-      "desde": "2026-12-12",
-      "hasta": "2026-12-13",
+      "desde": "2026-12-13",
+      "hasta": "2026-12-14",
       "ejemplos_redactados": [
-        "Alba de Tormes acogió sus IV Jornadas Micológicas con la puesta en marcha de un inventario abierto de setas.",
-        "La localidad también se sumó junto a Villares de la Reina al recorrido de la exposición de la Reina Berenguela en Castilla y León."
+        "Ciudad Rodrigo avanza con su decoración navideña a pocos días de la gala que la señala como estrella de la Navidad tras resultar ganadora.",
+        "Diversos municipios de la provincia como Béjar y Lumbrales ponen en marcha sus completos programas de actividades navideñas."
       ]
     },
     {
-      "concepto": "Programación navideña en la provincia",
+      "concepto": "Sucesos y accidentes de tráfico",
       "piezas": 3,
-      "seccion_principal": "provincia",
-      "desde": "2026-12-12",
-      "hasta": "2026-12-12",
+      "seccion_principal": "sucesos",
+      "desde": "2026-12-13",
+      "hasta": "2026-12-14",
       "ejemplos_redactados": [
-        "Aldeatejada programó diversas actividades navideñas para todos los públicos y Beleña expuso quince belenes reciclados.",
-        "Villamayor anunció una agenda con cine, actividades infantiles y su tradicional cabalgata real."
+        "Varios accidentes de tráfico registrados en Béjar y otras localidades de la provincia dejan varias personas heridas.",
+        "Un coche sufre una salida de vía y cae por un terraplén de 50 metros en El Bierzo, dejando un fallecido y una mujer herida."
       ]
     },
     {
-      "concepto": "Inversión y talento en la USAL",
+      "concepto": "Agresiones y seguridad ciudadana",
+      "piezas": 3,
+      "seccion_principal": "sucesos",
+      "desde": "2026-12-13",
+      "hasta": "2026-12-14",
+      "ejemplos_redactados": [
+        "La policía detiene a un varón tras propinar un botellazo en la cabeza a otro en la plaza del Mercado.",
+        "Un hombre de 35 años es trasladado al hospital tras sufrir una brutal agresión a puñetazos en la plaza de Monterrey."
+      ]
+    },
+    {
+      "concepto": "Investigación y talento científico en la USAL",
       "piezas": 2,
       "seccion_principal": "universidad",
-      "desde": "2026-12-12",
-      "hasta": "2026-12-13",
+      "desde": "2026-12-13",
+      "hasta": "2026-12-14",
       "ejemplos_redactados": [
-        "La Universidad de Salamanca logró 1,2 millones de euros para investigar con láseres y lideró la captación de talento científico en la comunidad.",
-        "La institución académica afrontó una nueva convocatoria de 90 contratos predoctorales de la Junta."
+        "La Universidad de Salamanca logra 1,2 millones de euros para investigar con láseres y lidera la captación de talento científico en Castilla y León.",
+        "La institución académica recibe una colección budista de 80 volúmenes donada por Tailandia."
       ]
     },
     {
-      "concepto": "Derrota del Salamanca CF UDS",
-      "piezas": 2,
+      "concepto": "Deportes y competiciones",
+      "piezas": 3,
       "seccion_principal": "deportes",
-      "desde": "2026-12-12",
-      "hasta": "2026-12-13",
+      "desde": "2026-12-13",
+      "hasta": "2026-12-14",
       "ejemplos_redactados": [
-        "El Salamanca CF UDS cayó por 3-1 ante el Valladolid Promesas en un encuentro donde los locales remontaron el marcador inicial.",
-        "Esta derrota apeó al conjunto salmantino de la zona de playoff, haciéndole caer hasta la séptima plaza de la clasificación."
+        "El salmantino Álvaro González logra el puesto número 13 en el Campeonato de Europa de campo a través.",
+        "Los principales equipos de la provincia como el Salamanca CF UDS, Unionistas y Perfumerías Avenida afrontan jornadas adversas en sus respectivas competiciones."
+      ]
+    },
+    {
+      "concepto": "Sector agrario y Lonja de Salamanca",
+      "piezas": 3,
+      "seccion_principal": "campo",
+      "desde": "2026-12-13",
+      "hasta": "2026-12-14",
+      "ejemplos_redactados": [
+        "Dos ataques de lobo en Salamanca dejan tres animales muertos en Cerralbo y Bercimuelle.",
+        "El tostón y el lechón siguen imparables en la Lonja de Salamanca, mientras se estancan los precios de los cereales y el ovino."
       ]
     }
   ],
-  "resumen_borrador": "Se han publicado 59 noticias entre el 2026-12-12 y el 2026-12-13. La actividad se ha concentrado sobre todo en deportes (14 piezas), sucesos (13 piezas), local (11 piezas).\n\nLos conceptos con más piezas relacionadas son: Castilla · Leon; Avenida; Unionistas; Hombre. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
-  "resumen": "El Salamanca CF UDS descendió a la séptima plaza de la clasificación tras caer por 3-1 ante el Valladolid Promesas, mientras que Unionistas empató sin goles frente a la Ponferradina en el estadio Reina Sofía. En la Liga Femenina, el Perfumerías Avenida sufrió una dura derrota ante el Azulmarino Mallorca Palma que le relegó al decimoprimer puesto de la tabla.\n\nEn el apartado de sucesos, la ciudad registró varios episodios violentos, incluida una agresión con arma blanca en Pizarrales que dejó a una mujer herida y otra agresión a puñetazos en la plaza de Monterrey. Además, el vuelco de un camión portacoches obligó a cortar la autovía A-66 en Béjar y provocó importantes retenciones de tráfico.\n\nPor otro lado, la Universidad de Salamanca consiguió 1,2 millones de euros destinados a la investigación con láseres, consolidando su liderazgo en la captación de talento científico regional. En la provincia, municipios como Alba de Tormes y Aldeatejada desarrollaron actividades micológicas y programaciones navideñas para todos los públicos."
+  "resumen_borrador": "Se han publicado 68 noticias entre el 2026-12-13 y el 2026-12-14. La actividad se ha concentrado sobre todo en local (22 piezas), sucesos (12 piezas), provincia (10 piezas).\n\nLos conceptos con más piezas relacionadas son: Castilla · Leon; Ciudad · Rodrigo; Mujer · Resulta; Herida. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
+  "resumen": "Ciudad Rodrigo se corona como protagonista de la Navidad tras alzarse con el concurso de iluminación, impulsando los preparativos festivos en toda la provincia salmantina. En el ámbito municipal y universitario, la USAL refuerza su liderazgo científico con nuevos fondos para la investigación con láseres, mientras se debaten proyectos de movilidad y conexiones ferroviarias con Portugal.\n\nLa crónica de sucesos ha estado marcada por varios accidentes de tráfico en Béjar y Gomecello, además de episodios de violencia urbana en la capital que se han saldado con varios heridos y detenidos por agresiones. Por su parte, el sector agrario registra nuevos ataques de lobo en la provincia y continúa analizando la fluctuación de precios en la Lonja de Salamanca."
 }

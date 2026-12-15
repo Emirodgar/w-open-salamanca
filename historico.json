@@ -1286,6 +1286,60 @@
         "Espero un impulso al desarrollo rural y provincial": 2
       },
       "total_votos": 11
+    },
+    {
+      "id": "concurso-decoracion-navidena-carbajosa-2026",
+      "pregunta": "El Ayuntamiento de Carbajosa de la Sagrada convoca la octava edición de su Concurso de Decoración Navideña para fomentar el comercio local. ¿Cree que este tipo de iniciativas son efectivas para impulsar la actividad comercial durante las fiestas?",
+      "opciones": [
+        "Sí, atraen clientes y generan ambiente festivo.",
+        "No, su impacto es limitado y no beneficia a todos los comercios.",
+        "Es un buen complemento, pero se necesitan otras medidas de apoyo.",
+        "No tengo suficiente información."
+      ],
+      "basado_en": "eventos.json",
+      "fecha_creacion": "2026-11-27",
+      "fecha_archivado": "2026-12-15",
+      "resultados": {
+        "Sí, atraen clientes y generan ambiente festivo.": 1,
+        "No, su impacto es limitado y no beneficia a todos los comercios.": 1
+      },
+      "total_votos": 2
+    },
+    {
+      "id": "concurso-decoracion-navidena-ciudad-rodrigo-2026",
+      "pregunta": "El Ayuntamiento de Ciudad Rodrigo convoca la undécima edición de su concurso de decoración navideña para vecinos y comercios. ¿Cree que este tipo de concursos son efectivos para impulsar el ambiente festivo y el comercio local durante la Navidad?",
+      "opciones": [
+        "Sí, fomentan la participación y atraen visitantes.",
+        "No, su impacto es limitado y el esfuerzo no compensa.",
+        "Son un buen complemento, pero no una medida decisiva.",
+        "No tengo suficiente información."
+      ],
+      "basado_en": "eventos.json",
+      "fecha_creacion": "2026-11-27",
+      "fecha_archivado": "2026-12-15",
+      "resultados": {
+        "Sí, fomentan la participación y atraen visitantes.": 1,
+        "Son un buen complemento, pero no una medida decisiva.": 1
+      },
+      "total_votos": 2
+    },
+    {
+      "id": "videomapping-navidad-salamanca-2026",
+      "pregunta": "El videomapping en la Plaza Mayor se sumará al alumbrado navideño de Salamanca. ¿Considera que este tipo de espectáculos contribuye a realzar el ambiente festivo y atraer visitantes a la ciudad?",
+      "opciones": [
+        "Sí, es un gran atractivo y dinamiza el centro.",
+        "No, es un gasto innecesario y no aporta valor.",
+        "Es un complemento, pero no esencial para el ambiente navideño.",
+        "No tengo suficiente información."
+      ],
+      "basado_en": "eventos.json",
+      "fecha_creacion": "2026-11-24",
+      "fecha_archivado": "2026-12-15",
+      "resultados": {
+        "Sí, es un gran atractivo y dinamiza el centro.": 1,
+        "No, es un gasto innecesario y no aporta valor.": 1
+      },
+      "total_votos": 2
     }
   ]
 }
