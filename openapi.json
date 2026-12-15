@@ -2,7 +2,7 @@
  "openapi": "3.1.0",
  "info": {
   "title": "API de datos abiertos de Open Salamanca",
-  "version": "2026-12-14",
+  "version": "2026-12-15",
   "summary": "Ficheros estáticos JSON, CSV y RDF sobre la ciudad y la provincia de Salamanca.",
   "description": "Solo lectura, sin registro ni clave. Todas las rutas son ficheros estáticos con CORS abierto según el alojamiento. Licencia de los datos: CC BY 4.0, citando «Open Salamanca» y enlazando la página de origen.",
   "license": {
