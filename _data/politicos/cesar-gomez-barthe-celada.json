@@ -3,8 +3,8 @@
   "tipo": "ficha_politico",
   "slug": "cesar-gomez-barthe-celada",
   "url_canonica": "https://opensalamanca.es/elecciones/politicos/cesar-gomez-barthe-celada",
-  "actualizado": "2026-12-07",
-  "actualizado_texto": "7 de diciembre de 2026",
+  "actualizado": "2026-12-15",
+  "actualizado_texto": "15 de diciembre de 2026",
   "licencia": "CC BY 4.0 (citar «Open Salamanca» y enlazar la ficha)",
   "aviso": "Ficha elaborada solo con fuentes públicas citadas en cada dato (principalmente la web oficial del Ayuntamiento). Lo no contrastado figura en «no_verificado»; no se omite ni se rellena. No es opinión política ni recomendación de voto.",
   "identidad": {
@@ -109,7 +109,7 @@
     "dedicacion_marcada": null,
     "posicion_en_la_corporacion": null,
     "texto_resumen": "César Gómez-Barthe tomó posesión el 30-07-2026, por lo que no figura en el listado oficial de retribuciones de 2025 (que incluye a su antecesor, Pedro Martínez Córdoba). No se ha localizado un dato de retribución publicado para el cargo actual.",
-    "nota": "Listado de 2025 consultado el 07-12-2026.",
+    "nota": "Listado de 2025 consultado el 15-12-2026.",
     "fuente": {
       "t": "Ayuntamiento de Salamanca: retribuciones percibidas por los miembros de la Corporación en 2025 (PDF)",
       "u": "https://www.aytosalamanca.es/documents/d/guest/02-retribuciones-percibidas-miembros-corporacion-2025"
@@ -143,10 +143,10 @@
   },
   "votaciones_pleno": {
     "periodo_desde": "2026-07-30",
-    "periodo_hasta": "2026-10-16",
-    "sesiones_analizadas": 4,
-    "sesiones_presente": 3,
-    "asistencia_pct": 75.0,
+    "periodo_hasta": "2026-11-03",
+    "sesiones_analizadas": 5,
+    "sesiones_presente": 4,
+    "asistencia_pct": 80.0,
     "votaciones_de_fondo": 46,
     "votaciones_con_voto_atribuible": 34,
     "favor": 29,
@@ -168,7 +168,7 @@
     },
     "votos_registrados_por_nombre": 0,
     "grupo_en_acta": "PP",
-    "texto_resumen": "Entre el 30-07-2026 y el 16-10-2026, consta en la cabecera de 3 de las 4 actas de Pleno analizadas (75,0 %). En 34 votaciones de fondo con voto atribuible, votó a favor en 29, en contra en 5 y se abstuvo en 0.",
+    "texto_resumen": "Entre el 30-07-2026 y el 03-11-2026, consta en la cabecera de 4 de las 5 actas de Pleno analizadas (80,0 %). En 34 votaciones de fondo con voto atribuible, votó a favor en 29, en contra en 5 y se abstuvo en 0.",
     "fuente": {
       "t": "Ayuntamiento de Salamanca: actas de los Plenos Municipales",
       "u": "https://www.aytosalamanca.es/w/actas-de-los-plenos-municipales"
@@ -211,7 +211,7 @@
     },
     {
       "q": "¿Cómo vota César Gómez-Barthe en el Pleno del Ayuntamiento de Salamanca?",
-      "a": "Entre el 30-07-2026 y el 16-10-2026, consta en la cabecera de 3 de las 4 actas de Pleno analizadas (75,0 %). En 34 votaciones de fondo con voto atribuible, votó a favor en 29, en contra en 5 y se abstuvo en 0. Coincidió con el voto del PP en el 100,0 % y con el del PSOE en el 20,7 % de las votaciones no unánimes. Fuente: actas de los Plenos Municipales."
+      "a": "Entre el 30-07-2026 y el 03-11-2026, consta en la cabecera de 4 de las 5 actas de Pleno analizadas (80,0 %). En 34 votaciones de fondo con voto atribuible, votó a favor en 29, en contra en 5 y se abstuvo en 0. Coincidió con el voto del PP en el 100,0 % y con el del PSOE en el 20,7 % de las votaciones no unánimes. Fuente: actas de los Plenos Municipales."
     }
   ],
   "fuentes": [
@@ -252,7 +252,7 @@
       "u": "https://opensalamanca.es/elecciones/politicos/carlos-garcia-carbayo"
     }
   ],
-  "como_citar": "Open Salamanca (2026). César Gómez-Barthe Celada, concejal del Ayuntamiento de Salamanca: ficha y dataset. https://opensalamanca.es/elecciones/politicos/cesar-gomez-barthe-celada (consultado el 07-12-2026). CC BY 4.0.",
+  "como_citar": "Open Salamanca (2026). César Gómez-Barthe Celada, concejal del Ayuntamiento de Salamanca: ficha y dataset. https://opensalamanca.es/elecciones/politicos/cesar-gomez-barthe-celada (consultado el 15-12-2026). CC BY 4.0.",
   "enlaces_oficiales_y_externos": {
     "web_oficial_ayuntamiento": "https://www.aytosalamanca.es/w/c%C3%A9sar-g%C3%B3mez-barthe-celada-toma-posesi%C3%B3n-como-nuevo-concejal-del-ayuntamiento-de-salamanca"
   }
