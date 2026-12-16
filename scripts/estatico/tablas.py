@@ -303,8 +303,8 @@ def coste_vida():
     return [guardar("coste-vida-salamanca", [t1, t2], len(filas) + len(g["por_persona"]))]
 
 
-def contratacion():
-    d = leer("contratacion-salamanca.json")
+def _tablas_contratacion(fichero, quien, entidades=False):
+    d = leer(fichero)
     fuente = e(d["fuente"])
     filas = []
     for y, a in d["anios"].items():
@@ -312,7 +312,7 @@ def contratacion():
         filas.append([y, n(a["adjudicaciones"]), n(a["importe_sin_iva"] / 1e6, 2),
                       n(100 * o["una"] / o["con_dato"], 1) if o["con_dato"] else "", n(o["media"], 1) if o["media"] else "",
                       n(100 * p["n"] / p["con_dato"], 1) if p["con_dato"] else ""])
-    t1 = tabla("Contratos adjudicados por el Ayuntamiento de Salamanca por año",
+    t1 = tabla(f"Contratos adjudicados por {quien} por año",
                ["Año", "Adjudicaciones", "Importe (M€, sin IVA)", "Con una sola oferta (%)", "Ofertas por adjudicación (media)", "A pymes (%)"],
                filas, numericas=(1, 2, 3, 4, 5),
                nota=f"Sin contratos menores. Cada adjudicación es un contrato o un lote. Fuente: {fuente}")
@@ -320,12 +320,34 @@ def contratacion():
             n(a["importe_sin_iva"]), n(a["con_una_oferta"])] for a in d["adjudicatarios"][:25]]
     t2 = tabla("Empresas con mayor importe adjudicado", ["Empresa", "Contratos", "Importe (€, sin IVA)", "Con una sola oferta"],
                adj, numericas=(1, 2, 3))
-    ult = [[e(c["fecha"]), f'<a href="{e(c["url"])}">{e(c["objeto"])}</a>', e(c["adjudicatario"]), e(c["procedimiento"]),
+    ult = [[e(c["fecha"])] + ([e(c["entidad"])] if entidades else []) +
+           [f'<a href="{e(c["url"])}">{e(c["objeto"])}</a>', e(c["adjudicatario"]), e(c["procedimiento"]),
             n(c["ofertas"]) if c["ofertas"] else "", n(c["importe_sin_iva"]) if c["importe_sin_iva"] else ""]
            for c in d["contratos"][:100]]
-    t3 = tabla("Últimas 100 adjudicaciones", ["Fecha", "Objeto", "Adjudicatario", "Procedimiento", "Ofertas", "Importe (€, sin IVA)"],
-               ult, numericas=(4, 5), nota="La lista completa está en el CSV y el JSON de esta página.")
-    return [guardar("contratacion-licitaciones-publicas", [t1, t2, t3], len(filas) + len(adj) + len(ult))]
+    k = 1 if entidades else 0
+    t3 = tabla(f"Últimas 100 adjudicaciones de {quien}",
+               ["Fecha"] + (["Ayuntamiento"] if entidades else []) + ["Objeto", "Adjudicatario", "Procedimiento", "Ofertas", "Importe (€, sin IVA)"],
+               ult, numericas=(4 + k, 5 + k), nota="La lista completa está en el CSV y el JSON de esta página.")
+    tablas = [t1, t2, t3]
+    total = len(filas) + len(adj) + len(ult)
+    if entidades:
+        ent = [[f'<a href="{e(x["ficha"])}">{e(x["entidad"])}</a>' if x["ficha"] else e(x["entidad"]), n(x["adjudicaciones"]),
+                n(x["importe_sin_iva"]), n(100 * x["una_oferta"] / x["con_ofertas"], 1) if x["con_ofertas"] else ""]
+               for x in d["entidades"]]
+        tablas.insert(1, tabla("Adjudicaciones por ayuntamiento o mancomunidad",
+                               ["Ayuntamiento o mancomunidad", "Adjudicaciones", "Importe (€, sin IVA)", "Con una sola oferta (%)"],
+                               ent, numericas=(1, 2, 3)))
+        total += len(ent)
+    return tablas, total
+
+
+def contratacion():
+    t, n_ = _tablas_contratacion("contratacion-salamanca.json", "el Ayuntamiento de Salamanca")
+    t2, n2 = _tablas_contratacion("contratacion-diputacion-salamanca.json", "la Diputación de Salamanca")
+    t3, n3 = _tablas_contratacion("contratacion-municipios-salamanca.json",
+                                  "los ayuntamientos y mancomunidades de la provincia", entidades=True)
+    return [guardar("contratacion-licitaciones-publicas", t, n_),
+            guardar("contratacion-diputacion-municipios-salamanca", t2 + t3, n2 + n3)]
 
 
 def main():

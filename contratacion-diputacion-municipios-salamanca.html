@@ -1,0 +1,269 @@
+---
+layout: default
+title: "Contratos de la Diputación y los ayuntamientos de la provincia de Salamanca (2023-2026)"
+description: "Las 569 adjudicaciones de la Diputación de Salamanca y las 1.030 de otros 106 ayuntamientos y mancomunidades de la provincia entre 2023 y noviembre de 2026: importe, procedimiento, número de ofertas y empresa. En casi la mitad hubo una sola oferta"
+date: 16-12-2026
+folder: Hacienda Local
+permalink: contratacion-diputacion-municipios-salamanca
+dataset_files:
+  - contratacion-diputacion-salamanca.json
+  - contratacion-municipios-salamanca.json
+dataset_source: "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), datos abiertos de licitaciones"
+dataset_source_url: https://www.hacienda.gob.es/es-ES/GobiernoAbierto/Datos%20Abiertos/Paginas/LicitacionesContratante.aspx
+tabla_estatica: contratacion-diputacion-municipios-salamanca
+---
+
+    <section class="featured dataset" id="datos">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">{{ page.title }}</h1>
+                <p class="section-description">{{ page.description }}</p>
+            </div>
+
+            <div id="section-content">
+
+<p>Esta página reúne <b>cada adjudicación que la Diputación de Salamanca y el resto de ayuntamientos y mancomunidades de la provincia publicaron en la <a href="https://contrataciondelestado.es/" rel="noopener">Plataforma de Contratación del Sector Público</a></b> desde enero de 2023 hasta el 30 de noviembre de 2026: qué se contrató, por cuánto, por qué procedimiento, cuántas empresas se presentaron y quién se lo llevó. El Ayuntamiento de la capital tiene su propia página: <a href="/contratacion-licitaciones-publicas">contratos del Ayuntamiento de Salamanca</a>.</p>
+
+<h2>Lo esencial</h2>
+<h3>Diputación de Salamanca</h3>
+<ul>
+<li><b>569 adjudicaciones y 126 M€ en cuatro años</b>, de la Diputación y sus organismos (CIPSA, REGTSA y Patronato de Turismo). Casi todos los importes están publicados: solo en 4 adjudicaciones se usa el presupuesto de licitación.</li>
+<li><b>2025 fue el año del dinero, no de los contratos.</b> Hubo solo 76 adjudicaciones, pero sumaron 63,1 M€. En diciembre se adjudicaron la ayuda a domicilio de la provincia (24,3 M€, Serveo Social) y la conservación de las carreteras provinciales en tres lotes (21,8 M€ entre Martín Holgado, Elsamex y otras en UTE, y Aceinsa Movilidad).</li>
+<li><b>En el 45% de las adjudicaciones hubo una sola oferta</b>, y en el 35% de las de procedimiento abierto.</li>
+<li><b>El dinero está muy concentrado.</b> Los diez primeros de 227 adjudicatarios suman el 57% del importe.</li>
+<li><b>El 84% de las adjudicaciones van a pymes</b>, pero solo el 58% del importe.</li>
+</ul>
+<h3>Ayuntamientos y mancomunidades de la provincia</h3>
+<ul>
+<li><b>1.030 adjudicaciones y 84 M€ de 95 ayuntamientos y 11 mancomunidades.</b> La provincia tiene 362 municipios: la mayoría de los pueblos pequeños no ha publicado ninguna adjudicación en la Plataforma en estos cuatro años.</li>
+<li><b>Ciudad Rodrigo (14,1 M€) y Carbajosa de la Sagrada (11,9 M€) son los que más adjudican en dinero.</b> Béjar es el que más contratos publica: 237, de los que 131 tuvieron una sola oferta.</li>
+<li><b>En el 47% de las adjudicaciones hubo una sola oferta</b>, una proporción parecida a la de la capital y la Diputación.</li>
+<li><b>El abierto simplificado pesa mucho más que en la capital.</b> Es el procedimiento del 43% del importe, frente al 50% del abierto ordinario. Se usa en contratos medianos y tiene plazos más cortos.</li>
+<li><b>Construcciones Martobar también es la primera aquí:</b> 22 adjudicaciones y 4,5 M€, sobre todo en Carbajosa de la Sagrada, Pelabravo, Villares de la Reina y Castellanos de Moriscos.</li>
+</ul>
+
+<h2>Explora los datos</h2>
+<div class="ctr-controles" role="group" aria-label="Administración">
+  <span class="ctr-etiqueta">Ver:</span>
+  <button type="button" class="ctr-btn ctr-amb" data-amb="diputacion" aria-pressed="true">Diputación</button>
+  <button type="button" class="ctr-btn ctr-amb" data-amb="municipios" aria-pressed="false">Ayuntamientos y mancomunidades</button>
+</div>
+<p class="ctr-nota" id="ctrCifras" aria-live="polite"></p>
+
+<h3>Importe adjudicado cada año</h3>
+<p>Suma de lo adjudicado, sin IVA, por año de adjudicación. Un contrato de varios años cuenta entero en el año en que se adjudica.</p>
+<div class="ctr-chart"><canvas id="chImporte" aria-label="Importe adjudicado y número de adjudicaciones por año"></canvas></div>
+
+<h3>¿Cuánta competencia hay?</h3>
+<p>Porcentaje de adjudicaciones según el número de ofertas que recibió cada contrato o lote. Con una sola oferta no hay competencia real en precio.</p>
+<div class="ctr-chart"><canvas id="chOfertas" aria-label="Adjudicaciones por número de ofertas recibidas"></canvas></div>
+
+<h3>¿Por qué procedimiento?</h3>
+<p>Importe adjudicado según el procedimiento, sumando todo el periodo.</p>
+<div class="ctr-chart ctr-chart-bajo"><canvas id="chProcedimiento" aria-label="Importe adjudicado por procedimiento"></canvas></div>
+
+<div id="ctrBloqueEntidades" hidden>
+<h3>Qué ayuntamientos contratan más</h3>
+<p>Los 25 ayuntamientos y mancomunidades con más importe adjudicado. Cuando el municipio tiene ficha en Open Salamanca, el nombre enlaza a ella.</p>
+<div id="ctrEntidades" class="ctr-tabla"></div>
+</div>
+
+<h3>Las empresas que más contratos se llevan</h3>
+<p>Adjudicatarios con mayor importe sumado en todo el periodo. Solo se incluyen empresas y otras personas jurídicas; las uniones temporales (UTE) cuentan como un adjudicatario propio.</p>
+<div id="ctrAdjudicatarios" class="ctr-tabla"></div>
+
+<h3>Busca un contrato</h3>
+<p>Escribe parte del objeto, el nombre de una empresa, de un pueblo o el número de expediente. Cada fila enlaza a su ficha en la Plataforma, donde están los pliegos y las actas.</p>
+<div class="ctr-controles">
+  <label for="ctrBuscar" class="ctr-etiqueta">Buscar:</label>
+  <input type="search" id="ctrBuscar" placeholder="Ej.: carreteras, limpieza, Guijuelo" autocomplete="off">
+  <span id="ctrEntidadCaja" hidden><label for="ctrEntidad" class="ctr-etiqueta">Ayuntamiento:</label>
+  <select id="ctrEntidad"><option value="">Todos</option></select></span>
+  <label for="ctrAnio" class="ctr-etiqueta">Año:</label>
+  <select id="ctrAnio"><option value="">Todos</option></select>
+  <label for="ctrTipo" class="ctr-etiqueta">Tipo:</label>
+  <select id="ctrTipo"><option value="">Todos</option></select>
+</div>
+<p class="ctr-nota" id="ctrResumen" aria-live="polite"></p>
+<div id="ctrContratos" class="ctr-tabla"></div>
+<button type="button" id="ctrMas" class="ctr-btn" hidden>Ver más</button>
+
+<h2>Cómo leer estas cifras</h2>
+<ul>
+<li><b>Solo lo que se publica en la Plataforma del Estado.</b> Muchos pueblos pequeños no publican allí sus contratos (o no hacen ninguno por encima del contrato menor), así que su ausencia no significa que no contraten.</li>
+<li><b>No están los contratos menores.</b> Los de menos de 15.000 € (servicios y suministros) o 40.000 € (obras) se pueden adjudicar sin licitación y casi nunca aparecen en estos ficheros.</li>
+<li><b>Una fila es una adjudicación, no un expediente.</b> Si un contrato se divide en lotes, cada lote adjudicado es una fila con su empresa y su importe.</li>
+<li><b>Importes sin IVA</b> y por todo el periodo del contrato. No es lo que se paga cada año.</li>
+<li><b>Importes con asterisco (*).</b> Cuando no se publicó el importe adjudicado (o se publicó 0), se usa el presupuesto de licitación del contrato o del lote, que es el tope. Si un mismo lote tiene varios adjudicatarios sin importe, el reparto no se conoce y aparece «—».</li>
+<li><b>Personas físicas.</b> Cuando el adjudicatario es una persona (un autónomo o quien explota un bar municipal, por ejemplo), aparece como «Persona física» y no entra en el ranking de empresas.</li>
+<li><b>Qué se incluye.</b> En la Diputación, la propia Diputación y sus organismos con perfil propio: el Centro Informático Provincial (CIPSA), el Organismo Autónomo de Recaudación (REGTSA) y el Patronato Provincial de Turismo. En los municipios, todos los ayuntamientos de la provincia salvo la capital y las mancomunidades que publican en la Plataforma. No se incluyen la Junta de Castilla y León, la Universidad ni la Administración del Estado.</li>
+</ul>
+
+<p>Para la capital, mira los <a href="/contratacion-licitaciones-publicas">contratos del Ayuntamiento de Salamanca</a>. Sobre los pueblos, las <a href="/municipios-salamanca">municipios de la provincia</a>; sobre las empresas, el <a href="/ranking-empresas-facturacion">ranking de empresas por facturación</a>.</p>
+
+<p class="ctr-nota">Fuente: Ministerio de Hacienda, <a href="https://www.hacienda.gob.es/es-ES/GobiernoAbierto/Datos%20Abiertos/Paginas/LicitacionesContratante.aspx" rel="noopener">datos abiertos de la Plataforma de Contratación del Sector Público</a> (licitaciones publicadas en los perfiles del contratante). Datos descargables: Diputación en <a href="/contratacion-diputacion-salamanca.json">JSON</a> y <a href="/datos/contratos-diputacion-salamanca.csv">CSV</a>; ayuntamientos en <a href="/contratacion-municipios-salamanca.json">JSON</a> y <a href="/datos/contratos-municipios-salamanca.csv">CSV</a>.</p>
+
+            </div>
+
+            {% include categories.html %}
+
+        </div>
+    </section>
+
+<style>
+.ctr-chart{position:relative;height:360px;margin:.5rem 0 1.5rem}
+.ctr-chart-bajo{height:320px}
+.ctr-controles{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:1rem 0 .5rem}
+.ctr-etiqueta{font-weight:600}
+#ctrBuscar{flex:1 1 16rem;min-width:12rem}
+#ctrBuscar,#ctrAnio,#ctrTipo,#ctrEntidad{padding:.45rem .7rem;font:inherit;border:1px solid var(--border-color);border-radius:6px}
+#ctrEntidad{max-width:18rem}
+#ctrBuscar:focus-visible,#ctrAnio:focus-visible,#ctrTipo:focus-visible,#ctrEntidad:focus-visible,.ctr-btn:focus-visible{outline:3px solid var(--accent-color);outline-offset:2px}
+.ctr-btn{padding:.5rem .9rem;border:1px solid var(--border-color);background:#fff;border-radius:6px;cursor:pointer;font:inherit;margin:.5rem 0 1.5rem}
+.ctr-amb{margin:0}
+.ctr-amb[aria-pressed="true"]{background:var(--primary-color);border-color:var(--primary-color);color:#fff}
+.ctr-tabla{overflow-x:auto}
+.ctr-tabla table{width:100%;border-collapse:collapse;margin:.5rem 0 1rem;font-size:.95em}
+.ctr-tabla th,.ctr-tabla td{padding:.45rem .6rem;border-bottom:1px solid var(--border-color);text-align:left;vertical-align:top}
+.ctr-tabla .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ctr-tabla .lote{display:block;font-size:.88em;color:#555}
+.ctr-nota{font-size:.9em;color:#555}
+@media (max-width:768px){.ctr-chart{height:300px}}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var D = null, filtrados = [], mostrados = 0, PAGINA = 50, cache = {}, charts = [];
+  var FICHEROS = { diputacion: '/contratacion-diputacion-salamanca.json', municipios: '/contratacion-municipios-salamanca.json' };
+  var fmt = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 0, useGrouping: 'always' });
+  var fmt1 = new Intl.NumberFormat('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  function eur(x, lic) { return x == null ? '—' : fmt.format(x) + ' €' + (lic ? '*' : ''); }
+  function mill(x) { return fmt1.format(x / 1e6) + ' M€'; }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function sinTildes(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+  function $(id) { return document.getElementById(id); }
+  var css = getComputedStyle(document.documentElement);
+  var C1 = (css.getPropertyValue('--primary-color') || '#1E56A0').trim();
+  var C2 = (css.getPropertyValue('--accent-color') || '#E8A33D').trim();
+
+  function graficos() {
+    charts.forEach(function (c) { c.destroy(); }); charts = [];
+    var anios = Object.keys(D.anios);
+    charts.push(new Chart($('chImporte'), {
+      type: 'bar',
+      data: { labels: anios, datasets: [
+        { label: 'Importe (M€, sin IVA)', data: anios.map(function (y) { return +(D.anios[y].importe_sin_iva / 1e6).toFixed(2); }), backgroundColor: C1, yAxisID: 'y' },
+        { label: 'Adjudicaciones', data: anios.map(function (y) { return D.anios[y].adjudicaciones; }), type: 'line', borderColor: C2, backgroundColor: C2, yAxisID: 'y1', tension: .2 }
+      ] },
+      options: { responsive: true, maintainAspectRatio: false, interaction: { mode: 'index', intersect: false },
+        scales: { y: { beginAtZero: true, title: { display: true, text: 'Millones de euros' } },
+                  y1: { beginAtZero: true, position: 'right', grid: { drawOnChartArea: false }, title: { display: true, text: 'Adjudicaciones' } } } }
+    }));
+    var grupos = [['una', '1 oferta', '#B23A48'], ['dos_tres', '2 o 3 ofertas', '#E8A33D'], ['cuatro_mas', '4 o más ofertas', '#2C5F2D']];
+    charts.push(new Chart($('chOfertas'), {
+      type: 'bar',
+      data: { labels: anios, datasets: grupos.map(function (g) {
+        return { label: g[1], backgroundColor: g[2], data: anios.map(function (y) {
+          var o = D.anios[y].ofertas; return o.con_dato ? +(100 * o[g[0]] / o.con_dato).toFixed(1) : null; }) };
+      }) },
+      options: { responsive: true, maintainAspectRatio: false,
+        plugins: { tooltip: { callbacks: { label: function (c) { return c.dataset.label + ': ' + fmt1.format(c.raw) + ' %'; } } } },
+        scales: { x: { stacked: true }, y: { stacked: true, max: 100, title: { display: true, text: '% de adjudicaciones' } } } }
+    }));
+    var proc = {};
+    anios.forEach(function (y) { Object.keys(D.anios[y].procedimiento).forEach(function (p) { proc[p] = (proc[p] || 0) + D.anios[y].procedimiento[p].importe; }); });
+    var ps = Object.keys(proc).sort(function (a, b) { return proc[b] - proc[a]; });
+    charts.push(new Chart($('chProcedimiento'), {
+      type: 'bar',
+      data: { labels: ps, datasets: [{ label: 'Importe adjudicado (M€)', data: ps.map(function (p) { return +(proc[p] / 1e6).toFixed(2); }), backgroundColor: C1 }] },
+      options: { indexAxis: 'y', responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } },
+        scales: { x: { beginAtZero: true, title: { display: true, text: 'Millones de euros, sin IVA' } } } }
+    }));
+  }
+
+  function tablas() {
+    var h = '<table><thead><tr><th>Empresa</th><th class="num">Contratos</th><th class="num">Importe (sin IVA)</th><th class="num">Con una sola oferta</th><th>Años</th></tr></thead><tbody>';
+    D.adjudicatarios.slice(0, 25).forEach(function (a) {
+      var n = a.ficha ? '<a href="' + esc(a.ficha) + '">' + esc(a.nombre) + '</a>' : esc(a.nombre);
+      var an = a.anios.length > 1 ? a.anios[0] + '-' + a.anios[a.anios.length - 1] : a.anios[0];
+      h += '<tr><td>' + n + '</td><td class="num">' + a.contratos + '</td><td class="num">' + eur(a.importe_sin_iva) + '</td><td class="num">' + a.con_una_oferta + '</td><td>' + an + '</td></tr>';
+    });
+    $('ctrAdjudicatarios').innerHTML = h + '</tbody></table>';
+    $('ctrBloqueEntidades').hidden = !D.entidades;
+    if (D.entidades) {
+      h = '<table><thead><tr><th>Ayuntamiento o mancomunidad</th><th class="num">Adjudicaciones</th><th class="num">Importe (sin IVA)</th><th class="num">Con una sola oferta</th></tr></thead><tbody>';
+      D.entidades.slice(0, 25).forEach(function (e) {
+        var n = e.ficha ? '<a href="' + esc(e.ficha) + '">' + esc(e.entidad) + '</a>' : esc(e.entidad);
+        var pct = e.con_ofertas ? Math.round(100 * e.una_oferta / e.con_ofertas) + ' %' : '—';
+        h += '<tr><td>' + n + '</td><td class="num">' + e.adjudicaciones + '</td><td class="num">' + eur(e.importe_sin_iva) + '</td><td class="num">' + pct + '</td></tr>';
+      });
+      $('ctrEntidades').innerHTML = h + '</tbody></table>';
+    }
+  }
+
+  function opciones(sel, valores) {
+    sel.innerHTML = '<option value="">Todos</option>' + valores.map(function (v) { return '<option>' + esc(v) + '</option>'; }).join('');
+  }
+
+  function filtrar() {
+    var q = sinTildes($('ctrBuscar').value.trim());
+    var y = $('ctrAnio').value, t = $('ctrTipo').value, e = $('ctrEntidad').value;
+    filtrados = D.contratos.filter(function (c) {
+      if (y && c.fecha.slice(0, 4) !== y) return false;
+      if (t && c.tipo !== t) return false;
+      if (e && c.entidad !== e) return false;
+      return !q || c._q.indexOf(q) >= 0;
+    });
+    var tot = filtrados.reduce(function (s, c) { return s + (c.importe_sin_iva || 0); }, 0);
+    $('ctrResumen').textContent = fmt.format(filtrados.length) + ' adjudicaciones · ' + mill(tot) + ' sin IVA';
+    mostrados = 0;
+    $('ctrContratos').innerHTML = '<table><thead><tr><th>Fecha</th>' + (D.entidades ? '<th>Ayuntamiento</th>' : '') + '<th>Objeto</th><th>Adjudicatario</th><th>Procedimiento</th><th class="num">Ofertas</th><th class="num">Importe (sin IVA)</th></tr></thead><tbody id="ctrFilas"></tbody></table>';
+    mas();
+  }
+
+  function mas() {
+    var h = '';
+    filtrados.slice(mostrados, mostrados + PAGINA).forEach(function (c) {
+      var obj = '<a href="' + esc(c.url) + '" rel="noopener">' + esc(c.objeto) + '</a>' + (c.lote ? '<span class="lote">' + esc(c.lote) + '</span>' : '') + '<span class="lote">Exp. ' + esc(c.expediente) + ' · ' + esc(c.tipo) + '</span>';
+      var adj = c.ficha ? '<a href="' + esc(c.ficha) + '">' + esc(c.adjudicatario) + '</a>' : esc(c.adjudicatario);
+      var f = c.fecha.split('-').reverse().join('/');
+      h += '<tr><td class="num">' + f + '</td>' + (D.entidades ? '<td>' + esc((c.entidad || '').replace(/^Ayuntamiento de /, '')) + '</td>' : '') + '<td>' + obj + '</td><td>' + adj + (c.pyme ? '<span class="lote">pyme</span>' : '') + '</td><td>' + esc(c.procedimiento) + '</td><td class="num">' + (c.ofertas || '—') + '</td><td class="num">' + eur(c.importe_sin_iva, c.importe_tipo === 'licitacion') + '</td></tr>';
+    });
+    $('ctrFilas').insertAdjacentHTML('beforeend', h);
+    mostrados += PAGINA;
+    $('ctrMas').hidden = mostrados >= filtrados.length;
+  }
+
+  function mostrar(d) {
+    D = d;
+    var tot = 0, n = 0; Object.keys(d.anios).forEach(function (y) { tot += d.anios[y].importe_sin_iva; n += d.anios[y].adjudicaciones; });
+    $('ctrCifras').textContent = fmt.format(n) + ' adjudicaciones · ' + mill(tot) + ' sin IVA · ' + fmt.format(d.adjudicatarios_total) + ' adjudicatarios distintos' + (d.entidades ? ' · ' + d.entidades.length + ' ayuntamientos y mancomunidades' : '');
+    opciones($('ctrAnio'), Object.keys(d.anios).reverse());
+    var tipos = {}; d.contratos.forEach(function (c) { tipos[c.tipo] = 1; });
+    opciones($('ctrTipo'), Object.keys(tipos).sort());
+    $('ctrEntidadCaja').hidden = !d.entidades;
+    if (d.entidades) opciones($('ctrEntidad'), d.entidades.map(function (e) { return e.entidad; }).sort(function (a, b) { return a.localeCompare(b, 'es'); }));
+    else $('ctrEntidad').value = '';
+    graficos(); tablas(); filtrar();
+  }
+
+  function cargar(amb) {
+    document.querySelectorAll('.ctr-amb').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.amb === amb ? 'true' : 'false'); });
+    if (cache[amb]) return mostrar(cache[amb]);
+    $('ctrCifras').textContent = 'Cargando…';
+    fetch(FICHEROS[amb]).then(function (r) { return r.json(); }).then(function (d) {
+      d.contratos.forEach(function (c) { c._q = sinTildes([c.objeto, c.lote, c.adjudicatario, c.expediente, c.entidad].join(' ')); });
+      cache[amb] = d; mostrar(d);
+    }).catch(function () {
+      $('ctrCifras').textContent = 'No se han podido cargar los datos. Inténtalo de nuevo más tarde.';
+    });
+  }
+
+  var tm;
+  $('ctrBuscar').addEventListener('input', function () { clearTimeout(tm); tm = setTimeout(filtrar, 200); });
+  ['ctrAnio', 'ctrTipo', 'ctrEntidad'].forEach(function (id) { $(id).addEventListener('change', filtrar); });
+  $('ctrMas').addEventListener('click', mas);
+  document.querySelectorAll('.ctr-amb').forEach(function (b) { b.addEventListener('click', function () { cargar(b.dataset.amb); }); });
+  cargar(location.hash === '#municipios' ? 'municipios' : 'diputacion');
+});
+</script>

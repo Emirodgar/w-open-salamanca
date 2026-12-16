@@ -30,7 +30,7 @@
     "renta_vs_ciudad_pct",
     "puesto_renta"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "renta-barrios-2024",
@@ -47,7 +47,7 @@
     "secciones_censales",
     "habitantes"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "padron-municipios-provincia",
@@ -95,7 +95,7 @@
     "padron_2025",
     "padron_2026"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "elecciones-municipales-2023-05",
@@ -151,7 +151,7 @@
     "votos_I.DLG",
     "votos_AGRUPACION ELECTORAL INDEPENDIENTE DE SAN MIGUEL D"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "elecciones-municipales-2019-05",
@@ -211,7 +211,7 @@
     "votos_MP",
     "votos_VTV"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "elecciones-generales-2026-11",
@@ -240,7 +240,7 @@
     "votos_FO",
     "votos_PCTE"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "elecciones-generales-2023-07",
@@ -272,7 +272,7 @@
     "votos_CJ",
     "votos_RECORTES CERO"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "elecciones-senado-2023-07",
@@ -304,7 +304,7 @@
     "votos_PCTE",
     "votos_RECORTES CERO"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "elecciones-generales-2019-11",
@@ -336,7 +336,7 @@
     "votos_CONTIGO",
     "votos_PCTE"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "elecciones-autonomicas-2022-02",
@@ -370,7 +370,7 @@
     "votos_TAB",
     "votos_PCAS-TC-RC"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "elecciones-autonomicas-2019-05",
@@ -400,7 +400,7 @@
     "votos_UPL",
     "votos_PREPAL"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "elecciones-europeas-2024-06",
@@ -454,7 +454,7 @@
     "votos_GLG",
     "votos_ANDALUCISTAS"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "presupuesto-ayuntamiento-evolucion",
@@ -534,13 +534,13 @@
     "inicial_politicas_93",
     "inicial_gastos_contingencia"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "contratos-ayuntamiento-salamanca",
    "url": "/datos/contratos-ayuntamiento-salamanca.csv",
    "tema": "Hacienda local",
-   "titulo": "Contratos adjudicados por el Ayuntamiento de Salamanca desde 2021",
+   "titulo": "Contratos adjudicados por el Ayuntamiento de Salamanca desde 2023",
    "descripcion": "Cada adjudicación (contrato o lote) publicada en la Plataforma de Contratación del Sector Público por el Ayuntamiento de Salamanca y sus entidades: fecha, expediente, objeto, tipo, procedimiento, adjudicatario, importe sin IVA, número de ofertas, si es pyme y enlace a la Plataforma. Sin contratos menores; las personas físicas figuran como «Persona física».",
    "pagina": "/contratacion-licitaciones-publicas",
    "fuente": "Ministerio de Hacienda, datos abiertos de la Plataforma de Contratación del Sector Público",
@@ -563,7 +563,66 @@
     "url",
     "ficha"
    ],
-   "actualizado": "2026-12-14"
+   "actualizado": "2026-12-16"
+  },
+  {
+   "archivo": "contratos-diputacion-salamanca",
+   "url": "/datos/contratos-diputacion-salamanca.csv",
+   "tema": "Hacienda local",
+   "titulo": "Contratos adjudicados por la Diputación de Salamanca desde 2023",
+   "descripcion": "Cada adjudicación (contrato o lote) publicada en la Plataforma de Contratación del Sector Público por la Diputación de Salamanca y sus organismos (CIPSA, REGTSA, Patronato de Turismo): fecha, expediente, objeto, tipo, procedimiento, órgano, adjudicatario, importe sin IVA, número de ofertas, si es pyme y enlace a la Plataforma. Sin contratos menores; las personas físicas figuran como «Persona física».",
+   "pagina": "/contratacion-diputacion-municipios-salamanca",
+   "fuente": "Ministerio de Hacienda, datos abiertos de la Plataforma de Contratación del Sector Público",
+   "filas": 569,
+   "columnas": [
+    "fecha",
+    "expediente",
+    "objeto",
+    "lote",
+    "tipo",
+    "procedimiento",
+    "organo",
+    "adjudicatario",
+    "ute",
+    "importe_sin_iva",
+    "importe_tipo",
+    "licitacion_sin_iva",
+    "ofertas",
+    "pyme",
+    "url",
+    "ficha"
+   ],
+   "actualizado": "2026-12-16"
+  },
+  {
+   "archivo": "contratos-municipios-salamanca",
+   "url": "/datos/contratos-municipios-salamanca.csv",
+   "tema": "Hacienda local",
+   "titulo": "Contratos adjudicados por los ayuntamientos de la provincia de Salamanca desde 2023",
+   "descripcion": "Cada adjudicación (contrato o lote) publicada en la Plataforma de Contratación del Sector Público por los ayuntamientos de la provincia (salvo la capital) y las mancomunidades: entidad, fecha, expediente, objeto, tipo, procedimiento, adjudicatario, importe sin IVA, número de ofertas, si es pyme y enlace a la Plataforma. Sin contratos menores; las personas físicas figuran como «Persona física».",
+   "pagina": "/contratacion-diputacion-municipios-salamanca",
+   "fuente": "Ministerio de Hacienda, datos abiertos de la Plataforma de Contratación del Sector Público",
+   "filas": 1030,
+   "columnas": [
+    "fecha",
+    "entidad",
+    "expediente",
+    "objeto",
+    "lote",
+    "tipo",
+    "procedimiento",
+    "organo",
+    "adjudicatario",
+    "ute",
+    "importe_sin_iva",
+    "importe_tipo",
+    "licitacion_sin_iva",
+    "ofertas",
+    "pyme",
+    "url",
+    "ficha"
+   ],
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "concejales-retribuciones",
@@ -584,7 +643,7 @@
     "dedicacion_marcada",
     "url"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "compromisos-gobierno-municipal",
@@ -614,7 +673,7 @@
     "nota_seguimiento_texto",
     "nota_seguimiento_url"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "autobus-viajeros-anuales",
@@ -631,7 +690,7 @@
     "fuente",
     "url"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "autobus-viajeros-lineas-2025",
@@ -648,7 +707,7 @@
     "viajeros",
     "variacion_pct"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "empresas-mayor-facturacion",
@@ -670,7 +729,7 @@
     "ventas_fuente",
     "excluida"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "indice-calidad-vida-indicadores",
@@ -697,7 +756,7 @@
     "fuente",
     "fuente_url"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "indice-calidad-vida-puntuaciones",
@@ -722,7 +781,7 @@
     "Seguridad",
     "Cultura y ocio"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "residencias-mayores-provincia",
@@ -745,7 +804,7 @@
     "ubicacion_aproximada",
     "actualizado"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "centros-educativos-capital",
@@ -769,7 +828,7 @@
     "web",
     "fuente"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "centros-salud-capital",
@@ -789,7 +848,7 @@
     "lng",
     "nota"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "farmacias-provincia",
@@ -811,7 +870,7 @@
     "municipio",
     "telefono"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "museos",
@@ -835,7 +894,7 @@
     "notas",
     "municipio"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   },
   {
    "archivo": "tramites-ayuntamiento",
@@ -865,7 +924,7 @@
     "destinatario",
     "plazo_resolucion"
    ],
-   "actualizado": "2026-12-12"
+   "actualizado": "2026-12-16"
   }
  ]
 }

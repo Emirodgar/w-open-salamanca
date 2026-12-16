@@ -1,8 +1,10 @@
-"""Une los meses extraídos de PLACSP (extraer_placsp.py) y genera
-contratacion-salamanca.json con los contratos adjudicados por el Ayuntamiento de
-Salamanca y sus entidades dependientes que publican en la Plataforma.
+"""Une los meses extraídos de PLACSP (extraer_placsp.py) y genera tres ficheros en <dir_salida>:
 
-Uso: python construir_contratacion.py <dir_cache> <salida.json> [<dir_empresas>]
+- contratacion-salamanca.json: Ayuntamiento de Salamanca y sus entidades dependientes.
+- contratacion-diputacion-salamanca.json: Diputación Provincial y sus organismos.
+- contratacion-municipios-salamanca.json: el resto de ayuntamientos y mancomunidades de la provincia.
+
+Uso: python construir_contratacion.py <dir_cache> <dir_salida> [<dir_empresas>] [<dir_municipios>]
 
 - Una licitación aparece en muchos meses (cada cambio de estado la republica):
   se queda la versión con la fecha de actualización más reciente.
@@ -44,6 +46,26 @@ def es_capital(x):
     return len(p) > 1 and p[1] == 'Salamanca' and any(k in (p[0] or '') for k in MUNICIPALES)
 
 
+def nombre_municipio(n):
+    """«Alberca, La» -> «La Alberca»."""
+    m = re.match(r'^(.*), (La|El|Los|Las)$', n or '')
+    return f'{m.group(2)} {m.group(1)}' if m else n
+
+
+def ambito(x):
+    """('capital'|'diputacion'|'municipios', entidad) o None si no es administración local de la provincia."""
+    p = x['padres'] or []
+    if es_capital(x):
+        return 'capital', 'Ayuntamiento de Salamanca'
+    if len(p) > 1 and 'Diputación Provincial de Salamanca' in p[:2]:
+        return 'diputacion', 'Diputación de Salamanca' if p[0].startswith('Diputación') else p[0]
+    if len(p) > 2 and p[1] == 'Ayuntamientos' and p[2] == 'Salamanca':
+        return 'municipios', 'Ayuntamiento de ' + nombre_municipio(p[0])
+    if len(p) > 1 and p[1] == 'Salamanca' and p[0].startswith('Mancomunidad'):
+        return 'municipios', p[0]
+    return None
+
+
 def es_entidad(nif, nombre):
     """Persona jurídica salvo que el NIF sea un DNI/NIE o venga enmascarado (la Plataforma enmascara
     con «*» los de personas físicas) y el nombre no sea claramente el de una sociedad."""
@@ -67,14 +89,17 @@ def corto(s, n=180):
 
 
 def main():
-    cache, salida = sys.argv[1], sys.argv[2]
+    cache, dir_salida = sys.argv[1], sys.argv[2]
     dir_emp = sys.argv[3] if len(sys.argv) > 3 else None
+    dir_mun = sys.argv[4] if len(sys.argv) > 4 else None
     ultimo, meses = {}, []
     for f in sorted(glob.glob(os.path.join(cache, 'licitaciones_*.json'))):
         meses.append(re.search(r'_(\d{6})\.json$', f).group(1))
         for x in json.load(open(f, encoding='utf-8')):
-            if not es_capital(x):
+            amb = ambito(x)
+            if not amb:
                 continue
+            x['_ambito'], x['_entidad_publica'] = amb
             k = x['id']
             if k not in ultimo or (x['actualizado'] or '') > (ultimo[k]['actualizado'] or ''):
                 ultimo[k] = x
@@ -87,10 +112,53 @@ def main():
             for n in (d.get('razon_social'), d.get('nombre_habitual')):
                 if n and len(norm(n)) > 4:
                     fichas[norm(n)] = '/empresas/' + d['slug']
+    # Fichas de municipios, para enlazar cada ayuntamiento
+    fichas_mun = {}
+    if dir_mun:
+        for f in glob.glob(os.path.join(dir_mun, '*.json')):
+            d = json.load(open(f, encoding='utf-8'))
+            fichas_mun['Ayuntamiento de ' + d['nombre']] = '/municipios/' + d['slug']
 
+    cobertura = {'desde': meses[0][:4] + '-' + meses[0][4:], 'hasta': meses[-1][:4] + '-' + meses[-1][4:],
+                 'meses': len(meses)}
+    for amb, fichero in (('capital', 'contratacion-salamanca.json'),
+                         ('diputacion', 'contratacion-diputacion-salamanca.json'),
+                         ('municipios', 'contratacion-municipios-salamanca.json')):
+        regs = [x for x in ultimo.values() if x['_ambito'] == amb]
+        out = construir(regs, amb, fichas, fichas_mun, cobertura)
+        json.dump(out, open(os.path.join(dir_salida, fichero), 'w', encoding='utf-8'), ensure_ascii=False,
+                  separators=(',', ':'))
+        print(f'== {fichero}: {len(regs)} licitaciones, {len(out["contratos"])} adjudicaciones, '
+              f'{out["adjudicatarios_total"]} adjudicatarios')
+        for y, a in out['anios'].items():
+            print(' ', y, a['adjudicaciones'], round(a['importe_sin_iva'] / 1e6, 2), 'M€', a['ofertas'],
+                  a['pyme']['n'], '/', a['pyme']['con_dato'])
+
+
+NOTAS_COMUNES = [
+    'Importes sin IVA. Cada fila es una adjudicación (un lote, si el contrato se divide en lotes).',
+    'importe_tipo «adjudicado»: importe de adjudicación publicado. «licitacion»: se publicó 0 o nada como importe '
+    'adjudicado y se usa el presupuesto de licitación, que es el máximo posible. Vacío: varios adjudicatarios sin '
+    'importe publicado, reparto desconocido.',
+    'El año es el de la fecha de adjudicación. Desde 2023.',
+    'Los adjudicatarios personas físicas aparecen como «Persona física» y no se incluyen en el ranking.',
+]
+NOTAS = {
+    'capital': ['El Ayuntamiento empezó a publicar en la Plataforma en octubre de 2022.',
+                'No incluye contratos menores: el Ayuntamiento de Salamanca no los publica en la Plataforma.'],
+    'diputacion': ['Incluye la Diputación Provincial y sus organismos con perfil propio: Centro Informático Provincial (CIPSA), '
+                   'Organismo Autónomo de Recaudación (REGTSA) y Patronato Provincial de Turismo.',
+                   'No incluye contratos menores.'],
+    'municipios': ['Todos los ayuntamientos de la provincia salvo la capital, y las mancomunidades, que publican en la '
+                   'Plataforma. Muchos pueblos pequeños contratan por el perfil de la Junta o no publican nada aquí.',
+                   'No incluye contratos menores.'],
+}
+
+
+def construir(ultimo_regs, amb, fichas, fichas_mun, cobertura):
     contratos, desiertos, organos = [], collections.Counter(), collections.Counter()
-    for x in ultimo.values():
-        organos[x['organo']] += 1
+    for x in ultimo_regs:
+        organos[x['_entidad_publica'] if amb == 'municipios' else x['organo']] += 1
         lotes = {l['id']: l for l in x['lotes']}
         for r in x['resultados']:
             fecha = r['fecha_adjudicacion'] or r['fecha_formalizacion']
@@ -120,6 +188,7 @@ def main():
                     importe, tipo_imp = None, None
             contratos.append({
                 'fecha': fecha,
+                'entidad': x['_entidad_publica'],
                 'expediente': x['expediente'],
                 'objeto': corto(x['objeto']),
                 'lote': corto(lote['objeto'], 120) if lote and len(x['lotes']) > 1 else None,
@@ -224,30 +293,36 @@ def main():
                   'licitaciones publicadas en los perfiles del contratante (sindicación 643).',
         'fuente_url': 'https://www.hacienda.gob.es/es-ES/GobiernoAbierto/Datos%20Abiertos/Paginas/LicitacionesContratante.aspx',
         'generado': datetime.date.today().isoformat(),
-        'cobertura': {'desde': meses[0][:4] + '-' + meses[0][4:], 'hasta': meses[-1][:4] + '-' + meses[-1][4:],
-                      'meses': len(meses)},
+        'ambito': amb,
+        'cobertura': cobertura,
         'organos': dict(organos.most_common()),
-        'notas': [
-            'Importes sin IVA. Cada fila es una adjudicación (un lote, si el contrato se divide en lotes).',
-            'importe_tipo «adjudicado»: importe de adjudicación publicado. «licitacion»: el Ayuntamiento publicó 0 o nada como '
-            'importe adjudicado y se usa el presupuesto de licitación, que es el máximo posible. Vacío: varios adjudicatarios '
-            'sin importe publicado, reparto desconocido.',
-            'Desde 2023: el Ayuntamiento empezó a publicar en la Plataforma en octubre de 2022.',
-            'El año es el de la fecha de adjudicación.',
-            'No incluye contratos menores: el Ayuntamiento de Salamanca no los publica en la Plataforma.',
-            'Los adjudicatarios personas físicas aparecen como «Persona física» y no se incluyen en el ranking.',
-        ],
+        'notas': NOTAS_COMUNES + NOTAS[amb],
         'anios': dict(sorted(anios.items())),
         'adjudicatarios': adj[:50],
         'adjudicatarios_total': len(adj),
         'concentracion_top10_pct': round(100 * sum(a['importe_sin_iva'] for a in adj[:10]) / total, 1) if total else None,
-        'contratos': contratos,
     }
-    json.dump(out, open(salida, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    print(len(ultimo), 'licitaciones,', len(contratos), 'adjudicaciones,', len(adj), 'adjudicatarios')
-    for y, a in sorted(anios.items()):
-        print(y, a['adjudicaciones'], round(a['importe_sin_iva'] / 1e6, 2), 'M€', a['ofertas'], a['pyme']['n'], '/', a['pyme']['con_dato'])
-
+    if amb == 'municipios':
+        ent = {}
+        for c in contratos:
+            e = ent.setdefault(c['entidad'], {'entidad': c['entidad'], 'ficha': fichas_mun.get(c['entidad']),
+                                              'adjudicaciones': 0, 'importe_sin_iva': 0.0, 'con_ofertas': 0,
+                                              'una_oferta': 0, 'expedientes': set()})
+            e['adjudicaciones'] += 1
+            e['importe_sin_iva'] += c['importe_sin_iva'] or 0
+            e['expedientes'].add(c['expediente'])
+            if c['ofertas']:
+                e['con_ofertas'] += 1
+                e['una_oferta'] += c['ofertas'] == 1
+        for e in ent.values():
+            e['expedientes'] = len(e['expedientes'])
+            e['importe_sin_iva'] = round(e['importe_sin_iva'], 2)
+        out['entidades'] = sorted(ent.values(), key=lambda e: -e['importe_sin_iva'])
+    else:
+        for c in contratos:
+            c.pop('entidad')
+    out['contratos'] = contratos
+    return out
 
 if __name__ == '__main__':
     main()
