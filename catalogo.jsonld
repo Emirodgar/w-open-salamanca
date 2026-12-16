@@ -135,8 +135,8 @@
     "url": "https://www.aytosalamanca.es/en/w/el-autob%C3%BAs-urbano-cerr%C3%B3-2025-batiendo-r%C3%A9cord-hist%C3%B3rico-de-viajeros-al-alcanzar-casi-16-millones-de-usuarios"
    },
    "datePublished": "2026-10-15",
-   "dateModified": "2026-12-12",
-   "version": "2026-12-12",
+   "dateModified": "2026-12-16",
+   "version": "2026-12-16",
    "variableMeasured": [
     {
      "@type": "PropertyValue",
@@ -338,8 +338,8 @@
     "url": "https://ide.aytosalamanca.es"
    },
    "datePublished": "2026-12-10",
-   "dateModified": "2026-12-12",
-   "version": "2026-12-12",
+   "dateModified": "2026-12-16",
+   "version": "2026-12-16",
    "variableMeasured": [
     {
      "@type": "PropertyValue",
@@ -2864,8 +2864,8 @@
     "name": "Sacyl y Junta de Castilla y León"
    },
    "datePublished": "2026-09-22",
-   "dateModified": "2026-12-12",
-   "version": "2026-12-12",
+   "dateModified": "2026-12-16",
+   "version": "2026-12-16",
    "variableMeasured": [
     {
      "@type": "PropertyValue",
@@ -3073,8 +3073,8 @@
    "usageInfo": "https://opensalamanca.es/periodistas",
    "measurementTechnique": "Datos de fuentes oficiales recopilados, depurados y verificados según la metodología pública: https://opensalamanca.es/metodologia",
    "datePublished": "2026-09-01",
-   "dateModified": "2026-12-12",
-   "version": "2026-12-12",
+   "dateModified": "2026-12-16",
+   "version": "2026-12-16",
    "variableMeasured": [
     {
      "@type": "PropertyValue",
@@ -3222,8 +3222,8 @@
    "measurementTechnique": "Datos de fuentes oficiales recopilados, depurados y verificados según la metodología pública: https://opensalamanca.es/metodologia",
    "temporalCoverage": "2015/2027",
    "datePublished": "2026-09-22",
-   "dateModified": "2026-12-12",
-   "version": "2026-12-12",
+   "dateModified": "2026-12-16",
+   "version": "2026-12-16",
    "variableMeasured": [
     {
      "@type": "PropertyValue",
@@ -3276,6 +3276,149 @@
   },
   {
    "@type": "Dataset",
+   "@id": "https://opensalamanca.es/contratacion-diputacion-municipios-salamanca#dataset",
+   "name": "Contratos de la Diputación y los ayuntamientos de la provincia de Salamanca (2023-2026)",
+   "description": "Las 569 adjudicaciones de la Diputación de Salamanca y las 1.030 de otros 106 ayuntamientos y mancomunidades de la provincia entre 2023 y noviembre de 2026: importe, procedimiento, número de ofertas y empresa. En casi la mitad hubo una sola oferta",
+   "url": "https://opensalamanca.es/contratacion-diputacion-municipios-salamanca",
+   "inLanguage": "es",
+   "isAccessibleForFree": true,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "creator": {
+    "@id": "https://opensalamanca.es/#organization"
+   },
+   "publisher": {
+    "@id": "https://opensalamanca.es/#organization"
+   },
+   "includedInDataCatalog": {
+    "@id": "https://opensalamanca.es/#datacatalog"
+   },
+   "keywords": [
+    "Hacienda local",
+    "Salamanca",
+    "datos abiertos"
+   ],
+   "spatialCoverage": {
+    "@type": "AdministrativeArea",
+    "name": "Provincia de Salamanca, España",
+    "sameAs": "https://www.wikidata.org/wiki/Q71080",
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": 40.8,
+     "longitude": -6.0
+    }
+   },
+   "creditText": "Open Salamanca (https://opensalamanca.es), CC BY 4.0",
+   "usageInfo": "https://opensalamanca.es/periodistas",
+   "measurementTechnique": "Datos de fuentes oficiales recopilados, depurados y verificados según la metodología pública: https://opensalamanca.es/metodologia",
+   "isBasedOn": {
+    "@type": "CreativeWork",
+    "name": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), datos abiertos de licitaciones",
+    "url": "https://www.hacienda.gob.es/es-ES/GobiernoAbierto/Datos%20Abiertos/Paginas/LicitacionesContratante.aspx"
+   },
+   "datePublished": "2026-12-16",
+   "dateModified": "2026-12-16",
+   "version": "2026-12-16",
+   "variableMeasured": [
+    {
+     "@type": "PropertyValue",
+     "name": "fecha"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "expediente"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "objeto"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "lote"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "tipo"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "procedimiento"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "organo"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "adjudicatario"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "ute"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "importe_sin_iva"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "importe_tipo"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "licitacion_sin_iva"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "ofertas"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "pyme"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "url"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "ficha"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "entidad"
+    }
+   ],
+   "distribution": [
+    {
+     "@type": "DataDownload",
+     "name": "contratacion-diputacion-salamanca.json (JSON)",
+     "contentUrl": "https://opensalamanca.es/contratacion-diputacion-salamanca.json",
+     "encodingFormat": "application/json"
+    },
+    {
+     "@type": "DataDownload",
+     "name": "contratacion-municipios-salamanca.json (JSON)",
+     "contentUrl": "https://opensalamanca.es/contratacion-municipios-salamanca.json",
+     "encodingFormat": "application/json"
+    },
+    {
+     "@type": "DataDownload",
+     "name": "Contratos adjudicados por la Diputación de Salamanca desde 2023",
+     "contentUrl": "https://opensalamanca.es/datos/contratos-diputacion-salamanca.csv",
+     "encodingFormat": "text/csv",
+     "description": "Cada adjudicación (contrato o lote) publicada en la Plataforma de Contratación del Sector Público por la Diputación de Salamanca y sus organismos (CIPSA, REGTSA, Patronato de Turismo): fecha, expediente, objeto, tipo, procedimiento, órgano, adjudicatario, importe sin IVA, número de ofertas, si es pyme y enlace a la Plataforma. Sin contratos menores; las personas físicas figuran como «Persona física»."
+    },
+    {
+     "@type": "DataDownload",
+     "name": "Contratos adjudicados por los ayuntamientos de la provincia de Salamanca desde 2023",
+     "contentUrl": "https://opensalamanca.es/datos/contratos-municipios-salamanca.csv",
+     "encodingFormat": "text/csv",
+     "description": "Cada adjudicación (contrato o lote) publicada en la Plataforma de Contratación del Sector Público por los ayuntamientos de la provincia (salvo la capital) y las mancomunidades: entidad, fecha, expediente, objeto, tipo, procedimiento, adjudicatario, importe sin IVA, número de ofertas, si es pyme y enlace a la Plataforma. Sin contratos menores; las personas físicas figuran como «Persona física»."
+    }
+   ]
+  },
+  {
+   "@type": "Dataset",
    "@id": "https://opensalamanca.es/contratacion-licitaciones-publicas#dataset",
    "name": "Contratos del Ayuntamiento de Salamanca: quién los gana y con cuánta competencia (2023-2026)",
    "description": "Los 895 contratos y lotes que el Ayuntamiento de Salamanca y sus entidades adjudicaron entre 2023 y noviembre de 2026, con importe, procedimiento, número de ofertas y empresa. Casi la mitad tuvo una sola oferta",
@@ -3316,8 +3459,8 @@
     "url": "https://www.hacienda.gob.es/es-ES/GobiernoAbierto/Datos%20Abiertos/Paginas/LicitacionesContratante.aspx"
    },
    "datePublished": "2026-12-14",
-   "dateModified": "2026-12-14",
-   "version": "2026-12-14",
+   "dateModified": "2026-12-16",
+   "version": "2026-12-16",
    "variableMeasured": [
     {
      "@type": "PropertyValue",
@@ -3393,7 +3536,7 @@
     },
     {
      "@type": "DataDownload",
-     "name": "Contratos adjudicados por el Ayuntamiento de Salamanca desde 2021",
+     "name": "Contratos adjudicados por el Ayuntamiento de Salamanca desde 2023",
      "contentUrl": "https://opensalamanca.es/datos/contratos-ayuntamiento-salamanca.csv",
      "encodingFormat": "text/csv",
      "description": "Cada adjudicación (contrato o lote) publicada en la Plataforma de Contratación del Sector Público por el Ayuntamiento de Salamanca y sus entidades: fecha, expediente, objeto, tipo, procedimiento, adjudicatario, importe sin IVA, número de ofertas, si es pyme y enlace a la Plataforma. Sin contratos menores; las personas físicas figuran como «Persona física»."
@@ -3705,8 +3848,8 @@
    "usageInfo": "https://opensalamanca.es/periodistas",
    "measurementTechnique": "Datos de fuentes oficiales recopilados, depurados y verificados según la metodología pública: https://opensalamanca.es/metodologia",
    "datePublished": "2026-11-10",
-   "dateModified": "2026-12-12",
-   "version": "2026-12-12",
+   "dateModified": "2026-12-16",
+   "version": "2026-12-16",
    "variableMeasured": [
     {
      "@type": "PropertyValue",
@@ -11139,8 +11282,8 @@
     "url": "https://analisis.datosabiertos.jcyl.es/explore/dataset/registro-de-establecimientos-farmaceuticos-de-castilla-y-leon/"
    },
    "datePublished": "2026-12-10",
-   "dateModified": "2026-12-12",
-   "version": "2026-12-12",
+   "dateModified": "2026-12-16",
+   "version": "2026-12-16",
    "variableMeasured": [
     {
      "@type": "PropertyValue",
@@ -11435,8 +11578,8 @@
    },
    "temporalCoverage": "2021/2025",
    "datePublished": "2026-12-12",
-   "dateModified": "2026-12-12",
-   "version": "2026-12-12",
+   "dateModified": "2026-12-16",
+   "version": "2026-12-16",
    "variableMeasured": [
     {
      "@type": "PropertyValue",
@@ -11849,8 +11992,8 @@
    },
    "temporalCoverage": "2024/2026",
    "datePublished": "2026-12-11",
-   "dateModified": "2026-12-12",
-   "version": "2026-12-12",
+   "dateModified": "2026-12-16",
+   "version": "2026-12-16",
    "variableMeasured": [
     {
      "@type": "PropertyValue",
@@ -13676,8 +13819,8 @@
    "usageInfo": "https://opensalamanca.es/periodistas",
    "measurementTechnique": "Datos de fuentes oficiales recopilados, depurados y verificados según la metodología pública: https://opensalamanca.es/metodologia",
    "datePublished": "2026-10-08",
-   "dateModified": "2026-12-12",
-   "version": "2026-12-12",
+   "dateModified": "2026-12-16",
+   "version": "2026-12-16",
    "variableMeasured": [
     {
      "@type": "PropertyValue",
@@ -13777,8 +13920,8 @@
    "usageInfo": "https://opensalamanca.es/periodistas",
    "measurementTechnique": "Datos de fuentes oficiales recopilados, depurados y verificados según la metodología pública: https://opensalamanca.es/metodologia",
    "datePublished": "2026-12-11",
-   "dateModified": "2026-12-12",
-   "version": "2026-12-12",
+   "dateModified": "2026-12-16",
+   "version": "2026-12-16",
    "variableMeasured": [
     {
      "@type": "PropertyValue",
@@ -14378,8 +14521,8 @@
     "url": "https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL"
    },
    "datePublished": "2026-11-11",
-   "dateModified": "2026-12-12",
-   "version": "2026-12-12",
+   "dateModified": "2026-12-16",
+   "version": "2026-12-16",
    "variableMeasured": [
     {
      "@type": "PropertyValue",
@@ -14815,8 +14958,8 @@
    },
    "temporalCoverage": "2024",
    "datePublished": "2026-08-30",
-   "dateModified": "2026-12-12",
-   "version": "2026-12-12",
+   "dateModified": "2026-12-16",
+   "version": "2026-12-16",
    "variableMeasured": [
     {
      "@type": "PropertyValue",
@@ -15013,8 +15156,8 @@
     "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=31178"
    },
    "datePublished": "2026-10-06",
-   "dateModified": "2026-12-12",
-   "version": "2026-12-12",
+   "dateModified": "2026-12-16",
+   "version": "2026-12-16",
    "variableMeasured": [
     {
      "@type": "PropertyValue",
@@ -15246,8 +15389,8 @@
    },
    "temporalCoverage": "2015/2050",
    "datePublished": "2026-12-11",
-   "dateModified": "2026-12-12",
-   "version": "2026-12-12",
+   "dateModified": "2026-12-16",
+   "version": "2026-12-16",
    "variableMeasured": [
     {
      "@type": "PropertyValue",
@@ -15996,8 +16139,8 @@
     "url": "https://www.aytosalamanca.gob.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=CATALOGO"
    },
    "datePublished": "2026-12-10",
-   "dateModified": "2026-12-12",
-   "version": "2026-12-12",
+   "dateModified": "2026-12-16",
+   "version": "2026-12-16",
    "variableMeasured": [
     {
      "@type": "PropertyValue",
