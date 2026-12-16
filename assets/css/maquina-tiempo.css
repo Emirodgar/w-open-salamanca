@@ -38,3 +38,10 @@
 .mt-calc { display:flex; flex-wrap:wrap; align-items:center; gap:.5em .7em; background:#F3F6F1; border:1px solid #D9E2D5; border-radius:8px; padding:.8em 1em; margin:.8em 0 .2em; }
 .mt-calc input { width:9em; padding:.35em .5em; font-size:1em; border:1px solid #B9C7B4; border-radius:6px; }
 .mt-calc output { font-weight:700; color:#2C5F2D; font-size:1.1em; }
+.mt-hitos { padding-left:1.2em; }
+.mt-hitos li { margin:.35em 0; }
+.mt-hitos a { font-size:.85em; }
+.mt-fotos { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:1em; margin:.6em 0; }
+.mt-fotos figure { margin:0; }
+.mt-fotos img { width:100%; height:180px; object-fit:cover; border-radius:6px; display:block; }
+.mt-fotos figcaption { font-size:.8em; line-height:1.35; margin-top:.35em; color:#555; }

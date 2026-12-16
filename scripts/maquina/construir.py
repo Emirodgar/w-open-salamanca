@@ -19,6 +19,9 @@ Fase 3: alcaldes (desde 1947) y composición del Pleno (desde 1979), de fuentes/
 Fase 4: dinero. IPC del INE desde 1961 (calculadora a euros de hoy), valor tasado de la vivienda
 del Ministerio de Vivienda desde 2005 y renta media del INE (ADRH) desde 2015. Ver dinero.py.
 
+Fase 5: hitos de cada año (fuentes/hitos.json, generado por hitos.py desde Wikidata y comprobado
+con Wikipedia) y fotos fechadas de Wikimedia Commons (fuentes/fotos.json).
+
 Uso
   python construir.py <zip_catastro> [<raíz_web>] [<caché_ine>]
 
@@ -190,7 +193,7 @@ def serie_vivienda(D):
     return s
 
 
-def construir_datos(edificios, P, G, D):
+def construir_datos(edificios, P, G, D, H, F):
     serie = serie_poblacion(P)
     con_anio = [e for e in edificios if e["anio"]]
     total_con_anio = len(con_anio)
@@ -228,6 +231,8 @@ def construir_datos(edificios, P, G, D):
             "poblacion": bloque_poblacion(a, P, serie),
             "gobierno": bloque_gobierno(a, G),
             "dinero": bloque_dinero(a, D),
+            "hitos": [h for h in H["hitos"] if h["anio"] == a],
+            "fotos": [f for f in F["fotos"] if f["desde"] <= a <= f["hasta"]],
         })
     return {
         "titulo": "Máquina del tiempo de Salamanca",
@@ -243,6 +248,8 @@ def construir_datos(edificios, P, G, D):
             "ipc": "INE, Índice de Precios de Consumo, índice general nacional: tabla 24077 (índice desde 2002) y tabla 76134 (tasas de variación desde 1961)",
             "vivienda": "Ministerio de Vivienda y Agenda Urbana, valor tasado medio de la vivienda libre en municipios de más de 25.000 habitantes (desde 2005)",
             "renta": "INE, Atlas de distribución de renta de los hogares (ADRH), renta neta media por persona y por hogar (desde 2015)",
+            "hitos": H["fuente"],
+            "fotos": F["fuente"],
             "edades": "INE, Estadística del Padrón Continuo, población por sexo, municipios y edad en grupos quinquenales (1998-2019), y Censo anual de población, tabla 68543 (2021-2026)",
         },
         "metodo": {
@@ -551,6 +558,37 @@ def tarjeta_ipc(d, datos):
     return f"{euros(100 * m['ipc_factor'])} €", "de hoy valen 100 euros"
 
 
+def bloque_hitos_html(d):
+    a = d["anio"]
+    items = []
+    for h in d["hitos"]:
+        cuando = f" ({fecha_es(h['fecha'])})" if len(h["fecha"]) == 10 else ""
+        nombre = h["nombre"][0].upper() + h["nombre"][1:]
+        items.append(f'\t\t\t\t\t<li><b>{nombre}</b>: {h["accion"]}{cuando}. '
+                     f'<a href="{h["articulo"]}" target="_blank" rel="noopener">Wikipedia</a> · '
+                     f'<a href="{h["wikidata"]}" target="_blank" rel="noopener">Wikidata</a></li>')
+    fotos = []
+    for f in d["fotos"]:
+        fotos.append(f'\t\t\t\t\t<figure><a href="{f["commons"]}" target="_blank" rel="noopener">'
+                     f'<img src="{html.escape(f["miniatura"], quote=True)}" alt="{html.escape(f["titulo"], quote=True)}" loading="lazy"></a>'
+                     f'<figcaption>{html.escape(f["titulo"])} ({html.escape(f["fecha"])}). {html.escape(f["autor"])}, '
+                     f'<a href="{f["licencia_url"]}" target="_blank" rel="noopener">{html.escape(f["licencia"])}</a></figcaption></figure>')
+    if not items and not fotos:
+        return (f"\t\t\t\t<h2>Qué pasó en {a}</h2>\n\t\t\t\t<p>No hay hitos ni fotos de {a} que cumplan nuestros criterios: "
+                "fecha en Wikidata confirmada por Wikipedia y foto con fecha y licencia libre en Wikimedia Commons. "
+                "Si tienes fotos de Salamanca de ese año, puedes <a href=\"/imagenes-antiguas-salamanca\">enviarlas</a>.</p>\n")
+    out = f"\t\t\t\t<h2>Qué pasó en {a}</h2>\n"
+    if items:
+        out += "\t\t\t\t<ul class=\"mt-hitos\">\n" + "\n".join(items) + "\n\t\t\t\t</ul>\n"
+    else:
+        out += f"\t\t\t\t<p>No hay hitos de {a} con fecha en Wikidata confirmada por Wikipedia.</p>\n"
+    if fotos:
+        out += (f"\t\t\t\t<h3>Fotos de {a}</h3>\n\t\t\t\t<div class=\"mt-fotos\">\n" + "\n".join(fotos) + "\n\t\t\t\t</div>\n")
+    out += ("\t\t\t\t<p class=\"bus-map-nota\">Hitos con fecha en Wikidata que aparece también en el artículo de Wikipedia. "
+            "No es una cronología completa: solo recoge lo que está documentado así.</p>\n")
+    return out
+
+
 def tarjeta_poblacion(b):
     if b["padron"]:
         return num(b["padron"]["total"]), "empadronados a 1 de enero"
@@ -612,6 +650,7 @@ dataset_files:
 				<h2>Quién gobernaba</h2>
 {parrafos_gob}
 {barra_pleno}
+{bloque_hitos}
 				<h2>Lo que costaban las cosas</h2>
 {parrafos_din}
 {calculadora}{grafico_viv}
@@ -649,6 +688,7 @@ dataset_files:
 				<ul>
 					<li><b>Población.</b> Hasta 1991 solo hay censos, uno cada diez años: la población de hecho cuenta a quienes estaban en la ciudad el día del censo y la de derecho, a quienes residían en ella. Desde 1996 la cifra es la del padrón a 1 de enero. Los años sin recuento no se estiman.</li>
 					<li><b>Alcaldes y concejales.</b> La lista de alcaldes es la de Wikipedia, basada en el blog Salamanca en el ayer, y sus fechas coinciden con Wikidata donde esta las tiene. Los concejales de 1979 a 2015 son los de Wikipedia y se han comprobado recalculando el reparto con la ley D'Hondt; los votos de 2019 y 2023 son los oficiales del Ministerio del Interior.</li>
+					<li><b>Hitos y fotos.</b> Los hitos salen de Wikidata y solo se publican si el año aparece también en el artículo de Wikipedia; no son una cronología completa. Las fotos son de Wikimedia Commons, con fecha y licencia libre, y llevan su autor y licencia.</li>
 					<li><b>Precios.</b> La equivalencia en euros de hoy usa el IPC general nacional del INE, porque no hay una serie tan larga para la provincia. Antes de 2002 el índice se reconstruye con las tasas de variación publicadas y puede desviarse un 1 %. El precio de la vivienda es el valor de tasación que publica el Ministerio de Vivienda, no el precio de compraventa.</li>
 					<li><b>Edades.</b> De 1998 a 2019 salen del padrón; desde 2021, del censo anual del INE, que da cifras algo distintas del padrón (unos cientos de personas). En 2020 no hay datos de edades por municipio en esa serie.</li>
 					<li><b>Solo cuentan los edificios que siguen en pie.</b> Lo que se derribó no está en el Catastro, así que la ciudad de {a} que dibuja el mapa es más pequeña que la real. La foto aérea sirve para ver lo que falta.</li>
@@ -720,7 +760,7 @@ def pagina(d, datos):
         fechados=num(e["fechados_ese_anio"]), viv_anio=num(e["viviendas_ese_anio"]),
         vuelo_corto=vuelo_corto(v), vuelo_dif=dif, parrafos=parrafos, desde=e["ventana_desde"],
         capa=v["capa"], servicio=v["servicio"], aviso_redondeo=aviso,
-        parrafos_din=parrafos_din, calculadora=calculadora(d, datos), grafico_viv=grafico_vivienda(d, datos),
+        bloque_hitos=bloque_hitos_html(d), parrafos_din=parrafos_din, calculadora=calculadora(d, datos), grafico_viv=grafico_vivienda(d, datos),
         viv_m2=viv_m2, viv_m2_nota=viv_m2_nota, ipc_dt=ipc_dt, ipc_val=ipc_val, ipc_nota=ipc_nota,
         alc=alc, alc_nota=alc_nota, parrafos_gob=parrafos_gob, barra_pleno=barra_pleno(d["gobierno"]["pleno"]),
         hab=hab, hab_nota=hab_nota, parrafos_pob=parrafos_pob, serie_json=serie_json, fin=AÑO_FIN, piramide=piramide,
@@ -731,6 +771,9 @@ def main(zip_catastro, raiz, cache):
     raiz = Path(raiz)
     P = pob.cargar(cache)
     D = din.cargar(cache, raiz)
+    fuentes = Path(__file__).resolve().parent / "fuentes"
+    H = json.loads((fuentes / "hitos.json").read_text(encoding="utf-8"))
+    F = json.loads((fuentes / "fotos.json").read_text(encoding="utf-8"))
     G = json.loads((Path(__file__).resolve().parent / "fuentes" / "gobierno.json").read_text(encoding="utf-8"))
     with zipfile.ZipFile(zip_catastro) as z, z.open("A.ES.SDGC.BU.37900.building.gml") as f:
         edificios = leer_edificios(f, {})
@@ -741,7 +784,7 @@ def main(zip_catastro, raiz, cache):
         lat, lng = utm30_a_latlng(c.x, c.y)
         e["barrio"] = next((n for n, bp in barrios_poly if bp.contains(Point(lng, lat))), None)
 
-    datos = construir_datos(edificios, P, G, D)
+    datos = construir_datos(edificios, P, G, D, H, F)
     (raiz / "maquina-del-tiempo.json").write_text(json.dumps(datos, ensure_ascii=False, indent=1), encoding="utf-8")
     carpeta = raiz / "maquina-del-tiempo"
     carpeta.mkdir(exist_ok=True)
