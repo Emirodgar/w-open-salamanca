@@ -892,7 +892,6 @@ tfoot td {
     table {
         display: block;
         overflow-x: auto;
-        white-space: nowrap;
         -webkit-overflow-scrolling: touch;
         /* Mobile browsers hide the native scrollbar on touch-scrollable elements
            until actively dragged, so a wide table looks like a dead end unless we
@@ -900,6 +899,36 @@ tfoot td {
            is a bonus for the browsers that do respect it (desktop, some Android). */
         scrollbar-width: thin;
         scrollbar-color: var(--primary-color) transparent;
+        font-size: 0.8125rem;
+        /* Safari iOS agranda el texto de bloques anchos (text autosizing) */
+        -webkit-text-size-adjust: 100%;
+        text-size-adjust: 100%;
+    }
+
+    /* Celdas y cabeceras más compactas: 16px de relleno por lado y cabeceras
+       en mayúsculas espaciadas hacían cada columna el doble de ancha. */
+    thead th,
+    td,
+    tfoot td {
+        padding: 0.5rem 0.625rem;
+    }
+
+    thead th {
+        font-size: 0.75rem;
+        letter-spacing: 0.02em;
+    }
+
+    td {
+        line-height: 1.4;
+    }
+
+    /* El texto salta de línea en vez de estirar la tabla. El ancho mínimo evita
+       columnas de una palabra por renglón; con muchas columnas sigue habiendo
+       desplazamiento horizontal. */
+    thead th,
+    td {
+        min-width: 6.5rem;
+        overflow-wrap: break-word;
     }
 
     table::-webkit-scrollbar {
@@ -925,7 +954,7 @@ tfoot td {
     }
 }
 
-/* Separar la tabla del resto de la web */
+/* Separar la tabla del resto de la web (en móvil se reduce en el bloque de arriba) */
 #section-table {
     margin: var(--spacing-3xl) 0; /* espacio superior e inferior */
     padding: var(--spacing-xl);
@@ -949,6 +978,22 @@ tfoot td {
     margin-top: var(--spacing-xl);
     margin-bottom: var(--spacing-lg);
     line-height: 1.8;
+}
+
+/* En móvil la caja que envuelve la tabla robaba 64px de ancho en pantallas de
+   375px. Va después de las reglas base para que no la pisen. */
+@media (max-width: 768px) {
+    #section-table {
+        margin: var(--spacing-xl) 0;
+        padding: var(--spacing-sm);
+    }
+
+    #section-table table + p {
+        margin-top: var(--spacing-md);
+        padding: 0 var(--spacing-sm);
+        font-size: 0.875rem;
+        line-height: 1.6;
+    }
 }
 
 /* Mejorar lectura de párrafos y encabezados */

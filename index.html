@@ -237,13 +237,21 @@ description: "Plataforma independiente de conocimiento e inteligencia urbana de 
     })();
     </script>
 
-    <!-- Esta semana: actualidad, plazos y próximos eventos en una misma franja -->
-    <section class="home-banda home-banda-tinte" id="estaSemana">
+    <!-- 1. Conoce tu ciudad: actualidad de la semana y herramientas prácticas -->
+    <section class="home-banda home-verbo" id="conoce">
         <div class="container">
-            <div class="home-cab">
-                <span class="home-cab-eyebrow">Esta semana</span>
-                <h2 class="home-cab-titulo">Qué está pasando en Salamanca</h2>
-            </div>
+            <header class="verbo-cab">
+                <span class="verbo-num" aria-hidden="true">1</span>
+                <div>
+                    <h2 class="verbo-titulo">Conoce tu ciudad</h2>
+                    <p class="verbo-texto">Lo que pasa esta semana y lo que tienes cerca de casa.</p>
+                </div>
+            </header>
+            <div class="verbo-bloque" id="estaSemana">
+                <div class="home-cab">
+                    <span class="home-cab-eyebrow">Esta semana</span>
+                    <h3 class="home-cab-titulo">Qué está pasando en Salamanca</h3>
+                </div>
             <div class="semana-grid">
                 <article class="semana-panel semana-actualidad">
                     <h3 class="semana-titulo">Lo más destacado de la semana</h3>
@@ -264,30 +272,12 @@ description: "Plataforma independiente de conocimiento e inteligencia urbana de 
                 </div>
                 <p class="eventos-highlight-vermas"><a href="/actualidad">Ver todos los eventos →</a></p>
             </div>
-        </div>
-    </section>
-    <style>
-        .home-banda { padding: var(--spacing-2xl) 0; }
-        .home-banda-tinte { background: #F3F6F1; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); }
-        .home-cab { margin-bottom: var(--spacing-lg); }
-        .home-cab-eyebrow { display: block; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--primary-color); margin-bottom: 0.2rem; }
-        .home-cab-titulo { font-size: 1.6rem; line-height: 1.25; margin: 0; color: var(--neutral-color); }
-        .semana-grid { display: grid; gap: var(--spacing-md); }
-        @media (min-width: 900px) { .semana-grid { grid-template-columns: 3fr 2fr; } }
-        .semana-panel { background: #fff; border: 1px solid var(--border-color); border-radius: 14px; padding: var(--spacing-lg); min-width: 0; }
-        .semana-titulo { font-size: 1.1rem; margin: 0 0 var(--spacing-sm); color: var(--primary-color); }
-        .semana-actualidad .actualidad-highlight-summary { max-width: none; }
-        .semana-acciones { display: flex; flex-wrap: wrap; gap: var(--spacing-sm); margin: var(--spacing-md) 0 0; }
-        .semana-eventos { margin-top: var(--spacing-md); }
-    </style>
-
-    <!-- Herramientas -->
-    <section class="home-banda" id="herramientasHighlightSection">
-        <div class="container">
-            <div class="home-cab">
-                <span class="home-cab-eyebrow">Herramientas</span>
-                <h2 class="home-cab-titulo">Resuelve una duda con datos</h2>
             </div>
+            <div class="verbo-bloque" id="herramientasHighlightSection">
+                <div class="home-cab">
+                    <span class="home-cab-eyebrow">Herramientas</span>
+                    <h3 class="home-cab-titulo">Resuelve una duda con datos</h3>
+                </div>
             <div class="home-tools">
                 <a class="home-tool" href="/barrio-ideal">
                     <span class="home-tool-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><path d="m9.5 9.5 1.8 1.8 3.4-3.4"/></svg></span>
@@ -329,9 +319,29 @@ description: "Plataforma independiente de conocimiento e inteligencia urbana de 
                     <span class="home-tool-title">Tus primeras dos semanas</span>
                     <span class="home-tool-text">Pasos para quien llega a la ciudad, con los datos de cada decisión.</span>
                 </a>
+                <a class="home-tool" href="/tramites-salamanca">
+                    <span class="home-tool-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 16h5"/></svg></span>
+                    <span class="home-tool-title">Trámites y ayudas</span>
+                    <span class="home-tool-text">Qué papeles pide el Ayuntamiento y qué ayudas tienes abiertas.</span>
+                </a>
+            </div>
             </div>
         </div>
     </section>
+    <style>
+        .home-banda { padding: var(--spacing-2xl) 0; }
+        .home-banda-tinte { background: #F3F6F1; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); }
+        .home-cab { margin-bottom: var(--spacing-lg); }
+        .home-cab-eyebrow { display: block; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--primary-color); margin-bottom: 0.2rem; }
+        .home-cab-titulo { font-size: 1.6rem; line-height: 1.25; margin: 0; color: var(--neutral-color); }
+        .semana-grid { display: grid; gap: var(--spacing-md); }
+        @media (min-width: 900px) { .semana-grid { grid-template-columns: 3fr 2fr; } }
+        .semana-panel { background: #fff; border: 1px solid var(--border-color); border-radius: 14px; padding: var(--spacing-lg); min-width: 0; }
+        .semana-titulo { font-size: 1.1rem; margin: 0 0 var(--spacing-sm); color: var(--primary-color); }
+        .semana-actualidad .actualidad-highlight-summary { max-width: none; }
+        .semana-acciones { display: flex; flex-wrap: wrap; gap: var(--spacing-sm); margin: var(--spacing-md) 0 0; }
+        .semana-eventos { margin-top: var(--spacing-md); }
+    </style>
     <style>
         .home-tools { display: grid; grid-template-columns: 1fr; gap: var(--spacing-md); }
         @media (min-width: 640px) { .home-tools { grid-template-columns: repeat(2, 1fr); } }
@@ -345,7 +355,144 @@ description: "Plataforma independiente de conocimiento e inteligencia urbana de 
         .home-tool-text { font-size: 0.9rem; line-height: 1.45; color: #4a4a4a; }
     </style>
 
-    <!-- Perfiles: navegación por necesidad (pestañas; sin JavaScript se ven todos) -->
+    <!-- 2. Comprende sus datos: investigaciones, temas y cómo trabajamos -->
+    <section class="home-banda home-banda-tinte home-verbo" id="comprende">
+        <div class="container">
+            <header class="verbo-cab">
+                <span class="verbo-num" aria-hidden="true">2</span>
+                <div>
+                    <h2 class="verbo-titulo">Comprende sus datos</h2>
+                    <p class="verbo-texto">Estudios propios y cifras con fuente, con el método a la vista.</p>
+                </div>
+            </header>
+            <div class="verbo-bloque" id="investigacionesHighlight">
+                <div class="home-cab">
+                    <span class="home-cab-eyebrow">Investigaciones</span>
+                    <h3 class="home-cab-titulo">Preguntas que respondemos cruzando datos</h3>
+                </div>
+                <div class="home-inv">
+                    {%- for p in site.pages -%}{%- if p.url contains "/investigaciones/" and p.url != "/investigaciones/" and p.title %}
+                    <a class="home-inv-card" href="{{ p.url }}">
+                        <span class="home-inv-titulo">{{ p.title }}</span>
+                        <span class="home-inv-texto">{{ p.description | strip_html | truncate: 170 }}</span>
+                    </a>
+                    {%- endif -%}{%- endfor %}
+                </div>
+                <p class="verbo-vermas"><a href="/investigaciones/">Ver todas las investigaciones →</a></p>
+            </div>
+            <div class="verbo-bloque" id="categorias">
+                <div class="home-cab">
+                    <span class="home-cab-eyebrow">Datos por tema</span>
+                    <h3 class="home-cab-titulo">Explora por categorías</h3>
+                </div>
+            <div class="categories-grid" id="categoriesGrid">
+                {%- for c in cat_pages %}
+                <div class="category-card" onclick="window.location.href = '{{ c.url }}'">
+                    <div class="category-icon">
+                        <span style="font-size: 24px;">{% case c.category %}{% when 'Demografia' %}👥{% when 'Economia' %}💰{% when 'Educacion' %}🎓{% when 'Finanzas' %}📊{% when 'Movilidad' %}🚌{% when 'Urbanismo' %}🏙️{% when 'Turismo' %}🗺️{% when 'Mercado Laboral' %}💼{% when 'Medio Ambiente' %}🌱{% when 'Cultura y Ocio' %}🎭{% when 'Hacienda Local' %}🏛️{% when 'Politica' %}🗳️{% when 'Salud' %}🏥{% else %}📋{% endcase %}</span>
+                    </div>
+                    <h4 class="category-title"><a href="{{ c.url }}">{% include categoria-nombre.html n=c.category %}</a></h4>
+                </div>
+                {%- endfor %}
+            </div>
+            </div>
+            <div class="verbo-bloque">
+                <div class="home-cab">
+                    <span class="home-cab-eyebrow">Cómo trabajamos</span>
+                    <h3 class="home-cab-titulo">Datos que puedes comprobar</h3>
+                </div>
+                <ul class="verbo-enlaces">
+                    <li><a href="/metodologia">Metodología</a></li>
+                    <li><a href="/calidad">Calidad de los datos</a></li>
+                    <li><a href="/indice-calidad-vida-salamanca">Índice de calidad de vida</a></li>
+                    <li><a href="/periodistas">Recursos para periodistas</a></li>
+                    <li><a href="/api-datos">API y descargas</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Participa en su futuro: Opina, compromisos y herramientas de participación -->
+    <section class="home-banda home-verbo" id="participa">
+        <div class="container">
+            <header class="verbo-cab">
+                <span class="verbo-num" aria-hidden="true">3</span>
+                <div>
+                    <h2 class="verbo-titulo">Participa en su futuro</h2>
+                    <p class="verbo-texto">Da tu opinión, vigila lo prometido e imagina la Salamanca que viene.</p>
+                </div>
+            </header>
+            <div class="verbo-bloque" id="opinaHighlightSection" style="display:none;">
+                <div class="opina-highlight-card">
+                    <span class="opina-highlight-eyebrow">Opina</span>
+                    <div id="opinaHighlightSlot"></div>
+                    <p class="opina-highlight-vermas"><a href="/opina" class="btn btn-secondary">Ver más preguntas</a></p>
+                </div>
+            </div>
+            <div class="verbo-bloque">
+                <div class="home-tools">
+                <a class="home-tool" href="/observatorio-compromisos-salamanca">
+                    <span class="home-tool-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l2 2 4-4"/><rect x="4" y="3" width="16" height="18" rx="2"/></svg></span>
+                    <span class="home-tool-title">Qué se prometió y qué se ha hecho</span>
+                    <span class="home-tool-text">Los compromisos del gobierno municipal, uno a uno y con su estado.</span>
+                </a>
+                <a class="home-tool" href="/reparte-presupuesto-ayuntamiento-salamanca">
+                    <span class="home-tool-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6.5 6"/></svg></span>
+                    <span class="home-tool-title">Reparte el presupuesto</span>
+                    <span class="home-tool-text">Decide en qué gastarías el dinero del Ayuntamiento y compáralo con lo real.</span>
+                </a>
+                <a class="home-tool" href="/salamanca-2050">
+                    <span class="home-tool-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></span>
+                    <span class="home-tool-title">Salamanca en 2050</span>
+                    <span class="home-tool-text">Cambia las hipótesis y mira cuánta gente viviría aquí y en qué barrios.</span>
+                </a>
+                <a class="home-tool" href="/asociaciones-vecinales-salamanca">
+                    <span class="home-tool-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5M14 15.5c.6-.3 1.3-.5 2-.5 3 0 6 2 6 5"/></svg></span>
+                    <span class="home-tool-title">Asociaciones vecinales</span>
+                    <span class="home-tool-text">Quién trabaja por tu barrio y cómo contactar.</span>
+                </a>
+                <a class="home-tool" href="/espacios-participacion-ciudadana-salamanca">
+                    <span class="home-tool-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span>
+                    <span class="home-tool-title">Espacios de participación</span>
+                    <span class="home-tool-text">Consejos, foros y órganos donde los vecinos tienen voz.</span>
+                </a>
+                <a class="home-tool" href="/contacto">
+                    <span class="home-tool-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg></span>
+                    <span class="home-tool-title">Propón un dato o una pregunta</span>
+                    <span class="home-tool-text">¿Echas algo en falta? Escríbenos y lo estudiamos.</span>
+                </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <style>
+        /* Home por verbos: Conoce, Comprende, Participa */
+        .home-verbo { scroll-margin-top: 4.5rem; }
+        @media (max-width: 768px) { .home-verbo { scroll-margin-top: 8rem; } }
+        .verbo-cab { display: flex; align-items: flex-start; gap: var(--spacing-md); margin-bottom: var(--spacing-xl); }
+        .verbo-num { flex: none; display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%; background: var(--primary-color); color: #fff; font-size: 1.35rem; font-weight: 700; }
+        .verbo-titulo { font-size: clamp(1.6rem, 2vw + 0.9rem, 2.2rem); line-height: 1.15; margin: 0; color: var(--primary-color); }
+        .verbo-texto { margin: 0.25rem 0 0; font-size: 1.05rem; color: #4a4a4a; }
+        .verbo-bloque + .verbo-bloque { margin-top: var(--spacing-2xl); }
+        .verbo-bloque .home-cab-titulo { font-size: 1.3rem; }
+        .verbo-vermas { margin: var(--spacing-md) 0 0; }
+        .home-inv { display: grid; gap: var(--spacing-md); grid-template-columns: 1fr; }
+        @media (min-width: 700px) { .home-inv { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 1000px) { .home-inv { grid-template-columns: repeat(3, 1fr); } }
+        .home-inv-card { display: flex; flex-direction: column; gap: 0.4rem; padding: var(--spacing-lg); background: #fff; border: 1px solid var(--border-color); border-radius: 14px; text-decoration: none; color: var(--text-color); transition: border-color .15s, transform .15s; }
+        .home-inv-card:hover, .home-inv-card:focus-visible { border-color: var(--primary-color); transform: translateY(-1px); text-decoration: none; }
+        @media (prefers-reduced-motion: reduce) { .home-inv-card { transition: none; } .home-inv-card:hover { transform: none; } }
+        .home-inv-titulo { font-size: 1.08rem; font-weight: 700; line-height: 1.3; color: var(--primary-color); }
+        .home-inv-texto { font-size: 0.92rem; line-height: 1.5; color: #4a4a4a; }
+        .verbo-enlaces { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--spacing-sm); }
+        .verbo-enlaces li { margin: 0; padding: 0; }
+        .verbo-enlaces li::before { content: none; }
+        .verbo-enlaces a { display: inline-block; padding: 0.6rem 1rem; background: #fff; border: 1px solid var(--border-color); border-radius: 999px; font-weight: 600; text-decoration: none; }
+        .verbo-enlaces a:hover, .verbo-enlaces a:focus-visible { border-color: var(--primary-color); }
+        @media (max-width: 640px) { .verbo-num { width: 2.5rem; height: 2.5rem; font-size: 1.1rem; } .opina-highlight-card { padding: var(--spacing-lg); } }
+    </style>
+
+    <!-- Por perfil: atajos según quién eres (navegación por necesidad (pestañas; sin JavaScript se ven todos) -->
     <section class="home-banda home-banda-tinte" id="perfilesHighlightSection">
         <div class="container">
             <div class="home-cab">
@@ -452,18 +599,6 @@ description: "Plataforma independiente de conocimiento e inteligencia urbana de 
     })();
     </script>
 
-
-    <!-- Opina Highlight Section -->
-    <section class="opina-highlight" id="opinaHighlightSection" style="display:none;">
-        <div class="container">
-            <div class="opina-highlight-card">
-                <span class="opina-highlight-eyebrow">Opina</span>
-                <div id="opinaHighlightSlot"></div>
-                <p class="opina-highlight-vermas"><a href="/opina" class="btn btn-secondary">Ver más preguntas</a></p>
-            </div>
-        </div>
-    </section>
-
 	<script>
 	(function () {
 		const summaryEl = document.getElementById('actualidadHighlightSummary');
@@ -509,26 +644,6 @@ description: "Plataforma independiente de conocimiento e inteligencia urbana de 
 	})();
 	</script>
 
-    <!-- Categories Section -->
-    <section class="categories" id="categorias">
-        <div class="container">
-            <div class="section-header">
-                <h3 class="section-title">Explora por Categorías</h3>
-                <p class="section-description">Descubre datos organizados por temáticas</p>
-            </div>
-
-            <div class="categories-grid" id="categoriesGrid">
-                {%- for c in cat_pages %}
-                <div class="category-card" onclick="window.location.href = '{{ c.url }}'">
-                    <div class="category-icon">
-                        <span style="font-size: 24px;">{% case c.category %}{% when 'Demografia' %}👥{% when 'Economia' %}💰{% when 'Educacion' %}🎓{% when 'Finanzas' %}📊{% when 'Movilidad' %}🚌{% when 'Urbanismo' %}🏙️{% when 'Turismo' %}🗺️{% when 'Mercado Laboral' %}💼{% when 'Medio Ambiente' %}🌱{% when 'Cultura y Ocio' %}🎭{% when 'Hacienda Local' %}🏛️{% when 'Politica' %}🗳️{% when 'Salud' %}🏥{% else %}📋{% endcase %}</span>
-                    </div>
-                    <h4 class="category-title"><a href="{{ c.url }}">{% include categoria-nombre.html n=c.category %}</a></h4>
-                </div>
-                {%- endfor %}
-            </div>
-        </div>
-    </section>
 
     <!-- Featured Datasets Section -->
     <section class="featured" id="datos" style="display:none;">

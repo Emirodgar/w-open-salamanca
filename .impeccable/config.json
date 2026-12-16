@@ -29,6 +29,30 @@
         ],
         "createdAt": "2026-12-11T08:33:55.640Z",
         "reason": "Claude: only uppercase rule is .obs-estado, short status badges (max 22 chars like 'Hecho por otra vía'); no sentence-length text in caps"
+      },
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-13T00:02:27.653Z",
+        "reason": "user confirmed: Inter es la tipografía elegida para el sitio de datos"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "assets/css/main.css"
+        ],
+        "createdAt": "2026-12-13T00:02:27.940Z",
+        "reason": "user confirmed: franja lateral de .answer-first es intencionada"
+      },
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "assets/css/main.css"
+        ],
+        "createdAt": "2026-12-13T00:02:28.238Z",
+        "reason": "user confirmed: borde superior de .home-index-card es intencionado"
       }
     ]
   }

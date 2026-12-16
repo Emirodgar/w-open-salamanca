@@ -120,6 +120,18 @@
     text-align: center;
 }
 
+@media (max-width: 768px) {
+    .data-table th,
+    .data-table td {
+        padding: 0.5rem 0.625rem;
+        font-size: 0.8125rem;
+    }
+
+    .data-table th {
+        font-size: 0.75rem;
+    }
+}
+
 /* KPI Cards */
 .kpi-grid {
     display: grid;
