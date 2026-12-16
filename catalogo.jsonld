@@ -7,7 +7,7 @@
  "url": "https://opensalamanca.es/",
  "inLanguage": "es",
  "license": "https://creativecommons.org/licenses/by/4.0/",
- "dateModified": "2026-12-15",
+ "dateModified": "2026-12-16",
  "publisher": {
   "@type": "Organization",
   "@id": "https://opensalamanca.es/#organization",
@@ -12868,6 +12868,59 @@
      "@type": "DataDownload",
      "name": "lineas-autobus.json (JSON)",
      "contentUrl": "https://opensalamanca.es/lineas-autobus.json",
+     "encodingFormat": "application/json"
+    }
+   ]
+  },
+  {
+   "@type": "Dataset",
+   "@id": "https://opensalamanca.es/maquina-del-tiempo-salamanca#dataset",
+   "name": "Máquina del tiempo de Salamanca: población, alcaldes, precios, hitos y edificios en pie por año (1950-2026)",
+   "description": "Elige un año entre 1950 y 2026 y descubre cuántos habitantes tenía Salamanca, quién era el alcalde, cuánto costaban la vivienda y el dinero de entonces, cómo eran sus edades, qué edificios de hoy ya estaban en pie, dónde se construía y cómo se veía la ciudad desde el aire",
+   "url": "https://opensalamanca.es/maquina-del-tiempo-salamanca",
+   "inLanguage": "es",
+   "isAccessibleForFree": true,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "creator": {
+    "@id": "https://opensalamanca.es/#organization"
+   },
+   "publisher": {
+    "@id": "https://opensalamanca.es/#organization"
+   },
+   "includedInDataCatalog": {
+    "@id": "https://opensalamanca.es/#datacatalog"
+   },
+   "keywords": [
+    "Cultura y Ocio",
+    "Salamanca",
+    "datos abiertos"
+   ],
+   "spatialCoverage": {
+    "@type": "City",
+    "name": "Salamanca (municipio), España",
+    "sameAs": "https://www.wikidata.org/wiki/Q15695",
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": 40.9701,
+     "longitude": -5.6635
+    }
+   },
+   "creditText": "Open Salamanca (https://opensalamanca.es), CC BY 4.0",
+   "usageInfo": "https://opensalamanca.es/periodistas",
+   "measurementTechnique": "Datos de fuentes oficiales recopilados, depurados y verificados según la metodología pública: https://opensalamanca.es/metodologia",
+   "isBasedOn": {
+    "@type": "CreativeWork",
+    "name": "INE (censos, padrón, censo anual, IPC y atlas de renta), Ministerio del Interior (municipales), Ministerio de Vivienda (valor tasado), Dirección General del Catastro (INSPIRE, agosto de 2026), Instituto Geográfico Nacional (PNOA histórico, CC BY 4.0 scne.es), Wikipedia y Wikidata (alcaldes e hitos) y Wikimedia Commons (fotos)"
+   },
+   "temporalCoverage": "1950/2026",
+   "datePublished": "2026-12-14",
+   "dateModified": "2026-12-16",
+   "version": "2026-12-16",
+   "distribution": [
+    {
+     "@type": "DataDownload",
+     "name": "maquina-del-tiempo.json (JSON)",
+     "contentUrl": "https://opensalamanca.es/maquina-del-tiempo.json",
      "encodingFormat": "application/json"
     }
    ]

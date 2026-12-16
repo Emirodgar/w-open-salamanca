@@ -5,9 +5,18 @@
   <link rel="self" type="application/atom+xml" href="https://opensalamanca.es/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://opensalamanca.es/"/>
   <id>https://opensalamanca.es/feed.xml</id>
-  <updated>2026-12-15T00:00:00Z</updated>
+  <updated>2026-12-16T00:00:00Z</updated>
   <author><name>Open Salamanca</name><uri>https://opensalamanca.es/acerca-de</uri></author>
   <rights>CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/</rights>
+  <entry>
+    <title>Actualizado: Máquina del tiempo de Salamanca: cómo era la ciudad año a año</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/maquina-del-tiempo-salamanca"/>
+    <id>tag:opensalamanca.es,2026-12-16:/maquina-del-tiempo-salamanca</id>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="Cultura y Ocio"/>
+    <summary>Elige un año entre 1950 y 2026 y descubre cuántos habitantes tenía Salamanca, quién era el alcalde, cuánto costaban la vivienda y el dinero de entonces, cómo eran sus edades, qué edificios de hoy ya estaban en pie, dónde se construía y cómo se veía la ciudad desde el aire. Fuente: INE (censos, padrón, censo anual, IPC y atlas de renta), Ministerio del Interior (municipales), Ministerio de Vivienda (valor tasado), Dirección General del Catastro (INSPIRE, agosto de 2026), Instituto Geográfico Nacional (PNOA histórico, CC BY 4.0 scne.es), Wikipedia y Wikidata (alcaldes e hitos) y Wikimedia Commons (fotos).</summary>
+  </entry>
   <entry>
     <title>Actualizado: Votaciones del Pleno del Ayuntamiento de Salamanca (2023-2027): qué vota cada grupo y cada concejal</title>
     <link rel="alternate" type="text/html" href="https://opensalamanca.es/elecciones/politicos/votaciones-pleno"/>
@@ -509,14 +518,5 @@
     <updated>2026-12-10T00:00:00Z</updated>
     <category term="Demografía"/>
     <summary>Ficha del barrio Vidal de Salamanca: 5.053 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
-  </entry>
-  <entry>
-    <title>Nuevo: Úrsulas - San Marcos (Salamanca): población, renta y servicios del barrio</title>
-    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/ursulas-san-marcos"/>
-    <id>tag:opensalamanca.es,2026-12-10:/barrios/ursulas-san-marcos</id>
-    <published>2026-12-10T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <category term="Demografía"/>
-    <summary>Ficha del barrio Úrsulas - San Marcos de Salamanca: 2.017 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
   </entry>
 </feed>

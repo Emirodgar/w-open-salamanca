@@ -7,7 +7,7 @@
   <dct:description xml:lang="es">Conjuntos de datos sobre la ciudad y la provincia de Salamanca, reunidos de fuentes oficiales, depurados y publicados con licencia CC BY 4.0.</dct:description>
   <dct:publisher><foaf:Agent rdf:about="https://opensalamanca.es/#organization"><foaf:name>Open Salamanca</foaf:name><foaf:homepage rdf:resource="https://opensalamanca.es/"/></foaf:Agent></dct:publisher>
   <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-01-01</dct:issued>
-  <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-15</dct:modified>
+  <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-16</dct:modified>
   <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/SPA"/>
   <dct:spatial rdf:resource="http://datos.gob.es/recurso/sector-publico/territorio/Provincia/Salamanca"/>
   <foaf:homepage rdf:resource="https://opensalamanca.es/"/>
@@ -6073,6 +6073,32 @@
       <dct:title xml:lang="es">lineas-autobus.json (JSON)</dct:title>
       <dcat:accessURL rdf:resource="https://opensalamanca.es/mapa-lineas-autobus"/>
       <dcat:downloadURL rdf:resource="https://opensalamanca.es/lineas-autobus.json"/>
+      <dcat:mediaType rdf:resource="http://www.iana.org/assignments/media-types/application/json"/>
+      <dct:format><dct:IMT><rdf:value>application/json</rdf:value><rdfs:label>JSON</rdfs:label></dct:IMT></dct:format>
+      <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    </dcat:Distribution></dcat:distribution>
+  </dcat:Dataset></dcat:dataset>
+  <dcat:dataset><dcat:Dataset rdf:about="https://opensalamanca.es/maquina-del-tiempo-salamanca#dataset">
+    <dct:identifier>https://opensalamanca.es/maquina-del-tiempo-salamanca#dataset</dct:identifier>
+    <dct:title xml:lang="es">Máquina del tiempo de Salamanca: población, alcaldes, precios, hitos y edificios en pie por año (1950-2026)</dct:title>
+    <dct:description xml:lang="es">Elige un año entre 1950 y 2026 y descubre cuántos habitantes tenía Salamanca, quién era el alcalde, cuánto costaban la vivienda y el dinero de entonces, cómo eran sus edades, qué edificios de hoy ya estaban en pie, dónde se construía y cómo se veía la ciudad desde el aire</dct:description>
+    <dcat:theme rdf:resource="http://datos.gob.es/kos/sector-publico/sector/cultura-ocio"/>
+    <dcat:keyword xml:lang="es">Cultura y Ocio</dcat:keyword>
+    <dcat:keyword xml:lang="es">Salamanca</dcat:keyword>
+    <dcat:keyword xml:lang="es">datos abiertos</dcat:keyword>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-14</dct:issued>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-16</dct:modified>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/SPA"/>
+    <dct:publisher rdf:resource="https://opensalamanca.es/#organization"/>
+    <dct:spatial rdf:resource="http://datos.gob.es/recurso/sector-publico/territorio/Provincia/Salamanca"/>
+    <dct:spatial rdf:resource="http://www.wikidata.org/entity/Q15695"/>
+    <dct:temporal><dct:PeriodOfTime><schema:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">1950-01-01</schema:startDate><schema:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-31</schema:endDate></dct:PeriodOfTime></dct:temporal>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dcat:landingPage rdf:resource="https://opensalamanca.es/maquina-del-tiempo-salamanca"/>
+    <dcat:distribution><dcat:Distribution rdf:about="https://opensalamanca.es/maquina-del-tiempo.json">
+      <dct:title xml:lang="es">maquina-del-tiempo.json (JSON)</dct:title>
+      <dcat:accessURL rdf:resource="https://opensalamanca.es/maquina-del-tiempo-salamanca"/>
+      <dcat:downloadURL rdf:resource="https://opensalamanca.es/maquina-del-tiempo.json"/>
       <dcat:mediaType rdf:resource="http://www.iana.org/assignments/media-types/application/json"/>
       <dct:format><dct:IMT><rdf:value>application/json</rdf:value><rdfs:label>JSON</rdfs:label></dct:IMT></dct:format>
       <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
