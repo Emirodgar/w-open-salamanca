@@ -1,7 +1,7 @@
 {
   "mes": "2026-12",
   "titulo_mes": "Diciembre 2026",
-  "resumen_mes": "Diciembre avanza con la activación de programaciones navideñas, el debate sobre la gestión sanitaria en el hospital provincial, incidentes de tráfico y la victoria de Ciudad Rodrigo en el concurso de iluminación.",
+  "resumen_mes": "Diciembre avanza con la activación de programaciones navideñas, el debate sobre la gestión sanitaria en el hospital provincial, la detención por el crimen de Ciudad Rodrigo y la victoria de esta localidad en el concurso de iluminación.",
   "hitos": [
     {
       "fecha": "2026-12-01",
@@ -9,7 +9,7 @@
       "categoria": "Sucesos",
       "descripcion": "Una colisión entre dos camiones a la altura de Encinas de Abajo en la autovía A-50 obligó a cortar temporalmente la vía.",
       "fuente": "sin fuente directa",
-      "destacado": true
+      "destacado": false
     },
     {
       "fecha": "2026-12-01",
@@ -44,27 +44,27 @@
       "destacado": false
     },
     {
-      "fecha": "2026-12-11",
-      "titulo": "Hallan a una persona fallecida en la avenida Portugal",
-      "categoria": "Sucesos",
-      "descripcion": "Los servicios de emergencia han localizado a una persona muerta en una vivienda de la avenida de Portugal a raíz de un incidente con gas.",
-      "fuente": "https://www.salamanca24horas.com/sucesos/hallan-persona-fallecida-vivienda-avenida-portugal-tras-posible-fuga-gas",
-      "destacado": false
-    },
-    {
       "fecha": "2026-12-14",
       "titulo": "Ciudad Rodrigo gana el concurso de Ferrero Rocher",
       "categoria": "Cultura",
       "descripcion": "La localidad mirobrigense se alza con la victoria en el conocido certamen navideño y brillará estas fiestas.",
       "fuente": "https://www.salamanca24horas.com/provincia/ciudad-rodrigo/ciudad-rodrigo-gana-brillara-ferrero-rocher",
+      "destacado": true
+    },
+    {
+      "fecha": "2026-12-15",
+      "titulo": "Detenido el principal sospechoso del crimen de Álvaro",
+      "categoria": "Sucesos",
+      "descripcion": "La Guardia Civil detiene al presunto autor de la muerte en Ciudad Rodrigo y efectúa registros en su vivienda.",
+      "fuente": "https://www.salamanca24horas.com/sucesos/detenido-principal-sospechoso-muerte-alvaro-ciudad-rodrigo",
       "destacado": false
     },
     {
-      "fecha": "2026-12-14",
-      "titulo": "La USAL recibe 1,2 millones para láseres",
-      "categoria": "Educación",
-      "descripcion": "La Universidad de Salamanca capta fondos para investigar con láseres y lidera el talento científico regional.",
-      "fuente": "https://www.salamanca24horas.com/universidad/usal-logra-1-2-millones-investigar-laseres-lidera-captacion-talento-cientifico-castilla-leon",
+      "fecha": "2026-12-15",
+      "titulo": "Sanidad convoca plazas para médicos y enfermería",
+      "categoria": "Sociedad",
+      "descripcion": "La Junta de Castilla y León anuncia la convocatoria de 328 plazas de médicos y 329 de enfermería en la comunidad.",
+      "fuente": "https://www.salamanca24horas.com/local/sanidad-convoca-328-plazas-medicos-329-enfermeria-castilla-leon",
       "destacado": false
     }
   ]

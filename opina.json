@@ -424,18 +424,6 @@
       "fecha_creacion": "2026-11-12"
     },
     {
-      "id": "bautismos-blancos-ampliacion-2027",
-      "pregunta": "El programa 'Bautismos Blancos 2027' de la Diputación de Salamanca incrementa sus plazas y permitirá el uso de todas las pistas de La Covatilla. ¿Cree que esta ampliación mejorará el acceso de los escolares a los deportes de invierno?",
-      "opciones": [
-        "Sí, facilitará que más niños disfruten de la nieve.",
-        "No, la oferta sigue siendo insuficiente para la demanda.",
-        "Es un paso positivo, pero la clave es la disponibilidad de nieve.",
-        "No tengo suficiente información."
-      ],
-      "basado_en": "eventos.json",
-      "fecha_creacion": "2026-11-12"
-    },
-    {
       "id": "cine-penaranda-2026",
       "pregunta": "Peñaranda de Bracamonte ha impulsado un nuevo convenio para garantizar la pervivencia del cine. ¿Considera que la inversión municipal en la continuidad de servicios culturales como el cine es una prioridad para los pueblos de la provincia?",
       "opciones": [
@@ -686,18 +674,6 @@
       ],
       "basado_en": "eventos.json",
       "fecha_creacion": "2026-11-29"
-    },
-    {
-      "id": "elecciones-generales-salamanca-2026",
-      "pregunta": "Tras la victoria del Partido Popular en las Elecciones Generales en la provincia de Salamanca, manteniendo sus tres senadores y un diputado, ¿cree que estos resultados reflejan las prioridades de los salmantinos?",
-      "opciones": [
-        "Sí, la mayoría apoya esta línea política.",
-        "No, hay otras prioridades que no se ven reflejadas.",
-        "Es difícil de determinar con un solo resultado.",
-        "No tengo suficiente información."
-      ],
-      "basado_en": "actualidad.json",
-      "fecha_creacion": "2026-11-30"
     },
     {
       "id": "controles-alcoholemia-drogas-salamanca-2026",
