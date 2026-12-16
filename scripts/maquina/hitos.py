@@ -9,9 +9,11 @@ Qué entra
 - Inauguración (P1619), fundación o creación (P571) y disolución o cierre (P576, P3999) de
   elementos situados en Salamanca (P131 = Q15695).
 - El título de Capital Europea de la Cultura (P166 de Q15695).
+- Acontecimientos celebrados en la ciudad (P276 = Salamanca o un lugar de Salamanca, o P131) con
+  fecha (P585) o fecha de inicio (P580): congresos, finales deportivas, exposiciones...
 
 Filtro para no publicar fechas erróneas: el elemento tiene que tener artículo en la Wikipedia en
-español y el año tiene que aparecer en el texto de ese artículo. Lo que no pasa el filtro se
+español, y el texto de ese artículo tiene que mencionar el año y la palabra «Salamanca». Lo que no pasa el filtro se
 descarta (se lista al final para revisarlo a mano).
 
 Uso: python hitos.py
@@ -72,6 +74,15 @@ SELECT ?item ?itemLabel ?tipo ?fecha ?prec (SAMPLE(?a) AS ?art) WHERE {{
   SERVICE wikibase:label {{ bd:serviceParam wikibase:language "es,en". }}
 }} GROUP BY ?item ?itemLabel ?tipo ?fecha ?prec"""
 
+Q_EVENTOS = f"""
+SELECT ?item ?itemLabel ?fecha ?prec (SAMPLE(?a) AS ?art) WHERE {{
+  {{ ?item wdt:P276 wd:Q15695 }} UNION {{ ?item wdt:P276/wdt:P131 wd:Q15695 }} UNION {{ ?item wdt:P131 wd:Q15695 }}
+  ?item p:P585|p:P580 ?st . ?st psv:P585|psv:P580 ?v . ?v wikibase:timeValue ?fecha ; wikibase:timePrecision ?prec .
+  FILTER(YEAR(?fecha) >= {DESDE} && YEAR(?fecha) <= {HASTA} && ?prec >= 9)
+  {ART}
+  SERVICE wikibase:label {{ bd:serviceParam wikibase:language "es,en". }}
+}} GROUP BY ?item ?itemLabel ?fecha ?prec"""
+
 Q_PREMIOS = f"""
 SELECT ?premio ?premioLabel ?fecha ?prec WHERE {{
   wd:Q15695 p:P166 ?st . ?st ps:P166 ?premio ; pqv:P585 ?v . ?v wikibase:timeValue ?fecha ; wikibase:timePrecision ?prec .
@@ -110,6 +121,10 @@ def main():
         candidatos.append({"qid": qid(x["item"]["value"]), "nombre": x["itemLabel"]["value"], "tipo": x["tipo"]["value"],
                            "accion": VERBOS[x["tipo"]["value"]], "fecha": x["fecha"]["value"][:10], "precision": int(x["prec"]["value"]),
                            "articulo": x.get("art", {}).get("value")})
+    for x in sparql(Q_EVENTOS):
+        candidatos.append({"qid": qid(x["item"]["value"]), "nombre": x["itemLabel"]["value"], "tipo": "acontecimiento",
+                           "accion": "se celebra en Salamanca", "fecha": x["fecha"]["value"][:10],
+                           "precision": int(x["prec"]["value"]), "articulo": x.get("art", {}).get("value")})
     for x in sparql(Q_PREMIOS):
         candidatos.append({"qid": "Q15695", "nombre": "Salamanca", "tipo": "premio",
                            "accion": x["premioLabel"]["value"], "fecha": x["fecha"]["value"][:10],
@@ -121,6 +136,8 @@ def main():
     vistos, unicos = set(), []
     for c in sorted(candidatos, key=lambda c: (c["fecha"], c["nombre"])):
         k = (c["qid"], c["tipo"], c["fecha"][:4], c["accion"])
+        if c["tipo"] == "acontecimiento" and any(u["qid"] == c["qid"] and u["fecha"][:4] == c["fecha"][:4] for u in unicos):
+            continue
         if k not in vistos and int(c["fecha"][:4]) >= DESDE:
             vistos.add(k)
             unicos.append(c)
@@ -135,6 +152,9 @@ def main():
             time.sleep(0.5)
         if c["fecha"][:4] not in textos[c["articulo"]]:
             descartes.append((c, "el año no aparece en el artículo"))
+            continue
+        if "Salamanca" not in textos[c["articulo"]]:
+            descartes.append((c, "el artículo no menciona Salamanca"))
             continue
         c["anio"] = int(c["fecha"][:4])
         if c["precision"] < 11:

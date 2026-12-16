@@ -1,7 +1,7 @@
 {
  "fuente": "Wikidata (fechas de inauguración, creación, cierre y declaraciones de patrimonio de elementos situados en Salamanca), comprobadas con el texto del artículo de la Wikipedia en español",
  "metodo": "Solo entran elementos con artículo en la Wikipedia en español cuyo texto menciona el año. Fechas con precisión de año cuando Wikidata no da el día.",
- "generado": "2026-12-14",
+ "generado": "2026-12-16",
  "hitos": [
   {
    "qid": "Q18720734",
@@ -13,6 +13,17 @@
    "articulo": "https://es.wikipedia.org/wiki/Museo_Catedralicio_de_Salamanca",
    "anio": 1953,
    "wikidata": "https://www.wikidata.org/wiki/Q18720734"
+  },
+  {
+   "qid": "Q5786144",
+   "nombre": "Conversaciones de Salamanca",
+   "tipo": "acontecimiento",
+   "accion": "se celebra en Salamanca",
+   "fecha": "1955-05-14",
+   "precision": 11,
+   "articulo": "https://es.wikipedia.org/wiki/Conversaciones_de_Salamanca",
+   "anio": 1955,
+   "wikidata": "https://www.wikidata.org/wiki/Q5786144"
   },
   {
    "qid": "Q99913150",
@@ -46,6 +57,17 @@
    "articulo": "https://es.wikipedia.org/wiki/Complejo_Hospitalario_de_Salamanca",
    "anio": 1965,
    "wikidata": "https://www.wikidata.org/wiki/Q5779902"
+  },
+  {
+   "qid": "Q80684346",
+   "nombre": "Copa del Generalísimo de baloncesto 1965",
+   "tipo": "acontecimiento",
+   "accion": "se celebra en Salamanca",
+   "fecha": "1965",
+   "precision": 9,
+   "articulo": "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_baloncesto_1965",
+   "anio": 1965,
+   "wikidata": "https://www.wikidata.org/wiki/Q80684346"
   },
   {
    "qid": "Q9064441",
@@ -279,6 +301,17 @@
    "wikidata": "https://www.wikidata.org/wiki/Q6058141"
   },
   {
+   "qid": "Q87764945",
+   "nombre": "Copa de la Reina de Baloncesto 2002",
+   "tipo": "acontecimiento",
+   "accion": "se celebra en Salamanca",
+   "fecha": "2002",
+   "precision": 9,
+   "articulo": "https://es.wikipedia.org/wiki/Copa_de_la_Reina_de_Baloncesto_2002",
+   "anio": 2002,
+   "wikidata": "https://www.wikidata.org/wiki/Q87764945"
+  },
+  {
    "qid": "Q97175207",
    "nombre": "Sala de Exposiciones Santo Domingo de la Cruz",
    "tipo": "creacion",
@@ -323,6 +356,17 @@
    "wikidata": "https://www.wikidata.org/wiki/Q6034050"
   },
   {
+   "qid": "Q6044252",
+   "nombre": "Nochevieja Universitaria",
+   "tipo": "acontecimiento",
+   "accion": "se celebra en Salamanca",
+   "fecha": "2005-12-15",
+   "precision": 11,
+   "articulo": "https://es.wikipedia.org/wiki/Nochevieja_Universitaria",
+   "anio": 2005,
+   "wikidata": "https://www.wikidata.org/wiki/Q6044252"
+  },
+  {
    "qid": "Q6034415",
    "nombre": "Museo del Comercio y la Industria",
    "tipo": "inauguracion",
@@ -332,6 +376,28 @@
    "articulo": "https://es.wikipedia.org/wiki/Museo_del_Comercio_y_la_Industria",
    "anio": 2006,
    "wikidata": "https://www.wikidata.org/wiki/Q6034415"
+  },
+  {
+   "qid": "Q130734913",
+   "nombre": "Supercopa de España femenina de baloncesto 2006",
+   "tipo": "acontecimiento",
+   "accion": "se celebra en Salamanca",
+   "fecha": "2006-10-07",
+   "precision": 11,
+   "articulo": "https://es.wikipedia.org/wiki/Supercopa_de_Espa%C3%B1a_femenina_de_baloncesto_2006",
+   "anio": 2006,
+   "wikidata": "https://www.wikidata.org/wiki/Q130734913"
+  },
+  {
+   "qid": "Q87772932",
+   "nombre": "Copa de la Reina de Baloncesto 2009",
+   "tipo": "acontecimiento",
+   "accion": "se celebra en Salamanca",
+   "fecha": "2009",
+   "precision": 9,
+   "articulo": "https://es.wikipedia.org/wiki/Copa_de_la_Reina_de_Baloncesto_2009",
+   "anio": 2009,
+   "wikidata": "https://www.wikidata.org/wiki/Q87772932"
   },
   {
    "qid": "Q5672792",
@@ -378,6 +444,17 @@
    "wikidata": "https://www.wikidata.org/wiki/Q16579237"
   },
   {
+   "qid": "Q16592344",
+   "nombre": "Loci et Imagines",
+   "tipo": "acontecimiento",
+   "accion": "se celebra en Salamanca",
+   "fecha": "2013",
+   "precision": 10,
+   "articulo": "https://es.wikipedia.org/wiki/Loci_et_Imagines",
+   "anio": 2013,
+   "wikidata": "https://www.wikidata.org/wiki/Q16592344"
+  },
+  {
    "qid": "Q6091368",
    "nombre": "puente de Enrique Estevan",
    "tipo": "patrimonio",
@@ -387,6 +464,39 @@
    "articulo": "https://es.wikipedia.org/wiki/Puente_de_Enrique_Estevan",
    "anio": 2016,
    "wikidata": "https://www.wikidata.org/wiki/Q6091368"
+  },
+  {
+   "qid": "Q56229064",
+   "nombre": "Campeonato de España de Atletismo en pista cubierta de 2017",
+   "tipo": "acontecimiento",
+   "accion": "se celebra en Salamanca",
+   "fecha": "2017",
+   "precision": 9,
+   "articulo": "https://es.wikipedia.org/wiki/Campeonato_de_Espa%C3%B1a_de_Atletismo_en_pista_cubierta_de_2017",
+   "anio": 2017,
+   "wikidata": "https://www.wikidata.org/wiki/Q56229064"
+  },
+  {
+   "qid": "Q82071741",
+   "nombre": "Copa de la Reina de Baloncesto 2020",
+   "tipo": "acontecimiento",
+   "accion": "se celebra en Salamanca",
+   "fecha": "2020",
+   "precision": 9,
+   "articulo": "https://es.wikipedia.org/wiki/Copa_de_la_Reina_de_baloncesto_2020",
+   "anio": 2020,
+   "wikidata": "https://www.wikidata.org/wiki/Q82071741"
+  },
+  {
+   "qid": "Q78341539",
+   "nombre": "Supercopa de España de Fútbol Femenino 2020",
+   "tipo": "acontecimiento",
+   "accion": "se celebra en Salamanca",
+   "fecha": "2020",
+   "precision": 9,
+   "articulo": "https://es.wikipedia.org/wiki/Supercopa_de_Espa%C3%B1a_femenina_2020",
+   "anio": 2020,
+   "wikidata": "https://www.wikidata.org/wiki/Q78341539"
   },
   {
    "qid": "Q100977301",

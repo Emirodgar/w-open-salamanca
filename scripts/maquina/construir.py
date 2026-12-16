@@ -25,6 +25,9 @@ con Wikipedia) y fotos fechadas de Wikimedia Commons (fuentes/fotos.json).
 Fase 6: imagen para redes de cada año (imagenes_og.py, se ejecuta después de este script),
 botones de compartir y «nací en este año».
 
+Fase 7: empresas con sede en la ciudad (INE, DIRCE, desde 2012), la temporada de la UD Salamanca
+(fuentes/uds.json, de cronica.py) y acontecimientos de Wikidata dentro de los hitos.
+
 Uso
   python construir.py <zip_catastro> [<raíz_web>] [<caché_ine>]
 
@@ -34,6 +37,7 @@ Salida (en la raíz web)
 """
 import html
 import json
+import re
 import sys
 import tempfile
 import zipfile
@@ -196,7 +200,17 @@ def serie_vivienda(D):
     return s
 
 
-def construir_datos(edificios, P, G, D, H, F):
+def bloque_empresas(a, D):
+    E = D["empresas"]["municipio"]
+    if a not in E:
+        return None
+    b = dict(E[a])
+    if a - 1 in E:
+        b["total_anterior"] = E[a - 1]["total"]
+    return b
+
+
+def construir_datos(edificios, P, G, D, H, F, U):
     serie = serie_poblacion(P)
     con_anio = [e for e in edificios if e["anio"]]
     total_con_anio = len(con_anio)
@@ -234,6 +248,8 @@ def construir_datos(edificios, P, G, D, H, F):
             "poblacion": bloque_poblacion(a, P, serie),
             "gobierno": bloque_gobierno(a, G),
             "dinero": bloque_dinero(a, D),
+            "empresas": bloque_empresas(a, D),
+            "uds": next((t for t in U["temporadas"] if t["inicio"] == a), None),
             "hitos": [h for h in H["hitos"] if h["anio"] == a],
             "fotos": [f for f in F["fotos"] if f["desde"] <= a <= f["hasta"]],
         })
@@ -252,6 +268,8 @@ def construir_datos(edificios, P, G, D, H, F):
             "vivienda": "Ministerio de Vivienda y Agenda Urbana, valor tasado medio de la vivienda libre en municipios de más de 25.000 habitantes (desde 2005)",
             "renta": "INE, Atlas de distribución de renta de los hogares (ADRH), renta neta media por persona y por hogar (desde 2015)",
             "hitos": H["fuente"],
+            "empresas": "INE, Directorio Central de Empresas (DIRCE), empresas por municipio y actividad principal, tabla 4721 (a 1 de enero, desde 2012)",
+            "uds": U["fuente"],
             "fotos": F["fuente"],
             "edades": "INE, Estadística del Padrón Continuo, población por sexo, municipios y edad en grupos quinquenales (1998-2019), y Censo anual de población, tabla 68543 (2021-2026)",
         },
@@ -272,6 +290,9 @@ def construir_datos(edificios, P, G, D, H, F):
         },
         "serie_poblacion": serie,
         "serie_vivienda": serie_vivienda(D),
+        "serie_empresas": {str(k): v for k, v in sorted(D["empresas"]["municipio"].items())},
+        "empresas_nacional": {str(k): v for k, v in sorted(D["empresas"]["nacional"].items())},
+        "uds_url": U["url"],
         "ipc_referencia": {"anio": D["ipc"]["ultimo"][0], "mes": D["ipc"]["ultimo"][1], "indice": D["ipc"]["ultimo"][2]},
         "censos": {str(k): v for k, v in sorted(P["censos"].items())},
         "nota_censos": P["nota_censos"],
@@ -561,8 +582,22 @@ def tarjeta_ipc(d, datos):
     return f"{euros(100 * m['ipc_factor'])} €", "de hoy valen 100 euros"
 
 
-def bloque_hitos_html(d):
+def parrafo_uds(d, datos):
+    a, t = d["anio"], d["uds"]
+    enlace = f'<a href="{datos["uds_url"]}" target="_blank" rel="noopener">Wikipedia</a>'
+    if t:
+        puesto = f" y acabó en el puesto {t['puesto']}" if t.get("puesto") and re.match(r"\d+\.º$", t["puesto"]) else ""
+        return (f"<b>Fútbol:</b> en la temporada {t['temporada']} la UD Salamanca jugó en {t['categoria_texto']}{puesto}. "
+                f"Más en la <a href=\"/historia-union-deportiva-salamanca\">historia de la UD Salamanca</a> · {enlace}.")
+    if a == 2013:
+        return ("<b>Fútbol:</b> la temporada 2012-13 fue la última de la UD Salamanca: en junio de 2013 el juzgado de lo mercantil "
+                f"de Salamanca dictó la disolución del club. Más en la <a href=\"/historia-union-deportiva-salamanca\">historia de la UD Salamanca</a> · {enlace}.")
+    return ""
+
+
+def bloque_hitos_html(d, datos):
     a = d["anio"]
+    uds = parrafo_uds(d, datos)
     items = []
     for h in d["hitos"]:
         cuando = f" ({fecha_es(h['fecha'])})" if len(h["fecha"]) == 10 else ""
@@ -576,11 +611,13 @@ def bloque_hitos_html(d):
                      f'<img src="{html.escape(f["miniatura"], quote=True)}" alt="{html.escape(f["titulo"], quote=True)}" loading="lazy"></a>'
                      f'<figcaption>{html.escape(f["titulo"])} ({html.escape(f["fecha"])}). {html.escape(f["autor"])}, '
                      f'<a href="{f["licencia_url"]}" target="_blank" rel="noopener">{html.escape(f["licencia"])}</a></figcaption></figure>')
-    if not items and not fotos:
+    if not items and not fotos and not uds:
         return (f"\t\t\t\t<h2>Qué pasó en {a}</h2>\n\t\t\t\t<p>No hay hitos ni fotos de {a} que cumplan nuestros criterios: "
                 "fecha en Wikidata confirmada por Wikipedia y foto con fecha y licencia libre en Wikimedia Commons. "
                 "Si tienes fotos de Salamanca de ese año, puedes <a href=\"/imagenes-antiguas-salamanca\">enviarlas</a>.</p>\n")
     out = f"\t\t\t\t<h2>Qué pasó en {a}</h2>\n"
+    if uds:
+        out += f"\t\t\t\t<p>{uds}</p>\n"
     if items:
         out += "\t\t\t\t<ul class=\"mt-hitos\">\n" + "\n".join(items) + "\n\t\t\t\t</ul>\n"
     else:
@@ -622,6 +659,35 @@ def bloque_compartir(d, datos):
             f'\t\t\t\t\t{naci}\n'
             f'\t\t\t\t\t<span class="mt-compartir-aviso" aria-live="polite"></span>\n'
             f'\t\t\t\t</div>\n')
+
+
+def texto_empresas(d, datos):
+    a, e = d["anio"], d["empresas"]
+    serie = {int(k): v for k, v in datos["serie_empresas"].items()}
+    inicio, fin = min(serie), max(serie)
+    if not e:
+        if a < inicio:
+            return [f"El INE publica el número de empresas por municipio desde {inicio}. Para {a} no hay un recuento oficial "
+                    "de las empresas ni de los comercios de la ciudad."]
+        u = serie[fin]
+        return [f"La cifra de empresas de {a} aún no está publicada. La última es la de {fin}: {num(u['total'])} empresas con sede "
+                f"en Salamanca, {num(u['comercio'])} de ellas de comercio, transporte y hostelería."]
+    nota = ('<span class="bus-map-nota">Empresas con sede social en el municipio según el Directorio Central de Empresas del INE. '
+            'No cuenta los locales de empresas con sede en otro sitio (cadenas, bancos...).</span>')
+    p = [f"A 1 de enero de {a} tenían su sede en Salamanca <b>{num(e['total'])} empresas</b>: {num(e['comercio'])} de comercio, "
+         f"transporte y hostelería, {num(e['construccion'])} de construcción y {num(e['industria'])} de industria."]
+    if a > inicio:
+        b = serie[inicio]
+        dif = e["total"] - b["total"]
+        p.append(f"Son {num(abs(dif))} {'menos' if dif < 0 else 'más'} que en {inicio} ({coma(round(100 * dif / b['total'], 1)).replace('-', '−')} %), "
+                 f"y las de comercio, transporte y hostelería, {num(abs(e['comercio'] - b['comercio']))} "
+                 f"{'menos' if e['comercio'] < b['comercio'] else 'más'}.")
+    n = {int(k): v for k, v in datos["empresas_nacional"].items()}
+    if a >= 2023 and 2022 in n and 2023 in n:
+        caida = round(100 * (n[2023] / n[2022] - 1), 1)
+        p.append(f"Entre 2022 y 2023 la serie cae también en el conjunto de España ({coma(caida).replace('-', '−')} %), así que esa bajada no se debe "
+                 "leer solo como cierres de empresas en Salamanca.")
+    return p + [nota]
 
 
 def tarjeta_poblacion(b):
@@ -687,6 +753,9 @@ dataset_source: "INE (censos, padrón y censo anual), Ministerio del Interior y 
 				<h2>Lo que costaban las cosas</h2>
 {parrafos_din}
 {calculadora}{grafico_viv}
+				<h2>Empresas y comercios</h2>
+{parrafos_emp}
+
 				<h2>La ciudad que ya estaba en pie</h2>
 {parrafos}
 
@@ -721,6 +790,7 @@ dataset_source: "INE (censos, padrón y censo anual), Ministerio del Interior y 
 				<ul>
 					<li><b>Población.</b> Hasta 1991 solo hay censos, uno cada diez años: la población de hecho cuenta a quienes estaban en la ciudad el día del censo y la de derecho, a quienes residían en ella. Desde 1996 la cifra es la del padrón a 1 de enero. Los años sin recuento no se estiman.</li>
 					<li><b>Alcaldes y concejales.</b> La lista de alcaldes es la de Wikipedia, basada en el blog Salamanca en el ayer, y sus fechas coinciden con Wikidata donde esta las tiene. Los concejales de 1979 a 2015 son los de Wikipedia y se han comprobado recalculando el reparto con la ley D'Hondt; los votos de 2019 y 2023 son los oficiales del Ministerio del Interior.</li>
+					<li><b>Empresas.</b> El INE cuenta las empresas con sede en el municipio a 1 de enero desde 2012; no hay una serie oficial anterior de comercios por ciudad. La temporada de la UD Salamanca sale de la tabla de Wikipedia, cuyos totales se comprueban con el resumen del propio artículo.</li>
 					<li><b>Hitos y fotos.</b> Los hitos salen de Wikidata y solo se publican si el año aparece también en el artículo de Wikipedia; no son una cronología completa. Las fotos son de Wikimedia Commons, con fecha y licencia libre, y llevan su autor y licencia.</li>
 					<li><b>Precios.</b> La equivalencia en euros de hoy usa el IPC general nacional del INE, porque no hay una serie tan larga para la provincia. Antes de 2002 el índice se reconstruye con las tasas de variación publicadas y puede desviarse un 1 %. El precio de la vivienda es el valor de tasación que publica el Ministerio de Vivienda, no el precio de compraventa.</li>
 					<li><b>Edades.</b> De 1998 a 2019 salen del padrón; desde 2021, del censo anual del INE, que da cifras algo distintas del padrón (unos cientos de personas). En 2020 no hay datos de edades por municipio en esa serie.</li>
@@ -793,7 +863,8 @@ def pagina(d, datos):
         fechados=num(e["fechados_ese_anio"]), viv_anio=num(e["viviendas_ese_anio"]),
         vuelo_corto=vuelo_corto(v), vuelo_dif=dif, parrafos=parrafos, desde=e["ventana_desde"],
         capa=v["capa"], servicio=v["servicio"], aviso_redondeo=aviso,
-        compartir=bloque_compartir(d, datos), bloque_hitos=bloque_hitos_html(d), parrafos_din=parrafos_din, calculadora=calculadora(d, datos), grafico_viv=grafico_vivienda(d, datos),
+        compartir=bloque_compartir(d, datos), bloque_hitos=bloque_hitos_html(d, datos),
+        parrafos_emp="\n".join(f"\t\t\t\t<p>{t}</p>" for t in texto_empresas(d, datos)), parrafos_din=parrafos_din, calculadora=calculadora(d, datos), grafico_viv=grafico_vivienda(d, datos),
         viv_m2=viv_m2, viv_m2_nota=viv_m2_nota, ipc_dt=ipc_dt, ipc_val=ipc_val, ipc_nota=ipc_nota,
         alc=alc, alc_nota=alc_nota, parrafos_gob=parrafos_gob, barra_pleno=barra_pleno(d["gobierno"]["pleno"]),
         hab=hab, hab_nota=hab_nota, parrafos_pob=parrafos_pob, serie_json=serie_json, fin=AÑO_FIN, piramide=piramide,
@@ -807,6 +878,7 @@ def main(zip_catastro, raiz, cache):
     fuentes = Path(__file__).resolve().parent / "fuentes"
     H = json.loads((fuentes / "hitos.json").read_text(encoding="utf-8"))
     F = json.loads((fuentes / "fotos.json").read_text(encoding="utf-8"))
+    U = json.loads((fuentes / "uds.json").read_text(encoding="utf-8"))
     G = json.loads((Path(__file__).resolve().parent / "fuentes" / "gobierno.json").read_text(encoding="utf-8"))
     with zipfile.ZipFile(zip_catastro) as z, z.open("A.ES.SDGC.BU.37900.building.gml") as f:
         edificios = leer_edificios(f, {})
@@ -817,7 +889,7 @@ def main(zip_catastro, raiz, cache):
         lat, lng = utm30_a_latlng(c.x, c.y)
         e["barrio"] = next((n for n, bp in barrios_poly if bp.contains(Point(lng, lat))), None)
 
-    datos = construir_datos(edificios, P, G, D, H, F)
+    datos = construir_datos(edificios, P, G, D, H, F, U)
     (raiz / "maquina-del-tiempo.json").write_text(json.dumps(datos, ensure_ascii=False, indent=1), encoding="utf-8")
     carpeta = raiz / "maquina-del-tiempo"
     carpeta.mkdir(exist_ok=True)

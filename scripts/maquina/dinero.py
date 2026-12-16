@@ -10,6 +10,8 @@ Fuentes
 - Valor tasado medio de la vivienda libre, municipios de más de 25.000 habitantes (Ministerio
   de Vivienda y Agenda Urbana), una hoja por trimestre desde 2005:
   https://cdn.transportes.gob.es/estadistica/BoletinOnline2/35103500.xls
+- Empresas por municipio y actividad principal: INE, Directorio Central de Empresas (DIRCE),
+  tabla 4721, desde 2012 (empresas con sede en el municipio a 1 de enero).
 - Renta neta media por persona y por hogar: INE, ADRH (renta-salamanca-ine.json del sitio,
   generado por scripts/renta/generar_renta_salamanca_ine.py).
 """
@@ -122,5 +124,31 @@ def renta(raiz):
     return {int(a): {"persona": per[a], "hogar": hog.get(a)} for a in per}
 
 
+def empresas(cache):
+    """Empresas con sede en el municipio a 1 de enero (INE, DIRCE, tabla 4721), total y por sector.
+
+    {"municipio": {año: {"total", "comercio", "construccion", "industria"}}, "nacional": {año: total}}. Fichero grande (~60 MB):
+    se descarga una vez a la caché.
+    """
+    f = _descargar("https://www.ine.es/jaxiT3/files/t/es/csv_bdsc/4721.csv", Path(cache) / "4721.csv")
+    claves = {"Total": "total", "Comercio, transporte y hostelería": "comercio", "F Construcción": "construccion",
+              "Industria": "industria"}
+    out, nacional = {}, {}
+    with open(f, encoding="utf-8-sig") as fh:
+        for linea in fh:
+            if linea.startswith("Total Nacional;;;Total;"):
+                c = linea.rstrip("\n").split(";")
+                nacional[int(c[4])] = int(_num(c[5]))
+                continue
+            if "37274 Salamanca" not in linea:
+                continue
+            c = linea.rstrip("\n").split(";")
+            if c[3] in claves and c[5].strip('"'):
+                out.setdefault(int(c[4]), {})[claves[c[3]]] = int(_num(c[5]))
+    if not out:
+        raise RuntimeError("No encuentro Salamanca (37274) en la tabla 4721 del INE")
+    return {"municipio": out, "nacional": nacional}
+
+
 def cargar(cache, raiz):
-    return {"ipc": ipc(cache), "vivienda": vivienda(cache), "renta": renta(raiz)}
+    return {"ipc": ipc(cache), "vivienda": vivienda(cache), "renta": renta(raiz), "empresas": empresas(cache)}

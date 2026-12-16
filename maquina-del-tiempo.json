@@ -13,6 +13,8 @@
   "vivienda": "Ministerio de Vivienda y Agenda Urbana, valor tasado medio de la vivienda libre en municipios de más de 25.000 habitantes (desde 2005)",
   "renta": "INE, Atlas de distribución de renta de los hogares (ADRH), renta neta media por persona y por hogar (desde 2015)",
   "hitos": "Wikidata (fechas de inauguración, creación, cierre y declaraciones de patrimonio de elementos situados en Salamanca), comprobadas con el texto del artículo de la Wikipedia en español",
+  "empresas": "INE, Directorio Central de Empresas (DIRCE), empresas por municipio y actividad principal, tabla 4721 (a 1 de enero, desde 2012)",
+  "uds": "Wikipedia, «Unión Deportiva Salamanca», tabla «Trayectoria temporada a temporada» (revisión 174223669)",
   "fotos": "Wikimedia Commons: fotos de Salamanca con fecha y licencia libre, de las categorías «<año> in Salamanca» y «Salamanca in the 1980s», seleccionadas a mano",
   "edades": "INE, Estadística del Padrón Continuo, población por sexo, municipios y edad en grupos quinquenales (1998-2019), y Censo anual de población, tabla 68543 (2021-2026)"
  },
@@ -345,6 +347,109 @@
    2150.1
   ]
  ],
+ "serie_empresas": {
+  "2012": {
+   "total": 10512,
+   "industria": 565,
+   "construccion": 1314,
+   "comercio": 4270
+  },
+  "2013": {
+   "total": 10395,
+   "industria": 573,
+   "construccion": 1243,
+   "comercio": 4168
+  },
+  "2014": {
+   "total": 10130,
+   "industria": 539,
+   "construccion": 1173,
+   "comercio": 4073
+  },
+  "2015": {
+   "total": 10173,
+   "industria": 532,
+   "construccion": 1136,
+   "comercio": 4004
+  },
+  "2016": {
+   "total": 10155,
+   "industria": 516,
+   "construccion": 1113,
+   "comercio": 3859
+  },
+  "2017": {
+   "total": 10127,
+   "industria": 532,
+   "construccion": 1069,
+   "comercio": 3791
+  },
+  "2018": {
+   "total": 10179,
+   "industria": 515,
+   "construccion": 1090,
+   "comercio": 3680
+  },
+  "2019": {
+   "total": 10301,
+   "industria": 471,
+   "construccion": 1084,
+   "comercio": 3660
+  },
+  "2020": {
+   "total": 10183,
+   "industria": 444,
+   "construccion": 1029,
+   "comercio": 3568
+  },
+  "2021": {
+   "total": 9975,
+   "industria": 438,
+   "construccion": 1022,
+   "comercio": 3515
+  },
+  "2022": {
+   "total": 9940,
+   "industria": 426,
+   "construccion": 1032,
+   "comercio": 3432
+  },
+  "2023": {
+   "total": 9153,
+   "industria": 405,
+   "construccion": 904,
+   "comercio": 3070
+  },
+  "2024": {
+   "total": 9178,
+   "industria": 404,
+   "construccion": 905,
+   "comercio": 3066
+  },
+  "2025": {
+   "total": 9180,
+   "industria": 380,
+   "construccion": 881,
+   "comercio": 3076
+  }
+ },
+ "empresas_nacional": {
+  "2012": 3199617,
+  "2013": 3146570,
+  "2014": 3119310,
+  "2015": 3186878,
+  "2016": 3236582,
+  "2017": 3282346,
+  "2018": 3337646,
+  "2019": 3363197,
+  "2020": 3404428,
+  "2021": 3366570,
+  "2022": 3430663,
+  "2023": 3207580,
+  "2024": 3255276,
+  "2025": 3310824
+ },
+ "uds_url": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Deportiva_Salamanca",
  "ipc_referencia": {
   "anio": 2026,
   "mes": 10,
@@ -518,6 +623,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1950-51",
+    "inicio": 1950,
+    "categoria": "2.ª División",
+    "puesto": "2.º",
+    "categoria_texto": "Segunda División"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -596,6 +709,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1951-52",
+    "inicio": 1951,
+    "categoria": "2.ª División",
+    "puesto": "7.º",
+    "categoria_texto": "Segunda División"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -673,6 +794,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1952-53",
+    "inicio": 1952,
+    "categoria": "2.ª División",
+    "puesto": "13.º",
+    "categoria_texto": "Segunda División"
    },
    "hitos": [],
    "fotos": []
@@ -758,6 +887,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1953-54",
+    "inicio": 1953,
+    "categoria": "2.ª División",
+    "puesto": "15.º",
+    "categoria_texto": "Segunda División"
    },
    "hitos": [
     {
@@ -849,6 +986,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1954-55",
+    "inicio": 1954,
+    "categoria": "3.ª División",
+    "puesto": "2.º",
+    "categoria_texto": "Tercera División"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -927,7 +1072,27 @@
     "vivienda": null,
     "renta": null
    },
-   "hitos": [],
+   "empresas": null,
+   "uds": {
+    "temporada": "1955-56",
+    "inicio": 1955,
+    "categoria": "3.ª División",
+    "puesto": "1.º",
+    "categoria_texto": "Tercera División"
+   },
+   "hitos": [
+    {
+     "qid": "Q5786144",
+     "nombre": "Conversaciones de Salamanca",
+     "tipo": "acontecimiento",
+     "accion": "se celebra en Salamanca",
+     "fecha": "1955-05-14",
+     "precision": 11,
+     "articulo": "https://es.wikipedia.org/wiki/Conversaciones_de_Salamanca",
+     "anio": 1955,
+     "wikidata": "https://www.wikidata.org/wiki/Q5786144"
+    }
+   ],
    "fotos": []
   },
   {
@@ -1004,6 +1169,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1956-57",
+    "inicio": 1956,
+    "categoria": "3.ª División",
+    "puesto": "1.º",
+    "categoria_texto": "Tercera División"
    },
    "hitos": [],
    "fotos": []
@@ -1090,6 +1263,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1957-58",
+    "inicio": 1957,
+    "categoria": "3.ª División",
+    "puesto": "3.º",
+    "categoria_texto": "Tercera División"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -1167,6 +1348,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1958-59",
+    "inicio": 1958,
+    "categoria": "3.ª División",
+    "puesto": "2.º",
+    "categoria_texto": "Tercera División"
    },
    "hitos": [],
    "fotos": []
@@ -1253,6 +1442,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1959-60",
+    "inicio": 1959,
+    "categoria": "3.ª División",
+    "puesto": "2.º",
+    "categoria_texto": "Tercera División"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -1324,6 +1521,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1960-61",
+    "inicio": 1960,
+    "categoria": "2.ª División",
+    "puesto": "10.º",
+    "categoria_texto": "Segunda División"
    },
    "hitos": [
     {
@@ -1415,6 +1620,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1961-62",
+    "inicio": 1961,
+    "categoria": "2.ª División",
+    "puesto": "12.º",
+    "categoria_texto": "Segunda División"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -1499,6 +1712,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1962-63",
+    "inicio": 1962,
+    "categoria": "2.ª División",
+    "puesto": "11.º",
+    "categoria_texto": "Segunda División"
    },
    "hitos": [
     {
@@ -1590,6 +1811,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1963-64",
+    "inicio": 1963,
+    "categoria": "2.ª División",
+    "puesto": "15.º",
+    "categoria_texto": "Segunda División"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -1667,6 +1896,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1964-65",
+    "inicio": 1964,
+    "categoria": "3.ª División",
+    "puesto": "1.º",
+    "categoria_texto": "Tercera División"
    },
    "hitos": [],
    "fotos": []
@@ -1746,6 +1983,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1965-66",
+    "inicio": 1965,
+    "categoria": "3.ª División",
+    "puesto": "3.º",
+    "categoria_texto": "Tercera División"
+   },
    "hitos": [
     {
      "qid": "Q5779902",
@@ -1757,6 +2002,17 @@
      "articulo": "https://es.wikipedia.org/wiki/Complejo_Hospitalario_de_Salamanca",
      "anio": 1965,
      "wikidata": "https://www.wikidata.org/wiki/Q5779902"
+    },
+    {
+     "qid": "Q80684346",
+     "nombre": "Copa del Generalísimo de baloncesto 1965",
+     "tipo": "acontecimiento",
+     "accion": "se celebra en Salamanca",
+     "fecha": "1965",
+     "precision": 9,
+     "articulo": "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_baloncesto_1965",
+     "anio": 1965,
+     "wikidata": "https://www.wikidata.org/wiki/Q80684346"
     }
    ],
    "fotos": []
@@ -1843,6 +2099,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1966-67",
+    "inicio": 1966,
+    "categoria": "3.ª División",
+    "puesto": "1.º",
+    "categoria_texto": "Tercera División"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -1920,6 +2184,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1967-68",
+    "inicio": 1967,
+    "categoria": "3.ª División",
+    "puesto": "2.º",
+    "categoria_texto": "Tercera División"
    },
    "hitos": [],
    "fotos": [
@@ -2055,6 +2327,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1968-69",
+    "inicio": 1968,
+    "categoria": "3.ª División",
+    "puesto": "1.º",
+    "categoria_texto": "Tercera División"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -2133,6 +2413,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1969-70",
+    "inicio": 1969,
+    "categoria": "2.ª División",
+    "puesto": "19.º",
+    "categoria_texto": "Segunda División"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -2204,6 +2492,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1970-71",
+    "inicio": 1970,
+    "categoria": "3.ª División",
+    "puesto": "10.º",
+    "categoria_texto": "Tercera División"
    },
    "hitos": [],
    "fotos": []
@@ -2290,6 +2586,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1971-72",
+    "inicio": 1971,
+    "categoria": "3.ª División",
+    "puesto": "2.º",
+    "categoria_texto": "Tercera División"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -2368,6 +2672,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1972-73",
+    "inicio": 1972,
+    "categoria": "3.ª División",
+    "puesto": "1.º",
+    "categoria_texto": "Tercera División"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -2445,6 +2757,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1973-74",
+    "inicio": 1973,
+    "categoria": "2.ª División",
+    "puesto": "3.º",
+    "categoria_texto": "Segunda División"
    },
    "hitos": [
     {
@@ -2547,6 +2867,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1974-75",
+    "inicio": 1974,
+    "categoria": "1.ª División",
+    "puesto": "7.º",
+    "categoria_texto": "Primera División"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -2624,6 +2952,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1975-76",
+    "inicio": 1975,
+    "categoria": "1.ª División",
+    "puesto": "9.º",
+    "categoria_texto": "Primera División"
    },
    "hitos": [],
    "fotos": []
@@ -2703,6 +3039,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1976-77",
+    "inicio": 1976,
+    "categoria": "1.ª División",
+    "puesto": "12.º",
+    "categoria_texto": "Primera División"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -2781,6 +3125,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1977-78",
+    "inicio": 1977,
+    "categoria": "1.ª División",
+    "puesto": "9.º",
+    "categoria_texto": "Primera División"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -2858,6 +3210,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1978-79",
+    "inicio": 1978,
+    "categoria": "1.ª División",
+    "puesto": "10.º",
+    "categoria_texto": "Primera División"
    },
    "hitos": [],
    "fotos": []
@@ -2976,6 +3336,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1979-80",
+    "inicio": 1979,
+    "categoria": "1.ª División",
+    "puesto": "9.º",
+    "categoria_texto": "Primera División"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -3086,6 +3454,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1980-81",
+    "inicio": 1980,
+    "categoria": "1.ª División",
+    "puesto": "17.º",
+    "categoria_texto": "Primera División"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -3189,6 +3565,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1981-82",
+    "inicio": 1981,
+    "categoria": "2.ª División",
+    "puesto": "2.º",
+    "categoria_texto": "Segunda División"
    },
    "hitos": [],
    "fotos": []
@@ -3299,6 +3683,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1982-83",
+    "inicio": 1982,
+    "categoria": "1.ª División",
+    "puesto": "13.º",
+    "categoria_texto": "Primera División"
    },
    "hitos": [
     {
@@ -3415,6 +3807,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1983-84",
+    "inicio": 1983,
+    "categoria": "1.ª División",
+    "puesto": "18.º",
+    "categoria_texto": "Primera División"
    },
    "hitos": [
     {
@@ -3543,6 +3943,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1984-85",
+    "inicio": 1984,
+    "categoria": "2.ª División",
+    "puesto": "17.º",
+    "categoria_texto": "Segunda División"
+   },
    "hitos": [],
    "fotos": [
     {
@@ -3659,6 +4067,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1985-86",
+    "inicio": 1985,
+    "categoria": "2.ª División B",
+    "puesto": "3.º",
+    "categoria_texto": "Segunda División B"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -3762,6 +4178,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1986-87",
+    "inicio": 1986,
+    "categoria": "2.ª División B",
+    "puesto": "5.º",
+    "categoria_texto": "Segunda División B"
    },
    "hitos": [],
    "fotos": [
@@ -3891,6 +4315,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1987-88",
+    "inicio": 1987,
+    "categoria": "2.ª División B",
+    "puesto": "1.º",
+    "categoria_texto": "Segunda División B"
    },
    "hitos": [
     {
@@ -4024,6 +4456,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1988-89",
+    "inicio": 1988,
+    "categoria": "2.ª División",
+    "puesto": "7.º",
+    "categoria_texto": "Segunda División"
    },
    "hitos": [
     {
@@ -4214,6 +4654,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1989-90",
+    "inicio": 1989,
+    "categoria": "2.ª División",
+    "puesto": "11.º",
+    "categoria_texto": "Segunda División"
+   },
    "hitos": [
     {
      "qid": "Q51720818",
@@ -4336,6 +4784,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1990-91",
+    "inicio": 1990,
+    "categoria": "2.ª División",
+    "puesto": "18.º",
+    "categoria_texto": "Segunda División"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -4446,6 +4902,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1991-92",
+    "inicio": 1991,
+    "categoria": "2.ª División B",
+    "puesto": "1.º",
+    "categoria_texto": "Segunda División B"
    },
    "hitos": [
     {
@@ -4580,6 +5044,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1992-93",
+    "inicio": 1992,
+    "categoria": "2.ª División B",
+    "puesto": "2.º",
+    "categoria_texto": "Segunda División B"
+   },
    "hitos": [
     {
      "qid": "Q5672792",
@@ -4702,6 +5174,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1993-94",
+    "inicio": 1993,
+    "categoria": "2.ª División B",
+    "puesto": "1.º",
+    "categoria_texto": "Segunda División B"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -4811,6 +5291,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1994-95",
+    "inicio": 1994,
+    "categoria": "2.ª División",
+    "puesto": "4.º",
+    "categoria_texto": "Segunda División"
    },
    "hitos": [],
    "fotos": []
@@ -4922,6 +5410,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1995-96",
+    "inicio": 1995,
+    "categoria": "1.ª División",
+    "puesto": "22.º",
+    "categoria_texto": "Primera División"
    },
    "hitos": [
     {
@@ -5057,6 +5553,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1996-97",
+    "inicio": 1996,
+    "categoria": "2.ª División",
+    "puesto": "2.º",
+    "categoria_texto": "Segunda División"
+   },
    "hitos": [
     {
      "qid": "Q2840268",
@@ -5172,6 +5676,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1997-98",
+    "inicio": 1997,
+    "categoria": "1.ª División",
+    "puesto": "15.º",
+    "categoria_texto": "Primera División"
    },
    "hitos": [
     {
@@ -5379,6 +5891,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "1998-99",
+    "inicio": 1998,
+    "categoria": "1.ª División",
+    "puesto": "20.º",
+    "categoria_texto": "Primera División"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -5550,6 +6070,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "1999-00",
+    "inicio": 1999,
+    "categoria": "2.ª División",
+    "puesto": "4.º",
+    "categoria_texto": "Segunda División"
    },
    "hitos": [
     {
@@ -5734,6 +6262,14 @@
     "ipc_reconstruido": true,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "2000-01",
+    "inicio": 2000,
+    "categoria": "2.ª División",
+    "puesto": "9.º",
+    "categoria_texto": "Segunda División"
    },
    "hitos": [
     {
@@ -5934,6 +6470,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "2001-02",
+    "inicio": 2001,
+    "categoria": "2.ª División",
+    "puesto": "11.º",
+    "categoria_texto": "Segunda División"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -6106,7 +6650,26 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "2002-03",
+    "inicio": 2002,
+    "categoria": "2.ª División",
+    "puesto": "7.º",
+    "categoria_texto": "Segunda División"
+   },
    "hitos": [
+    {
+     "qid": "Q87764945",
+     "nombre": "Copa de la Reina de Baloncesto 2002",
+     "tipo": "acontecimiento",
+     "accion": "se celebra en Salamanca",
+     "fecha": "2002",
+     "precision": 9,
+     "articulo": "https://es.wikipedia.org/wiki/Copa_de_la_Reina_de_Baloncesto_2002",
+     "anio": 2002,
+     "wikidata": "https://www.wikidata.org/wiki/Q87764945"
+    },
     {
      "qid": "Q97175207",
      "nombre": "Sala de Exposiciones Santo Domingo de la Cruz",
@@ -6335,6 +6898,14 @@
     "vivienda": null,
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "2003-04",
+    "inicio": 2003,
+    "categoria": "2.ª División",
+    "puesto": "11.º",
+    "categoria_texto": "Segunda División"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -6506,6 +7077,14 @@
     "ipc_reconstruido": false,
     "vivienda": null,
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "2004-05",
+    "inicio": 2004,
+    "categoria": "2.ª División",
+    "puesto": "21.º",
+    "categoria_texto": "Segunda División"
    },
    "hitos": [],
    "fotos": [
@@ -6708,7 +7287,27 @@
     },
     "renta": null
    },
-   "hitos": [],
+   "empresas": null,
+   "uds": {
+    "temporada": "2005-06",
+    "inicio": 2005,
+    "categoria": "2.ª División B",
+    "puesto": "1.º",
+    "categoria_texto": "Segunda División B"
+   },
+   "hitos": [
+    {
+     "qid": "Q6044252",
+     "nombre": "Nochevieja Universitaria",
+     "tipo": "acontecimiento",
+     "accion": "se celebra en Salamanca",
+     "fecha": "2005-12-15",
+     "precision": 11,
+     "articulo": "https://es.wikipedia.org/wiki/Nochevieja_Universitaria",
+     "anio": 2005,
+     "wikidata": "https://www.wikidata.org/wiki/Q6044252"
+    }
+   ],
    "fotos": []
   },
   {
@@ -6886,6 +7485,14 @@
     },
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "2006-07",
+    "inicio": 2006,
+    "categoria": "2.ª División",
+    "puesto": "12.º",
+    "categoria_texto": "Segunda División"
+   },
    "hitos": [
     {
      "qid": "Q6034415",
@@ -6897,6 +7504,17 @@
      "articulo": "https://es.wikipedia.org/wiki/Museo_del_Comercio_y_la_Industria",
      "anio": 2006,
      "wikidata": "https://www.wikidata.org/wiki/Q6034415"
+    },
+    {
+     "qid": "Q130734913",
+     "nombre": "Supercopa de España femenina de baloncesto 2006",
+     "tipo": "acontecimiento",
+     "accion": "se celebra en Salamanca",
+     "fecha": "2006-10-07",
+     "precision": 11,
+     "articulo": "https://es.wikipedia.org/wiki/Supercopa_de_Espa%C3%B1a_femenina_de_baloncesto_2006",
+     "anio": 2006,
+     "wikidata": "https://www.wikidata.org/wiki/Q130734913"
     }
    ],
    "fotos": [
@@ -7116,6 +7734,14 @@
     },
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "2007-08",
+    "inicio": 2007,
+    "categoria": "2.ª División",
+    "puesto": "7.º",
+    "categoria_texto": "Segunda División"
+   },
    "hitos": [],
    "fotos": []
   },
@@ -7299,6 +7925,14 @@
      "piso_90m2_euros_hoy": 303200.0
     },
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "2008-09",
+    "inicio": 2008,
+    "categoria": "2.ª División",
+    "puesto": "9.º",
+    "categoria_texto": "Segunda División"
    },
    "hitos": [],
    "fotos": [
@@ -7518,7 +8152,27 @@
     },
     "renta": null
    },
-   "hitos": [],
+   "empresas": null,
+   "uds": {
+    "temporada": "2009-10",
+    "inicio": 2009,
+    "categoria": "2.ª División",
+    "puesto": "16.º",
+    "categoria_texto": "Segunda División"
+   },
+   "hitos": [
+    {
+     "qid": "Q87772932",
+     "nombre": "Copa de la Reina de Baloncesto 2009",
+     "tipo": "acontecimiento",
+     "accion": "se celebra en Salamanca",
+     "fecha": "2009",
+     "precision": 9,
+     "articulo": "https://es.wikipedia.org/wiki/Copa_de_la_Reina_de_Baloncesto_2009",
+     "anio": 2009,
+     "wikidata": "https://www.wikidata.org/wiki/Q87772932"
+    }
+   ],
    "fotos": [
     {
      "titulo": "Convento de las Dueñas",
@@ -7735,6 +8389,14 @@
      "piso_90m2_euros_hoy": 254200.0
     },
     "renta": null
+   },
+   "empresas": null,
+   "uds": {
+    "temporada": "2010-11",
+    "inicio": 2010,
+    "categoria": "2.ª División",
+    "puesto": "19.º",
+    "categoria_texto": "Segunda División"
    },
    "hitos": [
     {
@@ -8010,6 +8672,14 @@
     },
     "renta": null
    },
+   "empresas": null,
+   "uds": {
+    "temporada": "2011-12",
+    "inicio": 2011,
+    "categoria": "2.ª División B",
+    "puesto": "9.º",
+    "categoria_texto": "Segunda División B"
+   },
    "hitos": [
     {
      "qid": "Q16579237",
@@ -8240,6 +8910,19 @@
     },
     "renta": null
    },
+   "empresas": {
+    "total": 10512,
+    "industria": 565,
+    "construccion": 1314,
+    "comercio": 4270
+   },
+   "uds": {
+    "temporada": "2012-13",
+    "inicio": 2012,
+    "categoria": "2.ª División B",
+    "puesto": "8.º",
+    "categoria_texto": "Segunda División B"
+   },
    "hitos": [],
    "fotos": [
     {
@@ -8458,7 +9141,27 @@
     },
     "renta": null
    },
-   "hitos": [],
+   "empresas": {
+    "total": 10395,
+    "industria": 573,
+    "construccion": 1243,
+    "comercio": 4168,
+    "total_anterior": 10512
+   },
+   "uds": null,
+   "hitos": [
+    {
+     "qid": "Q16592344",
+     "nombre": "Loci et Imagines",
+     "tipo": "acontecimiento",
+     "accion": "se celebra en Salamanca",
+     "fecha": "2013",
+     "precision": 10,
+     "articulo": "https://es.wikipedia.org/wiki/Loci_et_Imagines",
+     "anio": 2013,
+     "wikidata": "https://www.wikidata.org/wiki/Q16592344"
+    }
+   ],
    "fotos": [
     {
      "titulo": "Arte urbano en el barrio",
@@ -8654,6 +9357,14 @@
     },
     "renta": null
    },
+   "empresas": {
+    "total": 10130,
+    "industria": 539,
+    "construccion": 1173,
+    "comercio": 4073,
+    "total_anterior": 10395
+   },
+   "uds": null,
    "hitos": [],
    "fotos": [
     {
@@ -8871,6 +9582,14 @@
      "anios_renta_piso": 5.0
     }
    },
+   "empresas": {
+    "total": 10173,
+    "industria": 532,
+    "construccion": 1136,
+    "comercio": 4004,
+    "total_anterior": 10130
+   },
+   "uds": null,
    "hitos": [],
    "fotos": [
     {
@@ -9088,6 +9807,14 @@
      "anios_renta_piso": 4.9
     }
    },
+   "empresas": {
+    "total": 10155,
+    "industria": 516,
+    "construccion": 1113,
+    "comercio": 3859,
+    "total_anterior": 10173
+   },
+   "uds": null,
    "hitos": [
     {
      "qid": "Q6091368",
@@ -9328,7 +10055,27 @@
      "anios_renta_piso": 4.9
     }
    },
-   "hitos": [],
+   "empresas": {
+    "total": 10127,
+    "industria": 532,
+    "construccion": 1069,
+    "comercio": 3791,
+    "total_anterior": 10155
+   },
+   "uds": null,
+   "hitos": [
+    {
+     "qid": "Q56229064",
+     "nombre": "Campeonato de España de Atletismo en pista cubierta de 2017",
+     "tipo": "acontecimiento",
+     "accion": "se celebra en Salamanca",
+     "fecha": "2017",
+     "precision": 9,
+     "articulo": "https://es.wikipedia.org/wiki/Campeonato_de_Espa%C3%B1a_de_Atletismo_en_pista_cubierta_de_2017",
+     "anio": 2017,
+     "wikidata": "https://www.wikidata.org/wiki/Q56229064"
+    }
+   ],
    "fotos": [
     {
      "titulo": "Portada mudéjar del convento de las Dueñas",
@@ -9553,6 +10300,14 @@
      "anios_renta_piso": 4.6
     }
    },
+   "empresas": {
+    "total": 10179,
+    "industria": 515,
+    "construccion": 1090,
+    "comercio": 3680,
+    "total_anterior": 10127
+   },
+   "uds": null,
    "hitos": [],
    "fotos": [
     {
@@ -9771,6 +10526,14 @@
      "anios_renta_piso": 4.6
     }
    },
+   "empresas": {
+    "total": 10301,
+    "industria": 471,
+    "construccion": 1084,
+    "comercio": 3660,
+    "total_anterior": 10179
+   },
+   "uds": null,
    "hitos": [],
    "fotos": [
     {
@@ -9919,7 +10682,38 @@
      "anios_renta_piso": 4.7
     }
    },
-   "hitos": [],
+   "empresas": {
+    "total": 10183,
+    "industria": 444,
+    "construccion": 1029,
+    "comercio": 3568,
+    "total_anterior": 10301
+   },
+   "uds": null,
+   "hitos": [
+    {
+     "qid": "Q82071741",
+     "nombre": "Copa de la Reina de Baloncesto 2020",
+     "tipo": "acontecimiento",
+     "accion": "se celebra en Salamanca",
+     "fecha": "2020",
+     "precision": 9,
+     "articulo": "https://es.wikipedia.org/wiki/Copa_de_la_Reina_de_baloncesto_2020",
+     "anio": 2020,
+     "wikidata": "https://www.wikidata.org/wiki/Q82071741"
+    },
+    {
+     "qid": "Q78341539",
+     "nombre": "Supercopa de España de Fútbol Femenino 2020",
+     "tipo": "acontecimiento",
+     "accion": "se celebra en Salamanca",
+     "fecha": "2020",
+     "precision": 9,
+     "articulo": "https://es.wikipedia.org/wiki/Supercopa_de_Espa%C3%B1a_femenina_2020",
+     "anio": 2020,
+     "wikidata": "https://www.wikidata.org/wiki/Q78341539"
+    }
+   ],
    "fotos": []
   },
   {
@@ -10118,6 +10912,14 @@
      "anios_renta_piso": 4.5
     }
    },
+   "empresas": {
+    "total": 9975,
+    "industria": 438,
+    "construccion": 1022,
+    "comercio": 3515,
+    "total_anterior": 10183
+   },
+   "uds": null,
    "hitos": [
     {
      "qid": "Q100977301",
@@ -10337,6 +11139,14 @@
      "anios_renta_piso": 4.6
     }
    },
+   "empresas": {
+    "total": 9940,
+    "industria": 426,
+    "construccion": 1032,
+    "comercio": 3432,
+    "total_anterior": 9975
+   },
+   "uds": null,
    "hitos": [
     {
      "qid": "Q113573594",
@@ -10556,6 +11366,14 @@
      "anios_renta_piso": 4.4
     }
    },
+   "empresas": {
+    "total": 9153,
+    "industria": 405,
+    "construccion": 904,
+    "comercio": 3070,
+    "total_anterior": 9940
+   },
+   "uds": null,
    "hitos": [],
    "fotos": []
   },
@@ -10751,6 +11569,14 @@
      "anios_renta_piso": 4.3
     }
    },
+   "empresas": {
+    "total": 9178,
+    "industria": 404,
+    "construccion": 905,
+    "comercio": 3066,
+    "total_anterior": 9153
+   },
+   "uds": null,
    "hitos": [],
    "fotos": []
   },
@@ -10942,6 +11768,14 @@
     },
     "renta": null
    },
+   "empresas": {
+    "total": 9180,
+    "industria": 380,
+    "construccion": 881,
+    "comercio": 3076,
+    "total_anterior": 9178
+   },
+   "uds": null,
    "hitos": [],
    "fotos": []
   },
@@ -11133,6 +11967,8 @@
     },
     "renta": null
    },
+   "empresas": null,
+   "uds": null,
    "hitos": [],
    "fotos": [
     {
