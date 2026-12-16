@@ -22,6 +22,9 @@ del Ministerio de Vivienda desde 2005 y renta media del INE (ADRH) desde 2015. V
 Fase 5: hitos de cada año (fuentes/hitos.json, generado por hitos.py desde Wikidata y comprobado
 con Wikipedia) y fotos fechadas de Wikimedia Commons (fuentes/fotos.json).
 
+Fase 6: imagen para redes de cada año (imagenes_og.py, se ejecuta después de este script),
+botones de compartir y «nací en este año».
+
 Uso
   python construir.py <zip_catastro> [<raíz_web>] [<caché_ine>]
 
@@ -48,7 +51,7 @@ import poblacion as pob
 import dinero as din  # noqa: E402
 
 AÑO_INICIO, AÑO_FIN = 1950, 2026
-FECHA = "14-12-2026"
+FECHA = "16-12-2026"
 VERSION_CATASTRO = "agosto de 2026"
 VENTANA_DECADA = 10  # "en los diez años anteriores"
 
@@ -589,6 +592,38 @@ def bloque_hitos_html(d):
     return out
 
 
+def texto_compartir(d, datos):
+    """Frase corta con los datos del año para compartir (solo datos que están en la página)."""
+    a, partes = d["anio"], []
+    p = d["poblacion"]
+    if p.get("padron"):
+        partes.append(f"{num(p['padron']['total'])} habitantes")
+    elif p.get("censo"):
+        partes.append(f"{num(p['censo']['derecho'])} habitantes según el censo")
+    if d["gobierno"]["alcaldes"]:
+        partes.append(f"alcalde: {d['gobierno']['alcaldes'][-1]['nombre']}")
+    m = d["dinero"]
+    if m["ipc_factor"] and a != AÑO_FIN:
+        if m["moneda"] == "pesetas":
+            partes.append(f"1.000 pesetas eran {euros(1000 / PESETAS_POR_EURO * m['ipc_factor'])} € de hoy")
+        else:
+            partes.append(f"100 euros eran {euros(100 * m['ipc_factor'])} € de hoy")
+    return "; ".join(partes)
+
+
+def bloque_compartir(d, datos):
+    a = d["anio"]
+    resumen = html.escape(texto_compartir(d, datos), quote=True)
+    naci = "" if a == AÑO_FIN else (
+        f'<button type="button" class="edif-boton mt-compartir-btn" data-modo="naci">Nací en {a}: compartir</button>')
+    return (f'\t\t\t\t<div class="mt-compartir" id="mtCompartir" data-anio="{a}" data-resumen="{resumen}" '
+            f'data-url="https://opensalamanca.es/maquina-del-tiempo/{a}">\n'
+            f'\t\t\t\t\t<button type="button" class="edif-boton mt-compartir-btn" data-modo="anio">Compartir {a}</button>\n'
+            f'\t\t\t\t\t{naci}\n'
+            f'\t\t\t\t\t<span class="mt-compartir-aviso" aria-live="polite"></span>\n'
+            f'\t\t\t\t</div>\n')
+
+
 def tarjeta_poblacion(b):
     if b["padron"]:
         return num(b["padron"]["total"]), "empadronados a 1 de enero"
@@ -609,11 +644,8 @@ folder: Cultura y Ocio
 parent_url: /maquina-del-tiempo-salamanca
 parent_title: Máquina del tiempo de Salamanca
 permalink: maquina-del-tiempo/{a}
-dataset_name: "Salamanca en {a}: población y edificios en pie"
-dataset_temporal: "{a}"
+image: /assets/img/maquina/{a}.jpg
 dataset_source: "INE (censos, padrón y censo anual), Ministerio del Interior y Wikipedia (alcaldes y concejales), INE (IPC y renta), Ministerio de Vivienda (valor tasado), Dirección General del Catastro (INSPIRE, {version}) e Instituto Geográfico Nacional (PNOA histórico, CC BY 4.0 scne.es)"
-dataset_files:
-  - maquina-del-tiempo.json
 ---
 <!-- Página generada por scripts/maquina/construir.py: no editar a mano. -->
     <section class="featured dataset maquina" id="datos">
@@ -642,6 +674,7 @@ dataset_files:
 					<div><dt>Foto aérea más cercana</dt><dd class="mt-vuelo">{vuelo_corto}</dd><span>{vuelo_dif}</span></div>
 				</dl>
 
+{compartir}
 				<h2>Cuántos eran</h2>
 {parrafos_pob}
 				<canvas id="mtPoblacionChart" width="800" height="300" data-anio="{a}" data-serie="{serie_json}" aria-label="Población de Salamanca de 1900 a {fin} con el año {a} marcado"></canvas>
@@ -760,7 +793,7 @@ def pagina(d, datos):
         fechados=num(e["fechados_ese_anio"]), viv_anio=num(e["viviendas_ese_anio"]),
         vuelo_corto=vuelo_corto(v), vuelo_dif=dif, parrafos=parrafos, desde=e["ventana_desde"],
         capa=v["capa"], servicio=v["servicio"], aviso_redondeo=aviso,
-        bloque_hitos=bloque_hitos_html(d), parrafos_din=parrafos_din, calculadora=calculadora(d, datos), grafico_viv=grafico_vivienda(d, datos),
+        compartir=bloque_compartir(d, datos), bloque_hitos=bloque_hitos_html(d), parrafos_din=parrafos_din, calculadora=calculadora(d, datos), grafico_viv=grafico_vivienda(d, datos),
         viv_m2=viv_m2, viv_m2_nota=viv_m2_nota, ipc_dt=ipc_dt, ipc_val=ipc_val, ipc_nota=ipc_nota,
         alc=alc, alc_nota=alc_nota, parrafos_gob=parrafos_gob, barra_pleno=barra_pleno(d["gobierno"]["pleno"]),
         hab=hab, hab_nota=hab_nota, parrafos_pob=parrafos_pob, serie_json=serie_json, fin=AÑO_FIN, piramide=piramide,

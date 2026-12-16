@@ -75,6 +75,27 @@
 	}
 })();
 
+// --- Compartir el año (o «nací en este año») con el menú del sistema o copiando el enlace ---
+(function () {
+	const caja = document.getElementById('mtCompartir');
+	if (!caja) return;
+	const anio = caja.dataset.anio, url = caja.dataset.url, resumen = caja.dataset.resumen;
+	const aviso = caja.querySelector('.mt-compartir-aviso');
+	caja.querySelectorAll('.mt-compartir-btn').forEach(b => b.addEventListener('click', async () => {
+		const titulo = b.dataset.modo === 'naci' ? `Así era Salamanca en ${anio}, el año en que nací` : `Así era Salamanca en ${anio}`;
+		const texto = resumen ? `${titulo}. ${resumen.charAt(0).toUpperCase()}${resumen.slice(1)}.` : `${titulo}.`;
+		if (navigator.share) {
+			try { await navigator.share({ title: titulo, text: texto, url }); return; } catch (e) { if (e.name === 'AbortError') return; }
+		}
+		try {
+			await navigator.clipboard.writeText(`${texto} ${url}`);
+			aviso.textContent = 'Texto y enlace copiados: pégalos donde quieras.';
+		} catch (e) {
+			aviso.textContent = url;
+		}
+	}));
+})();
+
 // --- Calculadora: dinero de un año en euros de hoy (factor del IPC calculado en construir.py) ---
 (function () {
 	const f = document.getElementById('mtCalc');
