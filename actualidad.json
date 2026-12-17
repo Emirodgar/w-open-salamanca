@@ -1,11 +1,11 @@
 {
   "url_base": "https://www.salamanca24horas.com",
-  "generado_en": "2026-12-16T05:45:51+00:00",
+  "generado_en": "2026-12-17T05:45:51+00:00",
   "periodo_cubierto": {
-    "desde": "2026-12-14",
-    "hasta": "2026-12-15"
+    "desde": "2026-12-15",
+    "hasta": "2026-12-16"
   },
-  "total_urls_analizadas": 75,
+  "total_urls_analizadas": 68,
   "secciones_excluidas": [
     "esquelas",
     "opinion",
@@ -15,82 +15,74 @@
   "por_seccion": [
     [
       "local",
-      32
+      29
     ],
     [
       "provincia",
-      13
+      16
     ],
     [
       "sucesos",
-      12
+      10
     ],
     [
       "cultura",
-      4
+      5
     ],
     [
       "castilla-y-leon",
-      4
+      2
     ],
     [
-      "deportes",
-      4
-    ],
-    [
-      "campo",
-      3
+      "toros",
+      2
     ],
     [
       "universidad",
-      3
+      2
+    ],
+    [
+      "campo",
+      1
+    ],
+    [
+      "deportes",
+      1
     ]
   ],
   "por_subseccion": [
     [
       "provincia/comarca-de-salamanca",
-      4
+      8
     ],
     [
       "provincia/ciudad-rodrigo",
       3
     ],
     [
-      "provincia/bejar",
-      2
+      "provincia/ledesma-campo-charro",
+      1
+    ],
+    [
+      "provincia/vitigudino-arribes-abadengo",
+      1
     ],
     [
       "deportes/perfumerias-avenida",
       1
     ],
     [
-      "provincia/alba-de-tormes",
-      1
-    ],
-    [
-      "provincia/vitigudino-arribes-abadengo",
+      "provincia/bejar",
       1
     ]
   ],
   "por_tipo_contenido": [
     [
       "noticia",
-      75
+      68
     ]
   ],
   "heatmap_calendario": [
-    {
-      "fecha": "2026-12-14",
-      "total": 41,
-      "local": 15,
-      "provincia": 7,
-      "sucesos": 6,
-      "cultura": 1,
-      "castilla-y-leon": 3,
-      "deportes": 3,
-      "campo": 3,
-      "universidad": 3
-    },
     {
       "fecha": "2026-12-15",
       "total": 34,
@@ -99,63 +91,101 @@
       "sucesos": 6,
       "cultura": 3,
       "castilla-y-leon": 1,
-      "deportes": 1,
+      "toros": 0,
+      "universidad": 0,
       "campo": 0,
-      "universidad": 0
+      "deportes": 1
+    },
+    {
+      "fecha": "2026-12-16",
+      "total": 34,
+      "local": 12,
+      "provincia": 10,
+      "sucesos": 4,
+      "cultura": 2,
+      "castilla-y-leon": 1,
+      "toros": 2,
+      "universidad": 2,
+      "campo": 1,
+      "deportes": 0
     }
   ],
   "conceptos_destacados": [
     {
-      "concepto": "Crimen en Ciudad Rodrigo",
-      "piezas": 5,
+      "concepto": "Crimen de Ciudad Rodrigo",
+      "piezas": 7,
       "seccion_principal": "sucesos",
-      "desde": "2026-12-14",
-      "hasta": "2026-12-15",
+      "desde": "2026-12-15",
+      "hasta": "2026-12-16",
       "ejemplos_redactados": [
-        "La Guardia Civil detiene al principal sospechoso de la muerte de Álvaro en Ciudad Rodrigo y registra su vivienda con el arrestado presente."
+        "La Guardia Civil detuvo al principal sospechoso de la muerte de Álvaro en Ciudad Rodrigo y efectuó registros en su vivienda.",
+        "Numerosos ciudadanos convocaron una concentración frente al juzgado de Ciudad Rodrigo para pedir justicia por este trágico suceso."
       ]
     },
     {
-      "concepto": "Iluminación de Navidad en Ciudad Rodrigo",
-      "piezas": 3,
-      "seccion_principal": "provincia",
-      "desde": "2026-12-14",
-      "hasta": "2026-12-15",
+      "concepto": "Presupuestos de Castilla y León",
+      "piezas": 4,
+      "seccion_principal": "castilla-y-leon",
+      "desde": "2026-12-15",
+      "hasta": "2026-12-16",
       "ejemplos_redactados": [
-        "Ciudad Rodrigo se alza con la victoria en el concurso de iluminación y avanza su decoración de cara a la gala navideña."
+        "Castilla y León aprobó sus primeros presupuestos de la legislatura tras dos años consecutivos de prórrogas."
       ]
     },
     {
-      "concepto": "Convocatorias de Empleo Público en Castilla y León",
+      "concepto": "Campaña y consumo navideño",
+      "piezas": 4,
+      "seccion_principal": "local",
+      "desde": "2026-12-15",
+      "hasta": "2026-12-16",
+      "ejemplos_redactados": [
+        "El tostón se ha convertido en una alternativa de última hora para los salmantinos ante el desorbitado precio que alcanza el lechazo por Navidad.",
+        "La revista Forbes eligió a Salamanca como uno de los mejores destinos acogedores de Europa en Navidad."
+      ]
+    },
+    {
+      "concepto": "Actividad del PSOE municipal",
       "piezas": 3,
       "seccion_principal": "local",
-      "desde": "2026-12-14",
-      "hasta": "2026-12-15",
+      "desde": "2026-12-15",
+      "hasta": "2026-12-16",
       "ejemplos_redactados": [
-        "Sanidad convoca 328 plazas para médicos y 329 para enfermería en Castilla y León, mientras que la Junta propone otras 917 plazas para maestros y profesores."
+        "El PSOE presentó 25 alegaciones a la ordenanza de terrazas de Salamanca para evitar la saturación de las calles.",
+        "Los socialistas también cuestionaron los presupuestos locales debido a la baja ejecución de las inversiones de 2026."
       ]
     },
     {
-      "concepto": "Ataques de lobo en la provincia",
-      "piezas": 2,
-      "seccion_principal": "campo",
-      "desde": "2026-12-14",
-      "hasta": "2026-12-14",
-      "ejemplos_redactados": [
-        "Dos ataques de lobo registrados en Cerralbo y Bercimuelle dejan un saldo de tres animales muertos en la provincia de Salamanca."
-      ]
-    },
-    {
-      "concepto": "Accidentes de tráfico",
+      "concepto": "Reconocimiento al salmantino Ismael Martín",
       "piezas": 3,
-      "seccion_principal": "sucesos",
-      "desde": "2026-12-14",
-      "hasta": "2026-12-15",
+      "seccion_principal": "toros",
+      "desde": "2026-12-16",
+      "hasta": "2026-12-16",
       "ejemplos_redactados": [
-        "Un ciclista resulta herido tras colisionar con un turismo en la calle Manuel Ramos Andrade de Salamanca y se registran otros incidentes por hielo y choques en la red viaria."
+        "El torero salmantino Ismael Martín recogió el trofeo como torero revelación de la feria de San Isidro 2026."
+      ]
+    },
+    {
+      "concepto": "Actos académicos en la universidad",
+      "piezas": 3,
+      "seccion_principal": "universidad",
+      "desde": "2026-12-15",
+      "hasta": "2026-12-16",
+      "ejemplos_redactados": [
+        "La UPSA acogió la presentación del libro con textos fundamentales de Francisco de Vitoria, mientras que la USAL celebró la toma de posesión de nuevos cargos académicos."
+      ]
+    },
+    {
+      "concepto": "Obras y mejoras en la provincia",
+      "piezas": 2,
+      "seccion_principal": "provincia",
+      "desde": "2026-12-16",
+      "hasta": "2026-12-16",
+      "ejemplos_redactados": [
+        "El Ayuntamiento de Aldeatejada inició la renovación de la plaza de la Libertad y sus calles colindantes con una inversión cercana a los 400.000 euros.",
+        "Doñinos de Salamanca destinó fondos al asfaltado y urbanización de tres calles del municipio."
       ]
     }
   ],
-  "resumen_borrador": "Se han publicado 75 noticias entre el 2026-12-14 y el 2026-12-15. La actividad se ha concentrado sobre todo en local (32 piezas), provincia (13 piezas), sucesos (12 piezas).\n\nLos conceptos con más piezas relacionadas son: Castilla · Leon; Ciudad · Rodrigo; Programa; Alvaro · Detenido. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
-  "resumen": "La Guardia Civil ha detenido al principal sospechoso de la muerte de Álvaro en Ciudad Rodrigo, localidad que también protagoniza la actualidad tras proclamarse vencedora en el concurso de iluminación navideña de Ferrero Rocher. Las actuaciones policiales y judiciales se han centrado en registrar la vivienda del arrestado en presencia de las autoridades.\n\nEn el ámbito autonómico y local, la Junta de Castilla y León ha propuesto nuevas convocatorias de empleo público con centeneras de plazas para personal sanitario y docente. Paralelamente, la actividad municipal e institucional registra el avance de programas de empleo y formación, así como diversas incidencias en materia de sucesos y seguridad vial en la provincia salmantina."
+  "resumen_borrador": "Se han publicado 68 noticias entre el 2026-12-15 y el 2026-12-16. La actividad se ha concentrado sobre todo en local (29 piezas), provincia (16 piezas), sucesos (10 piezas).\n\nLos conceptos con más piezas relacionadas son: Ciudad · Rodrigo; Castilla · Leon; Alvaro · Detenido; Navidad. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
+  "resumen": "La Guardia Civil detuvo al principal sospechoso de la muerte de Álvaro en Ciudad Rodrigo, un suceso que ha movilizado a los vecinos en concentraciones a las puertas de los juzgados en demanda de justicia. En el ámbito autonómico, Castilla y León aprobó sus primeros presupuestos de la legislatura tras un periodo de dos años con las cuentas prorrogadas.\n\nPor otro lado, la actualidad local ha estado marcada por las discrepancias políticas en torno a la ordenanza municipal de terrazas y los presupuestos de Salamanca, así como por la búsqueda de alternativas gastronómicas como el tostón frente al encarecimiento del lechazo navideño. Asimismo, el sector taurino y el universitario han protagonizado diversas distinciones y actos institucionales en la capital y provincia."
 }

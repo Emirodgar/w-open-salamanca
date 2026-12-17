@@ -1377,6 +1377,62 @@
         "No, hay otras prioridades que no se ven reflejadas.": 1
       },
       "total_votos": 2
+    },
+    {
+      "id": "aperturas-comerciales-2027",
+      "pregunta": "El comercio salmantino ha propuesto diez fechas para abrir en domingos y festivos de 2027, entre ellas el Jueves Santo. ¿Apoya la apertura comercial en domingos y festivos?",
+      "opciones": [
+        "Sí, da comodidad a los consumidores",
+        "No, perjudica a los pequeños comercios y a sus trabajadores",
+        "Solo en fechas señaladas como estas",
+        "Es indiferente"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-09-28",
+      "fecha_archivado": "2026-12-17",
+      "resultados": {
+        "No, perjudica a los pequeños comercios y a sus trabajadores": 4,
+        "Solo en fechas señaladas como estas": 1,
+        "Sí, da comodidad a los consumidores": 6
+      },
+      "total_votos": 11
+    },
+    {
+      "id": "sorteo-navidad-ciudad-rodrigo-2027",
+      "pregunta": "Ciudad Rodrigo volverá a sortear un coche por Navidad. ¿Considera que este tipo de iniciativas comerciales son efectivas para dinamizar las compras y el comercio local durante las fiestas?",
+      "opciones": [
+        "Sí, incentivan el consumo y atraen clientes",
+        "No, su impacto es limitado y no beneficia a todos los comercios",
+        "Son un buen reclamo, pero no una solución a largo plazo",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "eventos.json",
+      "fecha_creacion": "2026-10-21",
+      "fecha_archivado": "2026-12-17",
+      "resultados": {
+        "Son un buen reclamo, pero no una solución a largo plazo": 4,
+        "Sí, incentivan el consumo y atraen clientes": 2,
+        "No, su impacto es limitado y no beneficia a todos los comercios": 1
+      },
+      "total_votos": 7
+    },
+    {
+      "id": "oposiciones-maestros-2027",
+      "pregunta": "Con la apertura del plazo de solicitudes para las oposiciones al cuerpo de Maestros de 2027, ¿cree que la oferta de 758 plazas es suficiente para cubrir las necesidades educativas en Castilla y León?",
+      "opciones": [
+        "Sí, es una oferta adecuada",
+        "No, se necesitan más plazas",
+        "Es un buen inicio, pero insuficiente",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "eventos.json",
+      "fecha_creacion": "2026-11-25",
+      "fecha_archivado": "2026-12-17",
+      "resultados": {
+        "Es un buen inicio, pero insuficiente": 1,
+        "No, se necesitan más plazas": 1
+      },
+      "total_votos": 2
     }
   ]
 }
