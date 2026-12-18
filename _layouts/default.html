@@ -255,7 +255,7 @@
             { "@type": "DigitalDocument", "name": "Catálogo completo (schema.org, JSON-LD)", "url": {{ "/catalogo.jsonld" | absolute_url | jsonify }}, "encodingFormat": "application/ld+json" },
             { "@type": "DigitalDocument", "name": "Catálogo completo (DCAT-AP-ES, RDF/XML)", "url": {{ "/catalogo.rdf" | absolute_url | jsonify }}, "encodingFormat": "application/rdf+xml" }
           ],
-          "dataset": [{% for d in site.data.catalogo_datos %}{ "@type": "Dataset", "@id": {{ d.id | jsonify }}, "name": {{ d.nombre | jsonify }}, "url": {{ d.url | jsonify }} }{% unless forloop.last %},{% endunless %}{% endfor %}]
+          "dataset": [{% for d in site.data.catalogo_datos %}{ "@type": "Dataset", "@id": {{ d.id | jsonify }}, "name": {{ d.nombre | jsonify }}, "description": {{ d.descripcion | default: d.nombre | jsonify }}, "url": {{ d.url | jsonify }}, "license": "https://creativecommons.org/licenses/by/4.0/", "creator": { "@id": {{ org_id | jsonify }} } }{% unless forloop.last %},{% endunless %}{% endfor %}]
         }
         {%- endif %}
         {%- if has_crumbs -%}

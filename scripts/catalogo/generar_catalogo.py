@@ -467,7 +467,8 @@ def main():
     hoy = max((d["modificado"] for d in datasets if d["modificado"]), default=ahora[:10])
     datasets.sort(key=lambda d: d["url"])
     (ROOT / "_data/catalogo_datos.json").write_text(
-        json.dumps([{"id": d["id"], "nombre": d["titulo"], "url": d["pagina"]} for d in datasets],
+        json.dumps([{"id": d["id"], "nombre": d["titulo"], "descripcion": d["descripcion"] or d["titulo"],
+                     "url": d["pagina"]} for d in datasets],
                    ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
     escribir_jsonld(datasets, hoy)
     escribir_dcat(datasets, hoy)
