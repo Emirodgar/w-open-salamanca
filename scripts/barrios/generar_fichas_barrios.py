@@ -319,6 +319,7 @@ def main():
 layout: barrio
 slug: {s}
 title: "{nombre} (Salamanca): población, renta y servicios del barrio"
+seo_title: "{nombre}, barrio de Salamanca: población y renta"
 description: "{desc}"
 date: {hoy.strftime('%d-%m-%Y')}
 modified: {hoy.strftime('%d-%m-%Y')}

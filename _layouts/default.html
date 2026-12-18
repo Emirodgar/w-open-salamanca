@@ -12,10 +12,14 @@
     {%- else -%}
         {%- assign meta_desc = site_desc_default -%}
     {%- endif -%}
-    {%- if page.url == "/" -%}
-        {%- assign meta_title = page.title -%}
+    {%- comment -%} El sufijo de marca solo se añade si el título total cabe en ~60 caracteres (evita cortes en la SERP). {%- endcomment -%}
+    {%- comment -%} seo_title (opcional) sustituye a title solo en <title>, og:title y twitter:title; el H1 sigue usando title. {%- endcomment -%}
+    {%- assign base_title = page.seo_title | default: page.title -%}
+    {%- assign title_len = base_title | size -%}
+    {%- if page.url == "/" or title_len > 43 or base_title contains site_name -%}
+        {%- assign meta_title = base_title -%}
     {%- else -%}
-        {%- capture meta_title %}{{ page.title }} | {{ site_name }}{% endcapture -%}
+        {%- capture meta_title %}{{ base_title }} | {{ site_name }}{% endcapture -%}
     {%- endif -%}
     {%- assign logo_url = "/assets/img/logo_os.jpg" | absolute_url -%}
     {%- assign og_image = page.image | default: site.default_image -%}
@@ -497,7 +501,7 @@
 
             <div class="footer-bottom">
                 <p>&copy; <span id="footerYear">{{ site.time | date: "%Y" }}</span> Open Salamanca.</p>
-                <p>Datos bajo licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="/acerca-de">Acerca de</a> · <a href="/sobre-nosotros">Sobre nosotros</a> · <a href="/metodologia">Metodología</a> · <a href="/periodistas">Periodistas</a> · <a href="/api-datos">API</a> · <a href="/autor">Autor</a> · <a href="/contacto">Contacto</a> · <a href="/privacidad">Privacidad</a></p>
+                <p>Datos bajo licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="/acerca-de">Acerca de</a> · <a href="/metodologia">Metodología</a> · <a href="/periodistas">Periodistas</a> · <a href="/api-datos">API</a> · <a href="/autor">Autor</a> · <a href="/contacto">Contacto</a> · <a href="/privacidad">Privacidad</a></p>
             </div>
         </div>
     </footer>
