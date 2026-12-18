@@ -1,11 +1,11 @@
 {
   "url_base": "https://www.salamanca24horas.com",
-  "generado_en": "2026-12-17T05:45:51+00:00",
+  "generado_en": "2026-12-18T05:45:55+00:00",
   "periodo_cubierto": {
-    "desde": "2026-12-15",
-    "hasta": "2026-12-16"
+    "desde": "2026-12-16",
+    "hasta": "2026-12-17"
   },
-  "total_urls_analizadas": 68,
+  "total_urls_analizadas": 76,
   "secciones_excluidas": [
     "esquelas",
     "opinion",
@@ -15,22 +15,30 @@
   "por_seccion": [
     [
       "local",
-      29
+      35
     ],
     [
       "provincia",
       16
     ],
     [
-      "sucesos",
-      10
+      "deportes",
+      7
     ],
     [
-      "cultura",
+      "sucesos",
       5
     ],
     [
       "castilla-y-leon",
+      3
+    ],
+    [
+      "universidad",
+      3
+    ],
+    [
+      "campo",
       2
     ],
     [
@@ -38,26 +46,38 @@
       2
     ],
     [
-      "universidad",
+      "cultura",
       2
     ],
     [
-      "campo",
-      1
-    ],
-    [
-      "deportes",
+      "sociedad",
       1
     ]
   ],
   "por_subseccion": [
     [
       "provincia/comarca-de-salamanca",
-      8
+      5
+    ],
+    [
+      "deportes/unionistas-cf",
+      2
     ],
     [
       "provincia/ciudad-rodrigo",
-      3
+      2
+    ],
+    [
+      "deportes/salamanca-cf-uds",
+      1
+    ],
+    [
+      "provincia/alba-de-tormes",
+      1
+    ],
+    [
+      "provincia/la-sierra",
+      1
     ],
     [
       "provincia/ledesma-campo-charro",
@@ -66,126 +86,101 @@
     [
       "provincia/vitigudino-arribes-abadengo",
       1
-    ],
-    [
-      "deportes/perfumerias-avenida",
-      1
-    ],
-    [
-      "provincia/bejar",
-      1
     ]
   ],
   "por_tipo_contenido": [
     [
       "noticia",
-      68
+      76
     ]
   ],
   "heatmap_calendario": [
-    {
-      "fecha": "2026-12-15",
-      "total": 34,
-      "local": 17,
-      "provincia": 6,
-      "sucesos": 6,
-      "cultura": 3,
-      "castilla-y-leon": 1,
-      "toros": 0,
-      "universidad": 0,
-      "campo": 0,
-      "deportes": 1
-    },
     {
       "fecha": "2026-12-16",
       "total": 34,
       "local": 12,
       "provincia": 10,
+      "deportes": 0,
       "sucesos": 4,
-      "cultura": 2,
       "castilla-y-leon": 1,
-      "toros": 2,
       "universidad": 2,
       "campo": 1,
-      "deportes": 0
+      "toros": 2,
+      "cultura": 2,
+      "sociedad": 0
+    },
+    {
+      "fecha": "2026-12-17",
+      "total": 42,
+      "local": 23,
+      "provincia": 6,
+      "deportes": 7,
+      "sucesos": 1,
+      "castilla-y-leon": 2,
+      "universidad": 1,
+      "campo": 1,
+      "toros": 0,
+      "cultura": 0,
+      "sociedad": 1
     }
   ],
   "conceptos_destacados": [
     {
-      "concepto": "Crimen de Ciudad Rodrigo",
-      "piezas": 7,
+      "concepto": "Navidad en Salamanca",
+      "piezas": 6,
+      "seccion_principal": "local",
+      "desde": "2026-12-16",
+      "hasta": "2026-12-17",
+      "ejemplos_redactados": [
+        "El jardín de las estrellas y los deseos supera las 180.000 visitas antes de Navidad.",
+        "Salamanca se prepara para afrontar la campaña navideña con dispositivos especiales en las carreteras."
+      ]
+    },
+    {
+      "concepto": "Fin de Año Universitario",
+      "piezas": 3,
+      "seccion_principal": "local",
+      "desde": "2026-12-17",
+      "hasta": "2026-12-17",
+      "ejemplos_redactados": [
+        "Salamanca blinda el Fin de Año Universitario con controles policiales en los accesos a la ciudad.",
+        "La Plaza Mayor acogerá a 18.000 personas en una celebración que cuenta con dispositivos especiales de limpieza y seguridad."
+      ]
+    },
+    {
+      "concepto": "Investigación y Sucesos de Ciudad Rodrigo",
+      "piezas": 4,
       "seccion_principal": "sucesos",
-      "desde": "2026-12-15",
-      "hasta": "2026-12-16",
-      "ejemplos_redactados": [
-        "La Guardia Civil detuvo al principal sospechoso de la muerte de Álvaro en Ciudad Rodrigo y efectuó registros en su vivienda.",
-        "Numerosos ciudadanos convocaron una concentración frente al juzgado de Ciudad Rodrigo para pedir justicia por este trágico suceso."
-      ]
-    },
-    {
-      "concepto": "Presupuestos de Castilla y León",
-      "piezas": 4,
-      "seccion_principal": "castilla-y-leon",
-      "desde": "2026-12-15",
-      "hasta": "2026-12-16",
-      "ejemplos_redactados": [
-        "Castilla y León aprobó sus primeros presupuestos de la legislatura tras dos años consecutivos de prórrogas."
-      ]
-    },
-    {
-      "concepto": "Campaña y consumo navideño",
-      "piezas": 4,
-      "seccion_principal": "local",
-      "desde": "2026-12-15",
-      "hasta": "2026-12-16",
-      "ejemplos_redactados": [
-        "El tostón se ha convertido en una alternativa de última hora para los salmantinos ante el desorbitado precio que alcanza el lechazo por Navidad.",
-        "La revista Forbes eligió a Salamanca como uno de los mejores destinos acogedores de Europa en Navidad."
-      ]
-    },
-    {
-      "concepto": "Actividad del PSOE municipal",
-      "piezas": 3,
-      "seccion_principal": "local",
-      "desde": "2026-12-15",
-      "hasta": "2026-12-16",
-      "ejemplos_redactados": [
-        "El PSOE presentó 25 alegaciones a la ordenanza de terrazas de Salamanca para evitar la saturación de las calles.",
-        "Los socialistas también cuestionaron los presupuestos locales debido a la baja ejecución de las inversiones de 2026."
-      ]
-    },
-    {
-      "concepto": "Reconocimiento al salmantino Ismael Martín",
-      "piezas": 3,
-      "seccion_principal": "toros",
       "desde": "2026-12-16",
       "hasta": "2026-12-16",
       "ejemplos_redactados": [
-        "El torero salmantino Ismael Martín recogió el trofeo como torero revelación de la feria de San Isidro 2026."
+        "El detenido por la muerte de Álvaro en Ciudad Rodrigo pasa a disposición judicial.",
+        "Los vecinos se concentran frente al juzgado para pedir justicia tras el suceso."
       ]
     },
     {
-      "concepto": "Actos académicos en la universidad",
+      "concepto": "Vivienda Protegida y Alquiler",
       "piezas": 3,
-      "seccion_principal": "universidad",
-      "desde": "2026-12-15",
-      "hasta": "2026-12-16",
+      "seccion_principal": "local",
+      "desde": "2026-12-16",
+      "hasta": "2026-12-17",
       "ejemplos_redactados": [
-        "La UPSA acogió la presentación del libro con textos fundamentales de Francisco de Vitoria, mientras que la USAL celebró la toma de posesión de nuevos cargos académicos."
+        "Salamanca construirá 96 nuevas viviendas protegidas de alquiler en zonas como Comuneros, El Rollo y Pizarrales.",
+        "El Ayuntamiento licita 33 viviendas de protección pública en el Túnel de la Televisión por más de ocho millones de euros."
       ]
     },
     {
-      "concepto": "Obras y mejoras en la provincia",
-      "piezas": 2,
-      "seccion_principal": "provincia",
+      "concepto": "Sentencias y Causas en la Cárcel de Topas",
+      "piezas": 3,
+      "seccion_principal": "sucesos",
       "desde": "2026-12-16",
-      "hasta": "2026-12-16",
+      "hasta": "2026-12-17",
       "ejemplos_redactados": [
-        "El Ayuntamiento de Aldeatejada inició la renovación de la plaza de la Libertad y sus calles colindantes con una inversión cercana a los 400.000 euros.",
-        "Doñinos de Salamanca destinó fondos al asfaltado y urbanización de tres calles del municipio."
+        "Alfonso Basterra se queda sin permiso de salida de la prisión de Topas.",
+        "Los tribunales imponen duras penas de cárcel a redes de narcotráfico y redes de prostitución vinculadas a la provincia."
       ]
     }
   ],
-  "resumen_borrador": "Se han publicado 68 noticias entre el 2026-12-15 y el 2026-12-16. La actividad se ha concentrado sobre todo en local (29 piezas), provincia (16 piezas), sucesos (10 piezas).\n\nLos conceptos con más piezas relacionadas son: Ciudad · Rodrigo; Castilla · Leon; Alvaro · Detenido; Navidad. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
-  "resumen": "La Guardia Civil detuvo al principal sospechoso de la muerte de Álvaro en Ciudad Rodrigo, un suceso que ha movilizado a los vecinos en concentraciones a las puertas de los juzgados en demanda de justicia. En el ámbito autonómico, Castilla y León aprobó sus primeros presupuestos de la legislatura tras un periodo de dos años con las cuentas prorrogadas.\n\nPor otro lado, la actualidad local ha estado marcada por las discrepancias políticas en torno a la ordenanza municipal de terrazas y los presupuestos de Salamanca, así como por la búsqueda de alternativas gastronómicas como el tostón frente al encarecimiento del lechazo navideño. Asimismo, el sector taurino y el universitario han protagonizado diversas distinciones y actos institucionales en la capital y provincia."
+  "resumen_borrador": "Se han publicado 76 noticias entre el 2026-12-16 y el 2026-12-17. La actividad se ha concentrado sobre todo en local (35 piezas), provincia (16 piezas), deportes (7 piezas).\n\nLos conceptos con más piezas relacionadas son: Navidad; Ciudad · Rodrigo; Plaza; Fin · Universitario. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
+  "resumen": "Salamanca se blinda para acoger una nueva edición del Fin de Año Universitario con controles policiales en los accesos y un aforo limitado a 18.000 personas en la Plaza Mayor, un evento para el que se han desplegado operativos especiales de limpieza y seguridad. Paralelamente, la actividad municipal avanza con el anuncio de nuevas promociones de viviendas protegidas de alquiler en distritos como Comuneros, El Rollo y Pizarrales, así como con la licitación de inmuebles en el Túnel de la Televisión.\n\nEn el ámbito judicial y de sucesos, el principal detenido por la muerte de Álvaro en Ciudad Rodrigo ha pasado a disposición judicial en medio de las concentraciones ciudadanas que reclaman justicia frente a los juzgados. Por otro lado, la actividad cultural y de ocio se concentra en la recta final hacia las festividades navideñas, periodo que la ciudad afronta con iniciativas como el éxito de visitas del jardín lumínico en espacios urbanos y la programación de la Cabalgata de Reyes."
 }

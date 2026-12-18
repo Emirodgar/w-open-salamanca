@@ -1433,6 +1433,60 @@
         "No, se necesitan más plazas": 1
       },
       "total_votos": 2
+    },
+    {
+      "id": "anticipacion-navidad-salamanca-2026",
+      "pregunta": "Ante el inicio temprano de los preparativos navideños en Salamanca y provincia, ¿cree que esta anticipación contribuye positivamente al ambiente festivo y al comercio local?",
+      "opciones": [
+        "Sí, genera más ambiente y estimula las compras",
+        "No, es excesivo y resta encanto a la Navidad",
+        "Es indiferente, cada uno lo vive a su ritmo",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-26",
+      "fecha_archivado": "2026-12-18",
+      "resultados": {
+        "Sí, genera más ambiente y estimula las compras": 1,
+        "Es indiferente, cada uno lo vive a su ritmo": 1
+      },
+      "total_votos": 2
+    },
+    {
+      "id": "gala-deporte-bejar-2026",
+      "pregunta": "Béjar ha introducido cambios en la gala del deporte, incluyendo un nuevo sistema de votación y categorías adaptadas. ¿Cree que estas modificaciones mejorarán el reconocimiento y la participación en el evento?",
+      "opciones": [
+        "Sí, modernizarán y agilizarán la gala",
+        "No, los cambios no son sustanciales",
+        "Es incierto, dependerá de su implementación",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "eventos.json",
+      "fecha_creacion": "2026-11-29",
+      "fecha_archivado": "2026-12-18",
+      "resultados": {
+        "Es incierto, dependerá de su implementación": 1,
+        "Sí, modernizarán y agilizarán la gala": 1
+      },
+      "total_votos": 2
+    },
+    {
+      "id": "cristo-amor-paz-restauracion-2027",
+      "pregunta": "La Hermandad del Cristo del Amor y de la Paz ha anunciado que su imagen titular no procesionará en Jueves Santo de 2027 por daños estructurales. ¿Cree que la restauración del patrimonio religioso debe ser una prioridad para la ciudad?",
+      "opciones": [
+        "Sí, es fundamental para preservar nuestra tradición",
+        "No, hay otras prioridades más urgentes",
+        "Es importante, pero se necesita financiación externa",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "eventos.json",
+      "fecha_creacion": "2026-11-29",
+      "fecha_archivado": "2026-12-18",
+      "resultados": {
+        "No, hay otras prioridades más urgentes": 1,
+        "Sí, es fundamental para preservar nuestra tradición": 1
+      },
+      "total_votos": 2
     }
   ]
 }
