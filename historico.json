@@ -1487,6 +1487,24 @@
         "Sí, es fundamental para preservar nuestra tradición": 1
       },
       "total_votos": 2
+    },
+    {
+      "id": "impacto-black-friday-2026",
+      "pregunta": "Ante el reciente impacto del Black Friday en la economía local de Salamanca, ¿cree que esta campaña de descuentos beneficia significativamente al comercio de la provincia?",
+      "opciones": [
+        "Sí, impulsa las ventas y atrae clientes",
+        "No, perjudica al pequeño comercio y las ventas a largo plazo",
+        "El impacto es limitado, solo beneficia a grandes superficies",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-28",
+      "fecha_archivado": "2026-12-19",
+      "resultados": {
+        "No, perjudica al pequeño comercio y las ventas a largo plazo": 1,
+        "Sí, impulsa las ventas y atrae clientes": 1
+      },
+      "total_votos": 2
     }
   ]
 }

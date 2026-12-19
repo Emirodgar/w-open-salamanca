@@ -1,7 +1,7 @@
 {
   "mes": "2026-12",
   "titulo_mes": "Diciembre 2026",
-  "resumen_mes": "Diciembre avanza con la activación de programaciones navideñas, el debate sobre la gestión sanitaria, la resolución del crimen de Ciudad Rodrigo y la aprobación de los presupuestos autonómicos.",
+  "resumen_mes": "Diciembre avanza con la activación de programaciones navideñas, la resolución de sucesos graves, el desarrollo del Fin de Año Universitario y la asignación de nuevos fondos para la Universidad.",
   "hitos": [
     {
       "fecha": "2026-12-01",
@@ -17,14 +17,6 @@
       "categoria": "Economía",
       "descripcion": "El municipio de Peñaranda ha puesto en marcha una campaña comercial con premios para dinamizar las compras locales durante la Navidad.",
       "fuente": "https://www.lagacetadesalamanca.es/provincia/penaranda-impulsa-campana-navidena-premios-fomentar-compras-20261201221817-nt.html",
-      "destacado": false
-    },
-    {
-      "fecha": "2026-12-01",
-      "titulo": "Ciudad Rodrigo aprueba su presupuesto para 2027",
-      "categoria": "Política",
-      "descripcion": "El Ayuntamiento de Ciudad Rodrigo ha anunciado que el próximo año arrancará con un presupuesto municipal de varios millones de euros.",
-      "fuente": "https://www.lagacetadesalamanca.es/provincia/ciudad-rodrigo-arrancara-2027-presupuesto-municipal-millones-20261130213747-nt.html",
       "destacado": false
     },
     {
@@ -61,10 +53,18 @@
     },
     {
       "fecha": "2026-12-17",
-      "titulo": "Salamanca se blinda para el Fin de Año Universitario",
+      "titulo": "Salamanca blinda el Fin de Año Universitario",
       "categoria": "Sociedad",
-      "descripcion": "La capital salmantina establece estrictos controles policiales y normas de acceso a la Plaza Mayor para albergar la celebración.",
+      "descripcion": "La capital establece estrictos controles policiales y normas de acceso a la Plaza Mayor para albergar la celebración festiva.",
       "fuente": "https://www.salamanca24horas.com/local/salamanca-blinda-fin-ano-universitario-controles-policiales-accesos-ciudad",
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-18",
+      "titulo": "La USAL recibe fondos para equipos científicos",
+      "categoria": "Educación",
+      "descripcion": "La Universidad de Salamanca recibe más de 2,17 millones de euros para incorporar siete nuevos equipamientos científicos.",
+      "fuente": "https://www.salamanca24horas.com/universidad/universidad-salamanca-recibe-2-17-millones-euros-siete-equipamientos-cientificos",
       "destacado": false
     }
   ]
