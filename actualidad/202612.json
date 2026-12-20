@@ -1,7 +1,7 @@
 {
   "mes": "2026-12",
   "titulo_mes": "Diciembre 2026",
-  "resumen_mes": "Diciembre avanza con la activación de programaciones navideñas, la resolución de sucesos graves, el desarrollo del Fin de Año Universitario y la asignación de nuevos fondos para la Universidad.",
+  "resumen_mes": "Diciembre avanza con la activación de programaciones navideñas, la resolución de sucesos graves, el impacto de los temporales de viento y la asignación de nuevos fondos para la Universidad y las cuentas municipales.",
   "hitos": [
     {
       "fecha": "2026-12-01",
@@ -44,27 +44,27 @@
       "destacado": false
     },
     {
-      "fecha": "2026-12-16",
-      "titulo": "Castilla y León aprueba sus presupuestos",
-      "categoria": "Política",
-      "descripcion": "La comunidad aprueba sus primeras cuentas de la legislatura tras dos años consecutivos de prórrogas presupuestarias.",
-      "fuente": "https://www.salamanca24horas.com/castilla-y-leon/castilla-leon-aprueba-primeros-presupuestos-legislatura-tras-dos-anos-prorrogas",
-      "destacado": false
-    },
-    {
-      "fecha": "2026-12-17",
-      "titulo": "Salamanca blinda el Fin de Año Universitario",
-      "categoria": "Sociedad",
-      "descripcion": "La capital establece estrictos controles policiales y normas de acceso a la Plaza Mayor para albergar la celebración festiva.",
-      "fuente": "https://www.salamanca24horas.com/local/salamanca-blinda-fin-ano-universitario-controles-policiales-accesos-ciudad",
-      "destacado": false
-    },
-    {
       "fecha": "2026-12-18",
       "titulo": "La USAL recibe fondos para equipos científicos",
       "categoria": "Educación",
       "descripcion": "La Universidad de Salamanca recibe más de 2,17 millones de euros para incorporar siete nuevos equipamientos científicos.",
       "fuente": "https://www.salamanca24horas.com/universidad/universidad-salamanca-recibe-2-17-millones-euros-siete-equipamientos-cientificos",
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-18",
+      "titulo": "El Ayuntamiento congela cinco impuestos para 2027",
+      "categoria": "Política",
+      "descripcion": "El pleno municipal aprueba la congelación de los cinco impuestos locales para el próximo año.",
+      "fuente": "https://www.salamanca24horas.com/local/ayuntamiento-salamanca-aprueba-pleno-congelacion-cinco-impuestos-municipales-2027",
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-19",
+      "titulo": "El viento deja una veintena de incidencias",
+      "categoria": "Sucesos",
+      "descripcion": "La borrasca Diane provoca múltiples daños y el cierre de parques en Salamanca debido a las fuertes rachas de viento.",
+      "fuente": "https://www.salamanca24horas.com/sucesos/caida-antena-arrasar-decoraciones-navidenas-viento-provoca-veintena-incidencias-salamanca",
       "destacado": false
     }
   ]

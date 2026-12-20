@@ -2,18 +2,6 @@
   "worker_url": "https://votos.emirodgar.workers.dev/",
   "preguntas": [
     {
-      "id": "pisos-turisticos-2026",
-      "pregunta": "El TSJCyL ha avalado las restricciones del Ayuntamiento a los pisos turísticos en Salamanca. ¿Está de acuerdo con limitar este tipo de alojamiento?",
-      "opciones": [
-        "Sí, protege la vivienda para los vecinos",
-        "No, limita la oferta turística y la economía local",
-        "Depende de la zona",
-        "No tengo suficiente información"
-      ],
-      "basado_en": "actualidad.json",
-      "fecha_creacion": "2026-09-25"
-    },
-    {
       "id": "robos-mayores-salamanca-2026",
       "pregunta": "Ante la preocupación por una escalada de robos violentos a personas mayores en el centro de Salamanca, ¿qué medidas considera más efectivas para abordar esta situación?",
       "opciones": [
@@ -206,18 +194,6 @@
       ],
       "basado_en": "actualidad.json",
       "fecha_creacion": "2026-10-25"
-    },
-    {
-      "id": "llaves-ciudad-2026",
-      "pregunta": "El programa 'Las Llaves de la Ciudad 2026' ofrece visitas a 29 espacios patrimoniales, incluyendo novedades como el Convento de San Esteban. ¿Considera que esta iniciativa es efectiva para acercar el patrimonio a los ciudadanos y turistas?",
-      "opciones": [
-        "Sí, es una excelente forma de difundir el patrimonio",
-        "No, su impacto es limitado y no llega a todos",
-        "Es un buen complemento, pero se necesitan más acciones",
-        "No tengo suficiente información"
-      ],
-      "basado_en": "eventos.json",
-      "fecha_creacion": "2026-10-26"
     },
     {
       "id": "desempleo-salamanca-2026",

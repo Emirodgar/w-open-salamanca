@@ -1505,6 +1505,46 @@
         "Sí, impulsa las ventas y atrae clientes": 1
       },
       "total_votos": 2
+    },
+    {
+      "id": "pisos-turisticos-2026",
+      "pregunta": "El TSJCyL ha avalado las restricciones del Ayuntamiento a los pisos turísticos en Salamanca. ¿Está de acuerdo con limitar este tipo de alojamiento?",
+      "opciones": [
+        "Sí, protege la vivienda para los vecinos",
+        "No, limita la oferta turística y la economía local",
+        "Depende de la zona",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-09-25",
+      "fecha_archivado": "2026-12-20",
+      "resultados": {
+        "Sí, protege la vivienda para los vecinos": 7,
+        "Depende de la zona": 2,
+        "No, limita la oferta turística y la economía local": 4,
+        "No tengo suficiente información": 1
+      },
+      "total_votos": 14
+    },
+    {
+      "id": "llaves-ciudad-2026",
+      "pregunta": "El programa 'Las Llaves de la Ciudad 2026' ofrece visitas a 29 espacios patrimoniales, incluyendo novedades como el Convento de San Esteban. ¿Considera que esta iniciativa es efectiva para acercar el patrimonio a los ciudadanos y turistas?",
+      "opciones": [
+        "Sí, es una excelente forma de difundir el patrimonio",
+        "No, su impacto es limitado y no llega a todos",
+        "Es un buen complemento, pero se necesitan más acciones",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "eventos.json",
+      "fecha_creacion": "2026-10-26",
+      "fecha_archivado": "2026-12-20",
+      "resultados": {
+        "Sí, es una excelente forma de difundir el patrimonio": 3,
+        "Es un buen complemento, pero se necesitan más acciones": 1,
+        "No, su impacto es limitado y no llega a todos": 1,
+        "No tengo suficiente información": 2
+      },
+      "total_votos": 7
     }
   ]
 }
