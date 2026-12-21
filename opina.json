@@ -2,19 +2,6 @@
   "worker_url": "https://votos.emirodgar.workers.dev/",
   "preguntas": [
     {
-      "id": "robos-mayores-salamanca-2026",
-      "pregunta": "Ante la preocupación por una escalada de robos violentos a personas mayores en el centro de Salamanca, ¿qué medidas considera más efectivas para abordar esta situación?",
-      "opciones": [
-        "Más presencia policial y vigilancia",
-        "Campañas de concienciación y autoprotección para mayores",
-        "Mejora de la iluminación y seguridad en zonas clave",
-        "Otras medidas",
-        "No tengo suficiente información"
-      ],
-      "basado_en": "actualidad.json",
-      "fecha_creacion": "2026-10-03"
-    },
-    {
       "id": "acceso-vivienda-salamanca-2026",
       "pregunta": "Una manifestación en Salamanca ha exigido un mejor acceso a la vivienda. ¿Cree que el problema de acceso a la vivienda en la ciudad es grave y requiere medidas urgentes?",
       "opciones": [
@@ -37,18 +24,6 @@
       ],
       "basado_en": "actualidad.json",
       "fecha_creacion": "2026-10-07"
-    },
-    {
-      "id": "virus-shamonda-2026",
-      "pregunta": "El sector agrario salmantino ha expresado preocupación por el avance del virus Shamonda. ¿Considera que las administraciones deben implementar medidas urgentes para proteger la producción local?",
-      "opciones": [
-        "Sí, es vital para la economía provincial",
-        "No, el impacto aún es incierto",
-        "Solo si se confirma un riesgo mayor",
-        "No tengo suficiente información"
-      ],
-      "basado_en": "actualidad.json",
-      "fecha_creacion": "2026-10-09"
     },
     {
       "id": "centro-salud-mental-2026",
@@ -97,18 +72,6 @@
         "No tengo suficiente información"
       ],
       "basado_en": "actualidad.json",
-      "fecha_creacion": "2026-10-19"
-    },
-    {
-      "id": "huertos-urbanos-monterrubio-2026",
-      "pregunta": "El Ayuntamiento de Monterrubio ha renovado sus huertos urbanos con una inversión de 100.000 euros. ¿Cree que la inversión en huertos urbanos es una prioridad para fomentar la sostenibilidad y la participación ciudadana en los municipios?",
-      "opciones": [
-        "Sí, promueve la sostenibilidad y la comunidad",
-        "No, hay otras inversiones más urgentes",
-        "Es un buen complemento, pero no una prioridad",
-        "No tengo suficiente información"
-      ],
-      "basado_en": "eventos.json",
       "fecha_creacion": "2026-10-19"
     },
     {

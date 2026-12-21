@@ -1,11 +1,11 @@
 {
   "url_base": "https://www.salamanca24horas.com",
-  "generado_en": "2026-12-20T05:45:55+00:00",
+  "generado_en": "2026-12-21T05:45:55+00:00",
   "periodo_cubierto": {
-    "desde": "2026-12-18",
+    "desde": "2026-12-19",
     "hasta": "2026-12-20"
   },
-  "total_urls_analizadas": 72,
+  "total_urls_analizadas": 56,
   "secciones_excluidas": [
     "esquelas",
     "opinion",
@@ -15,165 +15,156 @@
   "por_seccion": [
     [
       "local",
-      23
-    ],
-    [
-      "sucesos",
-      14
-    ],
-    [
-      "provincia",
-      14
+      16
     ],
     [
       "deportes",
-      10
+      12
     ],
     [
-      "universidad",
-      5
+      "sucesos",
+      8
+    ],
+    [
+      "provincia",
+      8
     ],
     [
       "castilla-y-leon",
-      4
+      7
+    ],
+    [
+      "universidad",
+      3
+    ],
+    [
+      "nacional",
+      1
     ],
     [
       "cultura",
-      2
+      1
     ]
   ],
   "por_subseccion": [
     [
-      "provincia/comarca-de-salamanca",
+      "deportes/unionistas-cf",
       4
     ],
     [
-      "provincia/alba-de-tormes",
+      "provincia/bejar",
       3
     ],
     [
+      "provincia/comarca-de-salamanca",
+      3
+    ],
+    [
+      "deportes/salamanca-cf-uds",
+      2
+    ],
+    [
+      "provincia/penaranda-las-villas",
+      1
+    ],
+    [
       "deportes/perfumerias-avenida",
-      2
-    ],
-    [
-      "provincia/bejar",
-      2
-    ],
-    [
-      "deportes/unionistas-cf",
-      2
+      1
     ],
     [
       "provincia/la-armuna",
-      1
-    ],
-    [
-      "provincia/guijuelo",
-      1
-    ],
-    [
-      "provincia/ciudad-rodrigo",
       1
     ]
   ],
   "por_tipo_contenido": [
     [
       "noticia",
-      72
+      56
     ]
   ],
   "heatmap_calendario": [
     {
-      "fecha": "2026-12-18",
-      "total": 43,
-      "local": 13,
-      "sucesos": 10,
-      "provincia": 10,
-      "deportes": 5,
-      "universidad": 2,
-      "castilla-y-leon": 1,
-      "cultura": 2
-    },
-    {
       "fecha": "2026-12-19",
       "total": 28,
       "local": 10,
+      "deportes": 5,
       "sucesos": 3,
       "provincia": 4,
-      "deportes": 5,
-      "universidad": 3,
       "castilla-y-leon": 3,
+      "universidad": 3,
+      "nacional": 0,
       "cultura": 0
     },
     {
       "fecha": "2026-12-20",
-      "total": 1,
-      "local": 0,
-      "sucesos": 1,
-      "provincia": 0,
-      "deportes": 0,
+      "total": 28,
+      "local": 6,
+      "deportes": 7,
+      "sucesos": 5,
+      "provincia": 4,
+      "castilla-y-leon": 4,
       "universidad": 0,
-      "castilla-y-leon": 0,
-      "cultura": 0
+      "nacional": 1,
+      "cultura": 1
     }
   ],
   "conceptos_destacados": [
     {
-      "concepto": "Viento y borrasca Diane",
-      "piezas": 4,
-      "seccion_principal": "local",
-      "desde": "2026-12-18",
-      "hasta": "2026-12-19",
-      "ejemplos_redactados": [
-        "Toda la provincia de Salamanca se ha visto afectada por el aviso amarillo debido a las fuertes rachas de viento de la borrasca Diane.",
-        "El temporal ha provocado una veintena de incidencias en la capital, incluyendo la caída de una antena y el cierre preventivo de parques y zonas arboladas."
-      ]
-    },
-    {
-      "concepto": "Seguridad ciudadana y sucesos",
-      "piezas": 3,
-      "seccion_principal": "sucesos",
-      "desde": "2026-12-18",
+      "concepto": "Unionistas",
+      "piezas": 5,
+      "seccion_principal": "deportes",
+      "desde": "2026-12-19",
       "hasta": "2026-12-20",
       "ejemplos_redactados": [
-        "La Guardia Civil ha intervenido en varios casos destacados, incluyendo el ingreso en prisión del presunto autor de la muerte de Álvaro en Ciudad Rodrigo y la detención de tres personas por un robo en un chalet de Valdelagua.",
-        "Además, un varón ha resultado herido tras ser apuñalado en el cuello en la localidad de Villoruela."
+        "El joven Kylian se convirtió en el héroe de Unionistas al anotar un cabezazo en el minuto 90 que dio un punto al equipo en Getxo.",
+        "El conjunto blanquinegro afronta los próximos compromisos con la necesidad de romper su mala racha lejos del estadio Reina Sofía."
       ]
     },
     {
-      "concepto": "Presupuestos e impuestos municipales",
-      "piezas": 3,
-      "seccion_principal": "local",
-      "desde": "2026-12-18",
-      "hasta": "2026-12-19",
+      "concepto": "Agresiones y sucesos",
+      "piezas": 4,
+      "seccion_principal": "sucesos",
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20",
       "ejemplos_redactados": [
-        "El Ayuntamiento de Salamanca ha aprobado en pleno la congelación de cinco impuestos municipales de cara al ejercicio de 2027.",
-        "Por su parte, el grupo municipal del PSOE ha rechazado los presupuestos denunciando que más de 30 millones en inversiones siguen sin ejecutarse."
+        "Un hombre fue apuñalado en el cuello en la localidad de Villoruela y tuvo que ser intervenido quirúrgicamente en el Hospital de Salamanca.",
+        "Se registraron diversos incidentes violentos que incluyeron el uso de armas blancas en Salamanca y otras provincias de la comunidad."
       ]
     },
     {
-      "concepto": "Programación navideña en la provincia",
-      "piezas": 3,
+      "concepto": "Navidad",
+      "piezas": 4,
       "seccion_principal": "provincia",
-      "desde": "2026-12-18",
-      "hasta": "2026-12-19",
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20",
       "ejemplos_redactados": [
-        "Los municipios salmantinos despliegan sus iniciativas festivas, como el mercado navideño de Carbajosa de la Sagrada y la ruta de Navidad con concurso de escaparates presentada en Guijuelo.",
-        "El monasterio de Santa María de la Vega ha acogido un belén viviente que recrea distintas escenas del nacimiento de Jesús."
+        "La localidad de Carbajosa de la Sagrada acogió la celebración de su I Cross de Navidad con una alta participación de corredores.",
+        "Las administraciones y comercios locales pusieron en marcha iniciativas festivas, como puntos de envoltorio gratuito de regalos en la plaza de Santa Eulalia."
       ]
     },
     {
-      "concepto": "Inversiones y financiación universitaria",
-      "piezas": 2,
-      "seccion_principal": "universidad",
-      "desde": "2026-12-18",
-      "hasta": "2026-12-18",
+      "concepto": "Condiciones meteorológicas",
+      "piezas": 3,
+      "seccion_principal": "sucesos",
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20",
       "ejemplos_redactados": [
-        "La Universidad de Salamanca ha recibido más de 2,17 millones de euros destinados a la adquisición de siete nuevos equipamientos científicos.",
-        "Asimismo, el Ayuntamiento ha reforzado su inversión en infraestructuras deportivas locales con una asignación plurianual."
+        "La borrasca Diane dejó una veintena de incidencias en Salamanca debido a las fuertes rachas de viento, que obligaron a cerrar parques.",
+        "La estación de esquí de La Covatilla permaneció con los accesos cortados y cerrada al público por una ventisca de lluvia, niebla y nieve."
+      ]
+    },
+    {
+      "concepto": "Salamanca CF UDS",
+      "piezas": 3,
+      "seccion_principal": "deportes",
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20",
+      "ejemplos_redactados": [
+        "El Salamanca CF UDS logró una contundente victoria por cero a tres que le devolvió a los puestos de playoff de ascenso a Primera RFEF.",
+        "El equipo busca cerrar el año 2026 manteniendo las buenas sensaciones sobre el terreno de juego."
       ]
     }
   ],
-  "resumen_borrador": "Se han publicado 72 noticias entre el 2026-12-18 y el 2026-12-20. La actividad se ha concentrado sobre todo en local (23 piezas), sucesos (14 piezas), provincia (14 piezas).\n\nLos conceptos con más piezas relacionadas son: Castilla · Leon; Viento; Fin; Guardia · Civil. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
-  "resumen": "La borrasca Diane ha puesto en alerta amarilla a toda la provincia de Salamanca, obligando al cierre de parques y zonas arboladas tras registrarse una veintena de incidencias por el viento, como la caída de una antena y daños en elementos ornamentales navideños. Paralelamente, el Ayuntamiento de Salamanca ha aprobado en pleno la congelación de cinco impuestos municipales para el año 2027, en una sesión marcada por el rechazo de la oposición a las cuentas locales.\n\nEn el ámbito de la seguridad y los sucesos, la actividad de las fuerzas del orden ha dejado varias actuaciones relevantes, entre ellas la detención de tres individuos por un robo en un chalet de Valdelagua y la continuación de las diligencias por el homicidio en Ciudad Rodrigo. Además, un varón ha resultado herido de gravedad tras ser apuñalado en el cuello en la localidad salmantina de Villoruela.\n\nPor otro lado, la Universidad de Salamanca ha recibido una partida superior a los dos millones de euros para la incorporación de equipamiento científico, mientras la provincia intensifica su actividad comercial y cultural con el arranque de mercados navideños y belenes vivientes en distintos municipios."
+  "resumen_borrador": "Se han publicado 56 noticias entre el 2026-12-19 y el 2026-12-20. La actividad se ha concentrado sobre todo en local (16 piezas), deportes (12 piezas), sucesos (8 piezas).\n\nLos conceptos con más piezas relacionadas son: Unionistas; Castilla · Leon; Vivienda; Navidad. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
+  "resumen": "La actualidad informativa de la provincia de Salamanca ha estado marcada por la combinación de incidentes de seguridad ciudadana, eventos deportivos y los efectos del temporal meteorológico. En el ámbito local, la borrasca Diane provocó numerosos daños materiales y una veintena de incidencias por fuertes rachas de viento, obligando además a mantener cerrada la estación de esquí de La Covatilla en Béjar debido a la acumulación de nieve y ventiscas. Paralelamente, el municipio de Villoruela concentró la atención de los sucesos tras una agresión con arma blanca que se saldó con un varón herido grave e intervenido en el hospital salmantino.\n\nEn el terreno deportivo, el Salamanca CF UDS recuperó la senda del triunfo tras imponerse a domicilio por cero a tres, situándose de nuevo en la zona de playoff de la categoría. Por su parte, Unionistas de Salamanca rescató un punto agónico en su visita a Getxo gracias a un tanto de cabeza en el último minuto. La programación previa a las festividades navideñas también avanzó con la inauguración de mercados tradicionales, carreras populares como el cross de Carbajosa y campañas solidarias centradas en la vivienda y el comercio local."
 }
