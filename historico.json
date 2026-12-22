@@ -1605,6 +1605,42 @@
         "Sí, promueve la sostenibilidad y la comunidad": 1
       },
       "total_votos": 8
+    },
+    {
+      "id": "matanzas-tradicionales-2026",
+      "pregunta": "El Circuito de Matanzas Tradicionales de la Diputación de Salamanca celebra su novena edición con 105 citas. ¿Cree que este evento contribuye a preservar las tradiciones y dinamizar los pueblos de la provincia?",
+      "opciones": [
+        "Sí, es fundamental para mantener la identidad cultural",
+        "No, es una tradición que debería modernizarse o eliminarse",
+        "Es un buen evento cultural, pero su impacto es limitado",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "eventos.json",
+      "fecha_creacion": "2026-11-07",
+      "fecha_archivado": "2026-12-22",
+      "resultados": {
+        "Sí, es fundamental para mantener la identidad cultural": 3,
+        "No, es una tradición que debería modernizarse o eliminarse": 1
+      },
+      "total_votos": 4
+    },
+    {
+      "id": "lucha-cancer-guijuelo-2026",
+      "pregunta": "Guijuelo se ha volcado en la lucha contra el cáncer, organizando diversas iniciativas solidarias. ¿Considera que la implicación municipal y ciudadana en estas causas es fundamental para la investigación y el apoyo a los afectados?",
+      "opciones": [
+        "Sí, es crucial para la salud pública y el bienestar social.",
+        "No, la responsabilidad principal recae en las instituciones sanitarias.",
+        "Es un buen complemento, pero el impacto es limitado.",
+        "No tengo suficiente información."
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-16",
+      "fecha_archivado": "2026-12-22",
+      "resultados": {
+        "Sí, es crucial para la salud pública y el bienestar social.": 1,
+        "Es un buen complemento, pero el impacto es limitado.": 1
+      },
+      "total_votos": 2
     }
   ]
 }

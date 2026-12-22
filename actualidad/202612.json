@@ -1,7 +1,7 @@
 {
   "mes": "2026-12",
   "titulo_mes": "Diciembre 2026",
-  "resumen_mes": "Diciembre avanza con la activación de programaciones navideñas, la resolución de sucesos graves, el impacto de los temporales de viento y nieve, y la asignación de nuevos fondos para la Universidad y las cuentas municipales.",
+  "resumen_mes": "Diciembre avanza con la activación de programaciones navideñas, la resolución de sucesos graves y de agresiones en la provincia, el impacto de los temporales de nieve en las estaciones y una destacada actividad en el ámbito deportivo y social.",
   "hitos": [
     {
       "fecha": "2026-12-01",
@@ -36,14 +36,6 @@
       "destacado": true
     },
     {
-      "fecha": "2026-12-15",
-      "titulo": "Detenido el principal sospechoso del crimen de Álvaro",
-      "categoria": "Sucesos",
-      "descripcion": "La Guardia Civil detiene al presunto autor de la muerte en Ciudad Rodrigo y efectúa registros en su vivienda.",
-      "fuente": "https://www.salamanca24horas.com/sucesos/detenido-principal-sospechoso-muerte-alvaro-ciudad-rodrigo",
-      "destacado": false
-    },
-    {
       "fecha": "2026-12-18",
       "titulo": "La USAL recibe fondos para equipos científicos",
       "categoria": "Educación",
@@ -52,19 +44,27 @@
       "destacado": false
     },
     {
-      "fecha": "2026-12-19",
-      "titulo": "El viento deja una veintena de incidencias",
-      "categoria": "Sucesos",
-      "descripcion": "La borrasca Diane provoca múltiples daños y el cierre de parques en Salamanca debido a las fuertes rachas de viento.",
-      "fuente": "https://www.salamanca24horas.com/sucesos/caida-antena-arrasar-decoraciones-navidenas-viento-provoca-veintena-incidencias-salamanca",
-      "destacado": false
-    },
-    {
       "fecha": "2026-12-20",
       "titulo": "El Salamanca CF UDS vence y vuelve a playoff",
       "categoria": "Deportes",
-      "descripcion": "El conjunto blanquinegro logra una victoria por cero a tres fuera de casa que le devuelve a la zona de promoción.",
+      "descripcion": "El conjunto blanquinegro logra una victoria por cero a tres fuera de casa ante su rival que le devuelve a la zona de promoción.",
       "fuente": "https://www.salamanca24horas.com/deportes/salamanca-cf-uds/0-3-salamanca-cf-uds-regresa-senda-triunfo-zona-playoff-primera-rfef",
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-21",
+      "titulo": "Detenido un hombre por agresión en Salamanca",
+      "categoria": "Sucesos",
+      "descripcion": "La policía detiene a un varón tras agredir con arma blanca a una menor en la capital salmantina.",
+      "fuente": "https://www.salamanca24horas.com/sucesos/detenido-hombre-tras-agredir-arma-blanca-menor-salamanca-este-domingo",
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-21",
+      "titulo": "Lumbrales será final de etapa de La Vuelta 2027",
+      "categoria": "Deportes",
+      "descripcion": "La localidad salmantina albergará la meta de una de las etapas de la ronda ciclista española en la edición de 2027.",
+      "fuente": "https://www.salamanca24horas.com/deportes/lumbrales-sera-final-etapa-vuelta-espana-2027",
       "destacado": false
     }
   ]
