@@ -38,18 +38,6 @@
       "fecha_creacion": "2026-10-10"
     },
     {
-      "id": "inflacion-cesta-compra-2026",
-      "pregunta": "Ante la subida de precios a niveles no vistos en tres años, ¿cómo cree que afecta la inflación a la cesta de la compra y a la economía familiar en Salamanca?",
-      "opciones": [
-        "De forma muy significativa",
-        "De forma moderada",
-        "Apenas lo noto",
-        "No tengo suficiente información"
-      ],
-      "basado_en": "actualidad.json",
-      "fecha_creacion": "2026-10-15"
-    },
-    {
       "id": "acoso-escolar-salamanca-2026",
       "pregunta": "Ante el preocupante aumento de casos de acoso escolar en Salamanca, ¿qué medidas considera más urgentes para abordar esta situación en los centros educativos?",
       "opciones": [
@@ -133,18 +121,6 @@
       ],
       "basado_en": "actualidad.json",
       "fecha_creacion": "2026-10-23"
-    },
-    {
-      "id": "citas-extranjeria-salamanca-2026",
-      "pregunta": "Ante la preocupación por la falta de citas para la tramitación de documentos de extranjeros en Salamanca, ¿cree que las administraciones deberían destinar más recursos para agilizar este servicio?",
-      "opciones": [
-        "Sí, es un servicio esencial que debe ser eficiente",
-        "No, los recursos son limitados y hay otras prioridades",
-        "Deberían explorarse soluciones digitales para reducir la presencialidad",
-        "No tengo suficiente información"
-      ],
-      "basado_en": "actualidad.json",
-      "fecha_creacion": "2026-10-24"
     },
     {
       "id": "division-pisos-capital-2026",
