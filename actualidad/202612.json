@@ -1,7 +1,7 @@
 {
   "mes": "2026-12",
   "titulo_mes": "Diciembre 2026",
-  "resumen_mes": "Diciembre avanza con la activación de programaciones navideñas, el impacto del sorteo de la Lotería de Navidad, la resolución de sucesos graves en la provincia y una destacada actividad en el ámbito deportivo y social.",
+  "resumen_mes": "Diciembre avanza con la activación de programaciones navideñas, el impacto del sorteo de la Lotería de Navidad, la resolución de sucesos graves en la provincia y una destacada actividad en el ámbito económico y social.",
   "hitos": [
     {
       "fecha": "2026-12-01",
@@ -52,19 +52,19 @@
       "destacado": false
     },
     {
-      "fecha": "2026-12-21",
-      "titulo": "Detenido un hombre por agresión en Salamanca",
-      "categoria": "Sucesos",
-      "descripcion": "La policía detiene a un varón tras agredir con arma blanca a una menor en la capital salmantina.",
-      "fuente": "https://www.salamanca24horas.com/sucesos/detenido-hombre-tras-agredir-arma-blanca-menor-salamanca-este-domingo",
-      "destacado": false
-    },
-    {
       "fecha": "2026-12-22",
       "titulo": "La Lotería de Navidad deja premios en Salamanca",
       "categoria": "Economía",
       "descripcion": "El sorteo extraordinario reparte el segundo y dos quintos premios en la provincia, sin rastro del Gordo.",
       "fuente": "https://www.salamanca24horas.com/local/41078-09445-segundo-quinto-quinto-premio-reparten-suerte-salamanca-sorteo-loteria-navidad-rastro-gordo",
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-22",
+      "titulo": "Desarticulado un grupo por robo de cable",
+      "categoria": "Sucesos",
+      "descripcion": "La Guardia Civil detiene a los integrantes de una red que robó cable de catenaria en catorce ocasiones en las vías ferroviarias.",
+      "fuente": "https://www.salamanca24horas.com/sucesos/guardia-civil-desarticula-grupo-robo-cable-catenaria-14-ocasiones-vias-salamanca",
       "destacado": false
     }
   ]

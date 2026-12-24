@@ -1,9 +1,9 @@
 {
   "url_base": "https://www.salamanca24horas.com",
-  "generado_en": "2026-12-23T05:45:56+00:00",
+  "generado_en": "2026-12-24T05:45:56+00:00",
   "periodo_cubierto": {
-    "desde": "2026-12-21",
-    "hasta": "2026-12-22"
+    "desde": "2026-12-22",
+    "hasta": "2026-12-24"
   },
   "total_urls_analizadas": 61,
   "secciones_excluidas": [
@@ -15,41 +15,53 @@
   "por_seccion": [
     [
       "local",
-      32
+      25
     ],
     [
       "provincia",
-      12
+      22
     ],
     [
       "sucesos",
-      10
+      9
     ],
     [
       "deportes",
-      3
-    ],
-    [
-      "toros",
-      1
+      2
     ],
     [
       "universidad",
       1
     ],
     [
-      "campo",
+      "nacional",
       1
     ],
     [
-      "sociedad",
+      "castilla-y-leon",
       1
     ]
   ],
   "por_subseccion": [
     [
+      "provincia/comarca-de-salamanca",
+      6
+    ],
+    [
       "provincia/ciudad-rodrigo",
-      3
+      5
+    ],
+    [
+      "provincia/bejar",
+      2
+    ],
+    [
+      "provincia/alba-de-tormes",
+      2
+    ],
+    [
+      "provincia/penaranda-las-villas",
+      1
     ],
     [
       "deportes/perfumerias-avenida",
@@ -60,19 +72,7 @@
       1
     ],
     [
-      "provincia/bejar",
-      1
-    ],
-    [
       "provincia/vitigudino-arribes-abadengo",
-      1
-    ],
-    [
-      "provincia/alba-de-tormes",
-      1
-    ],
-    [
-      "provincia/comarca-de-salamanca",
       1
     ]
   ],
@@ -84,98 +84,107 @@
   ],
   "heatmap_calendario": [
     {
-      "fecha": "2026-12-21",
-      "total": 32,
-      "local": 17,
-      "provincia": 4,
-      "sucesos": 5,
-      "deportes": 2,
-      "toros": 1,
-      "universidad": 1,
-      "campo": 1,
-      "sociedad": 1
-    },
-    {
       "fecha": "2026-12-22",
-      "total": 29,
-      "local": 15,
+      "total": 28,
+      "local": 14,
       "provincia": 8,
       "sucesos": 5,
       "deportes": 1,
-      "toros": 0,
       "universidad": 0,
-      "campo": 0,
-      "sociedad": 0
+      "nacional": 0,
+      "castilla-y-leon": 0
+    },
+    {
+      "fecha": "2026-12-23",
+      "total": 32,
+      "local": 11,
+      "provincia": 14,
+      "sucesos": 4,
+      "deportes": 1,
+      "universidad": 0,
+      "nacional": 1,
+      "castilla-y-leon": 1
+    },
+    {
+      "fecha": "2026-12-24",
+      "total": 1,
+      "local": 0,
+      "provincia": 0,
+      "sucesos": 0,
+      "deportes": 0,
+      "universidad": 1,
+      "nacional": 0,
+      "castilla-y-leon": 0
     }
   ],
   "conceptos_destacados": [
     {
-      "concepto": "Lotería de Navidad en Salamanca",
-      "piezas": 4,
-      "seccion_principal": "local",
-      "desde": "2026-12-21",
-      "hasta": "2026-12-22",
-      "ejemplos_redactados": [
-        "El sorteo extraordinario de la Lotería de Navidad deja premios en Salamanca con el segundo y dos quintos premios, mientras Guijuelo se queda a un número del Gordo.",
-        "Una administración de Ciudad Rodrigo reparte 1,37 millones de euros con un número premiado por aproximación al tercer premio."
-      ]
-    },
-    {
-      "concepto": "Sucesos y seguridad en la provincia",
-      "piezas": 3,
-      "seccion_principal": "sucesos",
-      "desde": "2026-12-21",
-      "hasta": "2026-12-22",
-      "ejemplos_redactados": [
-        "La Guardia Civil desarticula un grupo criminal responsable del robo de cable de catenaria en las vías ferroviarias de Salamanca en catorce ocasiones.",
-        "Detienen a dos personas en un domicilio de la provincia por sustraer 14.000 euros a una persona a la que visitaban para hacerle compañía."
-      ]
-    },
-    {
-      "concepto": "Comercio local y campaña navideña",
+      "concepto": "Lotería de Navidad",
       "piezas": 3,
       "seccion_principal": "local",
       "desde": "2026-12-22",
       "hasta": "2026-12-22",
       "ejemplos_redactados": [
-        "El barrio de Garrido organiza una intensa programación navideña para potenciar el comercio local de proximidad.",
-        "El Ayuntamiento de Salamanca responde a las críticas sobre la escasa participación y defiende el apoyo institucional al tejido comercial del barrio."
+        "El sorteo extraordinario de la Lotería de Navidad dejó varios premios en la provincia de Salamanca, incluyendo el segundo premio y dos quintos, aunque el Gordo eludió la capital.",
+        "Diversas administraciones de la provincia repartieron fortuna entre los vecinos durante una jornada en la que también se analizó el impacto fiscal de los premios."
       ]
     },
     {
-      "concepto": "Ciudad Rodrigo y la Navidad",
+      "concepto": "Inversiones y Obras Municipales",
       "piezas": 4,
       "seccion_principal": "provincia",
-      "desde": "2026-12-21",
-      "hasta": "2026-12-22",
+      "desde": "2026-12-22",
+      "hasta": "2026-12-23",
       "ejemplos_redactados": [
-        "Ciudad Rodrigo vuelve a encender su iluminación navideña con citas especiales vinculadas a Ferrero Rocher.",
-        "Sale a licitación la gestión de la piscina municipal climatizada en la localidad mirobrigense."
+        "El Ayuntamiento de Santa Marta detalló sus inversiones previstas para 2027, centradas en la mejora de calles, el nuevo centro de empresa y el abastecimiento de agua.",
+        "En Béjar se registró una fuga de agua que afectó a un parque infantil, mientras que en otros puntos de la provincia avanzan proyectos de desarrollo local."
       ]
     },
     {
-      "concepto": "Infraestructuras y transporte",
-      "piezas": 3,
+      "concepto": "Empleo y Formación",
+      "piezas": 6,
       "seccion_principal": "local",
-      "desde": "2026-12-21",
-      "hasta": "2026-12-22",
+      "desde": "2026-12-22",
+      "hasta": "2026-12-23",
       "ejemplos_redactados": [
-        "UPL reclama en las Cortes la construcción de la Ronda Este de Salamanca y mejoras urgentes en las carreteras provinciales.",
-        "El mapa de transporte autonómico refleja la pérdida de conexiones en autobús con Santurzi y Durango y la incorporación de una línea con Bilbao."
+        "La Junta de Castilla y León destinó fondos autonómicos para impulsar el empleo y convocó cerca de 2.700 plazas de trabajo.",
+        "Salamanca superó los 200 empleos de inserción social y varios programas comarcales concluyeron sus acciones formativas para los vecinos."
       ]
     },
     {
-      "concepto": "Salud y asistencia sanitaria",
-      "piezas": 3,
+      "concepto": "Comercio Local y Navidad",
+      "piezas": 5,
       "seccion_principal": "local",
-      "desde": "2026-12-21",
+      "desde": "2026-12-22",
       "hasta": "2026-12-22",
       "ejemplos_redactados": [
-        "La Junta de Castilla y León duplica las ayudas destinadas a los pacientes que deban acudir a hospitales de otras provincias.",
-        "Fran Díaz exige explicaciones al consejero de Sanidad por el nombramiento de Eloína Núñez como gerente del Hospital de Salamanca."
+        "Asociaciones de comerciantes y colectivos vecinales organizaron campañas con flores de pascua y actividades para potenciar las compras en los barrios.",
+        "Surgieron discrepancias dialécticas entre el consistorio y representantes vecinales de Garrido respecto al apoyo municipal al tejido comercial."
+      ]
+    },
+    {
+      "concepto": "Ciudad Rodrigo y la Comarca",
+      "piezas": 5,
+      "seccion_principal": "provincia",
+      "desde": "2026-12-22",
+      "hasta": "2026-12-23",
+      "ejemplos_redactados": [
+        "El Centro de Innovación La Estrella comenzó su andadura en Ciudad Rodrigo, localidad que también preparó nuevas citas festivas vinculadas a Ferrero Rocher.",
+        "Cáritas Diocesana impulsó un curso de operaciones básicas de cocina en el municipio mirobrigense."
+      ]
+    },
+    {
+      "concepto": "Sucesos y Seguridad",
+      "piezas": 9,
+      "seccion_principal": "sucesos",
+      "desde": "2026-12-22",
+      "hasta": "2026-12-23",
+      "ejemplos_redactados": [
+        "La Guardia Civil desarticuló un grupo especializado en el robo de cable de catenaria en las vías ferroviarias de Salamanca.",
+        "Se registraron diversos accidentes de tráfico en la provincia, incluyendo atropellos y colisiones que requirieron asistencia sanitaria para los afectados."
       ]
     }
   ],
-  "resumen_borrador": "Se han publicado 61 noticias entre el 2026-12-21 y el 2026-12-22. La actividad se ha concentrado sobre todo en local (32 piezas), provincia (12 piezas), sucesos (10 piezas).\n\nLos conceptos con más piezas relacionadas son: Ciudad · Rodrigo; Loteria · Navidad; Garrido · Contigo; Hombre. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
-  "resumen": "El sorteo de la Lotería de Navidad ha dejado varios premios en la provincia de Salamanca, con el reparto de un segundo y dos quintos premios en la capital, además de aproximaciones destacadas en municipios como Ciudad Rodrigo y Guijuelo. La jornada festiva ha estado condicionada también por la actualidad de los servicios públicos y la actividad comercial en los barrios.\n\nEn el ámbito de la seguridad, la Guardia Civil ha desarticulado una red especializada en el robo de cable de catenaria en las vías de la provincia tras registrar catorce sustracciones. Paralelamente, la actividad municipal en Salamanca ha estado marcada por el debate sobre el apoyo institucional al comercio de proximidad en zonas como Garrido y por la presentación de nuevas medidas de movilidad y transporte."
+  "resumen_borrador": "Se han publicado 61 noticias entre el 2026-12-22 y el 2026-12-24. La actividad se ha concentrado sobre todo en local (25 piezas), provincia (22 piezas), sucesos (9 piezas).\n\nLos conceptos con más piezas relacionadas son: Junta; Ciudad · Rodrigo; Centro; Euros. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
+  "resumen": "El sorteo extraordinario de la Lotería de Navidad repartió el segundo premio y varios quintos en Salamanca y su provincia, en una jornada marcada por la actividad comercial navideña y el balance de premios. En el ámbito institucional, la Junta de Castilla y León anunció nuevas partidas para el empleo y una oferta pública de puestos de trabajo, mientras los ayuntamientos perfilaron sus inversiones de futuro en infraestructuras y abastecimiento de agua.\n\nPor otro lado, los cuerpos de seguridad informaron sobre la desarticulación de una red dedicada al robo de cable ferroviario y la detención de varios implicados en delitos contra el patrimonio. En el plano local, la actualidad estuvo jalonada por reivindicaciones vecinales sobre el comercio de barrio, protestas sindicales en la Policía Local y el avance de iniciativas formativas y culturales en la provincia."
 }

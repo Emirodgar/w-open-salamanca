@@ -1679,6 +1679,42 @@
         "Sí, es un servicio esencial que debe ser eficiente": 3
       },
       "total_votos": 7
+    },
+    {
+      "id": "tarifas-taxi-salamanca-2027",
+      "pregunta": "Ante la aprobación del incremento de las tarifas del taxi para 2027 en Salamanca, ¿cree que esta medida es necesaria para el sector o afectará negativamente a los usuarios?",
+      "opciones": [
+        "Es necesaria para la viabilidad del servicio",
+        "Afectará negativamente a los usuarios",
+        "Es un equilibrio razonable",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-10-23",
+      "fecha_archivado": "2026-12-24",
+      "resultados": {
+        "Afectará negativamente a los usuarios": 3,
+        "Es necesaria para la viabilidad del servicio": 4
+      },
+      "total_votos": 7
+    },
+    {
+      "id": "presupuesto-usal-2027",
+      "pregunta": "Ante la presentación del presupuesto de la Universidad de Salamanca para 2027, ¿cree que las prioridades de gasto reflejan adecuadamente las necesidades de la institución y la provincia?",
+      "opciones": [
+        "Sí, es un presupuesto equilibrado y necesario.",
+        "No, debería enfocarse en otras áreas.",
+        "Es un buen punto de partida, pero necesita ajustes.",
+        "No tengo suficiente información."
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-24",
+      "fecha_archivado": "2026-12-24",
+      "resultados": {
+        "Sí, es un presupuesto equilibrado y necesario.": 1,
+        "No, debería enfocarse en otras áreas.": 1
+      },
+      "total_votos": 2
     }
   ]
 }
