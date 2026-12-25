@@ -1,11 +1,11 @@
 {
   "url_base": "https://www.salamanca24horas.com",
-  "generado_en": "2026-12-24T05:45:56+00:00",
+  "generado_en": "2026-12-25T05:45:56+00:00",
   "periodo_cubierto": {
-    "desde": "2026-12-22",
-    "hasta": "2026-12-24"
+    "desde": "2026-12-23",
+    "hasta": "2026-12-25"
   },
-  "total_urls_analizadas": 61,
+  "total_urls_analizadas": 55,
   "secciones_excluidas": [
     "esquelas",
     "opinion",
@@ -15,48 +15,48 @@
   "por_seccion": [
     [
       "local",
-      25
+      21
     ],
     [
       "provincia",
-      22
+      17
     ],
     [
       "sucesos",
-      9
+      8
     ],
     [
-      "deportes",
+      "castilla-y-leon",
+      4
+    ],
+    [
+      "nacional",
       2
+    ],
+    [
+      "sociedad",
+      1
     ],
     [
       "universidad",
       1
     ],
     [
-      "nacional",
-      1
-    ],
-    [
-      "castilla-y-leon",
+      "deportes",
       1
     ]
   ],
   "por_subseccion": [
     [
       "provincia/comarca-de-salamanca",
-      6
-    ],
-    [
-      "provincia/ciudad-rodrigo",
-      5
+      7
     ],
     [
       "provincia/bejar",
       2
     ],
     [
-      "provincia/alba-de-tormes",
+      "provincia/ciudad-rodrigo",
       2
     ],
     [
@@ -64,127 +64,122 @@
       1
     ],
     [
-      "deportes/perfumerias-avenida",
-      1
-    ],
-    [
-      "provincia/guijuelo",
-      1
-    ],
-    [
-      "provincia/vitigudino-arribes-abadengo",
+      "provincia/alba-de-tormes",
       1
     ]
   ],
   "por_tipo_contenido": [
     [
       "noticia",
-      61
+      55
     ]
   ],
   "heatmap_calendario": [
-    {
-      "fecha": "2026-12-22",
-      "total": 28,
-      "local": 14,
-      "provincia": 8,
-      "sucesos": 5,
-      "deportes": 1,
-      "universidad": 0,
-      "nacional": 0,
-      "castilla-y-leon": 0
-    },
     {
       "fecha": "2026-12-23",
       "total": 32,
       "local": 11,
       "provincia": 14,
       "sucesos": 4,
-      "deportes": 1,
-      "universidad": 0,
+      "castilla-y-leon": 1,
       "nacional": 1,
-      "castilla-y-leon": 1
+      "sociedad": 0,
+      "universidad": 0,
+      "deportes": 1
     },
     {
       "fecha": "2026-12-24",
+      "total": 22,
+      "local": 9,
+      "provincia": 3,
+      "sucesos": 4,
+      "castilla-y-leon": 3,
+      "nacional": 1,
+      "sociedad": 1,
+      "universidad": 1,
+      "deportes": 0
+    },
+    {
+      "fecha": "2026-12-25",
       "total": 1,
-      "local": 0,
+      "local": 1,
       "provincia": 0,
       "sucesos": 0,
-      "deportes": 0,
-      "universidad": 1,
+      "castilla-y-leon": 0,
       "nacional": 0,
-      "castilla-y-leon": 0
+      "sociedad": 0,
+      "universidad": 0,
+      "deportes": 0
     }
   ],
   "conceptos_destacados": [
     {
-      "concepto": "Lotería de Navidad",
-      "piezas": 3,
+      "concepto": "Navidad y tradiciones",
+      "piezas": 8,
       "seccion_principal": "local",
-      "desde": "2026-12-22",
-      "hasta": "2026-12-22",
+      "desde": "2026-12-23",
+      "hasta": "2026-12-25",
       "ejemplos_redactados": [
-        "El sorteo extraordinario de la Lotería de Navidad dejó varios premios en la provincia de Salamanca, incluyendo el segundo premio y dos quintos, aunque el Gordo eludió la capital.",
-        "Diversas administraciones de la provincia repartieron fortuna entre los vecinos durante una jornada en la que también se analizó el impacto fiscal de los premios."
+        "Salamanca prepara los horarios y celebraciones para la Misa del Gallo en Nochebuena y Navidad.",
+        "El Hospital de Salamanca acoge belenes, villancicos y menús especiales dirigidos a los pacientes."
       ]
     },
     {
-      "concepto": "Inversiones y Obras Municipales",
-      "piezas": 4,
-      "seccion_principal": "provincia",
-      "desde": "2026-12-22",
-      "hasta": "2026-12-23",
-      "ejemplos_redactados": [
-        "El Ayuntamiento de Santa Marta detalló sus inversiones previstas para 2027, centradas en la mejora de calles, el nuevo centro de empresa y el abastecimiento de agua.",
-        "En Béjar se registró una fuga de agua que afectó a un parque infantil, mientras que en otros puntos de la provincia avanzan proyectos de desarrollo local."
-      ]
-    },
-    {
-      "concepto": "Empleo y Formación",
+      "concepto": "Condiciones meteorológicas en Nochebuena",
       "piezas": 6,
       "seccion_principal": "local",
-      "desde": "2026-12-22",
-      "hasta": "2026-12-23",
+      "desde": "2026-12-23",
+      "hasta": "2026-12-24",
       "ejemplos_redactados": [
-        "La Junta de Castilla y León destinó fondos autonómicos para impulsar el empleo y convocó cerca de 2.700 plazas de trabajo.",
-        "Salamanca superó los 200 empleos de inserción social y varios programas comarcales concluyeron sus acciones formativas para los vecinos."
+        "Una superluna ilumina el cielo de Salamanca coincidiendo con la Nochebuena de 2026.",
+        "Se activa el aviso amarillo por niebla y frío intenso tras la cena de Nochebuena."
       ]
     },
     {
-      "concepto": "Comercio Local y Navidad",
-      "piezas": 5,
-      "seccion_principal": "local",
-      "desde": "2026-12-22",
-      "hasta": "2026-12-22",
-      "ejemplos_redactados": [
-        "Asociaciones de comerciantes y colectivos vecinales organizaron campañas con flores de pascua y actividades para potenciar las compras en los barrios.",
-        "Surgieron discrepancias dialécticas entre el consistorio y representantes vecinales de Garrido respecto al apoyo municipal al tejido comercial."
-      ]
-    },
-    {
-      "concepto": "Ciudad Rodrigo y la Comarca",
+      "concepto": "Inversiones y empleo de la Junta",
       "piezas": 5,
       "seccion_principal": "provincia",
-      "desde": "2026-12-22",
-      "hasta": "2026-12-23",
+      "desde": "2026-12-23",
+      "hasta": "2026-12-24",
       "ejemplos_redactados": [
-        "El Centro de Innovación La Estrella comenzó su andadura en Ciudad Rodrigo, localidad que también preparó nuevas citas festivas vinculadas a Ferrero Rocher.",
-        "Cáritas Diocesana impulsó un curso de operaciones básicas de cocina en el municipio mirobrigense."
+        "La localidad de Cantagallo contará con un nuevo punto limpio gracias a una inversión de la Junta.",
+        "La administración autonómica impulsa nuevas ofertas de empleo y planes formativos en la comunidad."
       ]
     },
     {
-      "concepto": "Sucesos y Seguridad",
-      "piezas": 9,
-      "seccion_principal": "sucesos",
-      "desde": "2026-12-22",
+      "concepto": "Iniciativas en Castilla y León",
+      "piezas": 4,
+      "seccion_principal": "castilla-y-leon",
+      "desde": "2026-12-23",
+      "hasta": "2026-12-24",
+      "ejemplos_redactados": [
+        "El servicio de emergencias 112 de Castilla y León incorporará inteligencia artificial para enviar vídeos y fotos.",
+        "Salamanca figura entre las beneficiadas por el nuevo impulso a las estaciones de autobuses autonómicas."
+      ]
+    },
+    {
+      "concepto": "Actualidad en Ciudad Rodrigo",
+      "piezas": 3,
+      "seccion_principal": "provincia",
+      "desde": "2026-12-23",
+      "hasta": "2026-12-24",
+      "ejemplos_redactados": [
+        "Un incendio en la campana de una vivienda de Ciudad Rodrigo se salda sin daños personales graves.",
+        "Cáritas Diocesana pone en marcha un curso de operaciones básicas de cocina en la localidad."
+      ]
+    },
+    {
+      "concepto": "Proyectos en Santa Marta de Tormes",
+      "piezas": 3,
+      "seccion_principal": "provincia",
+      "desde": "2026-12-23",
       "hasta": "2026-12-23",
       "ejemplos_redactados": [
-        "La Guardia Civil desarticuló un grupo especializado en el robo de cable de catenaria en las vías ferroviarias de Salamanca.",
-        "Se registraron diversos accidentes de tráfico en la provincia, incluyendo atropellos y colisiones que requirieron asistencia sanitaria para los afectados."
+        "Santa Marta celebra las fiestas navideñas tras resolver una reivindicación histórica sobre el agua de calidad.",
+        "Las inversiones previstas para 2027 se centrarán en las calles, el centro de empresas y el abastecimiento."
       ]
     }
   ],
-  "resumen_borrador": "Se han publicado 61 noticias entre el 2026-12-22 y el 2026-12-24. La actividad se ha concentrado sobre todo en local (25 piezas), provincia (22 piezas), sucesos (9 piezas).\n\nLos conceptos con más piezas relacionadas son: Junta; Ciudad · Rodrigo; Centro; Euros. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
-  "resumen": "El sorteo extraordinario de la Lotería de Navidad repartió el segundo premio y varios quintos en Salamanca y su provincia, en una jornada marcada por la actividad comercial navideña y el balance de premios. En el ámbito institucional, la Junta de Castilla y León anunció nuevas partidas para el empleo y una oferta pública de puestos de trabajo, mientras los ayuntamientos perfilaron sus inversiones de futuro en infraestructuras y abastecimiento de agua.\n\nPor otro lado, los cuerpos de seguridad informaron sobre la desarticulación de una red dedicada al robo de cable ferroviario y la detención de varios implicados en delitos contra el patrimonio. En el plano local, la actualidad estuvo jalonada por reivindicaciones vecinales sobre el comercio de barrio, protestas sindicales en la Policía Local y el avance de iniciativas formativas y culturales en la provincia."
+  "resumen_borrador": "Se han publicado 55 noticias entre el 2026-12-23 y el 2026-12-25. La actividad se ha concentrado sobre todo en local (21 piezas), provincia (17 piezas), sucesos (8 piezas).\n\nLos conceptos con más piezas relacionadas son: Navidad; Nochebuena; Junta; Castilla · Leon. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
+  "resumen": "La celebración de la Nochebuena y la Navidad en Salamanca ha estado marcada por un notable descenso de las temperaturas, la presencia de bancos de niebla y el paso de una superluna en el cielo salmantino. Las instituciones locales han adaptado los servicios asistenciales, como los menús especiales en el Hospital, mientras que la provincia ha registrado diversos incidentes leves en carreteras y viviendas.\n\nEn el ámbito autonómico, la Junta ha anunciado inversiones para el empleo y mejoras en municipios como Cantagallo y Santa Marta de Tormes. Asimismo, el servicio de emergencias del 112 ha presentado planes de modernización tecnológica mediante la incorporación de inteligencia artificial para la gestión de avisos."
 }

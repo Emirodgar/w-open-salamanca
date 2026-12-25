@@ -1715,6 +1715,63 @@
         "No, debería enfocarse en otras áreas.": 1
       },
       "total_votos": 2
+    },
+    {
+      "id": "acceso-vivienda-salamanca-2026",
+      "pregunta": "Una manifestación en Salamanca ha exigido un mejor acceso a la vivienda. ¿Cree que el problema de acceso a la vivienda en la ciudad es grave y requiere medidas urgentes?",
+      "opciones": [
+        "Sí, es una prioridad social",
+        "No, hay problemas más urgentes",
+        "Es un problema, pero no grave",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-10-05",
+      "fecha_archivado": "2026-12-25",
+      "resultados": {
+        "Es un problema, pero no grave": 2,
+        "Sí, es una prioridad social": 7,
+        "No, hay problemas más urgentes": 2
+      },
+      "total_votos": 11
+    },
+    {
+      "id": "centro-empresa-santa-marta-2026",
+      "pregunta": "Santa Marta de Tormes planea crear un centro de empresa para atraer talento. ¿Considera que la atracción de talento y el fomento empresarial deben ser una prioridad clave para el desarrollo del municipio?",
+      "opciones": [
+        "Sí, es esencial para el crecimiento económico y la innovación.",
+        "No, hay otras necesidades más urgentes para los vecinos.",
+        "Es importante, pero no la prioridad principal.",
+        "No tengo suficiente información."
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-10-07",
+      "fecha_archivado": "2026-12-25",
+      "resultados": {
+        "Sí, es esencial para el crecimiento económico y la innovación.": 5,
+        "No tengo suficiente información.": 2,
+        "Es importante, pero no la prioridad principal.": 2,
+        "No, hay otras necesidades más urgentes para los vecinos.": 1
+      },
+      "total_votos": 10
+    },
+    {
+      "id": "sede-campeonato-futbol-2027",
+      "pregunta": "Salamanca ha sido designada sede para la final del Campeonato de España de fútbol en 2027. ¿Cree que acoger este tipo de eventos deportivos de gran magnitud beneficia a la ciudad?",
+      "opciones": [
+        "Sí, impulsa el turismo y la economía local.",
+        "No, los beneficios son limitados y los costes elevados.",
+        "Depende de la organización y la promoción del evento.",
+        "No tengo suficiente información."
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-10-20",
+      "fecha_archivado": "2026-12-25",
+      "resultados": {
+        "Sí, impulsa el turismo y la economía local.": 6,
+        "No, los beneficios son limitados y los costes elevados.": 1
+      },
+      "total_votos": 7
     }
   ]
 }
