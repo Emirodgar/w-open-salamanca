@@ -1,11 +1,11 @@
 {
   "url_base": "https://www.salamanca24horas.com",
-  "generado_en": "2026-12-25T05:45:56+00:00",
+  "generado_en": "2026-12-26T05:45:54+00:00",
   "periodo_cubierto": {
-    "desde": "2026-12-23",
+    "desde": "2026-12-24",
     "hasta": "2026-12-25"
   },
-  "total_urls_analizadas": 55,
+  "total_urls_analizadas": 41,
   "secciones_excluidas": [
     "esquelas",
     "opinion",
@@ -15,15 +15,15 @@
   "por_seccion": [
     [
       "local",
-      21
+      14
     ],
     [
       "provincia",
-      17
+      11
     ],
     [
       "sucesos",
-      8
+      10
     ],
     [
       "castilla-y-leon",
@@ -31,155 +31,98 @@
     ],
     [
       "nacional",
-      2
+      1
     ],
     [
       "sociedad",
-      1
-    ],
-    [
-      "universidad",
-      1
-    ],
-    [
-      "deportes",
       1
     ]
   ],
   "por_subseccion": [
     [
-      "provincia/comarca-de-salamanca",
-      7
-    ],
-    [
       "provincia/bejar",
+      4
+    ],
+    [
+      "provincia/comarca-de-salamanca",
       2
     ],
     [
-      "provincia/ciudad-rodrigo",
-      2
-    ],
-    [
-      "provincia/penaranda-las-villas",
+      "provincia/guijuelo",
       1
     ],
     [
-      "provincia/alba-de-tormes",
+      "provincia/ciudad-rodrigo",
+      1
+    ],
+    [
+      "provincia/la-armuna",
       1
     ]
   ],
   "por_tipo_contenido": [
     [
       "noticia",
-      55
+      41
     ]
   ],
   "heatmap_calendario": [
     {
-      "fecha": "2026-12-23",
-      "total": 32,
-      "local": 11,
-      "provincia": 14,
-      "sucesos": 4,
-      "castilla-y-leon": 1,
-      "nacional": 1,
-      "sociedad": 0,
-      "universidad": 0,
-      "deportes": 1
-    },
-    {
       "fecha": "2026-12-24",
-      "total": 22,
+      "total": 21,
       "local": 9,
       "provincia": 3,
       "sucesos": 4,
       "castilla-y-leon": 3,
       "nacional": 1,
-      "sociedad": 1,
-      "universidad": 1,
-      "deportes": 0
+      "sociedad": 1
     },
     {
       "fecha": "2026-12-25",
-      "total": 1,
-      "local": 1,
-      "provincia": 0,
-      "sucesos": 0,
-      "castilla-y-leon": 0,
+      "total": 20,
+      "local": 5,
+      "provincia": 8,
+      "sucesos": 6,
+      "castilla-y-leon": 1,
       "nacional": 0,
-      "sociedad": 0,
-      "universidad": 0,
-      "deportes": 0
+      "sociedad": 0
     }
   ],
   "conceptos_destacados": [
     {
-      "concepto": "Navidad y tradiciones",
-      "piezas": 8,
-      "seccion_principal": "local",
-      "desde": "2026-12-23",
+      "concepto": "Sucesos y seguridad",
+      "piezas": 6,
+      "seccion_principal": "sucesos",
+      "desde": "2026-12-24",
       "hasta": "2026-12-25",
       "ejemplos_redactados": [
-        "Salamanca prepara los horarios y celebraciones para la Misa del Gallo en Nochebuena y Navidad.",
-        "El Hospital de Salamanca acoge belenes, villancicos y menús especiales dirigidos a los pacientes."
+        "La investigación policial se centra en una caída fortuita tras el hallazgo de dos personas mayores sin vida en un portal de la calle del Lazarillo de Tormes.",
+        "Las autoridades registraron además varias intervenciones por agresiones en Salamanca capital y Béjar durante la jornada navideña."
       ]
     },
     {
-      "concepto": "Condiciones meteorológicas en Nochebuena",
-      "piezas": 6,
+      "concepto": "Navidad e instituciones",
+      "piezas": 8,
       "seccion_principal": "local",
-      "desde": "2026-12-23",
-      "hasta": "2026-12-24",
+      "desde": "2026-12-24",
+      "hasta": "2026-12-25",
       "ejemplos_redactados": [
-        "Una superluna ilumina el cielo de Salamanca coincidiendo con la Nochebuena de 2026.",
-        "Se activa el aviso amarillo por niebla y frío intenso tras la cena de Nochebuena."
+        "El presidente autonómico Alfonso Mañueco apeló al diálogo y la convivencia tras el mensaje navideño del rey Felipe VI.",
+        "Los niños de la capital salmantina se despertaron en Navidad con la visita de Papá Noel y numerosos regalos."
       ]
     },
     {
-      "concepto": "Inversiones y empleo de la Junta",
-      "piezas": 5,
-      "seccion_principal": "provincia",
-      "desde": "2026-12-23",
-      "hasta": "2026-12-24",
-      "ejemplos_redactados": [
-        "La localidad de Cantagallo contará con un nuevo punto limpio gracias a una inversión de la Junta.",
-        "La administración autonómica impulsa nuevas ofertas de empleo y planes formativos en la comunidad."
-      ]
-    },
-    {
-      "concepto": "Iniciativas en Castilla y León",
+      "concepto": "Infraestructuras y provincia",
       "piezas": 4,
-      "seccion_principal": "castilla-y-leon",
-      "desde": "2026-12-23",
-      "hasta": "2026-12-24",
-      "ejemplos_redactados": [
-        "El servicio de emergencias 112 de Castilla y León incorporará inteligencia artificial para enviar vídeos y fotos.",
-        "Salamanca figura entre las beneficiadas por el nuevo impulso a las estaciones de autobuses autonómicas."
-      ]
-    },
-    {
-      "concepto": "Actualidad en Ciudad Rodrigo",
-      "piezas": 3,
       "seccion_principal": "provincia",
-      "desde": "2026-12-23",
-      "hasta": "2026-12-24",
+      "desde": "2026-12-24",
+      "hasta": "2026-12-25",
       "ejemplos_redactados": [
-        "Un incendio en la campana de una vivienda de Ciudad Rodrigo se salda sin daños personales graves.",
-        "Cáritas Diocesana pone en marcha un curso de operaciones básicas de cocina en la localidad."
-      ]
-    },
-    {
-      "concepto": "Proyectos en Santa Marta de Tormes",
-      "piezas": 3,
-      "seccion_principal": "provincia",
-      "desde": "2026-12-23",
-      "hasta": "2026-12-23",
-      "ejemplos_redactados": [
-        "Santa Marta celebra las fiestas navideñas tras resolver una reivindicación histórica sobre el agua de calidad.",
-        "Las inversiones previstas para 2027 se centrarán en las calles, el centro de empresas y el abastecimiento."
+        "El centro de tratamiento de residuos de Gomecello y localidades como Linares de Riofrío recibirán nuevas inversiones de los fondos autonómicos.",
+        "La estación de esquí de La Covatilla amaneció en Navidad con cielos despejados y el telesilla listo para su uso."
       ]
     }
   ],
-  "resumen_borrador": "Se han publicado 55 noticias entre el 2026-12-23 y el 2026-12-25. La actividad se ha concentrado sobre todo en local (21 piezas), provincia (17 piezas), sucesos (8 piezas).\n\nLos conceptos con más piezas relacionadas son: Navidad; Nochebuena; Junta; Castilla · Leon. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
-  "resumen": "La celebración de la Nochebuena y la Navidad en Salamanca ha estado marcada por un notable descenso de las temperaturas, la presencia de bancos de niebla y el paso de una superluna en el cielo salmantino. Las instituciones locales han adaptado los servicios asistenciales, como los menús especiales en el Hospital, mientras que la provincia ha registrado diversos incidentes leves en carreteras y viviendas.\n\nEn el ámbito autonómico, la Junta ha anunciado inversiones para el empleo y mejoras en municipios como Cantagallo y Santa Marta de Tormes. Asimismo, el servicio de emergencias del 112 ha presentado planes de modernización tecnológica mediante la incorporación de inteligencia artificial para la gestión de avisos."
+  "resumen_borrador": "Se han publicado 41 noticias entre el 2026-12-24 y el 2026-12-25. La actividad se ha concentrado sobre todo en local (14 piezas), provincia (11 piezas), sucesos (10 piezas).\n\nLos conceptos con más piezas relacionadas son: Navidad; Nochebuena; Castilla · Leon; Concordia. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
+  "resumen": "Dos personas mayores fueron halladas sin vida en un portal de la calle del Lazarillo de Tormes, un suceso que investiga la policía mientras se analizan las hipótesis de una caída fortuita. La jornada festiva también registró incidentes como agresiones aisladas en la capital y en Béjar, así como una incidencia técnica que obligó a cerrar temporalmente el telesilla de La Covatilla.\n\nEn el plano institucional, las celebraciones navideñas transcurrieron marcadas por los mensajes de concordia de los representantes políticos tras el discurso real, en un contexto donde el análisis demográfico recuerda el alto porcentaje de hogares unipersonales en la provincia. Paralelamente, la Junta de Castilla y León anunció diversas inversiones en materia de fondos de cohesión y el refuerzo de servicios en municipios de la provincia."
 }
