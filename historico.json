@@ -1791,6 +1791,24 @@
         "Ambas son igual de importantes y deben abordarse conjuntamente": 1
       },
       "total_votos": 7
+    },
+    {
+      "id": "cine-penaranda-2026",
+      "pregunta": "Peñaranda de Bracamonte ha impulsado un nuevo convenio para garantizar la pervivencia del cine. ¿Considera que la inversión municipal en la continuidad de servicios culturales como el cine es una prioridad para los pueblos de la provincia?",
+      "opciones": [
+        "Sí, es esencial para la vida cultural y el ocio local.",
+        "No, hay otras prioridades más urgentes para los vecinos.",
+        "Es importante, pero debería autofinanciarse.",
+        "No tengo suficiente información."
+      ],
+      "basado_en": "eventos.json",
+      "fecha_creacion": "2026-11-14",
+      "fecha_archivado": "2026-12-27",
+      "resultados": {
+        "Es importante, pero debería autofinanciarse.": 1,
+        "No, hay otras prioridades más urgentes para los vecinos.": 1
+      },
+      "total_votos": 2
     }
   ]
 }
