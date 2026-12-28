@@ -1,9 +1,9 @@
 {
   "url_base": "https://www.salamanca24horas.com",
-  "generado_en": "2026-12-27T05:45:35+00:00",
+  "generado_en": "2026-12-28T05:45:35+00:00",
   "periodo_cubierto": {
-    "desde": "2026-12-25",
-    "hasta": "2026-12-26"
+    "desde": "2026-12-26",
+    "hasta": "2026-12-27"
   },
   "total_urls_analizadas": 40,
   "secciones_excluidas": [
@@ -14,33 +14,37 @@
   "nota_cobertura": "El análisis cubre únicamente las URLs presentes en el sitemap en el momento de la consulta (excluyendo, si se indicó, las secciones filtradas). Si el sitemap es incremental o 'rolling', el periodo real puede ser más corto que el solicitado — revisa 'periodo_cubierto' para confirmarlo.",
   "por_seccion": [
     [
+      "local",
+      13
+    ],
+    [
       "sucesos",
-      14
+      11
     ],
     [
       "provincia",
-      12
-    ],
-    [
-      "local",
-      9
+      8
     ],
     [
       "nacional",
       4
     ],
     [
+      "deportes",
+      2
+    ],
+    [
       "castilla-y-leon",
+      1
+    ],
+    [
+      "sociedad",
       1
     ]
   ],
   "por_subseccion": [
     [
       "provincia/bejar",
-      4
-    ],
-    [
-      "provincia/la-armuna",
       3
     ],
     [
@@ -48,11 +52,11 @@
       2
     ],
     [
-      "provincia/guijuelo",
-      1
+      "provincia/la-armuna",
+      2
     ],
     [
-      "provincia/comarca-de-salamanca",
+      "provincia/penaranda-las-villas",
       1
     ]
   ],
@@ -64,81 +68,63 @@
   ],
   "heatmap_calendario": [
     {
-      "fecha": "2026-12-25",
-      "total": 19,
-      "sucesos": 6,
-      "provincia": 8,
-      "local": 4,
-      "nacional": 0,
-      "castilla-y-leon": 1
-    },
-    {
       "fecha": "2026-12-26",
       "total": 21,
+      "local": 5,
       "sucesos": 8,
       "provincia": 4,
-      "local": 5,
       "nacional": 4,
-      "castilla-y-leon": 0
+      "deportes": 0,
+      "castilla-y-leon": 0,
+      "sociedad": 0
+    },
+    {
+      "fecha": "2026-12-27",
+      "total": 19,
+      "local": 8,
+      "sucesos": 3,
+      "provincia": 4,
+      "nacional": 0,
+      "deportes": 2,
+      "castilla-y-leon": 1,
+      "sociedad": 1
     }
   ],
   "conceptos_destacados": [
     {
-      "concepto": "Navidad y tradiciones navideñas",
-      "piezas": 5,
-      "seccion_principal": "local",
-      "desde": "2026-12-25",
-      "hasta": "2026-12-26",
-      "ejemplos_redactados": [
-        "Los niños de Salamanca se despertaron con la visita de Papá Noel y árboles repletos de regalos en el inicio de las fiestas.",
-        "Las autoridades retiraron de la venta dos duendes decorativos de Navidad por riesgo de explosión."
-      ]
-    },
-    {
-      "concepto": "Sucesos y seguridad ciudadana",
-      "piezas": 4,
-      "seccion_principal": "sucesos",
-      "desde": "2026-12-25",
-      "hasta": "2026-12-26",
-      "ejemplos_redactados": [
-        "Al menos dos personas resultaron detenidas en la Plaza Mayor tras una pelea en la que participaron más de 15 personas.",
-        "La Policía investiga la muerte de dos personas mayores cuyos cuerpos fueron hallados sin vida en el portal de un edificio."
-      ]
-    },
-    {
-      "concepto": "La Covatilla y la estación de esquí",
+      "concepto": "San Silvestre Salmantina",
       "piezas": 3,
-      "seccion_principal": "provincia",
-      "desde": "2026-12-25",
-      "hasta": "2026-12-26",
+      "seccion_principal": "deportes",
+      "desde": "2026-12-26",
+      "hasta": "2026-12-27",
       "ejemplos_redactados": [
-        "La estación de esquí de La Covatilla mantuvo cerrado su telesilla tras detectar una avería eléctrica imprevista.",
-        "El recinto abrió inicialmente con cielos despejados y el remonte preparado para el uso de los visitantes durante la jornada navideña."
+        "Javier Guerra y Ángela Viciosa se imponen en una San Silvestre Salmantina de récord con 7.227 participantes.",
+        "Salamanca despide el año con una carrera San Silvestre repleta de novedades."
       ]
     },
     {
-      "concepto": "Béjar y comarca",
+      "concepto": "Sucesos y desapariciones en la capital",
       "piezas": 3,
       "seccion_principal": "sucesos",
-      "desde": "2026-12-25",
-      "hasta": "2026-12-26",
+      "desde": "2026-12-26",
+      "hasta": "2026-12-27",
       "ejemplos_redactados": [
-        "Un hombre tuvo que ser atendido e intoxicado por monóxido de carbono en una vivienda de Béjar.",
-        "La Navidad dejó dos agresiones a primera hora en la provincia, una de ellas registrada en Salamanca capital y la otra en Béjar."
+        "Buscan a un hombre de 74 años desaparecido en Salamanca capital.",
+        "Un accidente con varios coches implicados deja a un motorista herido en Salamanca capital."
       ]
     },
     {
-      "concepto": "Accidentes e incidencias en carretera",
-      "piezas": 3,
+      "concepto": "Incidencias por el frío y la nieve",
+      "piezas": 2,
       "seccion_principal": "sucesos",
-      "desde": "2026-12-25",
+      "desde": "2026-12-26",
       "hasta": "2026-12-26",
       "ejemplos_redactados": [
-        "Un motorista resultó herido tras colisionar en un accidente con varios vehículos implicados en Salamanca capital.",
-        "Las placas de hielo en la calzada provocaron la caída y evacuación en helicóptero de otro motorista en Serradilla del Llano."
+        "Un motorista resulta herido tras sufrir una caída por el hielo en Serradilla del Llano.",
+        "El frío deja una estampa invernal en Ciudad Rodrigo, que amanece cubierta por un manto blanco."
       ]
     }
   ],
-  "resumen_borrador": "Se han publicado 40 noticias entre el 2026-12-25 y el 2026-12-26. La actividad se ha concentrado sobre todo en sucesos (14 piezas), provincia (12 piezas), local (9 piezas).\n\nLos conceptos con más piezas relacionadas son: Navidad; Personas; Covatilla · Telesilla; Bejar. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
-  "resumen": "La investigación sobre la muerte de dos personas mayores halladas en un portal de la calle Lazarillo de Tormes centra la atención de la crónica de sucesos en Salamanca. Las incidencias de seguridad también se trasladaron a la Plaza Mayor con una pelea multitudinaria que se saldó con al menos dos detenidos.\n\nEn el ámbito de los servicios y la provincia, la estación de esquí de La Covatilla sufrió una avería eléctrica que obligó a mantener cerrado su telesilla tras su apertura inicial. Por su parte, la red viaria y los accesos a la capital registraron complicaciones puntuales debido a los primeros efectos del frío y la niebla invernal en las carreteras salmantinas."
+  "resumen_borrador": "Se han publicado 40 noticias entre el 2026-12-26 y el 2026-12-27. La actividad se ha concentrado sobre todo en local (13 piezas), sucesos (11 piezas), provincia (8 piezas).\n\nLos conceptos con más piezas relacionadas son: Menos; San; Capital; Accidente · Herido. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
+  "resumen": "La ciudad de Salamanca ha despedido el año deportivo con una nueva edición de la San Silvestre Salmantina, que ha reunido a 7.227 participantes bajo la victoria de Javier Guerra y Ángela Viciosa. El evento atlético ha centrado la atención del fin de año junto a los preparativos de las tradicionales citas navideñas en la provincia.\n\nEn el apartado de sucesos, los cuerpos de emergencia han intervenido en varios accidentes viales condicionados por la meteorología adversa, destacando la caída de un motorista por hielo en Serradilla del Llano y diversas colisiones en la capital. Asimismo, continúa la búsqueda de un hombre de 74 años desaparecido en Salamanca y se han registrado altercados nocturnos en el centro urbano."
 }

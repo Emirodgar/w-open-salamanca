@@ -1809,6 +1809,24 @@
         "No, hay otras prioridades más urgentes para los vecinos.": 1
       },
       "total_votos": 2
+    },
+    {
+      "id": "perfumerias-avenida-perspectivas-2026",
+      "pregunta": "Ante el exigente calendario y los problemas de lesiones que afronta Perfumerías Avenida, ¿cómo valora las perspectivas del equipo para la actual temporada?",
+      "opciones": [
+        "Optimistas, superarán los desafíos",
+        "Preocupantes, la temporada será difícil",
+        "Dependerá de la recuperación de las lesiones",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-20",
+      "fecha_archivado": "2026-12-28",
+      "resultados": {
+        "Optimistas, superarán los desafíos": 1,
+        "Preocupantes, la temporada será difícil": 1
+      },
+      "total_votos": 2
     }
   ]
 }
