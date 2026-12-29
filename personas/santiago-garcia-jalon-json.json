@@ -1,0 +1,5 @@
+---
+permalink: personas/santiago-garcia-jalon.json
+sitemap: false
+---
+{{ site.data.personas["santiago-garcia-jalon"] | jsonify }}

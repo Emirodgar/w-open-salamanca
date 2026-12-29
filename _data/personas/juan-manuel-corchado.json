@@ -4,42 +4,59 @@
   "nombre_habitual": "Juan Manuel Corchado",
   "nombre_completo": "Juan Manuel Corchado Rodríguez",
   "tipo": "institucional",
-  "actualizado": "2026-11-27",
-  "actualizado_texto": "27 de noviembre de 2026",
-  "estado_ficha": "borrador: datos limitados a fuentes abiertas; pendiente de contrastar con la biografía institucional completa",
+  "actualizado": "2026-12-29",
+  "actualizado_texto": "29 de diciembre de 2026",
+  "estado_ficha": "contrastada con la USAL, el BOE, ORCID y prensa; los puntos abiertos figuran en «Qué no está verificado»",
   "licencia": "CC BY 4.0",
   "sameas": [
     "https://www.usal.es/rector",
     "https://es.wikipedia.org/wiki/Juan_Manuel_Corchado",
-    "https://www.wikidata.org/wiki/Q58362131"
+    "https://www.wikidata.org/wiki/Q58362131",
+    "https://orcid.org/0000-0002-2829-1829"
+  ],
+  "alumni_of": [
+    "University of the West of Scotland",
+    "Universidad de Salamanca"
   ],
   "cargo_actual": {
     "cargo": "Rector",
     "organizacion": "Universidad de Salamanca",
     "organizacion_url": "https://www.usal.es/",
-    "desde": "2024"
+    "desde": "mayo de 2024"
   },
-  "resumen": "Juan Manuel Corchado Rodríguez es el rector de la Universidad de Salamanca (USAL), cargo que ocupa desde 2024 según Wikipedia. Es catedrático de la USAL y dirige el grupo de investigación BISITE. La web oficial de la universidad lo identifica como rector a 27 de noviembre de 2026.",
+  "resumen": "Juan Manuel Corchado Rodríguez es el rector de la Universidad de Salamanca (USAL) desde mayo de 2024. Ganó las elecciones del 7 de mayo como único candidato, con el 61,07 % de los votos emitidos, y la Junta lo nombró el 16 de mayo para un mandato de seis años. Es catedrático de Ciencias de la Computación e Inteligencia Artificial y dirige el grupo BISITE. En 2024 sus prácticas de publicación y citación fueron cuestionadas por el Comité Español de Ética de la Investigación; él niega las acusaciones.",
   "rapida": [
     {
       "k": "Cargo",
       "v": "Rector de la Universidad de Salamanca"
     },
     {
-      "k": "Desde",
-      "v": "2024 (año según Wikipedia; fecha exacta pendiente de fuente oficial)"
+      "k": "Elección",
+      "v": "7 de mayo de 2024, único candidato, 61,07 % de los votos emitidos"
     },
     {
-      "k": "Institución",
-      "v": "Universidad de Salamanca"
+      "k": "Nombramiento",
+      "v": "Acuerdo 17/2024, de 16 de mayo, de la Junta de Castilla y León (BOCYL n.º 95, de 17 de mayo de 2024)"
+    },
+    {
+      "k": "Acto de toma de posesión",
+      "v": "31 de mayo de 2024, Paraninfo de las Escuelas Mayores"
+    },
+    {
+      "k": "Mandato",
+      "v": "Seis años, sin posibilidad de prórroga según la LOSU; terminaría en 2030"
     },
     {
       "k": "Puesto académico",
-      "v": "Catedrático de la USAL desde el 18 de noviembre de 2010 (Wikipedia)"
+      "v": "Catedrático de Ciencias de la Computación e Inteligencia Artificial"
     },
     {
       "k": "Grupo de investigación",
-      "v": "BISITE (Bioinformática, Sistemas Inteligentes y Tecnologías de la Educación)"
+      "v": "BISITE (Bioinformática, Sistemas Inteligentes y Tecnología Educativa), que impulsó en 2000"
+    },
+    {
+      "k": "ORCID",
+      "v": "0000-0002-2829-1829"
     },
     {
       "k": "Web oficial",
@@ -48,33 +65,194 @@
   ],
   "trayectoria": [
     {
+      "fecha": "21 de diciembre de 2026",
+      "hito": "Balance del año y proyectos",
+      "detalle": "Cita entre los proyectos en marcha o en estudio un nuevo campus, una nueva facultad y un hospital veterinario, además de la expansión internacional.",
+      "fuente": {
+        "t": "El Español: balance de 2026 del rector",
+        "u": "https://www.elespanol.com/castilla-y-leon/region/salamanca/20261221/corchado-anuncia-hospital-veterinario-nuevo-campus-usal-hace-balance-alumnos-nunca/1003744502330_0.html"
+      }
+    },
+    {
+      "fecha": "Diciembre de 2026",
+      "hito": "Acuerdo con una universidad de Ciudad del Cabo",
+      "detalle": "Firma durante un viaje a Sudáfrica un acuerdo que contempla intercambios, codirección de tesis y propuestas conjuntas de investigación.",
+      "fuente": {
+        "t": "Salamanca24Horas: acuerdo en Ciudad del Cabo",
+        "u": "https://www.salamanca24horas.com/universidad/corchado-firma-acuerdo-estrategico-primera-universidad-sudafricana-ciudad-cabo"
+      }
+    },
+    {
+      "fecha": "24 de noviembre de 2026",
+      "hito": "Distinción Foro RRHH Salamanca",
+      "detalle": "Recibe la primera edición de este reconocimiento, entregado en el salón de actos de Unicaja.",
+      "fuente": {
+        "t": "SALAMANCArtv AL DÍA: Distinción Foro RRHH",
+        "u": "https://salamancartvaldia.es/noticia/2026-11-25-juan-manuel-corchado-recibe-la-distincion-foro-rrhh-salamanca-401476"
+      }
+    },
+    {
+      "fecha": "Septiembre de 2026",
+      "hito": "Datos de matrícula del curso 2026-2027",
+      "detalle": "Comunica 23.260 matriculados en grado, cerca de un 1 % más, y prevé superar los 32.000 estudiantes en total. Son cifras provisionales, con la matrícula abierta.",
+      "fuente": {
+        "t": "Tribuna de Salamanca: matrícula del curso 2026-2027",
+        "u": "https://www.tribunasalamanca.com/noticias/459567/corchado-presume-del-crecimiento-en-alumnos-de-la-usal-mantendra-la-senda-de-crecimiento"
+      }
+    },
+    {
       "fecha": "15 de abril de 2026",
       "hito": "Anuncio de nuevos espacios de emprendimiento tecnológico",
-      "detalle": "En el Salamanca Tech Summit 2026 el rector anunció un vivero de empresas y dos bioincubadoras tecnológicas, además de espacios para empresas de inteligencia artificial y computación cuántica y una bioincubadora veterinaria.",
+      "detalle": "En la presentación del Salamanca Tech Summit 2026 anunció un vivero de empresas y dos bioincubadoras tecnológicas, además de espacios para empresas de inteligencia artificial y computación cuántica y una bioincubadora veterinaria.",
       "fuente": {
         "t": "El Español: el rector anuncia el Salamanca Tech Summit y nuevas bioincubadoras",
         "u": "https://www.elespanol.com/castilla-y-leon/region/salamanca/20260415/rector-usal-anuncia-salamanca-tech-summit-creacion-nuevas-bioincubadoras-tecnologicas/1003744207700_0.html"
       }
     },
     {
-      "fecha": "2024",
-      "hito": "Elección como rector",
-      "detalle": "Es elegido rector de la Universidad de Salamanca tras la dimisión de Ricardo Rivero, según Wikipedia.",
+      "fecha": "31 de mayo de 2024",
+      "hito": "Acto solemne de toma de posesión",
+      "detalle": "Recibe los atributos rectorales del rector en funciones, David Díez, en un acto presidido por el presidente de la Junta, Alfonso Fernández Mañueco. Anuncia la adaptación de los Estatutos a la LOSU.",
       "fuente": {
-        "t": "Wikipedia: Juan Manuel Corchado",
-        "u": "https://es.wikipedia.org/wiki/Juan_Manuel_Corchado"
+        "t": "Crónica Universitaria: toma de posesión del rector",
+        "u": "https://cronicauniversitaria.es/2024/05/31/manuel-corchado-toma-posesion-como-nuevo-rector-de-la-universidad-de-salamanca/"
       }
     },
     {
-      "fecha": "18 de noviembre de 2010",
-      "hito": "Cátedra en la Universidad de Salamanca",
-      "detalle": "Obtiene plaza de catedrático en la USAL, según Wikipedia.",
+      "fecha": "16 de mayo de 2024",
+      "hito": "Nombramiento como rector",
+      "detalle": "La Junta de Castilla y León lo nombra por el Acuerdo 17/2024, publicado en el BOCYL del día siguiente.",
       "fuente": {
-        "t": "Wikipedia: Juan Manuel Corchado",
-        "u": "https://es.wikipedia.org/wiki/Juan_Manuel_Corchado"
+        "t": "BOE-A-2026-27032: adenda CSIC-USAL que cita el nombramiento",
+        "u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27032"
+      }
+    },
+    {
+      "fecha": "7 de mayo de 2024",
+      "hito": "Elecciones al rectorado",
+      "detalle": "Único candidato, obtiene el 61,07 % de los votos emitidos.",
+      "fuente": {
+        "t": "Comunicación USAL: la Junta nombra a Corchado rector",
+        "u": "https://comunicacion.usal.es/junta-castilla-leon-nombra-juan-manuel-corchado-rector-universidad-salamanca"
+      }
+    },
+    {
+      "fecha": "2013-2017",
+      "hito": "Vicerrector de Investigación y director del Parque Científico",
+      "detalle": "Ocupa ambos cargos en la USAL. La universidad indica además que fue elegido dos veces decano de la Facultad de Ciencias, sin precisar fechas.",
+      "fuente": {
+        "t": "Comunicación USAL: la Junta nombra a Corchado rector",
+        "u": "https://comunicacion.usal.es/junta-castilla-leon-nombra-juan-manuel-corchado-rector-universidad-salamanca"
+      }
+    },
+    {
+      "fecha": "2010",
+      "hito": "Cátedra en la Universidad de Salamanca",
+      "detalle": "Catedrático desde 2010; Wikipedia da como fecha el 18 de noviembre.",
+      "fuente": {
+        "t": "ORCID 0000-0002-2829-1829 (currículo declarado por el propio investigador)",
+        "u": "https://orcid.org/0000-0002-2829-1829"
+      }
+    },
+    {
+      "fecha": "2000",
+      "hito": "Regreso a la USAL y creación de BISITE",
+      "detalle": "Se incorpora como profesor, puesto que mantiene hasta 2010, e impulsa el grupo de investigación BISITE.",
+      "fuente": {
+        "t": "ORCID 0000-0002-2829-1829 (currículo declarado por el propio investigador)",
+        "u": "https://orcid.org/0000-0002-2829-1829"
+      }
+    },
+    {
+      "fecha": "1998-2000",
+      "hito": "Profesor en la Universidad de Vigo",
+      "detalle": "Docencia en el área de computación.",
+      "fuente": {
+        "t": "ORCID 0000-0002-2829-1829 (currículo declarado por el propio investigador)",
+        "u": "https://orcid.org/0000-0002-2829-1829"
+      }
+    },
+    {
+      "fecha": "1993-1998",
+      "hito": "Etapa en el Reino Unido",
+      "detalle": "Programador en el Plymouth Marine Laboratory (1993-1995) y profesor a tiempo parcial y doctorando en la University of the West of Scotland (1995-1998).",
+      "fuente": {
+        "t": "ORCID 0000-0002-2829-1829 (currículo declarado por el propio investigador)",
+        "u": "https://orcid.org/0000-0002-2829-1829"
       }
     }
   ],
+  "formacion": [
+    {
+      "texto": "Doctorado en Inteligencia Artificial, University of the West of Scotland (1997-2000).",
+      "fuente": {
+        "t": "ORCID 0000-0002-2829-1829 (currículo declarado por el propio investigador)",
+        "u": "https://orcid.org/0000-0002-2829-1829"
+      }
+    },
+    {
+      "texto": "Doctorado en Informática, Universidad de Salamanca (1995-1998).",
+      "fuente": {
+        "t": "ORCID 0000-0002-2829-1829 (currículo declarado por el propio investigador)",
+        "u": "https://orcid.org/0000-0002-2829-1829"
+      }
+    },
+    {
+      "texto": "Grado con honores en Ingeniería del Software, University of the West of Scotland (1995), con título español fechado en 1996.",
+      "fuente": {
+        "t": "ORCID 0000-0002-2829-1829 (currículo declarado por el propio investigador)",
+        "u": "https://orcid.org/0000-0002-2829-1829"
+      }
+    }
+  ],
+  "controversia": {
+    "titulo": "Controversia sobre sus prácticas de publicación y citación (2024)",
+    "intro": "Resumen cronológico de lo publicado, con la posición de cada parte. No se ha localizado ninguna resolución posterior a 2024 que cierre el asunto.",
+    "items": [
+      {
+        "texto": "11 de junio de 2024: el Comité Español de Ética de la Investigación pide a la USAL una verificación «exhaustiva e independiente», tras las informaciones de El País, al considerar que el rector podría haber vulnerado las buenas prácticas científicas.",
+        "fuente": {
+          "t": "EFE en Infobae: informe de la comisión externa",
+          "u": "https://www.infobae.com/espana/agencias/2024/09/09/el-informe-sobre-el-rector-de-la-universidad-de-salamanca-aprueba-sus-autocitas/"
+        }
+      },
+      {
+        "texto": "9 de septiembre de 2024: se conoce el informe de la comisión externa designada por la USAL y coordinada por Salvador Rus Rufino. Concluye que las autocitas en Web of Science y Scopus están en umbrales adecuados. También constata que una petición del rector sobre su documentación en el repositorio GREDOS no siguió el cauce formal.",
+        "fuente": {
+          "t": "EFE en Infobae: informe de la comisión externa",
+          "u": "https://www.infobae.com/espana/agencias/2024/09/09/el-informe-sobre-el-rector-de-la-universidad-de-salamanca-aprueba-sus-autocitas/"
+        }
+      },
+      {
+        "texto": "18 de septiembre de 2024: el Comité rechaza ese informe porque «no responde a las verificaciones solicitadas» y reitera su petición. Dos días después, el rector responde que para él es «un tema pasado» y que respeta la opinión de la comisión.",
+        "fuente": {
+          "t": "elDiario.es: el Comité rechaza el informe y respuesta del rector",
+          "u": "https://www.eldiario.es/castilla-y-leon/sociedad/rector-universidad-salamanca-desoye-solicitud-nueva-investigacion_1_11670770.html"
+        }
+      },
+      {
+        "texto": "30 de septiembre de 2024: el rector publica un documento de 55 páginas. Sostiene que sufre una «campaña de difamación sistemática», que no tuvo posibilidad de contradicción ante el Comité y que ha sido víctima de suplantación de identidad en redes académicas.",
+        "fuente": {
+          "t": "Tribuna de Salamanca: informe de 55 páginas del rector",
+          "u": "https://www.tribunasalamanca.com/noticias/380845/corchado-presenta-un-informe-de-55-paginas-para-defender-su-honor-personal-y-el-prestigio-de-la-usal"
+        }
+      },
+      {
+        "texto": "Octubre de 2024: Springer Nature confirma que 75 artículos deben ser retractados por dudas sobre el manejo editorial, las citas y conflictos de interés no declarados. Son trabajos vinculados al rector y a su entorno. En las notas ya publicadas consta el desacuerdo de Corchado con la retirada de varios capítulos.",
+        "fuente": {
+          "t": "elDiario.es: Springer Nature y los 75 artículos",
+          "u": "https://www.eldiario.es/castilla-y-leon/sociedad/editorial-nature-retira-75-articulos-rector-usal-no-confia-resultados-conclusiones_1_11738191.html"
+        }
+      },
+      {
+        "texto": "26 de octubre de 2024: un recuento independiente localiza 26 retractaciones ya publicadas en SpringerLink.",
+        "fuente": {
+          "t": "La Ciencia de la Mula Francis: recuento de retractaciones publicadas",
+          "u": "https://francis.naukas.com/2024/10/26/los-articulos-retirados-en-springer-nature-del-caso-salamanca/"
+        }
+      }
+    ]
+  },
   "vinculos": [
     {
       "tipo": "Organización",
@@ -85,6 +263,22 @@
         "t": "Universidad de Salamanca: rector",
         "u": "https://www.usal.es/rector"
       }
+    },
+    {
+      "tipo": "Organización",
+      "nombre": "AIR Institute",
+      "detalle": "Centro tecnológico cuya creación impulsó y que presidía en mayo de 2024, según la USAL.",
+      "url_interna": "",
+      "fuente": {
+        "t": "Comunicación USAL: la Junta nombra a Corchado rector",
+        "u": "https://comunicacion.usal.es/junta-castilla-leon-nombra-juan-manuel-corchado-rector-universidad-salamanca"
+      }
+    },
+    {
+      "tipo": "Persona",
+      "nombre": "Santiago García-Jalón",
+      "detalle": "Rector de la Universidad Pontificia de Salamanca.",
+      "url_interna": "/personas/santiago-garcia-jalon"
     },
     {
       "tipo": "Dataset",
@@ -106,27 +300,33 @@
     }
   ],
   "no_verificado": [
-    "Fecha exacta de toma de posesión como rector: Wikipedia solo indica 2024 y cita un reportaje de El País que no se ha abierto.",
-    "Formación académica (licenciatura y doctorados): consta solo en Wikipedia, no en una biografía institucional abierta.",
-    "Cargos anteriores en la USAL (decano de Ciencias, vicerrector de Investigación y Transferencia): sin fechas verificadas.",
-    "Cifras de producción científica y citas: no contrastadas con Scopus u otras bases."
+    "Estado actual de las 75 retractaciones y cuántas corresponden a trabajos firmados por el rector: las fuentes abiertas son de octubre de 2024.",
+    "Archivo judicial, en abril de 2025, de una denuncia del rector por el contenido de su biografía en Wikipedia: lo recoge Wikipedia citando a El País, cuyo artículo no se ha podido abrir.",
+    "Fechas de sus dos mandatos como decano de la Facultad de Ciencias.",
+    "Si mantiene la presidencia de AIR Institute y los demás cargos externos que la USAL enumeraba en mayo de 2024.",
+    "Formación y puestos anteriores a 2013: proceden de su perfil ORCID, que rellena el propio investigador.",
+    "Cifras totales de publicaciones y citas: no se publican aquí porque varían según la base de datos y están afectadas por la controversia."
   ],
   "faq": [
     {
       "q": "¿Quién es el rector de la Universidad de Salamanca?",
-      "a": "Juan Manuel Corchado Rodríguez. La web oficial de la USAL lo identifica como rector y las noticias de 2026 lo recogen en ese cargo."
+      "a": "Juan Manuel Corchado Rodríguez, catedrático de Ciencias de la Computación e Inteligencia Artificial. La USAL lo identifica como rector a 29 de diciembre de 2026."
     },
     {
-      "q": "¿Desde cuándo es rector?",
-      "a": "Desde 2024, según Wikipedia, tras la dimisión del rector anterior, Ricardo Rivero. La fecha exacta no se ha contrastado con una fuente oficial."
+      "q": "¿Desde cuándo es rector y hasta cuándo?",
+      "a": "Fue nombrado el 16 de mayo de 2024 y el acto de toma de posesión se celebró el 31 de mayo. El mandato es de seis años, por lo que terminaría en 2030."
     },
     {
-      "q": "¿A qué se dedica como investigador?",
-      "a": "Es catedrático de la USAL y dirige el grupo BISITE, según Wikipedia."
+      "q": "¿Con qué resultado fue elegido?",
+      "a": "Fue el único candidato en las elecciones del 7 de mayo de 2024 y obtuvo el 61,07 % de los votos emitidos."
     },
     {
-      "q": "¿Qué ha anunciado en 2026?",
-      "a": "En abril de 2026 anunció un vivero de empresas y dos bioincubadoras tecnológicas durante el Salamanca Tech Summit."
+      "q": "¿Qué cargos tuvo antes en la USAL?",
+      "a": "Fue vicerrector de Investigación y director del Parque Científico entre 2013 y 2017, y decano de la Facultad de Ciencias, elegido dos veces."
+    },
+    {
+      "q": "¿Por qué se cuestionaron sus publicaciones?",
+      "a": "En 2024 el Comité Español de Ética de la Investigación pidió verificar sus prácticas de publicación y citación, y Springer Nature anunció la retractación de 75 artículos vinculados a él y a su entorno. Una comisión externa designada por la USAL consideró adecuadas sus autocitas, pero el Comité rechazó ese informe. El rector niega las acusaciones y habla de una campaña de difamación."
     }
   ],
   "fuentes": [
@@ -135,12 +335,64 @@
       "u": "https://www.usal.es/rector"
     },
     {
-      "t": "Wikipedia: Juan Manuel Corchado",
-      "u": "https://es.wikipedia.org/wiki/Juan_Manuel_Corchado"
+      "t": "Comunicación USAL: la Junta nombra a Corchado rector",
+      "u": "https://comunicacion.usal.es/junta-castilla-leon-nombra-juan-manuel-corchado-rector-universidad-salamanca"
+    },
+    {
+      "t": "BOE-A-2026-27032: adenda CSIC-USAL que cita el nombramiento",
+      "u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27032"
+    },
+    {
+      "t": "Crónica Universitaria: toma de posesión del rector",
+      "u": "https://cronicauniversitaria.es/2024/05/31/manuel-corchado-toma-posesion-como-nuevo-rector-de-la-universidad-de-salamanca/"
+    },
+    {
+      "t": "ORCID 0000-0002-2829-1829 (currículo declarado por el propio investigador)",
+      "u": "https://orcid.org/0000-0002-2829-1829"
+    },
+    {
+      "t": "El Español: balance de 2026 del rector",
+      "u": "https://www.elespanol.com/castilla-y-leon/region/salamanca/20261221/corchado-anuncia-hospital-veterinario-nuevo-campus-usal-hace-balance-alumnos-nunca/1003744502330_0.html"
+    },
+    {
+      "t": "Salamanca24Horas: acuerdo en Ciudad del Cabo",
+      "u": "https://www.salamanca24horas.com/universidad/corchado-firma-acuerdo-estrategico-primera-universidad-sudafricana-ciudad-cabo"
+    },
+    {
+      "t": "SALAMANCArtv AL DÍA: Distinción Foro RRHH",
+      "u": "https://salamancartvaldia.es/noticia/2026-11-25-juan-manuel-corchado-recibe-la-distincion-foro-rrhh-salamanca-401476"
+    },
+    {
+      "t": "Tribuna de Salamanca: matrícula del curso 2026-2027",
+      "u": "https://www.tribunasalamanca.com/noticias/459567/corchado-presume-del-crecimiento-en-alumnos-de-la-usal-mantendra-la-senda-de-crecimiento"
     },
     {
       "t": "El Español: el rector anuncia el Salamanca Tech Summit y nuevas bioincubadoras",
       "u": "https://www.elespanol.com/castilla-y-leon/region/salamanca/20260415/rector-usal-anuncia-salamanca-tech-summit-creacion-nuevas-bioincubadoras-tecnologicas/1003744207700_0.html"
+    },
+    {
+      "t": "EFE en Infobae: informe de la comisión externa",
+      "u": "https://www.infobae.com/espana/agencias/2024/09/09/el-informe-sobre-el-rector-de-la-universidad-de-salamanca-aprueba-sus-autocitas/"
+    },
+    {
+      "t": "elDiario.es: el Comité rechaza el informe y respuesta del rector",
+      "u": "https://www.eldiario.es/castilla-y-leon/sociedad/rector-universidad-salamanca-desoye-solicitud-nueva-investigacion_1_11670770.html"
+    },
+    {
+      "t": "Tribuna de Salamanca: informe de 55 páginas del rector",
+      "u": "https://www.tribunasalamanca.com/noticias/380845/corchado-presenta-un-informe-de-55-paginas-para-defender-su-honor-personal-y-el-prestigio-de-la-usal"
+    },
+    {
+      "t": "elDiario.es: Springer Nature y los 75 artículos",
+      "u": "https://www.eldiario.es/castilla-y-leon/sociedad/editorial-nature-retira-75-articulos-rector-usal-no-confia-resultados-conclusiones_1_11738191.html"
+    },
+    {
+      "t": "La Ciencia de la Mula Francis: recuento de retractaciones publicadas",
+      "u": "https://francis.naukas.com/2024/10/26/los-articulos-retirados-en-springer-nature-del-caso-salamanca/"
+    },
+    {
+      "t": "Wikipedia: Juan Manuel Corchado",
+      "u": "https://es.wikipedia.org/wiki/Juan_Manuel_Corchado"
     },
     {
       "t": "Wikidata: Q58362131",

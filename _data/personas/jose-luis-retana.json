@@ -114,6 +114,16 @@
       }
     },
     {
+      "tipo": "Organización",
+      "nombre": "Universidad Pontificia de Salamanca",
+      "detalle": "Gran canciller de la universidad, que dirige el rector Santiago García-Jalón.",
+      "url_interna": "/personas/santiago-garcia-jalon",
+      "fuente": {
+        "t": "UPSA: toma de posesión del rector",
+        "u": "https://www.upsa.es/actualidad/santiago-garcia-jalon-apela-a-la-funcion-identitaria-de-las-universidades-catolicas-en-su-toma-de-posesion-como-rector-magnifico"
+      }
+    },
+    {
       "tipo": "Dataset",
       "nombre": "Centros universitarios de Salamanca",
       "detalle": "Incluye la Universidad Pontificia de Salamanca, donde cursó Teología.",

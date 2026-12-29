@@ -44,6 +44,34 @@ layout: default
         {%- endfor %}
       </ol>
 
+      {%- if p.formacion %}
+      <h2>Formación</h2>
+      <ul>
+        {%- for i in p.formacion %}
+        <li>{{ i.texto }} <span class="fu">Fuente: <a href="{{ i.fuente.u }}" rel="nofollow noopener">{{ i.fuente.t }}</a></span></li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+
+      {%- if p.publicaciones %}
+      <h2>Libros destacados</h2>
+      <ul>
+        {%- for i in p.publicaciones %}
+        <li>{{ i.texto }} <span class="fu">Fuente: <a href="{{ i.fuente.u }}" rel="nofollow noopener">{{ i.fuente.t }}</a></span></li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+
+      {%- if p.controversia %}
+      <h2>{{ p.controversia.titulo }}</h2>
+      <p>{{ p.controversia.intro }}</p>
+      <ul>
+        {%- for i in p.controversia.items %}
+        <li>{{ i.texto }} <span class="fu">Fuente: <a href="{{ i.fuente.u }}" rel="nofollow noopener">{{ i.fuente.t }}</a></span></li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+
       {%- if p.vinculos.size > 0 %}
       <h2>Organizaciones y datos relacionados</h2>
       <ul>
@@ -88,6 +116,7 @@ layout: default
       "jobTitle": {{ p.cargo_actual.cargo | jsonify }},
       "description": {{ p.resumen | jsonify }},
       "worksFor": { "@type": "Organization", "name": {{ p.cargo_actual.organizacion | jsonify }}{% if p.cargo_actual.organizacion_url and p.cargo_actual.organizacion_url != "" %}, "url": {{ p.cargo_actual.organizacion_url | jsonify }}{% endif %} },
+      {% if p.alumni_of %}"alumniOf": [{% for a in p.alumni_of %}{ "@type": "CollegeOrUniversity", "name": {{ a | jsonify }} }{% unless forloop.last %}, {% endunless %}{% endfor %}],{% endif %}
       "url": {{ canon | jsonify }},
       "sameAs": [{% for s in p.sameas %}{{ s | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}],
       "mainEntityOfPage": { "@id": {{ canon | jsonify }} }
