@@ -1827,6 +1827,60 @@
         "Preocupantes, la temporada será difícil": 1
       },
       "total_votos": 2
+    },
+    {
+      "id": "conmemoraciones-25n-salamanca-2026",
+      "pregunta": "Ante la notable repercusión de las conmemoraciones del 25N en Salamanca, ¿cree que estos actos son efectivos para concienciar y combatir la violencia machista en la provincia?",
+      "opciones": [
+        "Sí, son fundamentales para la concienciación",
+        "No, su impacto es limitado",
+        "Son un paso, pero se necesitan más acciones",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-26",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "Sí, son fundamentales para la concienciación": 1,
+        "No tengo suficiente información": 1
+      },
+      "total_votos": 2
+    },
+    {
+      "id": "unionistas-derrota-2026",
+      "pregunta": "Tras la reciente derrota de Unionistas de Salamanca ante el Barakaldo, ¿cree que el equipo logrará revertir la situación en los próximos encuentros?",
+      "opciones": [
+        "Sí, el equipo tiene capacidad de reacción.",
+        "No, la dinámica es preocupante.",
+        "Es incierto, dependerá de ajustes tácticos.",
+        "No tengo suficiente información."
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-23",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "No, la dinámica es preocupante.": 1,
+        "Sí, el equipo tiene capacidad de reacción.": 1
+      },
+      "total_votos": 2
+    },
+    {
+      "id": "controles-alcoholemia-drogas-salamanca-2026",
+      "pregunta": "Ante los recientes positivos por alcoholemia y drogas registrados en Salamanca, ¿considera que las autoridades deberían intensificar los controles para mejorar la seguridad vial y ciudadana en la capital?",
+      "opciones": [
+        "Sí, es fundamental para la seguridad de todos.",
+        "No, los controles actuales son suficientes.",
+        "Debería centrarse más en la concienciación que en la represión.",
+        "No tengo suficiente información."
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-30",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "Sí, es fundamental para la seguridad de todos.": 1,
+        "Debería centrarse más en la concienciación que en la represión.": 1
+      },
+      "total_votos": 2
     }
   ]
 }

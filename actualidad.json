@@ -1,11 +1,11 @@
 {
   "url_base": "https://www.salamanca24horas.com",
-  "generado_en": "2026-12-28T05:45:35+00:00",
+  "generado_en": "2026-12-29T05:45:47+00:00",
   "periodo_cubierto": {
-    "desde": "2026-12-26",
-    "hasta": "2026-12-27"
+    "desde": "2026-12-27",
+    "hasta": "2026-12-28"
   },
-  "total_urls_analizadas": 40,
+  "total_urls_analizadas": 45,
   "secciones_excluidas": [
     "esquelas",
     "opinion",
@@ -15,23 +15,27 @@
   "por_seccion": [
     [
       "local",
-      13
-    ],
-    [
-      "sucesos",
-      11
+      19
     ],
     [
       "provincia",
+      10
+    ],
+    [
+      "sucesos",
       8
     ],
     [
-      "nacional",
-      4
+      "deportes",
+      3
     ],
     [
-      "deportes",
+      "campo",
       2
+    ],
+    [
+      "cultura",
+      1
     ],
     [
       "castilla-y-leon",
@@ -44,87 +48,108 @@
   ],
   "por_subseccion": [
     [
+      "provincia/comarca-de-salamanca",
+      2
+    ],
+    [
       "provincia/bejar",
-      3
-    ],
-    [
-      "provincia/ciudad-rodrigo",
       2
     ],
     [
-      "provincia/la-armuna",
-      2
+      "provincia/ledesma-campo-charro",
+      1
+    ],
+    [
+      "provincia/alba-de-tormes",
+      1
     ],
     [
       "provincia/penaranda-las-villas",
+      1
+    ],
+    [
+      "provincia/ciudad-rodrigo",
       1
     ]
   ],
   "por_tipo_contenido": [
     [
       "noticia",
-      40
+      45
     ]
   ],
   "heatmap_calendario": [
     {
-      "fecha": "2026-12-26",
-      "total": 21,
-      "local": 5,
-      "sucesos": 8,
-      "provincia": 4,
-      "nacional": 4,
-      "deportes": 0,
-      "castilla-y-leon": 0,
-      "sociedad": 0
-    },
-    {
       "fecha": "2026-12-27",
       "total": 19,
       "local": 8,
-      "sucesos": 3,
       "provincia": 4,
-      "nacional": 0,
+      "sucesos": 3,
       "deportes": 2,
+      "campo": 0,
+      "cultura": 0,
       "castilla-y-leon": 1,
       "sociedad": 1
+    },
+    {
+      "fecha": "2026-12-28",
+      "total": 26,
+      "local": 11,
+      "provincia": 6,
+      "sucesos": 5,
+      "deportes": 1,
+      "campo": 2,
+      "cultura": 1,
+      "castilla-y-leon": 0,
+      "sociedad": 0
     }
   ],
   "conceptos_destacados": [
     {
-      "concepto": "San Silvestre Salmantina",
+      "concepto": "Bono Alquiler Joven y Vivienda",
       "piezas": 3,
-      "seccion_principal": "deportes",
-      "desde": "2026-12-26",
-      "hasta": "2026-12-27",
+      "seccion_principal": "local",
+      "desde": "2026-12-27",
+      "hasta": "2026-12-28",
       "ejemplos_redactados": [
-        "Javier Guerra y Ángela Viciosa se imponen en una San Silvestre Salmantina de récord con 7.227 participantes.",
-        "Salamanca despide el año con una carrera San Silvestre repleta de novedades."
+        "La Junta de Castilla y León ha abierto el plazo de solicitud para el Bono Alquiler Joven, dotado con 14,5 millones de euros.",
+        "El municipio de Santa Marta ha puesto en marcha una nueva iniciativa orientada a facilitar el acceso de los jóvenes a la vivienda de alquiler."
       ]
     },
     {
-      "concepto": "Sucesos y desapariciones en la capital",
+      "concepto": "Sucesos y Desapariciones",
       "piezas": 3,
       "seccion_principal": "sucesos",
-      "desde": "2026-12-26",
-      "hasta": "2026-12-27",
+      "desde": "2026-12-27",
+      "hasta": "2026-12-28",
       "ejemplos_redactados": [
-        "Buscan a un hombre de 74 años desaparecido en Salamanca capital.",
-        "Un accidente con varios coches implicados deja a un motorista herido en Salamanca capital."
+        "Las labores de búsqueda de José María Iglesias en las inmediaciones del río Tormes a su paso por Santa Marta se vieron interrumpidas temporalmente por la falta de luz.",
+        "La Policía local y los servicios de emergencia han intervenido en varios incidentes y desapariciones reportadas en la capital y la provincia."
       ]
     },
     {
-      "concepto": "Incidencias por el frío y la nieve",
+      "concepto": "Residencias y Servicios Sociales",
       "piezas": 2,
-      "seccion_principal": "sucesos",
-      "desde": "2026-12-26",
-      "hasta": "2026-12-26",
+      "seccion_principal": "local",
+      "desde": "2026-12-27",
+      "hasta": "2026-12-28",
       "ejemplos_redactados": [
-        "Un motorista resulta herido tras sufrir una caída por el hielo en Serradilla del Llano.",
-        "El frío deja una estampa invernal en Ciudad Rodrigo, que amanece cubierta por un manto blanco."
+        "Un informe sitúa a Salamanca como la provincia con las residencias privadas más caras de toda la comunidad autónoma, con una media superior a los dos mil euros mensuales.",
+        "Las urgencias del Complejo Asistencial de Salamanca registraron una reducción en su actividad durante el pasado año con casi tres mil pacientes menos."
+      ]
+    },
+    {
+      "concepto": "Inversiones y Obras Municipales",
+      "piezas": 3,
+      "seccion_principal": "local",
+      "desde": "2026-12-28",
+      "hasta": "2026-12-28",
+      "ejemplos_redactados": [
+        "El Ayuntamiento de Salamanca destinará una inversión cercana al millón de euros para renovar varios kilómetros de tuberías en distintos puntos de la ciudad.",
+        "Sale a subasta pública una nave industrial en el polígono industrial de Los Villares por un importe superior a los 130.000 euros."
       ]
     }
   ],
-  "resumen_borrador": "Se han publicado 40 noticias entre el 2026-12-26 y el 2026-12-27. La actividad se ha concentrado sobre todo en local (13 piezas), sucesos (11 piezas), provincia (8 piezas).\n\nLos conceptos con más piezas relacionadas son: Menos; San; Capital; Accidente · Herido. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
-  "resumen": "La ciudad de Salamanca ha despedido el año deportivo con una nueva edición de la San Silvestre Salmantina, que ha reunido a 7.227 participantes bajo la victoria de Javier Guerra y Ángela Viciosa. El evento atlético ha centrado la atención del fin de año junto a los preparativos de las tradicionales citas navideñas en la provincia.\n\nEn el apartado de sucesos, los cuerpos de emergencia han intervenido en varios accidentes viales condicionados por la meteorología adversa, destacando la caída de un motorista por hielo en Serradilla del Llano y diversas colisiones en la capital. Asimismo, continúa la búsqueda de un hombre de 74 años desaparecido en Salamanca y se han registrado altercados nocturnos en el centro urbano."
+  "resumen_borrador": "Se han publicado 45 noticias entre el 2026-12-27 y el 2026-12-28. La actividad se ha concentrado sobre todo en local (19 piezas), provincia (10 piezas), sucesos (8 piezas).\n\nLos conceptos con más piezas relacionadas son: Euros; Santa · Marta; Castilla · Leon; Tormes. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
+  "resumen": "La celebración de la San Silvestre Salmantina reunió a más de 7.000 participantes en una de las citas deportivas más concurridas del cierre de año, con victoria para Javier Guerra y Ángela Viciosa. La crónica local e institucional ha estado marcada por la apertura de las ayudas al alquiler joven por parte de la administración autonómica y por la renovación de infraestructuras hidráulicas anunciada por el Ayuntamiento.\n\nEn el ámbito de la provincia y los sucesos, los cuerpos de seguridad mantuvieron diversos operativos de búsqueda en el río Tormes y la comarca, mientras se registraban incidentes viarios en la red de carreteras y actuaciones policiales en la capital salmantina."
 }
