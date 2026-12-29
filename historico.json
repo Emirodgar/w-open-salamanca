@@ -1881,6 +1881,369 @@
         "Debería centrarse más en la concienciación que en la represión.": 1
       },
       "total_votos": 2
+    },
+    {
+      "id": "cocaina-rosa-menores-2026",
+      "pregunta": "Ante la alerta por el consumo de cocaína rosa en menores en Salamanca, ¿cree que las autoridades deberían intensificar las campañas de prevención y control en el ámbito juvenil?",
+      "opciones": [
+        "Sí, es una amenaza grave para la juventud",
+        "No, se está exagerando el problema",
+        "Deberían centrarse en la educación familiar",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-10-19",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "Sí, es una amenaza grave para la juventud": 5,
+        "No, se está exagerando el problema": 2
+      },
+      "total_votos": 7
+    },
+    {
+      "id": "nuevo-consistorio-castellanos-2026",
+      "pregunta": "El Ayuntamiento de Castellanos de Moriscos ha licitado un nuevo consistorio. ¿Considera que esta inversión es prioritaria para el municipio?",
+      "opciones": [
+        "Sí, es una infraestructura necesaria para el desarrollo local.",
+        "No, hay otras prioridades más urgentes para los vecinos.",
+        "Depende del coste y el impacto en las arcas municipales.",
+        "No tengo suficiente información."
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-10-22",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "No, hay otras prioridades más urgentes para los vecinos.": 2,
+        "Sí, es una infraestructura necesaria para el desarrollo local.": 4
+      },
+      "total_votos": 6
+    },
+    {
+      "id": "desempleo-salamanca-2026",
+      "pregunta": "La tasa de desempleo en la provincia de Salamanca ha subido al 9,04% en el tercer trimestre de 2026. ¿Considera que la situación del mercado laboral provincial es preocupante?",
+      "opciones": [
+        "Sí, es una cifra alarmante",
+        "No, es un repunte estacional y se recuperará",
+        "Es preocupante, pero no grave",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-10-28",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "Sí, es una cifra alarmante": 2,
+        "No, es un repunte estacional y se recuperará": 2,
+        "Es preocupante, pero no grave": 2
+      },
+      "total_votos": 6
+    },
+    {
+      "id": "seguridad-ferroviaria-salamanca-2026",
+      "pregunta": "Tras el grave accidente ferroviario de Urda, que ha afectado a salmantinos, y la atención centrada en la seguridad de las infraestructuras, ¿cree que se debería invertir más en la mejora y mantenimiento de la red ferroviaria en la provincia de Salamanca?",
+      "opciones": [
+        "Sí, es una prioridad para la seguridad de los ciudadanos",
+        "No, los recursos son limitados y hay otras prioridades",
+        "Debería priorizarse la inversión a nivel nacional, no solo provincial",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-01",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "Sí, es una prioridad para la seguridad de los ciudadanos": 4,
+        "No, los recursos son limitados y hay otras prioridades": 2
+      },
+      "total_votos": 6
+    },
+    {
+      "id": "seccion-violencia-mujer-salamanca-2026",
+      "pregunta": "Ante la creación de una nueva sección de violencia sobre la mujer en Salamanca, ¿cree que esta iniciativa es fundamental para mejorar la atención y protección a las víctimas en la provincia?",
+      "opciones": [
+        "Sí, es un paso crucial para combatir la violencia de género",
+        "No, se necesitan otras medidas más integrales",
+        "Es un buen complemento, pero no suficiente",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-01",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "Es un buen complemento, pero no suficiente": 2,
+        "No, se necesitan otras medidas más integrales": 1,
+        "Sí, es un paso crucial para combatir la violencia de género": 2
+      },
+      "total_votos": 5
+    },
+    {
+      "id": "alianzas-usal-2026",
+      "pregunta": "La Universidad de Salamanca busca nuevas alianzas internacionales. ¿Cree que esta estrategia es clave para el futuro y el prestigio de la institución?",
+      "opciones": [
+        "Sí, es fundamental para su proyección global",
+        "No, debería centrarse en el ámbito nacional",
+        "Es importante, pero no la prioridad principal",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-05",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "Sí, es fundamental para su proyección global": 2,
+        "No, debería centrarse en el ámbito nacional": 2,
+        "Es importante, pero no la prioridad principal": 1
+      },
+      "total_votos": 5
+    },
+    {
+      "id": "fabrica-meins-salamanca-2026",
+      "pregunta": "Ante el anuncio de una nueva fábrica de Meins en Salamanca, ¿cree que esta inversión contribuirá significativamente a la creación de empleo y al desarrollo económico de la provincia?",
+      "opciones": [
+        "Sí, es un gran impulso para el empleo local",
+        "No, el impacto será limitado",
+        "Depende de la magnitud de la inversión y los puestos creados",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-06",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "Sí, es un gran impulso para el empleo local": 3,
+        "No, el impacto será limitado": 1
+      },
+      "total_votos": 4
+    },
+    {
+      "id": "seguridad-pasos-peatones-2026",
+      "pregunta": "Ante el debate generado en Salamanca sobre la seguridad en los pasos de peatones, ¿cree que las autoridades deberían implementar medidas adicionales para mejorar la protección de los viandantes?",
+      "opciones": [
+        "Sí, es una prioridad para la seguridad ciudadana",
+        "No, las medidas actuales son suficientes",
+        "Debería centrarse en la concienciación de peatones y conductores",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-07",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "No, las medidas actuales son suficientes": 3,
+        "Sí, es una prioridad para la seguridad ciudadana": 1
+      },
+      "total_votos": 4
+    },
+    {
+      "id": "robos-whatsapp-castilla-leon-2026",
+      "pregunta": "Ante la oleada de robos en Castilla y León mediante suplantación de WhatsApp, ¿cree que las autoridades deberían intensificar las campañas de concienciación y medidas de seguridad digital para proteger a los ciudadanos?",
+      "opciones": [
+        "Sí, es crucial para prevenir estafas digitales",
+        "No, la responsabilidad recae en la precaución individual",
+        "Deberían centrarse en la persecución de los delincuentes",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-08",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "Sí, es crucial para prevenir estafas digitales": 2,
+        "Deberían centrarse en la persecución de los delincuentes": 1,
+        "No, la responsabilidad recae en la precaución individual": 1
+      },
+      "total_votos": 4
+    },
+    {
+      "id": "seguridad-paso-nivel-babilafuente-2026",
+      "pregunta": "Tras la rotura en el paso a nivel de Babilafuente que generó peligro, ¿considera que se deberían revisar y reforzar las medidas de seguridad en los pasos a nivel de la provincia para evitar incidentes?",
+      "opciones": [
+        "Sí, la seguridad ferroviaria es prioritaria",
+        "No, fue un incidente puntual que no requiere medidas adicionales",
+        "Debería priorizarse la eliminación de los pasos a nivel",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-08",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "Sí, la seguridad ferroviaria es prioritaria": 3,
+        "No, fue un incidente puntual que no requiere medidas adicionales": 1
+      },
+      "total_votos": 4
+    },
+    {
+      "id": "exodo-laboral-provincia-2026",
+      "pregunta": "Ante la alerta sobre el éxodo laboral que afecta a la provincia de Salamanca, ¿cree que las administraciones deberían implementar medidas urgentes para retener el talento y la población activa?",
+      "opciones": [
+        "Sí, es crucial para el futuro demográfico y económico",
+        "No, es un proceso natural y difícil de revertir",
+        "Deberían centrarse en atraer nuevas empresas, no solo retener",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-09",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "Sí, es crucial para el futuro demográfico y económico": 2,
+        "No, es un proceso natural y difícil de revertir": 1,
+        "No tengo suficiente información": 1
+      },
+      "total_votos": 4
+    },
+    {
+      "id": "rebaja-ibi-ciudad-rodrigo-2026",
+      "pregunta": "Ciudad Rodrigo ha aprobado una rebaja del tipo impositivo del IBI. ¿Considera que esta medida beneficiará significativamente a los vecinos y a la economía local?",
+      "opciones": [
+        "Sí, aliviará la carga fiscal y estimulará el consumo.",
+        "No, el impacto será limitado y podría afectar a los servicios municipales.",
+        "Es una medida positiva, pero se necesitan otras acciones complementarias.",
+        "No tengo suficiente información."
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-12",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "Sí, aliviará la carga fiscal y estimulará el consumo.": 2,
+        "No, el impacto será limitado y podría afectar a los servicios municipales.": 1
+      },
+      "total_votos": 3
+    },
+    {
+      "id": "novatadas-salamanca-2026",
+      "pregunta": "Ante la persistencia de las novatadas en la capital, ¿cree que las autoridades y las instituciones educativas deberían intensificar las medidas para erradicarlas?",
+      "opciones": [
+        "Sí, es un problema grave que requiere acciones contundentes.",
+        "No, son tradiciones universitarias que deben gestionarse internamente.",
+        "Deberían centrarse en la concienciación y la educación, no en la prohibición.",
+        "No tengo suficiente información."
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-16",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "No, son tradiciones universitarias que deben gestionarse internamente.": 1,
+        "Sí, es un problema grave que requiere acciones contundentes.": 1
+      },
+      "total_votos": 2
+    },
+    {
+      "id": "seguridad-pacientes-montalvos-2026",
+      "pregunta": "Ante el error en la identificación de pacientes en el hospital de Montalvos, ¿cree que se deberían reforzar los protocolos de seguridad para evitar este tipo de incidencias en la atención sanitaria?",
+      "opciones": [
+        "Sí, es crucial para la seguridad del paciente",
+        "No, son errores puntuales difíciles de evitar",
+        "Debería centrarse en la formación del personal",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-17",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "Sí, es crucial para la seguridad del paciente": 2
+      },
+      "total_votos": 2
+    },
+    {
+      "id": "lengua-azul-provincia-2026",
+      "pregunta": "Ante la detección del primer caso de lengua azul en la provincia, ¿cree que las administraciones deberían implementar medidas urgentes para proteger la ganadería local?",
+      "opciones": [
+        "Sí, es vital para la economía provincial",
+        "No, el impacto aún es incierto",
+        "Solo si se confirma un riesgo mayor",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-18",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "Sí, es vital para la economía provincial": 1,
+        "No, el impacto aún es incierto": 1
+      },
+      "total_votos": 2
+    },
+    {
+      "id": "mantenimiento-teatro-cervantes-bejar-2026",
+      "pregunta": "Tras los daños sufridos por el temporal en el Teatro Cervantes de Béjar y su posterior reparación, ¿cree que las autoridades locales deberían priorizar la inversión en el mantenimiento preventivo de edificios emblemáticos?",
+      "opciones": [
+        "Sí, es fundamental para preservar el patrimonio",
+        "No, hay otras prioridades más urgentes para el municipio",
+        "Debería evaluarse caso por caso según el estado del edificio",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-20",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "Debería evaluarse caso por caso según el estado del edificio": 1,
+        "Sí, es fundamental para preservar el patrimonio": 1
+      },
+      "total_votos": 2
+    },
+    {
+      "id": "desprendimiento-catedral-salamanca-2026",
+      "pregunta": "Ante el reciente desprendimiento en la Catedral de Salamanca, ¿cree que se debería aumentar la inversión en el mantenimiento y conservación del patrimonio histórico de la ciudad?",
+      "opciones": [
+        "Sí, es fundamental para preservar nuestro legado.",
+        "No, hay otras prioridades más urgentes para la ciudad.",
+        "Debería buscarse financiación externa, no solo municipal.",
+        "No tengo suficiente información."
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-21",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "Debería buscarse financiación externa, no solo municipal.": 1,
+        "Sí, es fundamental para preservar nuestro legado.": 1
+      },
+      "total_votos": 2
+    },
+    {
+      "id": "preparacion-lluvias-2026",
+      "pregunta": "Las intensas lluvias han dejado más de 20 litros por metro cuadrado en la capital y otros municipios, generando un impacto significativo. ¿Cree que la provincia de Salamanca está suficientemente preparada para afrontar episodios de lluvias torrenciales?",
+      "opciones": [
+        "Sí, la infraestructura es adecuada",
+        "No, se necesitan más inversiones en prevención",
+        "Es difícil estar preparado para fenómenos extremos",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-22",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "Es difícil estar preparado para fenómenos extremos": 1,
+        "Sí, la infraestructura es adecuada": 1
+      },
+      "total_votos": 2
+    },
+    {
+      "id": "brexit-comercio-salamanca-2026",
+      "pregunta": "Ante el análisis económico sobre el impacto del Brexit en las relaciones comerciales de Salamanca con el Reino Unido, ¿cree que esta situación ha afectado significativamente a la economía provincial?",
+      "opciones": [
+        "Sí, ha tenido un impacto negativo considerable.",
+        "No, el impacto ha sido limitado o nulo.",
+        "Es difícil de cuantificar, pero hay efectos.",
+        "No tengo suficiente información."
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-23",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "Sí, ha tenido un impacto negativo considerable.": 1,
+        "No tengo suficiente información.": 1
+      },
+      "total_votos": 2
+    },
+    {
+      "id": "unionistas-cambio-entrenador-2026",
+      "pregunta": "Tras el fin de la etapa de Javi Medina como entrenador de Unionistas de Salamanca, ¿cree que el cambio en el banquillo beneficiará al equipo en la actual temporada?",
+      "opciones": [
+        "Sí, era necesario un cambio de rumbo",
+        "No, el problema no era el entrenador",
+        "Es incierto, dependerá del nuevo técnico",
+        "No tengo suficiente información"
+      ],
+      "basado_en": "actualidad.json",
+      "fecha_creacion": "2026-11-25",
+      "fecha_archivado": "2026-12-29",
+      "resultados": {
+        "Sí, era necesario un cambio de rumbo": 2
+      },
+      "total_votos": 2
     }
   ]
 }
