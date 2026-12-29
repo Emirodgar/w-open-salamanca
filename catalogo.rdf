@@ -7,7 +7,7 @@
   <dct:description xml:lang="es">Conjuntos de datos sobre la ciudad y la provincia de Salamanca, reunidos de fuentes oficiales, depurados y publicados con licencia CC BY 4.0.</dct:description>
   <dct:publisher><foaf:Agent rdf:about="https://opensalamanca.es/#organization"><foaf:name>Open Salamanca</foaf:name><foaf:homepage rdf:resource="https://opensalamanca.es/"/></foaf:Agent></dct:publisher>
   <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-01-01</dct:issued>
-  <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-28</dct:modified>
+  <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-29</dct:modified>
   <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/SPA"/>
   <dct:spatial rdf:resource="http://datos.gob.es/recurso/sector-publico/territorio/Provincia/Salamanca"/>
   <foaf:homepage rdf:resource="https://opensalamanca.es/"/>
@@ -6716,17 +6716,17 @@
   <dcat:dataset><dcat:Dataset rdf:about="https://opensalamanca.es/personas/juan-manuel-corchado#dataset">
     <dct:identifier>https://opensalamanca.es/personas/juan-manuel-corchado#dataset</dct:identifier>
     <dct:title xml:lang="es">Ficha de Juan Manuel Corchado Rodríguez</dct:title>
-    <dct:description xml:lang="es">Ficha de Juan Manuel Corchado Rodríguez, rector de la Universidad de Salamanca desde 2024: trayectoria pública y académica, datos relacionados y fuente de cada dato</dct:description>
+    <dct:description xml:lang="es">Ficha de Juan Manuel Corchado Rodríguez, rector de la Universidad de Salamanca desde mayo de 2024: elección, trayectoria académica, controversia y fuente de cada dato</dct:description>
     <dcat:theme rdf:resource="http://datos.gob.es/kos/sector-publico/sector/sector-publico"/>
     <dcat:keyword xml:lang="es">Salamanca</dcat:keyword>
     <dcat:keyword xml:lang="es">datos abiertos</dcat:keyword>
     <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-27</dct:issued>
-    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-27</dct:modified>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-29</dct:modified>
     <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/SPA"/>
     <dct:publisher rdf:resource="https://opensalamanca.es/#organization"/>
     <dct:spatial rdf:resource="http://datos.gob.es/recurso/sector-publico/territorio/Provincia/Salamanca"/>
     <dct:spatial rdf:resource="http://www.wikidata.org/entity/Q15695"/>
-    <dct:temporal><dct:PeriodOfTime><schema:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2010-01-01</schema:startDate><schema:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-31</schema:endDate></dct:PeriodOfTime></dct:temporal>
+    <dct:temporal><dct:PeriodOfTime><schema:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">1993-01-01</schema:startDate><schema:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-31</schema:endDate></dct:PeriodOfTime></dct:temporal>
     <dct:source rdf:resource="https://www.usal.es/rector"/>
     <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
     <dcat:landingPage rdf:resource="https://opensalamanca.es/personas/juan-manuel-corchado"/>
@@ -6786,6 +6786,32 @@
       <dct:title xml:lang="es">rosa-lopez.json (JSON)</dct:title>
       <dcat:accessURL rdf:resource="https://opensalamanca.es/personas/rosa-lopez"/>
       <dcat:downloadURL rdf:resource="https://opensalamanca.es/personas/rosa-lopez.json"/>
+      <dcat:mediaType rdf:resource="http://www.iana.org/assignments/media-types/application/json"/>
+      <dct:format><dct:IMT><rdf:value>application/json</rdf:value><rdfs:label>JSON</rdfs:label></dct:IMT></dct:format>
+      <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    </dcat:Distribution></dcat:distribution>
+  </dcat:Dataset></dcat:dataset>
+  <dcat:dataset><dcat:Dataset rdf:about="https://opensalamanca.es/personas/santiago-garcia-jalon#dataset">
+    <dct:identifier>https://opensalamanca.es/personas/santiago-garcia-jalon#dataset</dct:identifier>
+    <dct:title xml:lang="es">Ficha de Santiago García-Jalón de la Lama</dct:title>
+    <dct:description xml:lang="es">Ficha de Santiago García-Jalón de la Lama, rector de la UPSA desde septiembre de 2023: trayectoria académica, formación, datos relacionados y fuente de cada dato</dct:description>
+    <dcat:theme rdf:resource="http://datos.gob.es/kos/sector-publico/sector/sector-publico"/>
+    <dcat:keyword xml:lang="es">Salamanca</dcat:keyword>
+    <dcat:keyword xml:lang="es">datos abiertos</dcat:keyword>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-29</dct:issued>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-29</dct:modified>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/SPA"/>
+    <dct:publisher rdf:resource="https://opensalamanca.es/#organization"/>
+    <dct:spatial rdf:resource="http://datos.gob.es/recurso/sector-publico/territorio/Provincia/Salamanca"/>
+    <dct:spatial rdf:resource="http://www.wikidata.org/entity/Q15695"/>
+    <dct:temporal><dct:PeriodOfTime><schema:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">1980-01-01</schema:startDate><schema:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-31</schema:endDate></dct:PeriodOfTime></dct:temporal>
+    <dct:source rdf:resource="https://www.upsa.es/la-universidad/saludo-rector"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dcat:landingPage rdf:resource="https://opensalamanca.es/personas/santiago-garcia-jalon"/>
+    <dcat:distribution><dcat:Distribution rdf:about="https://opensalamanca.es/personas/santiago-garcia-jalon.json">
+      <dct:title xml:lang="es">santiago-garcia-jalon.json (JSON)</dct:title>
+      <dcat:accessURL rdf:resource="https://opensalamanca.es/personas/santiago-garcia-jalon"/>
+      <dcat:downloadURL rdf:resource="https://opensalamanca.es/personas/santiago-garcia-jalon.json"/>
       <dcat:mediaType rdf:resource="http://www.iana.org/assignments/media-types/application/json"/>
       <dct:format><dct:IMT><rdf:value>application/json</rdf:value><rdfs:label>JSON</rdfs:label></dct:IMT></dct:format>
       <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>

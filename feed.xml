@@ -5,9 +5,25 @@
   <link rel="self" type="application/atom+xml" href="https://opensalamanca.es/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://opensalamanca.es/"/>
   <id>https://opensalamanca.es/feed.xml</id>
-  <updated>2026-12-28T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <author><name>Open Salamanca</name><uri>https://opensalamanca.es/acerca-de</uri></author>
   <rights>CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/</rights>
+  <entry>
+    <title>Nuevo: Santiago García-Jalón de la Lama, rector de la Universidad Pontificia de Salamanca: trayectoria y datos</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/personas/santiago-garcia-jalon"/>
+    <id>tag:opensalamanca.es,2026-12-29:/personas/santiago-garcia-jalon</id>
+    <published>2026-12-29T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>Ficha de Santiago García-Jalón de la Lama, rector de la UPSA desde septiembre de 2023: trayectoria académica, formación, datos relacionados y fuente de cada dato. Fuente: Universidad Pontificia de Salamanca, Diócesis de Salamanca, ORCID y prensa local.</summary>
+  </entry>
+  <entry>
+    <title>Actualizado: Juan Manuel Corchado Rodríguez, rector de la Universidad de Salamanca: trayectoria y datos</title>
+    <link rel="alternate" type="text/html" href="https://opensalamanca.es/personas/juan-manuel-corchado"/>
+    <id>tag:opensalamanca.es,2026-12-29:/personas/juan-manuel-corchado</id>
+    <published>2026-11-27T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>Ficha de Juan Manuel Corchado Rodríguez, rector de la Universidad de Salamanca desde mayo de 2024: elección, trayectoria académica, controversia y fuente de cada dato. Fuente: Universidad de Salamanca, BOE, ORCID y prensa.</summary>
+  </entry>
   <entry>
     <title>Actualizado: Votaciones del Pleno del Ayuntamiento de Salamanca (2023-2027): qué vota cada grupo y cada concejal</title>
     <link rel="alternate" type="text/html" href="https://opensalamanca.es/elecciones/politicos/votaciones-pleno"/>
@@ -500,23 +516,5 @@
     <updated>2026-12-10T00:00:00Z</updated>
     <category term="Hacienda local"/>
     <summary>Calcula cuánto pagarás de IBI y de impuesto de circulación en Salamanca capital con los tipos y cuotas de las ordenanzas fiscales vigentes, incluidas las bonificaciones por familia numerosa, VPO, energía solar y vehículos eléctricos o ECO. Fuente: Ordenanzas fiscales núm. 1 (IBI) y núm. 2 (IVTM) del Ayuntamiento de Salamanca, publicadas por el OAGER.</summary>
-  </entry>
-  <entry>
-    <title>Nuevo: Zurguén (Salamanca): población, renta y servicios del barrio</title>
-    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/zurguen"/>
-    <id>tag:opensalamanca.es,2026-12-10:/barrios/zurguen</id>
-    <published>2026-12-10T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <category term="Demografía"/>
-    <summary>Ficha del barrio Zurguén de Salamanca: 3.842 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
-  </entry>
-  <entry>
-    <title>Nuevo: Vistahermosa (Salamanca): población, renta y servicios del barrio</title>
-    <link rel="alternate" type="text/html" href="https://opensalamanca.es/barrios/vistahermosa"/>
-    <id>tag:opensalamanca.es,2026-12-10:/barrios/vistahermosa</id>
-    <published>2026-12-10T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <category term="Demografía"/>
-    <summary>Ficha del barrio Vistahermosa de Salamanca: 2.673 habitantes, edad, densidad, renta media, colegios, centros de salud, parques y autobús, con la fuente de cada dato. Fuente: Ayuntamiento de Salamanca (IDE), INE, Junta de Castilla y León y Sacyl.</summary>
   </entry>
 </feed>

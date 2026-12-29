@@ -7,7 +7,7 @@
  "url": "https://opensalamanca.es/",
  "inLanguage": "es",
  "license": "https://creativecommons.org/licenses/by/4.0/",
- "dateModified": "2026-12-28",
+ "dateModified": "2026-12-29",
  "publisher": {
   "@type": "Organization",
   "@id": "https://opensalamanca.es/#organization",
@@ -14271,7 +14271,7 @@
    "@type": "Dataset",
    "@id": "https://opensalamanca.es/personas/juan-manuel-corchado#dataset",
    "name": "Ficha de Juan Manuel Corchado Rodríguez",
-   "description": "Ficha de Juan Manuel Corchado Rodríguez, rector de la Universidad de Salamanca desde 2024: trayectoria pública y académica, datos relacionados y fuente de cada dato",
+   "description": "Ficha de Juan Manuel Corchado Rodríguez, rector de la Universidad de Salamanca desde mayo de 2024: elección, trayectoria académica, controversia y fuente de cada dato",
    "url": "https://opensalamanca.es/personas/juan-manuel-corchado",
    "inLanguage": "es",
    "isAccessibleForFree": true,
@@ -14304,13 +14304,13 @@
    "measurementTechnique": "Datos de fuentes oficiales recopilados, depurados y verificados según la metodología pública: https://opensalamanca.es/metodologia",
    "isBasedOn": {
     "@type": "CreativeWork",
-    "name": "Universidad de Salamanca, Wikipedia y prensa local",
+    "name": "Universidad de Salamanca, BOE, ORCID y prensa",
     "url": "https://www.usal.es/rector"
    },
-   "temporalCoverage": "2010/2026",
+   "temporalCoverage": "1993/2026",
    "datePublished": "2026-11-27",
-   "dateModified": "2026-11-27",
-   "version": "2026-11-27",
+   "dateModified": "2026-12-29",
+   "version": "2026-12-29",
    "distribution": [
     {
      "@type": "DataDownload",
@@ -14422,6 +14422,59 @@
      "@type": "DataDownload",
      "name": "rosa-lopez.json (JSON)",
      "contentUrl": "https://opensalamanca.es/personas/rosa-lopez.json",
+     "encodingFormat": "application/json"
+    }
+   ]
+  },
+  {
+   "@type": "Dataset",
+   "@id": "https://opensalamanca.es/personas/santiago-garcia-jalon#dataset",
+   "name": "Ficha de Santiago García-Jalón de la Lama",
+   "description": "Ficha de Santiago García-Jalón de la Lama, rector de la UPSA desde septiembre de 2023: trayectoria académica, formación, datos relacionados y fuente de cada dato",
+   "url": "https://opensalamanca.es/personas/santiago-garcia-jalon",
+   "inLanguage": "es",
+   "isAccessibleForFree": true,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "creator": {
+    "@id": "https://opensalamanca.es/#organization"
+   },
+   "publisher": {
+    "@id": "https://opensalamanca.es/#organization"
+   },
+   "includedInDataCatalog": {
+    "@id": "https://opensalamanca.es/#datacatalog"
+   },
+   "keywords": [
+    "Salamanca",
+    "datos abiertos"
+   ],
+   "spatialCoverage": {
+    "@type": "City",
+    "name": "Salamanca (municipio), España",
+    "sameAs": "https://www.wikidata.org/wiki/Q15695",
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": 40.9701,
+     "longitude": -5.6635
+    }
+   },
+   "creditText": "Open Salamanca (https://opensalamanca.es), CC BY 4.0",
+   "usageInfo": "https://opensalamanca.es/periodistas",
+   "measurementTechnique": "Datos de fuentes oficiales recopilados, depurados y verificados según la metodología pública: https://opensalamanca.es/metodologia",
+   "isBasedOn": {
+    "@type": "CreativeWork",
+    "name": "Universidad Pontificia de Salamanca, Diócesis de Salamanca, ORCID y prensa local",
+    "url": "https://www.upsa.es/la-universidad/saludo-rector"
+   },
+   "temporalCoverage": "1980/2026",
+   "datePublished": "2026-12-29",
+   "dateModified": "2026-12-29",
+   "version": "2026-12-29",
+   "distribution": [
+    {
+     "@type": "DataDownload",
+     "name": "santiago-garcia-jalon.json (JSON)",
+     "contentUrl": "https://opensalamanca.es/personas/santiago-garcia-jalon.json",
      "encodingFormat": "application/json"
     }
    ]
