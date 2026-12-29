@@ -584,7 +584,11 @@ ESQ_OPINA = obj({
         "puntuacion": S("INTEGER"),
         "justificacion": S("STRING"),
     })),
-    "retirar": lista(obj({"id": S("STRING"), "motivo": S("STRING")})),
+    "retirar": lista(obj({
+        "id": S("STRING"),
+        "tipo": S("STRING", enum=["obsoleta", "floja"]),
+        "motivo": S("STRING"),
+    })),
 })
 
 
@@ -629,7 +633,9 @@ urbanismo, servicios públicos, grandes inversiones o proyectos), no a un pueblo
 - Hay un debate real con posturas enfrentadas razonables, o una decisión pública aún pendiente en la que la \
 opinión vecinal cuenta. El reparto de votos debe decir algo que no se sepa ya.
 - Seguirá vigente durante semanas, no se agota en unos días.
-- No hay ya una pregunta activa o archivada sobre el mismo asunto (revisa la lista e ids de arriba).
+- No hay ya una pregunta ACTIVA sobre el mismo asunto. Si solo la hay ARCHIVADA, puedes volver a preguntar \
+únicamente si hay una novedad real desde que se archivó (una decisión, una medida o un dato nuevo): la pregunta \
+debe centrarse en esa novedad y llevar un id distinto.
 DESCARTA SIEMPRE: sucesos y accidentes concretos, resultados o rachas deportivas, fichajes y entrenadores, \
 concursos, galas, fiestas, campañas navideñas o comerciales, actos conmemorativos, iniciativas solidarias, \
 nombramientos sin polémica, el tiempo, y cualquier pregunta cuya respuesta sea obvia o casi unánime (\
@@ -641,6 +647,18 @@ en kebab-case terminado en el año (p.ej. "ferias-salamanca-2026"), "pregunta" c
 del singular de cortesía o impersonal, que incluya en la propia frase el contexto necesario para entenderla; \
 3-5 "opciones" con redacción neutral que no induzca la respuesta y que representen posturas reales distintas \
 (incluye una salida tipo "No tengo suficiente información" cuando proceda); "basado_en" indica el fichero de origen."""
+
+    # Las flojas solo se retiran para hacer sitio cuando se alcanza el tope; si no,
+    # la sección se vaciaría poco a poco.
+    sobran = min(MAX_RETIRADAS, max(0, len(activas) - MAX_ACTIVAS + 1))
+    if sobran:
+        instrucciones_flojas = f"""como máximo {sobran}, para hacer sitio. Elige las de menos valor, en este orden: \
+1) deporte, fiestas y campañas; 2) sucesos o episodios puntuales; 3) las que solo afectan a un municipio pequeño \
+o a un colectivo reducido; 4) las de respuesta obvia o casi unánime."""
+    else:
+        instrucciones_flojas = "ninguna: hoy no hace falta hacer sitio."
+    archivadas = [{k: p.get(k) for k in ("id", "pregunta", "fecha_archivado")}
+                  for p in historico.get("preguntas_archivadas", [])]
 
     prompt = f"""FECHA DE EJECUCIÓN: {HOY.isoformat()}
 
@@ -656,23 +674,31 @@ PRÓXIMOS EVENTOS (eventos.json):
 PREGUNTAS ACTIVAS EN /opina (con su fecha de creación):
 {json.dumps(activas, ensure_ascii=False, indent=1)}
 
-IDS YA USADOS (no repetir): {sorted(ids_usados)}
+PREGUNTAS ARCHIVADAS (sus ids tampoco se pueden repetir):
+{json.dumps(archivadas, ensure_ascii=False)}
 
 TAREA
 A) "nuevas": {instrucciones_nuevas}
-B) "retirar": ids de preguntas ACTIVAS que ya no son de actualidad (el evento pasó, el tema quedó resuelto u \
-obsoleto). El criterio es relevancia, no antigüedad: no retires una pregunta solo porque lleve semanas si el tema \
-sigue vigente. Máximo {MAX_RETIRADAS}. Lista vacía si no hay ninguna."""
+B) "retirar": preguntas ACTIVAS que deben archivarse, máximo {MAX_RETIRADAS} en total, con su "tipo":
+- "obsoleta": el evento pasó, la decisión ya se tomó o el asunto quedó resuelto. Que un tema no salga en las \
+noticias de hoy, o que la pregunta lleve semanas, NO la hace obsoleta. Los grandes temas de fondo (vivienda, \
+sanidad, transporte, empleo, impuestos, urbanismo) se mantienen mientras el debate siga abierto.
+- "floja": {instrucciones_flojas}
+Lista vacía si no hay ninguna."""
     r = gemini(prompt, ESQ_OPINA, SISTEMA, temperatura=0.3)
 
     tocados = []
     worker = opina.get("worker_url")
 
     # Retiradas primero (así el id retirado queda reservado en el histórico).
-    retiradas = 0
+    retiradas = flojas = 0
     for item in r.get("retirar", [])[:MAX_RETIRADAS]:
         p = next((x for x in activas if x["id"] == item.get("id")), None)
         if not p:
+            continue
+        floja = item.get("tipo") != "obsoleta"
+        if floja and flojas >= sobran:
+            log(f"[opina] {p['id']}: no hace falta hacer sitio; se mantiene.")
             continue
         creada = fecha_valida(p.get("fecha_creacion"))
         if creada and (HOY - creada).days < EDAD_MINIMA_RETIRADA_DIAS:
@@ -690,7 +716,8 @@ sigue vigente. Máximo {MAX_RETIRADAS}. Lista vacía si no hay ninguna."""
         })
         activas = [x for x in activas if x["id"] != p["id"]]
         retiradas += 1
-        log(f"[opina] Retirada {p['id']} ({sum(votos.values())} votos). "
+        flojas += floja
+        log(f"[opina] Retirada {p['id']} ({item.get('tipo')}: {item.get('motivo')}; {sum(votos.values())} votos). "
             f"PENDIENTE (manual): wrangler kv key put \"closed:{p['id']}\" \"1\" --namespace-id=<id>")
 
     añadidas = 0
