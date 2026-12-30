@@ -1,11 +1,11 @@
 {
   "url_base": "https://www.salamanca24horas.com",
-  "generado_en": "2026-12-29T05:45:47+00:00",
+  "generado_en": "2026-12-30T05:45:30+00:00",
   "periodo_cubierto": {
-    "desde": "2026-12-27",
-    "hasta": "2026-12-28"
+    "desde": "2026-12-28",
+    "hasta": "2026-12-29"
   },
-  "total_urls_analizadas": 45,
+  "total_urls_analizadas": 57,
   "secciones_excluidas": [
     "esquelas",
     "opinion",
@@ -15,26 +15,26 @@
   "por_seccion": [
     [
       "local",
-      19
+      25
     ],
     [
       "provincia",
-      10
+      15
     ],
     [
       "sucesos",
-      8
-    ],
-    [
-      "deportes",
-      3
+      9
     ],
     [
       "campo",
-      2
+      3
     ],
     [
       "cultura",
+      2
+    ],
+    [
+      "universidad",
       1
     ],
     [
@@ -42,18 +42,22 @@
       1
     ],
     [
-      "sociedad",
+      "deportes",
       1
     ]
   ],
   "por_subseccion": [
     [
       "provincia/comarca-de-salamanca",
+      4
+    ],
+    [
+      "provincia/ciudad-rodrigo",
       2
     ],
     [
       "provincia/bejar",
-      2
+      1
     ],
     [
       "provincia/ledesma-campo-charro",
@@ -62,94 +66,107 @@
     [
       "provincia/alba-de-tormes",
       1
-    ],
-    [
-      "provincia/penaranda-las-villas",
-      1
-    ],
-    [
-      "provincia/ciudad-rodrigo",
-      1
     ]
   ],
   "por_tipo_contenido": [
     [
       "noticia",
-      45
+      57
     ]
   ],
   "heatmap_calendario": [
-    {
-      "fecha": "2026-12-27",
-      "total": 19,
-      "local": 8,
-      "provincia": 4,
-      "sucesos": 3,
-      "deportes": 2,
-      "campo": 0,
-      "cultura": 0,
-      "castilla-y-leon": 1,
-      "sociedad": 1
-    },
     {
       "fecha": "2026-12-28",
       "total": 26,
       "local": 11,
       "provincia": 6,
       "sucesos": 5,
-      "deportes": 1,
       "campo": 2,
       "cultura": 1,
+      "universidad": 0,
       "castilla-y-leon": 0,
-      "sociedad": 0
+      "deportes": 1
+    },
+    {
+      "fecha": "2026-12-29",
+      "total": 31,
+      "local": 14,
+      "provincia": 9,
+      "sucesos": 4,
+      "campo": 1,
+      "cultura": 1,
+      "universidad": 1,
+      "castilla-y-leon": 1,
+      "deportes": 0
     }
   ],
   "conceptos_destacados": [
     {
-      "concepto": "Bono Alquiler Joven y Vivienda",
-      "piezas": 3,
+      "concepto": "Oferta de Empleo Público",
+      "piezas": 1,
       "seccion_principal": "local",
-      "desde": "2026-12-27",
-      "hasta": "2026-12-28",
+      "desde": "2026-12-28",
+      "hasta": "2026-12-29",
       "ejemplos_redactados": [
-        "La Junta de Castilla y León ha abierto el plazo de solicitud para el Bono Alquiler Joven, dotado con 14,5 millones de euros.",
-        "El municipio de Santa Marta ha puesto en marcha una nueva iniciativa orientada a facilitar el acceso de los jóvenes a la vivienda de alquiler."
+        "La Junta ha aprobado un paquete de 2.695 plazas de empleo público correspondientes a 2026."
       ]
     },
     {
-      "concepto": "Sucesos y Desapariciones",
+      "concepto": "Búsqueda y Sucesos",
       "piezas": 3,
       "seccion_principal": "sucesos",
-      "desde": "2026-12-27",
-      "hasta": "2026-12-28",
+      "desde": "2026-12-28",
+      "hasta": "2026-12-29",
       "ejemplos_redactados": [
-        "Las labores de búsqueda de José María Iglesias en las inmediaciones del río Tormes a su paso por Santa Marta se vieron interrumpidas temporalmente por la falta de luz.",
-        "La Policía local y los servicios de emergencia han intervenido en varios incidentes y desapariciones reportadas en la capital y la provincia."
+        "Los dispositivos de búsqueda de José María Iglesias se han ampliado por el alfoz salmantino y zonas de Alba de Tormes y Valverdón.",
+        "Se ha registrado el ingreso en prisión del presunto autor del apuñalamiento ocurrido en un establecimiento de Villoruela."
       ]
     },
     {
-      "concepto": "Residencias y Servicios Sociales",
-      "piezas": 2,
-      "seccion_principal": "local",
-      "desde": "2026-12-27",
-      "hasta": "2026-12-28",
+      "concepto": "Actividad Cultural y Navideña",
+      "piezas": 3,
+      "seccion_principal": "provincia",
+      "desde": "2026-12-28",
+      "hasta": "2026-12-29",
       "ejemplos_redactados": [
-        "Un informe sitúa a Salamanca como la provincia con las residencias privadas más caras de toda la comunidad autónoma, con una media superior a los dos mil euros mensuales.",
-        "Las urgencias del Complejo Asistencial de Salamanca registraron una reducción en su actividad durante el pasado año con casi tres mil pacientes menos."
+        "Diversas localidades de la provincia, como Santa Marta de Tormes y Carbajosa de la Sagrada, han entregado los galardones de sus concursos de decoración navideña.",
+        "La Plaza Mayor de Salamanca ha acogido propuestas musicales como una zambomba flamenca y charra."
       ]
     },
     {
-      "concepto": "Inversiones y Obras Municipales",
+      "concepto": "Inversiones y Presupuestos",
       "piezas": 3,
       "seccion_principal": "local",
       "desde": "2026-12-28",
-      "hasta": "2026-12-28",
+      "hasta": "2026-12-29",
       "ejemplos_redactados": [
-        "El Ayuntamiento de Salamanca destinará una inversión cercana al millón de euros para renovar varios kilómetros de tuberías en distintos puntos de la ciudad.",
-        "Sale a subasta pública una nave industrial en el polígono industrial de Los Villares por un importe superior a los 130.000 euros."
+        "El Ayuntamiento ha aprobado un presupuesto de 7,9 millones de euros destinado a potenciar la cultura en Salamanca para el ejercicio 2027.",
+        "La Diputación provincial ha contratado por tres millones de euros la construcción de una nueva zona de lavado para desinfectar camiones de ganado en el Recinto Ferial."
+      ]
+    },
+    {
+      "concepto": "Infraestructuras y Obras",
+      "piezas": 2,
+      "seccion_principal": "provincia",
+      "desde": "2026-12-28",
+      "hasta": "2026-12-29",
+      "ejemplos_redactados": [
+        "El Ministerio de Transportes ha licitado por 2,28 millones de euros la reforma de la travesía de Béjar.",
+        "El Ayuntamiento de Salamanca acometerá la renovación de casi tres mil metros de tuberías en veinticuatro calles con una inversión cercana al millón de euros."
+      ]
+    },
+    {
+      "concepto": "Apoyo Educativo y Social",
+      "piezas": 3,
+      "seccion_principal": "local",
+      "desde": "2026-12-28",
+      "hasta": "2026-12-29",
+      "ejemplos_redactados": [
+        "Cerca de 1.400 alumnos reciben apoyo educativo mediante clases de refuerzo impulsadas por la Junta en Salamanca.",
+        "El Ayuntamiento ha concedido ayudas municipales para la adquisición de material escolar a 1.775 beneficiarios."
       ]
     }
   ],
-  "resumen_borrador": "Se han publicado 45 noticias entre el 2026-12-27 y el 2026-12-28. La actividad se ha concentrado sobre todo en local (19 piezas), provincia (10 piezas), sucesos (8 piezas).\n\nLos conceptos con más piezas relacionadas son: Euros; Santa · Marta; Castilla · Leon; Tormes. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
-  "resumen": "La celebración de la San Silvestre Salmantina reunió a más de 7.000 participantes en una de las citas deportivas más concurridas del cierre de año, con victoria para Javier Guerra y Ángela Viciosa. La crónica local e institucional ha estado marcada por la apertura de las ayudas al alquiler joven por parte de la administración autonómica y por la renovación de infraestructuras hidráulicas anunciada por el Ayuntamiento.\n\nEn el ámbito de la provincia y los sucesos, los cuerpos de seguridad mantuvieron diversos operativos de búsqueda en el río Tormes y la comarca, mientras se registraban incidentes viarios en la red de carreteras y actuaciones policiales en la capital salmantina."
+  "resumen_borrador": "Se han publicado 57 noticias entre el 2026-12-28 y el 2026-12-29. La actividad se ha concentrado sobre todo en local (25 piezas), provincia (15 piezas), sucesos (9 piezas).\n\nLos conceptos con más piezas relacionadas son: Junta; Alba · Tormes; Santa · Marta; Millones · Euros. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
+  "resumen": "La Junta de Castilla y León ha aprobado un total de 2.695 plazas de empleo público para el año 2026, mientras continúan los dispositivos de búsqueda de José María Iglesias ampliados al alfoz salmantino y zonas de Alba de Tormes. En el ámbito municipal, se ha dado luz verde a un presupuesto de 7,9 millones de euros orientado a potenciar la oferta cultural de la capital durante 2027.\n\nEn el plano de las infraestructuras y servicios, el Ministerio de Transportes ha licitado por 2,28 millones de euros la reforma de la travesía de Béjar. Por su parte, la Diputación provincial ha destinado tres millones de euros a una nueva infraestructura de desinfección de vehículos ganaderos en el Recinto Ferial, complementando las actuaciones de mejora en el suministro de agua potable y la red viaria de la provincia."
 }
