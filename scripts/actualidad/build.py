@@ -55,6 +55,7 @@ MAX_PREGUNTAS_NUEVAS = 1
 # en los criterios de relevancia (ver CRITERIOS_OPINA). Es normal que pasen
 # semanas sin preguntas nuevas.
 DIAS_ENTRE_PREGUNTAS = 7
+DIA_REVISION_OPINA = 0      # lunes: Opina se revisa una vez por semana para no gastar una llamada diaria
 MAX_ACTIVAS = 12
 PUNTUACION_MINIMA_OPINA = 8
 MAX_RETIRADAS = 3
@@ -605,6 +606,9 @@ def votos_del_worker(worker_url, pid):
 
 
 def actualizar_opina(resumen, conceptos, eventos):
+    if HOY.weekday() != DIA_REVISION_OPINA:
+        log("[opina] Solo se revisa los lunes: hoy no se llama a Gemini.")
+        return []
     ruta_op, ruta_hi = RAIZ / "opina.json", RAIZ / "historico.json"
     opina = leer_json(ruta_op, {"preguntas": []})
     historico = leer_json(ruta_hi, {"preguntas_archivadas": []})
