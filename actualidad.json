@@ -1,11 +1,11 @@
 {
   "url_base": "https://www.salamanca24horas.com",
-  "generado_en": "2026-12-31T05:45:46+00:00",
+  "generado_en": "2027-01-01T05:46:09+00:00",
   "periodo_cubierto": {
-    "desde": "2026-12-29",
-    "hasta": "2026-12-30"
+    "desde": "2026-12-30",
+    "hasta": "2027-01-01"
   },
-  "total_urls_analizadas": 54,
+  "total_urls_analizadas": 44,
   "secciones_excluidas": [
     "esquelas",
     "opinion",
@@ -15,15 +15,19 @@
   "por_seccion": [
     [
       "local",
-      25
-    ],
-    [
-      "provincia",
-      13
+      22
     ],
     [
       "sucesos",
+      9
+    ],
+    [
+      "provincia",
       7
+    ],
+    [
+      "deportes",
+      2
     ],
     [
       "nacional",
@@ -31,22 +35,10 @@
     ],
     [
       "universidad",
-      2
+      1
     ],
     [
       "castilla-y-leon",
-      2
-    ],
-    [
-      "deportes",
-      1
-    ],
-    [
-      "cultura",
-      1
-    ],
-    [
-      "campo",
       1
     ]
   ],
@@ -56,120 +48,108 @@
       2
     ],
     [
-      "provincia/ciudad-rodrigo",
-      2
-    ],
-    [
       "provincia/alba-de-tormes",
-      1
-    ],
-    [
-      "provincia/bejar",
       1
     ]
   ],
   "por_tipo_contenido": [
     [
       "noticia",
-      54
+      44
     ]
   ],
   "heatmap_calendario": [
     {
-      "fecha": "2026-12-29",
-      "total": 31,
-      "local": 14,
-      "provincia": 9,
-      "sucesos": 4,
-      "nacional": 0,
-      "universidad": 1,
-      "castilla-y-leon": 1,
-      "deportes": 0,
-      "cultura": 1,
-      "campo": 1
-    },
-    {
       "fecha": "2026-12-30",
       "total": 23,
       "local": 11,
-      "provincia": 4,
       "sucesos": 3,
+      "provincia": 4,
+      "deportes": 1,
       "nacional": 2,
       "universidad": 1,
-      "castilla-y-leon": 1,
+      "castilla-y-leon": 1
+    },
+    {
+      "fecha": "2026-12-31",
+      "total": 20,
+      "local": 10,
+      "sucesos": 6,
+      "provincia": 3,
       "deportes": 1,
-      "cultura": 0,
-      "campo": 0
+      "nacional": 0,
+      "universidad": 0,
+      "castilla-y-leon": 0
+    },
+    {
+      "fecha": "2027-01-01",
+      "total": 1,
+      "local": 1,
+      "sucesos": 0,
+      "provincia": 0,
+      "deportes": 0,
+      "nacional": 0,
+      "universidad": 0,
+      "castilla-y-leon": 0
     }
   ],
   "conceptos_destacados": [
     {
-      "concepto": "Búsqueda de José María Iglesias",
+      "concepto": "Aumento del salario mínimo y de los peajes",
+      "piezas": 2,
+      "seccion_principal": "local",
+      "desde": "2026-12-31",
+      "hasta": "2026-12-31",
+      "ejemplos_redactados": [
+        "El salario mínimo interprofesional sube un 5,3% desde el viernes para alcanzar los 1.286 euros mensuales.",
+        "Los peajes de las autopistas que conectan Castilla y León con otras regiones experimentan una subida de tarifas con el inicio de 2027."
+      ]
+    },
+    {
+      "concepto": "Búsqueda de desaparecidos y sucesos viales",
       "piezas": 3,
       "seccion_principal": "sucesos",
-      "desde": "2026-12-29",
-      "hasta": "2026-12-30",
+      "desde": "2026-12-30",
+      "hasta": "2026-12-31",
       "ejemplos_redactados": [
-        "Se han convocado batidas de búsqueda en Valverdón y Almenara de Tormes para localizar a José María, desaparecido desde el domingo.",
-        "El dispositivo de búsqueda del vecino desaparecido se ha ampliado al alfoz de Salamanca, Alba de Tormes y Valverdón."
+        "Los equipos de emergencia convocan batidas en Valverdón y Almenara de Tormes para localizar a José María, desaparecido desde el domingo.",
+        "Una colisión entre dos vehículos en Santa Marta de Tormes deja una mujer herida y un coche empotrado contra la señal de una rotonda."
       ]
     },
     {
-      "concepto": "Inversiones medioambientales y rurales",
-      "piezas": 4,
-      "seccion_principal": "local",
-      "desde": "2026-12-29",
-      "hasta": "2026-12-30",
-      "ejemplos_redactados": [
-        "La Junta de Castilla y León destina 1,5 millones de euros a completar actuaciones medioambientales en el medio rural.",
-        "Se han destinado fondos para que 51 pueblos de La Armuña, Las Villas, Peñaranda y el Campo Charro dispongan de agua potable de calidad."
-      ]
-    },
-    {
-      "concepto": "Apoyo educativo y conciliación",
+      "concepto": "Inversiones institucionales y sanitarias",
       "piezas": 3,
       "seccion_principal": "local",
-      "desde": "2026-12-29",
-      "hasta": "2026-12-30",
+      "desde": "2026-12-30",
+      "hasta": "2026-12-31",
       "ejemplos_redactados": [
-        "Cerca de 1.400 alumnos reciben apoyo educativo de la Junta de Castilla y León mediante clases de refuerzo en Salamanca.",
-        "La Junta ha unificado las ayudas para la conciliación otorgando prioridad a las familias de los pueblos salmantinos."
+        "El Gobierno destina más de 418.000 euros a Salamanca para reparar los daños causados por las borrascas en 22 municipios.",
+        "Un estudio salmantino recibe una aportación de 400.000 euros enfocada en la investigación de nuevos tratamientos contra el cáncer de recto."
       ]
     },
     {
-      "concepto": "Actividad municipal y cultural en Salamanca",
-      "piezas": 3,
-      "seccion_principal": "local",
-      "desde": "2026-12-29",
-      "hasta": "2026-12-30",
-      "ejemplos_redactados": [
-        "El Ayuntamiento de Salamanca ha aprobado un presupuesto de 7,9 millones de euros para potenciar la cultura de cara a 2027.",
-        "El expresidente de Caja Duero, Sebastián Battaner, contará con una calle o espacio público dedicado en la ciudad."
-      ]
-    },
-    {
-      "concepto": "Acontecimientos en la provincia",
-      "piezas": 3,
-      "seccion_principal": "provincia",
-      "desde": "2026-12-29",
-      "hasta": "2026-12-30",
-      "ejemplos_redactados": [
-        "Santa Marta de Tormes ha premiado los mejores escaparates de su concurso de decoración navideña y conserva los grabados de 'Las Catedrales Mágicas'.",
-        "La Diputación de Salamanca ha contratado por 3 millones de euros una nueva zona de lavado para desinfectar camiones de ganado en el Recinto Ferial."
-      ]
-    },
-    {
-      "concepto": "Ciberataque a la DGT",
+      "concepto": "Nuevas medidas de la Junta",
       "piezas": 2,
       "seccion_principal": "local",
       "desde": "2026-12-30",
-      "hasta": "2026-12-30",
+      "hasta": "2026-12-31",
       "ejemplos_redactados": [
-        "La DGT ha recuperado la matriculación de vehículos tras sufrir un ciberataque, aunque los exámenes siguen sin resultados online.",
-        "Ha sido detenido en Barcelona el presunto responsable del ciberataque que ha afectado a los servicios de la Dirección General de Tráfico."
+        "La Junta unifica las ayudas para la conciliación otorgando prioridad a las familias residentes en los pueblos de Salamanca.",
+        "El Ejecutivo autonómico anuncia una inversión millonaria orientada al suelo empresarial en municipios de entre 4.000 y 20.000 habitantes."
+      ]
+    },
+    {
+      "concepto": "Seguridad y tráfico viarios",
+      "piezas": 3,
+      "seccion_principal": "sucesos",
+      "desde": "2026-12-30",
+      "hasta": "2026-12-31",
+      "ejemplos_redactados": [
+        "La Policía intercepta y reduce a un conductor en Salamanca tras protagonizar una persecución por huir de un control de alcoholemia.",
+        "La Dirección General de Tráfico recupera la matriculación de vehículos tras un ciberataque, mientras los exámenes continúan sin resultados online."
       ]
     }
   ],
-  "resumen_borrador": "Se han publicado 54 noticias entre el 2026-12-29 y el 2026-12-30. La actividad se ha concentrado sobre todo en local (25 piezas), provincia (13 piezas), sucesos (7 piezas).\n\nLos conceptos con más piezas relacionadas son: Castilla · Leon; Santa · Marta; Millones · Euros; Amplia. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
-  "resumen": "La desaparición de José María Iglesias ha concentrado los esfuerzos de los servicios de emergencia mediante batidas de búsqueda en localidades como Valverdón y Almenara de Tormes. Paralelamente, la actividad institucional ha estado marcada por la aprobación de presupuestos y ayudas autonómicas, destacando la partida municipal para potenciar la cultura salmantina y las inversiones destinadas al medio rural.\n\nEn el ámbito provincial y local, el Ayuntamiento ha anunciado un reconocimiento público al expresidente de Caja Duero Sebastián Battaner, mientras continúan los preparativos y restricciones de la campaña navideña. Asimismo, los servicios de la DGT han recuperado de manera paulatina sus funciones tras el reciente ciberataque que afectó a la matriculación de vehículos."
+  "resumen_borrador": "Se han publicado 44 noticias entre el 2026-12-30 y el 2027-01-01. La actividad se ha concentrado sobre todo en local (22 piezas), sucesos (9 piezas), provincia (7 piezas).\n\nLos conceptos con más piezas relacionadas son: Castilla · Leon; Euros; Santa · Marta; Tormes. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
+  "resumen": "El inicio de 2027 llega acompañado de un incremento salarial del 5,3% en el salario mínimo interprofesional, que alcanza los 1.286 euros mensuales, y la subida de los peajes en las autopistas que conectan Castilla y León con otras regiones. En el ámbito económico y social, el Gobierno central asigna más de 418.000 euros para paliar los desperfectos de las borrascas en veintidós municipios salmantinos, y la investigación médica local recibe un impulso con una ayuda de 400.000 euros destinada a nuevos tratamientos contra el cáncer de recto.\n\nEn el plano de los sucesos y la seguridad, los operativos de emergencia mantienen las labores de rastreo en el entorno de Valverdón y Almenara de Tormes para dar con el paradero de un vecino desaparecido. Paralelamente, la capital registra una persecución policial saldada con la detención de un conductor que eludió un control de alcoholemia, mientras las carreteras de la provincia suman nuevos incidentes de tráfico, destacando una colisión con heridos en Santa Marta de Tormes."
 }
