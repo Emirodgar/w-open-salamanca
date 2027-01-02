@@ -1,11 +1,11 @@
 {
   "url_base": "https://www.salamanca24horas.com",
-  "generado_en": "2027-01-01T05:46:09+00:00",
+  "generado_en": "2027-01-02T05:46:08+00:00",
   "periodo_cubierto": {
-    "desde": "2026-12-30",
+    "desde": "2026-12-31",
     "hasta": "2027-01-01"
   },
-  "total_urls_analizadas": 44,
+  "total_urls_analizadas": 40,
   "secciones_excluidas": [
     "esquelas",
     "opinion",
@@ -15,61 +15,46 @@
   "por_seccion": [
     [
       "local",
-      22
+      18
     ],
     [
       "sucesos",
-      9
+      10
     ],
     [
       "provincia",
-      7
+      6
     ],
     [
       "deportes",
-      2
+      5
     ],
     [
-      "nacional",
-      2
-    ],
-    [
-      "universidad",
-      1
-    ],
-    [
-      "castilla-y-leon",
+      "cultura",
       1
     ]
   ],
   "por_subseccion": [
     [
       "provincia/comarca-de-salamanca",
+      3
+    ],
+    [
+      "deportes/unionistas-cf",
       2
     ],
     [
-      "provincia/alba-de-tormes",
+      "provincia/bejar",
       1
     ]
   ],
   "por_tipo_contenido": [
     [
       "noticia",
-      44
+      40
     ]
   ],
   "heatmap_calendario": [
-    {
-      "fecha": "2026-12-30",
-      "total": 23,
-      "local": 11,
-      "sucesos": 3,
-      "provincia": 4,
-      "deportes": 1,
-      "nacional": 2,
-      "universidad": 1,
-      "castilla-y-leon": 1
-    },
     {
       "fecha": "2026-12-31",
       "total": 20,
@@ -77,79 +62,64 @@
       "sucesos": 6,
       "provincia": 3,
       "deportes": 1,
-      "nacional": 0,
-      "universidad": 0,
-      "castilla-y-leon": 0
+      "cultura": 0
     },
     {
       "fecha": "2027-01-01",
-      "total": 1,
-      "local": 1,
-      "sucesos": 0,
-      "provincia": 0,
-      "deportes": 0,
-      "nacional": 0,
-      "universidad": 0,
-      "castilla-y-leon": 0
+      "total": 20,
+      "local": 8,
+      "sucesos": 4,
+      "provincia": 3,
+      "deportes": 4,
+      "cultura": 1
     }
   ],
   "conceptos_destacados": [
     {
-      "concepto": "Aumento del salario mínimo y de los peajes",
-      "piezas": 2,
+      "concepto": "Búsqueda y localización de personas desaparecidas",
+      "piezas": 3,
+      "seccion_principal": "sucesos",
+      "desde": "2026-12-30",
+      "hasta": "2027-01-01",
+      "ejemplos_redactados": [
+        "Protección Civil de Santa Marta continuó rastreando el término municipal en la búsqueda de José María Iglesias.",
+        "Localizaron a Francisco Gutiérrez, quien se encontraba en paradero desconocido desde el pasado 30 de diciembre."
+      ]
+    },
+    {
+      "concepto": "Subida generalizada de tarifas e impuestos con el inicio del año",
+      "piezas": 3,
       "seccion_principal": "local",
       "desde": "2026-12-31",
-      "hasta": "2026-12-31",
+      "hasta": "2027-01-01",
       "ejemplos_redactados": [
-        "El salario mínimo interprofesional sube un 5,3% desde el viernes para alcanzar los 1.286 euros mensuales.",
-        "Los peajes de las autopistas que conectan Castilla y León con otras regiones experimentan una subida de tarifas con el inicio de 2027."
+        "Los peajes de las autopistas que conectan Castilla y León con otras regiones experimentaron una subida a partir del 1 de enero de 2027.",
+        "Pasar la ITV en Salamanca pasó a ser más caro con la entrada del nuevo año."
       ]
     },
     {
-      "concepto": "Búsqueda de desaparecidos y sucesos viales",
+      "concepto": "Seguridad ciudadana y actuaciones policiales",
       "piezas": 3,
       "seccion_principal": "sucesos",
-      "desde": "2026-12-30",
-      "hasta": "2026-12-31",
+      "desde": "2026-12-31",
+      "hasta": "2027-01-01",
       "ejemplos_redactados": [
-        "Los equipos de emergencia convocan batidas en Valverdón y Almenara de Tormes para localizar a José María, desaparecido desde el domingo.",
-        "Una colisión entre dos vehículos en Santa Marta de Tormes deja una mujer herida y un coche empotrado contra la señal de una rotonda."
+        "Un conductor fue detenido tras protagonizar una persecución policial por Salamanca al huir de un control de alcoholemia.",
+        "La Guardia Civil alertó sobre una nueva estafa que suplanta la identidad en WhatsApp mediante una falsa actualización."
       ]
     },
     {
-      "concepto": "Inversiones institucionales y sanitarias",
+      "concepto": "Actualidad de Unionistas de Salamanca",
       "piezas": 3,
-      "seccion_principal": "local",
-      "desde": "2026-12-30",
-      "hasta": "2026-12-31",
+      "seccion_principal": "deportes",
+      "desde": "2026-12-31",
+      "hasta": "2027-01-01",
       "ejemplos_redactados": [
-        "El Gobierno destina más de 418.000 euros a Salamanca para reparar los daños causados por las borrascas en 22 municipios.",
-        "Un estudio salmantino recibe una aportación de 400.000 euros enfocada en la investigación de nuevos tratamientos contra el cáncer de recto."
-      ]
-    },
-    {
-      "concepto": "Nuevas medidas de la Junta",
-      "piezas": 2,
-      "seccion_principal": "local",
-      "desde": "2026-12-30",
-      "hasta": "2026-12-31",
-      "ejemplos_redactados": [
-        "La Junta unifica las ayudas para la conciliación otorgando prioridad a las familias residentes en los pueblos de Salamanca.",
-        "El Ejecutivo autonómico anuncia una inversión millonaria orientada al suelo empresarial en municipios de entre 4.000 y 20.000 habitantes."
-      ]
-    },
-    {
-      "concepto": "Seguridad y tráfico viarios",
-      "piezas": 3,
-      "seccion_principal": "sucesos",
-      "desde": "2026-12-30",
-      "hasta": "2026-12-31",
-      "ejemplos_redactados": [
-        "La Policía intercepta y reduce a un conductor en Salamanca tras protagonizar una persecución por huir de un control de alcoholemia.",
-        "La Dirección General de Tráfico recupera la matriculación de vehículos tras un ciberataque, mientras los exámenes continúan sin resultados online."
+        "Ramiro Mayor sufrió una lesión que puso en peligro su participación ante la UD Logroñés.",
+        "El club afrontó la salida de cuatro nombres de su lista y valoró la incógnita sobre una oferta por Mikel Serrano."
       ]
     }
   ],
-  "resumen_borrador": "Se han publicado 44 noticias entre el 2026-12-30 y el 2027-01-01. La actividad se ha concentrado sobre todo en local (22 piezas), sucesos (9 piezas), provincia (7 piezas).\n\nLos conceptos con más piezas relacionadas son: Castilla · Leon; Euros; Santa · Marta; Tormes. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
-  "resumen": "El inicio de 2027 llega acompañado de un incremento salarial del 5,3% en el salario mínimo interprofesional, que alcanza los 1.286 euros mensuales, y la subida de los peajes en las autopistas que conectan Castilla y León con otras regiones. En el ámbito económico y social, el Gobierno central asigna más de 418.000 euros para paliar los desperfectos de las borrascas en veintidós municipios salmantinos, y la investigación médica local recibe un impulso con una ayuda de 400.000 euros destinada a nuevos tratamientos contra el cáncer de recto.\n\nEn el plano de los sucesos y la seguridad, los operativos de emergencia mantienen las labores de rastreo en el entorno de Valverdón y Almenara de Tormes para dar con el paradero de un vecino desaparecido. Paralelamente, la capital registra una persecución policial saldada con la detención de un conductor que eludió un control de alcoholemia, mientras las carreteras de la provincia suman nuevos incidentes de tráfico, destacando una colisión con heridos en Santa Marta de Tormes."
+  "resumen_borrador": "Se han publicado 40 noticias entre el 2026-12-31 y el 2027-01-01. La actividad se ha concentrado sobre todo en local (18 piezas), sucesos (10 piezas), provincia (6 piezas).\n\nLos conceptos con más piezas relacionadas son: Castilla · Leon; Cuatro; Civil; Control. Revisa 'evidencia' de cada concepto para redactar el resumen final.",
+  "resumen": "Andrea se convirtió en el primer bebé de Salamanca nacido en este inicio de año, en una jornada marcada por las bajas temperaturas que situaron a la provincia entre los diez puntos más fríos de España. Paralelamente, los servicios de emergencia y seguridad gestionaron diversos incidentes durante la madrugada, destacando la intervención de los bomberos en un incendio de balcón y varias actuaciones de control de tráfico y alcoholemia en la capital.\n\nEn el ámbito económico y administrativo, el inicio de 2027 trajo consigo incrementos en las tarifas de servicios esenciales como la ITV y los peajes de las autopistas que conectan la región. Asimismo, la actualidad local se vio aliviada por la localización en buen estado de un vecino que permanecía desaparecido desde finales de diciembre, mientras los dispositivos de búsqueda en el alfoz continuaban su labor."
 }
